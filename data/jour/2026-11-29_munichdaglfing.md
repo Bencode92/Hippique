@@ -1,8 +1,8 @@
 # MUNICH-DAGLFING — 29/11/2026
 
-10 courses.
+10 courses (7 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -26,8 +26,8 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 2 | WILCOX | 1,1 | FRANZL JOSEF |
 | 1 | WILKENS RUNWAY | – | GEINEDER ANDREAS |
-| 2 | WILCOX | – | FRANZL JOSEF |
 | 3 | BLACK SUNNY | – | FLESCHHUT EPIMACH |
 | 4 | SATCHMO BO | – | Mme THALER TANJA |
 | 5 | GIACON GIO BFC | – | FISCHER CHRISTOPH |
@@ -41,6 +41,7 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 9 | MERCI SHERIE | 1,1 | BRANDSTATTER HUBERT |
 | 1 | CRAZY GAAGAA RL | – | Mme BOCK MARISA |
 | 2 | VAIANA | – | LORENZ HERBERT |
 | 3 | RINGO LA ROQUE | – | Mme BELOHAUBEK ANDREA |
@@ -49,7 +50,6 @@
 | 6 | CHAPARAL RZ | – | ZANDERIGO MARIO |
 | 7 | DERBY WINNER | – | HELLMEIER HANS |
 | 8 | GLORY CG | – | GEINEDER ANDREAS |
-| 9 | MERCI SHERIE | – | BRANDSTATTER HUBERT |
 | 10 | OTHELLO VENUS | – | Mme ENGEL SELINA |
 | 11 | UNDINE MAGIC | – | FISCHER CHRISTOPH |
 | 12 | FRANCHETTO EFFE | – | FRANZL JOSEF |
@@ -61,6 +61,7 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 11 | NEGRESCO | 1,1 | LINDINGER RENATE |
 | 1 | ULTRABLUE | – | Mme OPPOLI SARA |
 | 2 | RANOMI FLEVO | – | Mme REISENBAUER NADJA |
 | 3 | NEVADA OV | – | Mme GEINEDER ROMINA |
@@ -71,7 +72,6 @@
 | 8 | KADOR DU CHOQUEL | – | VEIT FERDINAND |
 | 9 | IDEOLOG | – | SCHWAIGER VITUS |
 | 10 | GRI BARACK | – | SCHULZ DR.CONNY |
-| 11 | NEGRESCO | – | LINDINGER RENATE |
 | 12 | WYANET | – | HIENDLMEIER STEFAN |
 | 13 | SLY | – | Mme SCHUCH DENISE |
 
@@ -81,11 +81,11 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 5 | OPHELIA | 1,1 | Mme DINZINGER MARION |
 | 1 | GRI SIXTYSIX | – | HALLER RUDOLF |
 | 2 | FANTASY FOR DREAMERS | – | PLETSCHACHER ROBERT |
 | 3 | LASBEKER | – | STROBL LUKAS |
 | 4 | AHOI DIAMANT | – | FISCHER CHRISTOPH |
-| 5 | OPHELIA | – | Mme DINZINGER MARION |
 | 6 | MOUNTAIN AFFAIR | – | Mme RASCHAT SOPHIA |
 | 7 | LOTUS SACRE | – | GEINEDER ANDREAS |
 | 8 | KIAN | – | SCHMID MICHAEL |
@@ -136,10 +136,10 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 4 | DAFNA | 1,1 | SCHWARZ CHRISTOPH |
 | 1 | GRI MY DREAM | – | GRUNDHOFER LASSE |
 | 2 | VEYRON BROS | – | Mme MAKINEN PINJA |
 | 3 | OCEAN EYES | – | Mme SCHNEIDER LUCY |
-| 4 | DAFNA | – | SCHWARZ CHRISTOPH |
 | 5 | HOLGER | – | BELOHAUBEK ANDREA |
 | 6 | VICTORY ARES | – | HALLER RUDOLF |
 | 7 | AUGUSTINER | – | SCHULZ DR.CONNY |
@@ -152,6 +152,7 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 8 | GERONIMO FUEGO | 1,1 | FLESCHHUT EPIMACH |
 | 1 | KAPTAIN DE L'OCEAN | – | PLETSCHACHER ROBERT |
 | 2 | IMPENSABLE | – | BRANDSTATTER HUBERT |
 | 3 | ITTURIA | – | JUST HANS-JURGEN |
@@ -159,7 +160,6 @@
 | 5 | KING DES VES | – | SPARBER JOSEF |
 | 6 | IATHENUS DAY | – | FISCHER CHRISTOPH |
 | 7 | HYPER FAST | – | GRUNDHOFER LASSE |
-| 8 | GERONIMO FUEGO | – | FLESCHHUT EPIMACH |
 | 9 | GORDON MIJACK | – | Mme DINZINGER MARION |
 
 ### 10. PRIX DE MANCIET                         ALLEMAGNE
@@ -168,9 +168,9 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 3 | MY WAY FORTUNA | 1,1 | ROYER THOMAS |
 | 1 | ROYAL JOKER | – | Mme WIESNER JULIA |
 | 2 | IAMTHEONEWHOKNOCKS | – | PRILLER BENJAMIN |
-| 3 | MY WAY FORTUNA | – | ROYER THOMAS |
 | 4 | MIRAMAX BR | – | Mme DINZINGER MARION |
 | 5 | TEATOX | – | SCHULZ DR.CONNY |
 | 6 | POSTILLION | – | PLATZER PETER |
