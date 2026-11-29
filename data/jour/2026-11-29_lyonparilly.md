@@ -164,23 +164,23 @@
 
 ### 9. PRIX FRANCOIS ROZIER
 
-*16h30 · attelé · 2600 m · 16 partants · cotes à T−29:26*
+*16h30 · attelé · 2600 m · 16 partants · cotes à T−25:26*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 8 | JOYEUX D'OUXY | 4,5 | – | TH. CLAIRET |
+| 8 | JOYEUX D'OUXY | 4,4 | – | TH. CLAIRET |
 | 4 | KLIMT MERITE | 5 | – | Mme V. BOUDIER-CORMY |
-| 5 | JALEZIO | 5,3 | – | Mlle M. MARTINEAU |
-| 2 | JULIUS GRIFF | 7,8 | – | Y. LERENARD |
-| 13 | JO DE L'ETANG | 14 | – | D. LAPRAY |
-| 10 | HALDO DE LA CLOUE | 19 | – | PH. JEANNERET |
-| 7 | HARKANSAS DE L'OZE | 21 | – | Mlle CL.A. THOMAS |
-| 15 | KING DE BASSIERE | 21 | – | M. BURLIN |
+| 5 | JALEZIO | 5,9 | – | Mlle M. MARTINEAU |
+| 2 | JULIUS GRIFF | 7,3 | – | Y. LERENARD |
+| 13 | JO DE L'ETANG | 16 | – | D. LAPRAY |
+| 6 | KOPALINE DE CHENOU | 20 | – | A. LEGRAND |
+| 10 | HALDO DE LA CLOUE | 22 | – | PH. JEANNERET |
 | 1 | JUDYRA BOISSIERE | 24 | – | R. TURCAN |
-| 6 | KOPALINE DE CHENOU | 27 | – | A. LEGRAND |
-| 16 | HIMEROS DU DOLLAR | 36 | – | R. BOUDAH |
-| 3 | KANTARELLINA CHIC | 43 | – | PHILIPPE SEILER |
-| 9 | KOSMIC NOW | 43 | 1,1 | B. FEDRY |
-| 12 | ISIS DE REYNALD | 43 | – | M.M. MUTEL |
-| 11 | KALINE DES RIOULTS | 54 | – | E. FAVIER |
+| 7 | HARKANSAS DE L'OZE | 24 | – | Mlle CL.A. THOMAS |
+| 15 | KING DE BASSIERE | 24 | – | M. BURLIN |
+| 16 | HIMEROS DU DOLLAR | 27 | – | R. BOUDAH |
+| 3 | KANTARELLINA CHIC | 34 | – | PHILIPPE SEILER |
+| 12 | ISIS DE REYNALD | 40 | – | M.M. MUTEL |
+| 9 | KOSMIC NOW | 48 | 1,1 | B. FEDRY |
+| 11 | KALINE DES RIOULTS | 60 | – | E. FAVIER |
 | 14 | KYOTO DES DURIEZ | – | – | R.F. PERRET |

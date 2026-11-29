@@ -4,17 +4,17 @@
   "reunion": 8,
   "heure_depart": 1795964400000,
   "distance": 2850,
-  "scraped_at": "2026-11-29T16:01:53.734281+01:00",
-  "minutes_avant_depart": -2,
+  "scraped_at": "2026-11-29T16:04:33.915316+01:00",
+  "minutes_avant_depart": -5,
   "participants": [
     {
       "numPmu": 1,
       "nom": "HEROS D'YVEL",
-      "cote_live": 141.0,
+      "cote_live": 147.0,
       "cote_reference": 82.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964510000
+      "timestamp_cote": 1795964570000
     },
     {
       "numPmu": 2,
@@ -23,7 +23,7 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964510000
+      "timestamp_cote": 1795964570000
     },
     {
       "numPmu": 3,
@@ -32,43 +32,43 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964510000
+      "timestamp_cote": 1795964570000
     },
     {
       "numPmu": 4,
       "nom": "IMPULSE JULRY",
-      "cote_live": 8.8,
+      "cote_live": 10.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964510000
+      "timestamp_cote": 1795964570000
     },
     {
       "numPmu": 5,
       "nom": "JAPPELOUP TURGOT",
-      "cote_live": 2.6,
+      "cote_live": 2.8,
       "cote_reference": 1.7,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1795964510000
+      "timestamp_cote": 1795964570000
     },
     {
       "numPmu": 6,
       "nom": "HERODE DU CORTA",
-      "cote_live": 4.9,
+      "cote_live": 4.0,
       "cote_reference": 6.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964510000
+      "timestamp_cote": 1795964570000
     },
     {
       "numPmu": 7,
       "nom": "GEANT SARTHOIS",
-      "cote_live": 50.0,
+      "cote_live": 53.0,
       "cote_reference": 50.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964510000
+      "timestamp_cote": 1795964570000
     },
     {
       "numPmu": 8,
@@ -77,16 +77,16 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964510000
+      "timestamp_cote": 1795964570000
     },
     {
       "numPmu": 9,
       "nom": "HABIT DE SOIREE",
-      "cote_live": 22.0,
+      "cote_live": 23.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964510000
+      "timestamp_cote": 1795964570000
     }
   ],
   "hippodrome": "LYON-PARILLY",
@@ -149,6 +149,66 @@
         "7": 50.0,
         "8": 17.0,
         "9": 22.0
+      }
+    },
+    {
+      "scraped_at": "2026-11-29T16:02:33.863720+01:00",
+      "minutes_avant_depart": -2.5585117,
+      "cotes": {
+        "1": 140.0,
+        "2": 16.0,
+        "3": 4.2,
+        "4": 9.8,
+        "5": 2.7,
+        "6": 4.0,
+        "7": 51.0,
+        "8": 17.0,
+        "9": 22.0
+      }
+    },
+    {
+      "scraped_at": "2026-11-29T16:03:14.043863+01:00",
+      "minutes_avant_depart": -3.2308809166666665,
+      "cotes": {
+        "1": 147.0,
+        "2": 15.0,
+        "3": 4.0,
+        "4": 10.0,
+        "5": 2.8,
+        "6": 4.0,
+        "7": 53.0,
+        "8": 17.0,
+        "9": 23.0
+      }
+    },
+    {
+      "scraped_at": "2026-11-29T16:03:53.860766+01:00",
+      "minutes_avant_depart": -3.8918502,
+      "cotes": {
+        "1": 147.0,
+        "2": 15.0,
+        "3": 4.0,
+        "4": 10.0,
+        "5": 2.8,
+        "6": 4.0,
+        "7": 53.0,
+        "8": 17.0,
+        "9": 23.0
+      }
+    },
+    {
+      "scraped_at": "2026-11-29T16:04:33.915316+01:00",
+      "minutes_avant_depart": -4.558518166666667,
+      "cotes": {
+        "1": 147.0,
+        "2": 15.0,
+        "3": 4.0,
+        "4": 10.0,
+        "5": 2.8,
+        "6": 4.0,
+        "7": 53.0,
+        "8": 17.0,
+        "9": 23.0
       }
     }
   ]
