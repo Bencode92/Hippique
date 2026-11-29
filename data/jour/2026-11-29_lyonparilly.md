@@ -1,6 +1,6 @@
 # LYON-PARILLY — 29/11/2026
 
-9 courses (8 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+9 courses (8 avec cotes). 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -148,39 +148,39 @@
 
 ### 8. PRIX D'AMERIQUE TROPHY TOUR - PX DU VAR
 
-*16h00 · attelé · 2850 m · 9 partants · cotes de l'extraction*
+*16h00 · attelé · 2850 m · 9 partants · cotes à T−0:05*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 6 | HERODE DU CORTA | 1,3 | TH. BRIAND |
-| 5 | JAPPELOUP TURGOT | 2,6 | D. BEKAERT |
-| 1 | HEROS D'YVEL | – | MICKAEL CORMY |
-| 2 | IL VIENT DU LUDE | – | A. TINTILLIER |
-| 3 | HESCORT LOVE | – | J. DUBOIS |
-| 4 | IMPULSE JULRY | – | B. RUET |
-| 7 | GEANT SARTHOIS | – | Q. CHAUVE-LAFFAY |
-| 8 | GUERRIER CASTELETS | – | L. GUENET |
-| 9 | HABIT DE SOIREE | – | F. SENET |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 5 | JAPPELOUP TURGOT | 2 | 2,6 | D. BEKAERT |
+| 6 | HERODE DU CORTA | 4,5 | 1,3 | TH. BRIAND |
+| 3 | HESCORT LOVE | 6,8 | – | J. DUBOIS |
+| 8 | GUERRIER CASTELETS | 11 | – | L. GUENET |
+| 2 | IL VIENT DU LUDE | 14 | – | A. TINTILLIER |
+| 4 | IMPULSE JULRY | 22 | – | B. RUET |
+| 9 | HABIT DE SOIREE | 22 | – | F. SENET |
+| 7 | GEANT SARTHOIS | 32 | – | Q. CHAUVE-LAFFAY |
+| 1 | HEROS D'YVEL | 97 | – | MICKAEL CORMY |
 
 ### 9. PRIX FRANCOIS ROZIER
 
-*16h30 · attelé · 2600 m · 16 partants · cotes de l'extraction*
+*16h30 · attelé · 2600 m · 16 partants · cotes à T−29:26*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 9 | KOSMIC NOW | 1,1 | B. FEDRY |
-| 1 | JUDYRA BOISSIERE | – | R. TURCAN |
-| 2 | JULIUS GRIFF | – | Y. LERENARD |
-| 3 | KANTARELLINA CHIC | – | PHILIPPE SEILER |
-| 4 | KLIMT MERITE | – | Mme V. BOUDIER-CORMY |
-| 5 | JALEZIO | – | Mlle M. MARTINEAU |
-| 6 | KOPALINE DE CHENOU | – | A. LEGRAND |
-| 7 | HARKANSAS DE L'OZE | – | Mlle CL.A. THOMAS |
-| 8 | JOYEUX D'OUXY | – | TH. CLAIRET |
-| 10 | HALDO DE LA CLOUE | – | PH. JEANNERET |
-| 11 | KALINE DES RIOULTS | – | E. FAVIER |
-| 12 | ISIS DE REYNALD | – | M.M. MUTEL |
-| 13 | JO DE L'ETANG | – | D. LAPRAY |
-| 14 | KYOTO DES DURIEZ | – | R.F. PERRET |
-| 15 | KING DE BASSIERE | – | M. BURLIN |
-| 16 | HIMEROS DU DOLLAR | – | R. BOUDAH |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 8 | JOYEUX D'OUXY | 4,5 | – | TH. CLAIRET |
+| 4 | KLIMT MERITE | 5 | – | Mme V. BOUDIER-CORMY |
+| 5 | JALEZIO | 5,3 | – | Mlle M. MARTINEAU |
+| 2 | JULIUS GRIFF | 7,8 | – | Y. LERENARD |
+| 13 | JO DE L'ETANG | 14 | – | D. LAPRAY |
+| 10 | HALDO DE LA CLOUE | 19 | – | PH. JEANNERET |
+| 7 | HARKANSAS DE L'OZE | 21 | – | Mlle CL.A. THOMAS |
+| 15 | KING DE BASSIERE | 21 | – | M. BURLIN |
+| 1 | JUDYRA BOISSIERE | 24 | – | R. TURCAN |
+| 6 | KOPALINE DE CHENOU | 27 | – | A. LEGRAND |
+| 16 | HIMEROS DU DOLLAR | 36 | – | R. BOUDAH |
+| 3 | KANTARELLINA CHIC | 43 | – | PHILIPPE SEILER |
+| 9 | KOSMIC NOW | 43 | 1,1 | B. FEDRY |
+| 12 | ISIS DE REYNALD | 43 | – | M.M. MUTEL |
+| 11 | KALINE DES RIOULTS | 54 | – | E. FAVIER |
+| 14 | KYOTO DES DURIEZ | – | – | R.F. PERRET |
