@@ -4,8 +4,8 @@
   "reunion": 1,
   "heure_depart": 1795965900000,
   "distance": 3600,
-  "scraped_at": "2026-11-29T16:08:33.701737+01:00",
-  "minutes_avant_depart": 16,
+  "scraped_at": "2026-11-29T16:12:34.183378+01:00",
+  "minutes_avant_depart": 12,
   "participants": [
     {
       "numPmu": 1,
@@ -14,61 +14,61 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 2,
       "nom": "DJEMBE DAVIS",
-      "cote_live": 8.5,
+      "cote_live": 9.0,
       "cote_reference": 9.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 3,
       "nom": "OAK CREEK",
-      "cote_live": 13.0,
+      "cote_live": 12.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 4,
       "nom": "JIKITO",
-      "cote_live": 5.8,
+      "cote_live": 5.6,
       "cote_reference": 6.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 5,
       "nom": "TENUTA",
-      "cote_live": 7.8,
+      "cote_live": 7.7,
       "cote_reference": 6.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 6,
       "nom": "BOOM BOOM CIAO",
-      "cote_live": 7.4,
+      "cote_live": 8.2,
       "cote_reference": 6.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 7,
       "nom": "PAS DE QUARTIER",
-      "cote_live": 22.0,
+      "cote_live": 23.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 8,
@@ -77,34 +77,34 @@
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 9,
       "nom": "MADAME LE MAIRE",
-      "cote_live": 25.0,
+      "cote_live": 26.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 10,
       "nom": "BRISE D'ETEL",
-      "cote_live": 16.0,
+      "cote_live": 14.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 11,
       "nom": "KOKTAIL BRESILIEN",
-      "cote_live": 64.0,
+      "cote_live": 63.0,
       "cote_reference": 55.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 12,
@@ -113,7 +113,7 @@
       "cote_reference": 8.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 13,
@@ -122,25 +122,25 @@
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 14,
       "nom": "QUICK DADDY",
-      "cote_live": 37.0,
+      "cote_live": 38.0,
       "cote_reference": 34.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     },
     {
       "numPmu": 15,
       "nom": "JOCKO MAGIC",
-      "cote_live": 76.0,
+      "cote_live": 77.0,
       "cote_reference": 93.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1795964905000
+      "timestamp_cote": 1795965134000
     }
   ],
   "hippodrome": "AUTEUIL",
@@ -206,6 +206,27 @@
         "13": 22.0,
         "14": 37.0,
         "15": 76.0
+      }
+    },
+    {
+      "scraped_at": "2026-11-29T16:12:34.183378+01:00",
+      "minutes_avant_depart": 12.441453433333333,
+      "cotes": {
+        "1": 10.0,
+        "2": 9.0,
+        "3": 12.0,
+        "4": 5.6,
+        "5": 7.7,
+        "6": 8.2,
+        "7": 23.0,
+        "8": 13.0,
+        "9": 26.0,
+        "10": 14.0,
+        "11": 63.0,
+        "12": 10.0,
+        "13": 22.0,
+        "14": 38.0,
+        "15": 77.0
       }
     }
   ]
