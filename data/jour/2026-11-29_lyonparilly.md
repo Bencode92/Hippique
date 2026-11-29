@@ -164,23 +164,23 @@
 
 ### 9. PRIX FRANCOIS ROZIER
 
-*16h30 · attelé · 2600 m · 16 partants · cotes à T−16:46*
+*16h30 · attelé · 2600 m · 16 partants · cotes à T−12:06*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 4 | KLIMT MERITE | 2,4 | – | Mme V. BOUDIER-CORMY |
-| 8 | JOYEUX D'OUXY | 4,4 | – | TH. CLAIRET |
-| 5 | JALEZIO | 9,3 | – | Mlle M. MARTINEAU |
-| 2 | JULIUS GRIFF | 11 | – | Y. LERENARD |
-| 3 | KANTARELLINA CHIC | 23 | – | PHILIPPE SEILER |
-| 13 | JO DE L'ETANG | 24 | – | D. LAPRAY |
-| 7 | HARKANSAS DE L'OZE | 26 | – | Mlle CL.A. THOMAS |
-| 15 | KING DE BASSIERE | 26 | – | M. BURLIN |
-| 1 | JUDYRA BOISSIERE | 30 | – | R. TURCAN |
-| 6 | KOPALINE DE CHENOU | 32 | – | A. LEGRAND |
-| 10 | HALDO DE LA CLOUE | 35 | – | PH. JEANNERET |
-| 16 | HIMEROS DU DOLLAR | 43 | – | R. BOUDAH |
-| 12 | ISIS DE REYNALD | 65 | – | M.M. MUTEL |
-| 9 | KOSMIC NOW | 78 | 1,1 | B. FEDRY |
-| 11 | KALINE DES RIOULTS | 98 | – | E. FAVIER |
+| 4 | KLIMT MERITE | 2,7 | – | Mme V. BOUDIER-CORMY |
+| 8 | JOYEUX D'OUXY | 4,7 | – | TH. CLAIRET |
+| 2 | JULIUS GRIFF | 7,7 | – | Y. LERENARD |
+| 5 | JALEZIO | 10 | – | Mlle M. MARTINEAU |
+| 3 | KANTARELLINA CHIC | 19 | – | PHILIPPE SEILER |
+| 15 | KING DE BASSIERE | 20 | – | M. BURLIN |
+| 13 | JO DE L'ETANG | 23 | – | D. LAPRAY |
+| 7 | HARKANSAS DE L'OZE | 25 | – | Mlle CL.A. THOMAS |
+| 1 | JUDYRA BOISSIERE | 31 | – | R. TURCAN |
+| 6 | KOPALINE DE CHENOU | 33 | – | A. LEGRAND |
+| 10 | HALDO DE LA CLOUE | 36 | – | PH. JEANNERET |
+| 16 | HIMEROS DU DOLLAR | 36 | – | R. BOUDAH |
+| 12 | ISIS DE REYNALD | 73 | – | M.M. MUTEL |
+| 9 | KOSMIC NOW | 88 | 1,1 | B. FEDRY |
+| 11 | KALINE DES RIOULTS | 110 | – | E. FAVIER |
 | 14 | KYOTO DES DURIEZ | – | – | R.F. PERRET |
