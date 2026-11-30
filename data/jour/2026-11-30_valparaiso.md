@@ -1,0 +1,77 @@
+# VALPARAISO — 30/11/2026
+
+4 courses.
+
+*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+
+---
+
+### 4. NATURAL STYLE H.
+
+*22h00 · plat · 1100 m · 10 partants · cotes de l'extraction*
+
+| n° | cheval | cote | jockey | jk/ent/él/pr |
+|--:|:--|--:|:--|--:|
+| 1 | PRIMO JULERO | – | BENJAMIN  SANCHO | –/–/–/– |
+| 2 | BAD ROMANCE | – | MOISES ABRAHAM DONOSO | –/–/–/– |
+| 3 | AFIRMATE GATO | – | FELIPE TAPIA | –/–/–/– |
+| 4 | ALTIRO VOY | – | WLADIMIR EMILIANO QUINTEROS GONZ | –/–/–/– |
+| 5 | KERRYS | – | DIEGO ANDRES CARVACHO AZUA | –/–/–/– |
+| 6 | PRINCESA TROYANA | – | RONALD FABIANO FOURNET | –/–/–/– |
+| 7 | GONSARA | – | PIERO IGNACIO REYES PODESTA | –/–/–/– |
+| 8 | CALIFORNIA SPRING | – | ISRAEL ROBINSON VILLAGRAN CASTIL | –/–/–/– |
+| 9 | WATAKIN | – | CARLOS ALEJANDRO ORTEGA TAPIA | –/–/–/– |
+| 10 | STEVIETOO | – | JORGE IGNACIO BAEZA RIVEROS | –/–/–/– |
+
+### 5. NORDIC
+
+*22h30 · plat · 1100 m · 10 partants · cotes de l'extraction*
+
+| n° | cheval | cote | jockey |
+|--:|:--|--:|:--|
+| 1 | MONSIEUR POIROT | – | GUILLERMO ANTONIO PEREZ ASTUDILL |
+| 2 | ESTRELLON CRUCINO | – | BENJAMIN  SANCHO |
+| 3 | APADRINADOR | – | MIGUEL ANGEL GUTIERREZ BADILLA |
+| 4 | EL PARTNER | – | MAXIMILIANO JOSE SALINAS |
+| 5 | LIBERTADORESWANDER | – | RAFAEL FRANCISCO CISTERNAS AYALA |
+| 6 | PEHOE | – | MOISES ABRAHAM DONOSO |
+| 7 | INVASOR SURENO | – | DIEGO ANDRES CARVACHO AZUA |
+| 8 | GUAPO LIMENO | – | PIERO IGNACIO REYES PODESTA |
+| 9 | WINKAT | – | JOSE DANIEL VILLAGRAN |
+| 10 | TRUCO DE CARTAS | – | JORGE IGNACIO BAEZA RIVEROS |
+
+### 6. NAP H.
+
+*23h00 · plat · 1100 m · 9 partants · cotes de l'extraction*
+
+| n° | cheval | cote | jockey |
+|--:|:--|--:|:--|
+| 1 | MISTER E | – | BENJAMIN  SANCHO |
+| 2 | HIKARI | – | RAFAEL FRANCISCO CISTERNAS AYALA |
+| 3 | OPPA | – | MATIAS ANDRES CARO AVILES |
+| 4 | SHAIMA RAIDER | – | CARLOS ALEJANDRO ORTEGA TAPIA |
+| 5 | VICHITO | – | MIGUEL ANGEL GUTIERREZ BADILLA |
+| 6 | TIZZIANO | – | NICOLAS ALEJANDRO RAMIREZ MUNOZ |
+| 7 | MORINGA | – | JOSE MATIAS EYZAGUIRRE CEPEDA |
+| 8 | LA LETE | – | GUILLERMO ANTONIO PEREZ ASTUDILL |
+| 9 | SOUL QUEEN | – | SEBASTIAN EDUARDO GONZALEZ |
+
+### 7. NOIR H.
+
+*23h30 · plat · 1100 m · 13 partants · cotes de l'extraction*
+
+| n° | cheval | cote | jockey |
+|--:|:--|--:|:--|
+| 1 | ULTIMO PASEO | – | SEBASTIAN ANDRES MARIN QUEZADA |
+| 2 | AFRICAN SPIRIT | – | RAFAEL FRANCISCO CISTERNAS AYALA |
+| 3 | BLUE SUNDAY | – | ALBERTO JESUS VASQUEZ VASQUEZ |
+| 4 | GRAN CAFRUNE | – | SEBASTIAN EDUARDO GONZALEZ |
+| 5 | LANCELOT | – | ISRAEL ROBINSON VILLAGRAN CASTIL |
+| 6 | LIUCURA PARK | – | MATIAS ANDRES CARO AVILES |
+| 7 | DECIDETE | – | FELIPE TAPIA |
+| 8 | CRISTIANISIMO RED | – | GUILLERMO ANTONIO PEREZ ASTUDILL |
+| 9 | ASCOT RAIN | – | MIGUEL ANGEL GUTIERREZ BADILLA |
+| 10 | TUTTO A PIACCERE | – | GERALD ANDRES RODRIGUEZ SEPULVED |
+| 11 | CHAMPELICE | – | BENJAMIN  SANCHO |
+| 12 | EL SALVADOR | – | DIEGO ANDRES CARVACHO AZUA |
+| 13 | MORGAN SOUL | – | WLADIMIR EMILIANO QUINTEROS GONZ |
