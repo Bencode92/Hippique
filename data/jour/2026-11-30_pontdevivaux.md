@@ -1,8 +1,8 @@
 # PONT DE VIVAUX — 30/11/2026
 
-8 courses.
+8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,14 +12,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | KERNO QUATZ | – | M.VELON | 27/35/244/158 |
+| 6 | BLANC BLEU | 2,3 | H.BESNIER | 11/4/43/116 |
+| 4 | COSMO BEAU | 3,5 | M.LEBAS | –/105/211/602 |
+| 1 | KERNO QUATZ | 7 | M.VELON | 27/35/244/158 |
+| 7 | MOKKA LATTE | 7 | A.CRASTUS | 15/57/123/131 |
+| 9 | MASINDHAL | 7 | T.TRULLIER | 24/100/244/755 |
 | 2 | OXALIS | – | D.SANTIAGO | 19/264/1/284 |
 | 3 | DEEP SEA | – | M.FAVRIAUX | 54/88/193/2056 |
-| 4 | COSMO BEAU | – | M.LEBAS | –/105/211/602 |
 | 5 | EKTORIA | – | C.PACAUT | 44/216/57/1159 |
-| 6 | BLANC BLEU | – | H.BESNIER | 11/4/43/116 |
-| 7 | MOKKA LATTE | – | A.CRASTUS | 15/57/123/131 |
-| 9 | MASINDHAL | – | T.TRULLIER | 24/100/244/755 |
 | 10 | MANDOKI | – | A.ORANI 5e | 5/56/693/203 |
 
 ### 2. PRIX DES ROSES
@@ -28,14 +28,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 7 | KARKHOV | 1,5 | D.SANTIAGO | 19/264/18/1255 |
+| 2 | BALAGAN | 6,1 | M.GRANDIN | 3/88/22/732 |
+| 6 | SANKA CHOP | 6,1 | M.WALDHAUSER | 45/49/6/1309 |
+| 8 | ROSISSIM | 6,1 | N.ASTIER | 164/49/667/3465 |
 | 1 | ELUSIVE NELSON | – | B.LABATE | 106/88/7/534 |
-| 2 | BALAGAN | – | M.GRANDIN | 3/88/22/732 |
 | 3 | CROCUS BORGET | – | A.CRASTUS | 15/56/268/203 |
 | 4 | BOOMERANG | – | H.BESNIER | 11/5/28/88 |
 | 5 | MORUS | – | M.LEBAS | –/317/441/205 |
-| 6 | SANKA CHOP | – | M.WALDHAUSER | 45/49/6/1309 |
-| 7 | KARKHOV | – | D.SANTIAGO | 19/264/18/1255 |
-| 8 | ROSISSIM | – | N.ASTIER | 164/49/667/3465 |
 | 9 | PRINCE LOS | – | A.D'JJI | 248/180/1654/992 |
 
 ### 3. PRIX LUCIEN PLANARD
@@ -44,7 +44,7 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | GIOVANNI GIORGIO | – | A.ORANI | 5/20/39/507 |
+| 1 | GIOVANNI GIORGIO | 1,1 | A.ORANI | 5/20/39/507 |
 | 2 | PARKER | – | T.TRULLIER | 24/99/5/17 |
 | 3 | ROMANCIER NOCTURNE | – | M.LEBAS | –/317/1252/205 |
 | 4 | LANDMAN | – | H.BESNIER | 11/5/4/46 |
@@ -61,16 +61,16 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | FRANCISCANO | – | M.VELON | 27/26/83/17 |
+| 1 | FRANCISCANO | 2,6 | M.VELON | 27/26/83/17 |
+| 3 | ASHERAH | 5,2 | A.CRASTUS | 15/11/3/375 |
+| 6 | SOAN | 5,2 | M.GRANDIN | 3/57/573/131 |
+| 7 | SPORT COUPE | 5,2 | N.ASTIER | 164/49/618/2738 |
+| 10 | INDY B | 5,2 | M.WALDHAUSER | 45/11/3451/5 |
 | 2 | REVERSO | – | M.FAVRIAUX | 54/223/1/274 |
-| 3 | ASHERAH | – | A.CRASTUS | 15/11/3/375 |
 | 4 | RUMPLETEAZER | – | B.LABATE | 106/5/230/42 |
 | 5 | VIVE LA REINE | – | C.PACAUT | 44/5/227/42 |
-| 6 | SOAN | – | M.GRANDIN | 3/57/573/131 |
-| 7 | SPORT COUPE | – | N.ASTIER | 164/49/618/2738 |
 | 8 | SASKATOON | – | S.ST LARY LEROY | 168/4/5/1039 |
 | 9 | TASHANKA | – | H.BESNIER | 11/56/69/16 |
-| 10 | INDY B | – | M.WALDHAUSER | 45/11/3451/5 |
 
 ### 5. PRIX DE FONTVIEILLE
 
@@ -78,11 +78,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 2 | EXTRAWELL | 1,7 | A.ORANI | 5/11/3272/10 |
+| 5 | BODY PHYSICAL | 1,7 | M.GRANDIN | 3/5/42/30 |
 | 1 | MARCH MADNESS | – | A.CRASTUS | 15/216/246/223 |
-| 2 | EXTRAWELL | – | A.ORANI | 5/11/3272/10 |
 | 3 | PLATINIUM STRIKE | – | T.TRULLIER | 24/56/28/235 |
 | 4 | PARISIENNE | – | M.WALDHAUSER | 45/99/4/30 |
-| 5 | BODY PHYSICAL | – | M.GRANDIN | 3/5/42/30 |
 
 ### 6. PRIX DE SAINT-CHARLES
 
@@ -90,11 +90,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 3 | USER KINDLY | 1,7 | M.GRANDIN | 3/5/3214/527 |
+| 5 | NOVA KEN | 1,7 | M.VELON | 27/35/7/158 |
 | 1 | MOZART DES BRIERES | – | C.BILLARDELLO | 114/5/1236/866 |
 | 2 | RAW ENERGY | – | H.BESNIER | 11/100/68/1030 |
-| 3 | USER KINDLY | – | M.GRANDIN | 3/5/3214/527 |
 | 4 | LIO DE LA PLATA | – | A.ORANI | 5/363/826/2242 |
-| 5 | NOVA KEN | – | M.VELON | 27/35/7/158 |
 
 ### 7. PRIX DES TULIPES
 
@@ -102,13 +102,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | WARHOLM | – | T.TRULLIER | 24/283/57/243 |
-| 2 | NATURALISTE | – | C.BILLARDELLO | 114/49/72/1871 |
+| 7 | DISSEMBLE | 1,7 | A.ORANI 5e | 5/11/182/324 |
+| 1 | WARHOLM | 3,5 | T.TRULLIER | 24/283/57/243 |
+| 2 | NATURALISTE | 3,5 | C.BILLARDELLO | 114/49/72/1871 |
 | 3 | LE DOC | – | A.CRASTUS | 15/32/32/558 |
 | 4 | MEFIE TOI | – | H.BESNIER | 11/4/121/10 |
 | 5 | FAITH IN YOU | – | S.ST LARY LEROY | 168/4/1581/237 |
 | 6 | SPACE GOOD | – | M.GRANDIN | 3/5/4/– |
-| 7 | DISSEMBLE | – | A.ORANI 5e | 5/11/182/324 |
 | 8 | BE MY PERSON | – | M.FAVRIAUX | 54/223/3424/2243 |
 | 9 | ORYA | – | B.LABATE | 106/612/90/108 |
 
@@ -118,7 +118,7 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | CORBUSIER | – | H.BESNIER | 11/4/20/10 |
+| 1 | CORBUSIER | 1,1 | H.BESNIER | 11/4/20/10 |
 | 2 | CANNCITY | – | D.SANTIAGO | 19/43/45/1049 |
 | 3 | ATARA | – | A.D'JJI | 248/20/35/219 |
 | 4 | YELLOW DONUTS | – | A.ORANI 5e | 5/20/45/106 |

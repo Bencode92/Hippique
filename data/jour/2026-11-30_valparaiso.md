@@ -1,8 +1,8 @@
 # VALPARAISO — 30/11/2026
 
-4 courses.
+4 courses (1 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,6 +12,7 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 8 | CALIFORNIA SPRING | 1,1 | ISRAEL ROBINSON VILLAGRAN CASTIL | –/–/–/– |
 | 1 | PRIMO JULERO | – | BENJAMIN  SANCHO | –/–/–/– |
 | 2 | BAD ROMANCE | – | MOISES ABRAHAM DONOSO | –/–/–/– |
 | 3 | AFIRMATE GATO | – | FELIPE TAPIA | –/–/–/– |
@@ -19,7 +20,6 @@
 | 5 | KERRYS | – | DIEGO ANDRES CARVACHO AZUA | –/–/–/– |
 | 6 | PRINCESA TROYANA | – | RONALD FABIANO FOURNET | –/–/–/– |
 | 7 | GONSARA | – | PIERO IGNACIO REYES PODESTA | –/–/–/– |
-| 8 | CALIFORNIA SPRING | – | ISRAEL ROBINSON VILLAGRAN CASTIL | –/–/–/– |
 | 9 | WATAKIN | – | CARLOS ALEJANDRO ORTEGA TAPIA | –/–/–/– |
 | 10 | STEVIETOO | – | JORGE IGNACIO BAEZA RIVEROS | –/–/–/– |
 
