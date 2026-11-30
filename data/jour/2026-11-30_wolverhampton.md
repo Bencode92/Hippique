@@ -95,11 +95,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 3 | WITHOUT COMPROMISE | 2,3 | CAM HARDIE | –/–/–/– |
-| 5 | HELLO FRIEND | 2,6 | CLIFFORD LEE | 250/34/–/1171 |
-| 4 | AFFETTUOSO | 7,5 | KEVIN STOTT | 511/841/–/– |
-| 1 | BEAULD AS BRASS | 10 | CALLUM SHEPHERD | 189/480/–/– |
+| 5 | HELLO FRIEND | 2,1 | CLIFFORD LEE | 250/34/–/1171 |
+| 3 | WITHOUT COMPROMISE | 2,7 | CAM HARDIE | –/–/–/– |
+| 4 | AFFETTUOSO | 7,2 | KEVIN STOTT | 511/841/–/– |
 | 2 | HIGHWIND | 10 | LUKE MORRIS | 256/338/–/– |
+| 1 | BEAULD AS BRASS | 15 | CALLUM SHEPHERD | 189/480/–/– |
 
 ### 7. HANDICAP (CLASS 6)
 
@@ -107,18 +107,18 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 13 | MOORETOWN LAD | 5,1 | GEORGE WOOD | –/–/–/– |
-| 6 | MYTHICAL ISLE | 6 | RHYS ELLIOTT | –/–/–/– |
-| 3 | TEGGY LASSO | 7,2 | JASON WATSON | 369/–/–/– |
-| 2 | MERAPI | 8 | LUKE MORRIS | 256/–/–/– |
-| 7 | BEAMING LIGHT | 9 | JACK DOUGHTY | 485/867/–/– |
-| 4 | CLOCH NUA | 10 | ZAK WHEATLEY | –/–/–/– |
-| 8 | KING DAVID | 10 | CLIFFORD LEE | 250/–/–/– |
-| 10 | CY TWOMBLY | 18 | CALLUM HUTCHINSON | –/–/–/– |
-| 11 | KNIGHTMARE | 18 | ALEXANDRA MCDONNELL | –/–/–/– |
-| 9 | MBAPPE | 24 | JONNY PEATE | –/–/–/– |
-| 1 | BORDERLINE MADNESS | 36 | SHANE GRAY | 463/–/–/– |
-| 12 | ROGUE OFFICER | 36 | CAM HARDIE | –/–/–/– |
+| 7 | BEAMING LIGHT | 2,9 | JACK DOUGHTY | 485/867/–/– |
+| 6 | MYTHICAL ISLE | 5,7 | RHYS ELLIOTT | –/–/–/– |
+| 1 | BORDERLINE MADNESS | 7,4 | SHANE GRAY | 463/–/–/– |
+| 3 | TEGGY LASSO | 8,2 | JASON WATSON | 369/–/–/– |
+| 8 | KING DAVID | 9,2 | CLIFFORD LEE | 250/–/–/– |
+| 2 | MERAPI | 18 | LUKE MORRIS | 256/–/–/– |
+| 4 | CLOCH NUA | 18 | ZAK WHEATLEY | –/–/–/– |
+| 10 | CY TWOMBLY | 20 | CALLUM HUTCHINSON | –/–/–/– |
+| 13 | MOORETOWN LAD | 25 | GEORGE WOOD | –/–/–/– |
+| 9 | MBAPPE | 39 | JONNY PEATE | –/–/–/– |
+| 11 | KNIGHTMARE | 42 | ALEXANDRA MCDONNELL | –/–/–/– |
+| 12 | ROGUE OFFICER | 63 | CAM HARDIE | –/–/–/– |
 
 ### 8. HANDICAP (CLASS 6)
 
@@ -126,17 +126,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 9 | RAGAIRE | 2,4 | HARRY VIGORS | –/307/–/– |
-| 4 | CLARISSA ECLIPSE | 7,6 | LUKE MORRIS | 256/–/–/– |
-| 12 | MISS GOLD | 9,7 | OLIVIA HAINES | –/–/–/– |
-| 2 | MUSASHI | 10 | TOM EAVES | 486/–/–/– |
-| 5 | CARWYN | 11 | DONAGH MURPHY | –/–/–/– |
-| 7 | MARVELING | 14 | ALEXANDRA EGAN | –/–/–/– |
+| 4 | CLARISSA ECLIPSE | 3,8 | LUKE MORRIS | 256/–/–/– |
+| 1 | GALLANT PIONEER | 4,1 | JOE LEAVY | –/–/–/– |
+| 9 | RAGAIRE | 5,1 | HARRY VIGORS | –/307/–/– |
+| 2 | MUSASHI | 12 | TOM EAVES | 486/–/–/– |
+| 10 | FENAY BRIDGE | 13 | KIERAN O'NEILL | 373/–/–/– |
 | 8 | PAROLE OFFICER | 14 | JOANNA MASON | –/–/–/– |
-| 1 | GALLANT PIONEER | 19 | JOE LEAVY | –/–/–/– |
-| 3 | KATALYST | 22 | RYAN KAVANAGH | –/–/–/– |
-| 10 | FENAY BRIDGE | 22 | KIERAN O'NEILL | 373/–/–/– |
-| 11 | COILLTEDUDEISBACK | 29 | SHAY FARMER | –/–/–/– |
+| 5 | CARWYN | 14 | DONAGH MURPHY | –/–/–/– |
+| 7 | MARVELING | 19 | ALEXANDRA EGAN | –/–/–/– |
+| 3 | KATALYST | 21 | RYAN KAVANAGH | –/–/–/– |
+| 11 | COILLTEDUDEISBACK | 27 | SHAY FARMER | –/–/–/– |
+| 12 | MISS GOLD | 93 | OLIVIA HAINES | –/–/–/– |
 
 ### 9. HANDICAP (CLASS 6)
 
@@ -144,15 +144,15 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | SQUIFFY | 4,3 | LUKE MORRIS | 256/–/–/– |
-| 6 | CELEBRATING ETHEL | 6,8 | MYLA COPPINS | –/–/–/– |
-| 4 | MOON OVER THE SEA | 7,7 | DARRAGH O'SULLIVAN | –/–/–/– |
-| 13 | SHIELAS WELL | 7,7 | RYAN KAVANAGH | –/620/–/– |
-| 7 | ARLECCHINO'S REX | 8,8 | JASON WATSON | 369/–/–/– |
-| 2 | FOZZY OSBOURNE | 10 | DARRAGH KEENAN | 195/893/–/– |
-| 9 | SIX BLUE | 13 | CALLUM HUTCHINSON | –/–/–/– |
-| 11 | GERT LUSH | 13 | JOE LEAVY | –/204/–/– |
-| 3 | LOUIE THE LEGEND | 18 | GINA MANGAN | –/–/–/– |
-| 8 | CITY ESCAPE | 18 | KIERAN O'NEILL | 373/–/–/– |
-| 5 | MAN IS KING | 27 | OLIVIA HAINES | –/–/–/– |
-| 12 | PRIVATE OFFICER | – | GEORGE WOOD | –/–/–/1686 |
+| 7 | ARLECCHINO'S REX | 2,2 | JASON WATSON | 369/–/–/– |
+| 1 | SQUIFFY | 6,3 | LUKE MORRIS | 256/–/–/– |
+| 4 | MOON OVER THE SEA | 6,6 | DARRAGH O'SULLIVAN | –/–/–/– |
+| 13 | SHIELAS WELL | 12 | RYAN KAVANAGH | –/620/–/– |
+| 11 | GERT LUSH | 14 | JOE LEAVY | –/204/–/– |
+| 3 | LOUIE THE LEGEND | 17 | GINA MANGAN | –/–/–/– |
+| 9 | SIX BLUE | 22 | CALLUM HUTCHINSON | –/–/–/– |
+| 8 | CITY ESCAPE | 23 | KIERAN O'NEILL | 373/–/–/– |
+| 6 | CELEBRATING ETHEL | 29 | MYLA COPPINS | –/–/–/– |
+| 5 | MAN IS KING | 39 | OLIVIA HAINES | –/–/–/– |
+| 2 | FOZZY OSBOURNE | 40 | DARRAGH KEENAN | 195/893/–/– |
+| 12 | PRIVATE OFFICER | 60 | GEORGE WOOD | –/–/–/1686 |
