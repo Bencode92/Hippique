@@ -100,23 +100,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DE LA HALLE AU BLE
 
-*16h50 · plat · 1900 m · 13 partants · cotes à T−24:57*
+*16h50 · plat · 1900 m · 13 partants · cotes à T−20:57*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
 | 2 | BRAMANS | 3,8 | 5,7 | 4,01 | -5,2 % | S.PASQUIER | 20/6/676/1235 |
-| 9 | NEUSCHWANSTEIN | 6,4 | 3,1 | 7,47 | -14,3 % | C.SOUMILLON 5e | 8/141/655/52 |
-| 1 | ATANASIO | 8,6 | 9,4 | 10,53 | -18,4 % | H.LEBOUC | 22/47/2243/5 |
+| 9 | NEUSCHWANSTEIN | 5,6 | 3,1 | 6,41 | -12,7 % | C.SOUMILLON 5e | 8/141/655/52 |
+| 1 | ATANASIO | 9 | 9,4 | 11,11 | -19,0 % | H.LEBOUC | 22/47/2243/5 |
 | 5 | KIEVSKY | 10 | 5,5 | 11,07 | -9,6 % | A.MADAMET | 12/271/376/313 |
 | 8 | TIMEA | 10 | 8,9 | 12,58 | -20,5 % | L.POGGIONOVO | 75/147/54/791 |
-| 4 | AZ ZEIVA | 12 | 17 | 16,71 | -28,2 % | T.TRULLIER | 24/150/666/5 |
+| 4 | AZ ZEIVA | 13 | 17 | 18,37 | -29,2 % | T.TRULLIER | 24/150/666/5 |
 | 7 | MASSA CHOP | 17 | 40 | 21,41 | -20,6 % | A.HAMELIN | 23/220/6/347 |
-| 11 | WARDAMA | 19 | 80 | 28,68 | -33,8 % | C.GROSBOIS | 26/98/1978/4236 |
-| 6 | NOOTKA BAY | 21 | 53 | 26,21 | -19,9 % | C.LECOEUVRE | 13/121/488/3467 |
+| 3 | WOFF | 21 | 26 | 30,00 | -30,0 % | W.LEVESQUE | 88/96/1/167 |
 | 12 | ANTINEA | 21 | 32 | 30,00 | -30,0 % | A.MOLINS | 28/103/169/1479 |
-| 3 | WOFF | 22 | 26 | 31,65 | -30,5 % | W.LEVESQUE | 88/96/1/167 |
+| 11 | WARDAMA | 22 | 80 | 34,00 | -35,3 % | C.GROSBOIS | 26/98/1978/4236 |
+| 6 | NOOTKA BAY | 23 | 53 | 29,10 | -21,0 % | C.LECOEUVRE | 13/121/488/3467 |
 | 13 | SIN CITY | 23 | 32 | 30,36 | -24,2 % | J.MOUTARD | 42/96/21/361 |
-| 10 | TAKE ME I'M YOURS | 25 | 26 | 39,39 | -36,5 % | M.FAVRIAUX | 54/237/298/889 |
+| 10 | TAKE ME I'M YOURS | 26 | 26 | 41,21 | -36,9 % | M.FAVRIAUX | 54/237/298/889 |
 
 ### 7. PRIX DE LA HALLE AU BEURRE
 
