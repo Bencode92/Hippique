@@ -1,6 +1,6 @@
 # CAGNES/MER — 02/12/2026
 
-7 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+7 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -119,22 +119,22 @@
 
 ### 7. PRIX DU BELVEDERE
 
-*15h22 · haies · 4000 m · 15 partants · cotes de l'extraction*
+*15h22 · haies · 4000 m · 15 partants · cotes à T−29:53*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 2 | IGLOO IGLOO | 3,2 | JB.BRETON | –/806/3153/4947 |
-| 6 | FANDERIK | 4,7 | C.LEFEBVRE | 262/26/3103/515 |
-| 7 | CITY OF GOLD | 8,9 | T.CHEVILLARD | 162/47/2918/3528 |
-| 8 | LE ROI LOTH | 8,9 | L.GUERACAGUE | –/373/2219/3991 |
-| 5 | COW BOY | 10 | T.SERVIER | 305/443/1463/39 |
-| 11 | ZILIA REBEL | 11 | A.CHESNEAU | 251/373/117/393 |
-| 1 | LE PETIT NICE | 23 | K.OUVRIER | 429/–/2584/– |
-| 3 | LIBRE ARBITRE | 35 | N.FERREIRA | 489/390/52/3561 |
-| 9 | LERIKA | 35 | L.BEAUBOIS | –/642/795/1485 |
-| 12 | LUTTEUR BAIE | 35 | B.MARCHAND | 315/213/2547/5141 |
-| 13 | JEANNE DE GUYE | 35 | JF.RAMBUR | 396/26/2090/1318 |
-| 15 | LES FLOTS BLEUS | 35 | J.HONDIER | 438/383/–/3432 |
-| 10 | HALITE | 71 | J.BRYAN | –/213/3579/191 |
-| 14 | TOUGH TIMES | 71 | F.GILES | –/–/4386/– |
-| 4 | AIR FORCE TWO | – | F.MULA | –/47/2667/170 |
+| n° | cheval | cote | matin | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|:--|--:|
+| 2 | IGLOO IGLOO | 5,2 | 3,2 | JB.BRETON | –/806/3153/4947 |
+| 6 | FANDERIK | 5,5 | 4,7 | C.LEFEBVRE | 262/26/3103/515 |
+| 3 | LIBRE ARBITRE | 8,2 | 35 | N.FERREIRA | 489/390/52/3561 |
+| 7 | CITY OF GOLD | 12 | 8,9 | T.CHEVILLARD | 162/47/2918/3528 |
+| 8 | LE ROI LOTH | 12 | 8,9 | L.GUERACAGUE | –/373/2219/3991 |
+| 1 | LE PETIT NICE | 13 | 23 | K.OUVRIER | 429/–/2584/– |
+| 9 | LERIKA | 13 | 35 | L.BEAUBOIS | –/642/795/1485 |
+| 11 | ZILIA REBEL | 13 | 11 | A.CHESNEAU | 251/373/117/393 |
+| 15 | LES FLOTS BLEUS | 13 | 35 | J.HONDIER | 438/383/–/3432 |
+| 14 | TOUGH TIMES | 16 | 71 | F.GILES | –/–/4386/– |
+| 13 | JEANNE DE GUYE | 19 | 35 | JF.RAMBUR | 396/26/2090/1318 |
+| 5 | COW BOY | 24 | 10 | T.SERVIER | 305/443/1463/39 |
+| 4 | AIR FORCE TWO | 25 | – | F.MULA | –/47/2667/170 |
+| 12 | LUTTEUR BAIE | 35 | 35 | B.MARCHAND | 315/213/2547/5141 |
+| 10 | HALITE | 71 | 71 | J.BRYAN | –/213/3579/191 |
