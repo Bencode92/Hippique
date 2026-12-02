@@ -33,23 +33,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 2. PRIX DE LA MAISON DU 40 RUE DE LA PAIX
 
-*14h30 · plat · 1900 m · 13 partants · cotes à T−14:53*
+*14h30 · plat · 1900 m · 13 partants · cotes à T−10:14*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 5 | MANA SIS | 2,1 | 2,6 | 2,04 | **+3,1 %** | M.GRANDIN | 3/264/28/284 |
-| 2 | ROXANA OF CECCA | 3,9 | 7,6 | 3,87 | **+0,7 %** | J.CLAUDIC | 40/142/382/845 |
-| 1 | SEDE VACANTE | 11 | 12 | 13,72 | -19,8 % | A.LEMAITRE | 10/77/13/5396 |
-| 6 | ZELINA | 15 | 7,9 | 16,22 | -7,5 % | S.PASQUIER | 20/96/1562/361 |
-| 11 | SECRET GLORY | 18 | 12 | 26,94 | -33,2 % | F.VALLE SKAR | 32/103/298/73 |
-| 13 | PADDY WHITE HEART | 23 | 27 | 29,11 | -21,0 % | R.MANGIONE | 86/503/1858/3292 |
-| 12 | NOT SO SILLY | 26 | 8,6 | 38,36 | -32,2 % | L.BAILS | 85/474/13/558 |
-| 3 | TIME TO PARLEY | 33 | 15 | 54,02 | -38,9 % | A.LE LAY MARTIN | 82/886/3885/2946 |
-| 7 | PROXIMA CENTAURI | 40 | 95 | 49,39 | -19,0 % | C.GROSBOIS | 26/86/120/133 |
-| 4 | SEVEN TIMER | 45 | 38 | 70,88 | -36,5 % | J.MOUTARD | 42/96/1548/1877 |
-| 9 | TOSCANE TEMPLE | 55 | 23 | 82,58 | -33,4 % | M.FLEURY | 126/525/1585/1634 |
-| 10 | PARMENIDE | 60 | 63 | 84,26 | -28,8 % | C.COLLET-VIDAL | 107/217/175/3360 |
-| 8 | BLUE GARRETT | 67 | 31 | 105,90 | -36,7 % | L.NEUVILLE | 451/–/1542/– |
+| 5 | MANA SIS | 2 | 2,6 | 1,98 | **+1,0 %** | M.GRANDIN | 3/264/28/284 |
+| 2 | ROXANA OF CECCA | 4,6 | 7,6 | 4,66 | -1,3 % | J.CLAUDIC | 40/142/382/845 |
+| 1 | SEDE VACANTE | 9,3 | 12 | 11,41 | -18,5 % | A.LEMAITRE | 10/77/13/5396 |
+| 6 | ZELINA | 14 | 7,9 | 15,17 | -7,7 % | S.PASQUIER | 20/96/1562/361 |
+| 11 | SECRET GLORY | 16 | 12 | 23,77 | -32,7 % | F.VALLE SKAR | 32/103/298/73 |
+| 13 | PADDY WHITE HEART | 18 | 27 | 22,23 | -19,0 % | R.MANGIONE | 86/503/1858/3292 |
+| 12 | NOT SO SILLY | 27 | 8,6 | 40,54 | -33,4 % | L.BAILS | 85/474/13/558 |
+| 3 | TIME TO PARLEY | 36 | 15 | 60,28 | -40,3 % | A.LE LAY MARTIN | 82/886/3885/2946 |
+| 4 | SEVEN TIMER | 36 | 38 | 56,07 | -35,8 % | J.MOUTARD | 42/96/1548/1877 |
+| 7 | PROXIMA CENTAURI | 49 | 95 | 62,39 | -21,5 % | C.GROSBOIS | 26/86/120/133 |
+| 9 | TOSCANE TEMPLE | 65 | 23 | 99,84 | -34,9 % | M.FLEURY | 126/525/1585/1634 |
+| 10 | PARMENIDE | 74 | 63 | 106,36 | -30,4 % | C.COLLET-VIDAL | 107/217/175/3360 |
+| 8 | BLUE GARRETT | 88 | 31 | 142,31 | -38,2 % | L.NEUVILLE | 451/–/1542/– |
 
 ### 3. PRIX DE BOITRON
 
