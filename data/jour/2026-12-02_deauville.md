@@ -1,6 +1,6 @@
 # DEAUVILLE — 02/12/2026
 
-8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -80,23 +80,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DE LA CASERNE DELAUNAY
 
-*16h15 · plat · 1900 m · 13 partants · cotes de l'extraction*
+*16h15 · plat · 1900 m · 13 partants · cotes à T−29:57*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 5 | SIETE MISTERIOS | 4,4 | 5,39 | -18,3 % | L.BAILS | 85/147/37/1676 |
-| 1 | POLMINHAC | 4,8 | 5,37 | -10,7 % | A.VILCHIEN | 98/96/1393/1482 |
-| 4 | SOLDIERS CHORUS | 5,1 | 6,11 | -16,6 % | T.PICCONE | 9/13/67/901 |
-| 7 | JOUKOVKA | 5,7 | 6,01 | -5,2 % | A.HAMELIN | 23/220/18/347 |
-| 9 | GREAT CHARLIE | 9,7 | 12,09 | -19,8 % | L.ROUSSEL | 18/348/85/593 |
-| 13 | YASHAN FAL | 16 | 21,78 | -26,5 % | H.LEBOUC | 22/47/27/– |
-| 3 | FURY BOXING | 19 | 26,61 | -28,6 % | M.GRANDIN | 3/103/2553/1479 |
-| 8 | CLEMENZA | 19 | 23,27 | -18,4 % | A.MOLINS | 28/433/39/1045 |
-| 6 | VITESSE | 32 | 42,17 | -24,1 % | C.BELMONT | 146/353/7/1913 |
-| 11 | MISTER BRYAN | 48 | 81,51 | -41,1 % | D.SANTIAGO | 19/86/237/42 |
-| 2 | VESCO | 97 | 159,20 | -39,1 % | M.PROTTI | 29/349/1176/604 |
-| 12 | HEY MAN | 97 | 171,32 | -43,4 % | D.PROVOST | 33/149/991/659 |
-| 10 | ANNA MANDARA | – | – |  | J.GUILLOCHON | 61/420/930/971 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 1 | POLMINHAC | 5 | 4,8 | 6,28 | -20,4 % | A.VILCHIEN | 98/96/1393/1482 |
+| 5 | SIETE MISTERIOS | 6,9 | 4,4 | 8,19 | -15,8 % | L.BAILS | 85/147/37/1676 |
+| 9 | GREAT CHARLIE | 7,8 | 9,7 | 9,45 | -17,5 % | L.ROUSSEL | 18/348/85/593 |
+| 4 | SOLDIERS CHORUS | 10 | 5,1 | 13,54 | -26,2 % | T.PICCONE | 9/13/67/901 |
+| 7 | JOUKOVKA | 10 | 5,7 | 11,58 | -13,7 % | A.HAMELIN | 23/220/18/347 |
+| 11 | MISTER BRYAN | 11 | 48 | 15,16 | -27,5 % | D.SANTIAGO | 19/86/237/42 |
+| 3 | FURY BOXING | 12 | 19 | 15,68 | -23,5 % | M.GRANDIN | 3/103/2553/1479 |
+| 12 | HEY MAN | 12 | 97 | 16,81 | -28,6 % | D.PROVOST | 33/149/991/659 |
+| 13 | YASHAN FAL | 14 | 16 | 18,80 | -25,5 % | H.LEBOUC | 22/47/27/– |
+| 8 | CLEMENZA | 17 | 19 | 20,65 | -17,7 % | A.MOLINS | 28/433/39/1045 |
+| 10 | ANNA MANDARA | 22 | – | 25,36 | -13,2 % | J.GUILLOCHON | 61/420/930/971 |
+| 6 | VITESSE | 36 | 32 | 48,55 | -25,8 % | C.BELMONT | 146/353/7/1913 |
+| 2 | VESCO | 38 | 97 | 59,14 | -35,7 % | M.PROTTI | 29/349/1176/604 |
 
 ### 6. PRIX DE LA HALLE AU BLE
 
