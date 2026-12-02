@@ -4,17 +4,17 @@
   "reunion": 1,
   "heure_depart": 1796220360000,
   "distance": 2500,
-  "scraped_at": "2026-12-02T15:04:46.482949+01:00",
+  "scraped_at": "2026-12-02T15:05:26.579808+01:00",
   "minutes_avant_depart": 1,
   "participants": [
     {
       "numPmu": 1,
       "nom": "TRABUCO",
-      "cote_live": 26.0,
+      "cote_live": 27.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220277000
+      "timestamp_cote": 1796220317000
     },
     {
       "numPmu": 2,
@@ -23,7 +23,7 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220277000
+      "timestamp_cote": 1796220317000
     },
     {
       "numPmu": 3,
@@ -32,16 +32,16 @@
       "cote_reference": 1.6,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796220277000
+      "timestamp_cote": 1796220317000
     },
     {
       "numPmu": 5,
       "nom": "COSY BEAR",
-      "cote_live": 6.1,
+      "cote_live": 6.2,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220277000
+      "timestamp_cote": 1796220317000
     },
     {
       "numPmu": 6,
@@ -50,25 +50,25 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220277000
+      "timestamp_cote": 1796220317000
     },
     {
       "numPmu": 7,
       "nom": "SET APART",
-      "cote_live": 7.0,
+      "cote_live": 6.9,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220277000
+      "timestamp_cote": 1796220317000
     },
     {
       "numPmu": 8,
       "nom": "FLINTSHEVA DUGROHO",
-      "cote_live": 26.0,
+      "cote_live": 25.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220277000
+      "timestamp_cote": 1796220317000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -253,6 +253,19 @@
         "6": 18.0,
         "7": 7.0,
         "8": 26.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-02T15:05:26.579808+01:00",
+      "minutes_avant_depart": 0.5630566166666667,
+      "cotes": {
+        "1": 27.0,
+        "2": 16.0,
+        "3": 1.5,
+        "5": 6.2,
+        "6": 18.0,
+        "7": 6.9,
+        "8": 25.0
       }
     }
   ]

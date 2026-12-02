@@ -53,17 +53,17 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX DE BOITRON
 
-*15h05 · plat · 2500 m · 7 partants · cotes à T−1:14*
+*15h05 · plat · 2500 m · 7 partants · cotes à T−0:33*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
 | 3 | ASTROPARK | 1,5 | 1,2 | 1,78 | -15,8 % | M.BARZALONA 3e | 1/3/1/2 |
-| 5 | COSY BEAR | 6,1 | 6,5 | 7,02 | -13,1 % | T.TRULLIER | 24/22/41/38 |
-| 7 | SET APART | 7 | 26 | 8,22 | -14,8 % | A.LEMAITRE | 10/91/329/13 |
-| 2 | KLIFF BERE | 16 | 30 | 20,87 | -23,3 % | J.MOUTARD | 42/102/96/1270 |
-| 6 | MY HABITUDE | 18 | 12 | 26,67 | -32,5 % | C.COLLET-VIDAL | 107/146/65/427 |
-| 1 | TRABUCO | 26 | 22 | 38,98 | -33,3 % | A.MOLINS | 28/93/431/1728 |
-| 8 | FLINTSHEVA DUGROHO | 26 | 242 | 40,79 | -36,3 % | O.ANDIGNE | 77/76/53/141 |
+| 5 | COSY BEAR | 6,2 | 6,5 | 7,15 | -13,2 % | T.TRULLIER | 24/22/41/38 |
+| 7 | SET APART | 6,9 | 26 | 8,08 | -14,6 % | A.LEMAITRE | 10/91/329/13 |
+| 2 | KLIFF BERE | 16 | 30 | 20,86 | -23,3 % | J.MOUTARD | 42/102/96/1270 |
+| 6 | MY HABITUDE | 18 | 12 | 26,66 | -32,5 % | C.COLLET-VIDAL | 107/146/65/427 |
+| 8 | FLINTSHEVA DUGROHO | 25 | 242 | 38,98 | -35,9 % | O.ANDIGNE | 77/76/53/141 |
+| 1 | TRABUCO | 27 | 22 | 40,67 | -33,6 % | A.MOLINS | 28/93/431/1728 |
 
 ### 4. PRIX LUTHIER
 
