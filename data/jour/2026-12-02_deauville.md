@@ -100,23 +100,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DE LA HALLE AU BLE
 
-*16h50 · plat · 1900 m · 13 partants · cotes à T−8:17*
+*16h50 · plat · 1900 m · 13 partants · cotes à T−5:37*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | BRAMANS | 4,3 | 5,7 | 4,69 | -8,2 % | S.PASQUIER | 20/6/676/1235 |
-| 9 | NEUSCHWANSTEIN | 4,8 | 3,1 | 5,36 | -10,5 % | C.SOUMILLON 5e | 8/141/655/52 |
-| 5 | KIEVSKY | 8,6 | 5,5 | 9,24 | -6,9 % | A.MADAMET | 12/271/376/313 |
-| 4 | AZ ZEIVA | 9,8 | 17 | 13,07 | -25,0 % | T.TRULLIER | 24/150/666/5 |
-| 8 | TIMEA | 9,9 | 8,9 | 12,36 | -19,9 % | L.POGGIONOVO | 75/147/54/791 |
-| 1 | ATANASIO | 12 | 9,4 | 15,50 | -22,6 % | H.LEBOUC | 22/47/2243/5 |
-| 7 | MASSA CHOP | 17 | 40 | 21,28 | -20,1 % | A.HAMELIN | 23/220/6/347 |
-| 13 | SIN CITY | 18 | 32 | 22,75 | -20,9 % | J.MOUTARD | 42/96/21/361 |
-| 12 | ANTINEA | 20 | 32 | 28,19 | -29,0 % | A.MOLINS | 28/103/169/1479 |
-| 3 | WOFF | 24 | 26 | 34,79 | -31,0 % | W.LEVESQUE | 88/96/1/167 |
-| 6 | NOOTKA BAY | 26 | 53 | 33,28 | -21,9 % | C.LECOEUVRE | 13/121/488/3467 |
-| 11 | WARDAMA | 31 | 80 | 50,04 | -38,1 % | C.GROSBOIS | 26/98/1978/4236 |
-| 10 | TAKE ME I'M YOURS | 35 | 26 | 57,37 | -39,0 % | M.FAVRIAUX | 54/237/298/889 |
+| 2 | BRAMANS | 3,8 | 5,7 | 4,06 | -6,3 % | S.PASQUIER | 20/6/676/1235 |
+| 9 | NEUSCHWANSTEIN | 5,2 | 3,1 | 5,97 | -12,9 % | C.SOUMILLON 5e | 8/141/655/52 |
+| 5 | KIEVSKY | 8,5 | 5,5 | 9,29 | -8,5 % | A.MADAMET | 12/271/376/313 |
+| 4 | AZ ZEIVA | 10 | 17 | 13,65 | -26,7 % | T.TRULLIER | 24/150/666/5 |
+| 8 | TIMEA | 10 | 8,9 | 12,75 | -21,5 % | L.POGGIONOVO | 75/147/54/791 |
+| 1 | ATANASIO | 12 | 9,4 | 15,80 | -24,1 % | H.LEBOUC | 22/47/2243/5 |
+| 7 | MASSA CHOP | 17 | 40 | 21,69 | -21,6 % | A.HAMELIN | 23/220/6/347 |
+| 13 | SIN CITY | 18 | 32 | 23,18 | -22,4 % | J.MOUTARD | 42/96/21/361 |
+| 12 | ANTINEA | 20 | 32 | 28,73 | -30,4 % | A.MOLINS | 28/103/169/1479 |
+| 6 | NOOTKA BAY | 23 | 53 | 29,48 | -22,0 % | C.LECOEUVRE | 13/121/488/3467 |
+| 3 | WOFF | 26 | 26 | 38,85 | -33,1 % | W.LEVESQUE | 88/96/1/167 |
+| 11 | WARDAMA | 28 | 80 | 45,43 | -38,4 % | C.GROSBOIS | 26/98/1978/4236 |
+| 10 | TAKE ME I'M YOURS | 34 | 26 | 56,56 | -39,9 % | M.FAVRIAUX | 54/237/298/889 |
 
 ### 7. PRIX DE LA HALLE AU BEURRE
 
