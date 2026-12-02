@@ -67,16 +67,16 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX LUTHIER
 
-*15h40 · plat · 1500 m · 6 partants · cotes à T−29:53*
+*15h40 · plat · 1500 m · 6 partants · cotes à T−25:14*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | FORT PAYNE | 2,4 | 3,3 | 2,54 | -5,5 % | C.SOUMILLON 5e | 8/23/187/12 |
-| 3 | VERTBOIS | 3,1 | 1,6 | 3,11 | -0,2 % | M.BARZALONA 3e | 1/3/101/9 |
-| 2 | DREAMLINER | 5,8 | 13 | 7,17 | -19,1 % | T.BACHELOT | 16/17/587/496 |
-| 5 | HEYBETLI | 9,5 | 14 | 12,78 | -25,7 % | C.LECOEUVRE | 13/73/3/168 |
-| 4 | LANZELOT GOLD | 14 | 16 | 16,52 | -15,3 % | M.GRANDIN | 3/15/141/277 |
-| 6 | TSUKI | 14 | 29 | 20,22 | -30,8 % | T.PICCONE | 9/13/–/1046 |
+| 1 | FORT PAYNE | 2,4 | 3,3 | 2,52 | -4,6 % | C.SOUMILLON 5e | 8/23/187/12 |
+| 3 | VERTBOIS | 3,6 | 1,6 | 3,56 | **+1,1 %** | M.BARZALONA 3e | 1/3/101/9 |
+| 2 | DREAMLINER | 4,8 | 13 | 5,71 | -16,0 % | T.BACHELOT | 16/17/587/496 |
+| 5 | HEYBETLI | 8,6 | 14 | 11,23 | -23,4 % | C.LECOEUVRE | 13/73/3/168 |
+| 4 | LANZELOT GOLD | 15 | 16 | 17,70 | -15,3 % | M.GRANDIN | 3/15/141/277 |
+| 6 | TSUKI | 16 | 29 | 23,39 | -31,6 % | T.PICCONE | 9/13/–/1046 |
 
 ### 5. PRIX DE LA CASERNE DELAUNAY
 

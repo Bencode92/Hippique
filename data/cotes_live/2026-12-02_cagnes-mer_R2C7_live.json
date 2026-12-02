@@ -4,71 +4,71 @@
   "reunion": 2,
   "heure_depart": 1796221320000,
   "distance": 4000,
-  "scraped_at": "2026-12-02T15:09:27.520088+01:00",
-  "minutes_avant_depart": 13,
+  "scraped_at": "2026-12-02T15:14:06.415057+01:00",
+  "minutes_avant_depart": 8,
   "participants": [
     {
       "numPmu": 1,
       "nom": "LE PETIT NICE",
-      "cote_live": 14.0,
+      "cote_live": 15.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220541000
+      "timestamp_cote": 1796220827000
     },
     {
       "numPmu": 2,
       "nom": "IGLOO IGLOO",
-      "cote_live": 3.8,
+      "cote_live": 3.6,
       "cote_reference": 5.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796220541000
+      "timestamp_cote": 1796220827000
     },
     {
       "numPmu": 3,
       "nom": "LIBRE ARBITRE",
-      "cote_live": 8.0,
+      "cote_live": 7.6,
       "cote_reference": 8.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220541000
+      "timestamp_cote": 1796220827000
     },
     {
       "numPmu": 4,
       "nom": "AIR FORCE TWO",
-      "cote_live": 30.0,
+      "cote_live": 33.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220541000
+      "timestamp_cote": 1796220827000
     },
     {
       "numPmu": 5,
       "nom": "COW BOY",
-      "cote_live": 23.0,
+      "cote_live": 29.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220541000
+      "timestamp_cote": 1796220827000
     },
     {
       "numPmu": 6,
       "nom": "FANDERIK",
-      "cote_live": 7.8,
+      "cote_live": 8.1,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220541000
+      "timestamp_cote": 1796220827000
     },
     {
       "numPmu": 7,
       "nom": "CITY OF GOLD",
-      "cote_live": 11.0,
+      "cote_live": 10.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220541000
+      "timestamp_cote": 1796220827000
     },
     {
       "numPmu": 8,
@@ -77,34 +77,34 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220541000
+      "timestamp_cote": 1796220827000
     },
     {
       "numPmu": 9,
       "nom": "LERIKA",
-      "cote_live": 16.0,
+      "cote_live": 14.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220541000
+      "timestamp_cote": 1796220827000
     },
     {
       "numPmu": 11,
       "nom": "ZILIA REBEL",
-      "cote_live": 16.0,
+      "cote_live": 18.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220541000
+      "timestamp_cote": 1796220827000
     },
     {
       "numPmu": 13,
       "nom": "JEANNE DE GUYE",
-      "cote_live": 19.0,
+      "cote_live": 24.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220541000
+      "timestamp_cote": 1796220827000
     },
     {
       "numPmu": 14,
@@ -113,16 +113,16 @@
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220541000
+      "timestamp_cote": 1796220827000
     },
     {
       "numPmu": 15,
       "nom": "LES FLOTS BLEUS",
-      "cote_live": 12.0,
+      "cote_live": 13.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220541000
+      "timestamp_cote": 1796220827000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -220,6 +220,25 @@
         "13": 19.0,
         "14": 13.0,
         "15": 12.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-02T15:14:06.415057+01:00",
+      "minutes_avant_depart": 7.896360283333333,
+      "cotes": {
+        "1": 15.0,
+        "2": 3.6,
+        "3": 7.6,
+        "4": 33.0,
+        "5": 29.0,
+        "6": 8.1,
+        "7": 10.0,
+        "8": 15.0,
+        "9": 14.0,
+        "11": 18.0,
+        "13": 24.0,
+        "14": 13.0,
+        "15": 13.0
       }
     }
   ]
