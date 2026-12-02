@@ -4,17 +4,17 @@
   "reunion": 2,
   "heure_depart": 1796221320000,
   "distance": 4000,
-  "scraped_at": "2026-12-02T14:52:06.631050+01:00",
-  "minutes_avant_depart": 30,
+  "scraped_at": "2026-12-02T14:56:07.250697+01:00",
+  "minutes_avant_depart": 26,
   "participants": [
     {
       "numPmu": 1,
       "nom": "LE PETIT NICE",
-      "cote_live": 13.0,
+      "cote_live": 12.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796219109000
+      "timestamp_cote": 1796219749000
     },
     {
       "numPmu": 2,
@@ -23,43 +23,43 @@
       "cote_reference": 5.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796219109000
+      "timestamp_cote": 1796219749000
     },
     {
       "numPmu": 3,
       "nom": "LIBRE ARBITRE",
-      "cote_live": 8.2,
+      "cote_live": 7.4,
       "cote_reference": 8.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796219109000
+      "timestamp_cote": 1796219749000
     },
     {
       "numPmu": 4,
       "nom": "AIR FORCE TWO",
-      "cote_live": 25.0,
+      "cote_live": 24.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796219109000
+      "timestamp_cote": 1796219749000
     },
     {
       "numPmu": 5,
       "nom": "COW BOY",
-      "cote_live": 24.0,
+      "cote_live": 26.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796219109000
+      "timestamp_cote": 1796219749000
     },
     {
       "numPmu": 6,
       "nom": "FANDERIK",
-      "cote_live": 5.5,
+      "cote_live": 5.7,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796219109000
+      "timestamp_cote": 1796219749000
     },
     {
       "numPmu": 7,
@@ -68,43 +68,43 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796219109000
+      "timestamp_cote": 1796219749000
     },
     {
       "numPmu": 8,
       "nom": "LE ROI LOTH",
-      "cote_live": 12.0,
+      "cote_live": 13.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796219109000
+      "timestamp_cote": 1796219749000
     },
     {
       "numPmu": 9,
       "nom": "LERIKA",
-      "cote_live": 13.0,
+      "cote_live": 14.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796219109000
+      "timestamp_cote": 1796219749000
     },
     {
       "numPmu": 11,
       "nom": "ZILIA REBEL",
-      "cote_live": 13.0,
+      "cote_live": 14.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796219109000
+      "timestamp_cote": 1796219749000
     },
     {
       "numPmu": 13,
       "nom": "JEANNE DE GUYE",
-      "cote_live": 19.0,
+      "cote_live": 18.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796219109000
+      "timestamp_cote": 1796219749000
     },
     {
       "numPmu": 14,
@@ -113,16 +113,16 @@
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796219109000
+      "timestamp_cote": 1796219749000
     },
     {
       "numPmu": 15,
       "nom": "LES FLOTS BLEUS",
-      "cote_live": 13.0,
+      "cote_live": 14.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796219109000
+      "timestamp_cote": 1796219749000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -144,6 +144,25 @@
         "13": 19.0,
         "14": 16.0,
         "15": 13.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-02T14:56:07.250697+01:00",
+      "minutes_avant_depart": 25.888181116666665,
+      "cotes": {
+        "1": 12.0,
+        "2": 5.2,
+        "3": 7.4,
+        "4": 24.0,
+        "5": 26.0,
+        "6": 5.7,
+        "7": 12.0,
+        "8": 13.0,
+        "9": 14.0,
+        "11": 14.0,
+        "13": 18.0,
+        "14": 16.0,
+        "15": 14.0
       }
     }
   ]
