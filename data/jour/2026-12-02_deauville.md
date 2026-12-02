@@ -111,8 +111,8 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 | 8 | TIMEA | 11 | 12 | 14,11 | -22,0 % | L.POGGIONOVO | 75/147/54/791 |
 | 1 | ATANASIO | 12 | 14 | 14,94 | -19,7 % | H.LEBOUC | 22/47/2243/5 |
 | 13 | SIN CITY | 19 | 19 | 22,29 | -14,8 % | J.MOUTARD | 42/96/21/361 |
-| 7 | MASSA CHOP | 22 | 26 | 28,92 | -23,9 % | A.HAMELIN | 23/220/6/347 |
 | 12 | ANTINEA | 22 | 26 | 31,73 | -30,7 % | A.MOLINS | 28/103/169/1479 |
+| 7 | MASSA CHOP | 22 | 26 | 28,92 | -23,9 % | A.HAMELIN | 23/220/6/347 |
 | 6 | NOOTKA BAY | 25 | 18 | 32,09 | -22,1 % | C.LECOEUVRE | 13/121/488/3467 |
 | 3 | WOFF | 29 | 36 | 43,52 | -33,4 % | W.LEVESQUE | 88/96/1/167 |
 | 11 | WARDAMA | 31 | 32 | 48,12 | -35,6 % | C.GROSBOIS | 26/98/1978/4236 |
@@ -124,36 +124,36 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 5 | DARI RIVER | 3,1 | 3 | 3,28 | -5,5 % | D.PROVOST | 33/9/1006/2240 |
-| 1 | RUBENESQUE | 5,9 | 5,7 | 7,12 | -17,1 % | T.TRULLIER | 24/282/39/1184 |
-| 4 | EFFIRA | 9,4 | 9,6 | 10,36 | -9,2 % | A.MOLINS | 28/117/26/2219 |
+| 5 | DARI RIVER | 3,1 | 3,4 | 3,28 | -5,5 % | D.PROVOST | 33/9/1006/2240 |
+| 1 | RUBENESQUE | 5,9 | 6,5 | 7,12 | -17,1 % | T.TRULLIER | 24/282/39/1184 |
+| 4 | EFFIRA | 9,4 | 7,5 | 10,36 | -9,2 % | A.MOLINS | 28/117/26/2219 |
 | 9 | DALYAMIX | 10 | 11 | 13,54 | -26,2 % | M.JUSTUM | 87/130/443/642 |
-| 6 | PRINCESSE BLONDE | 13 | 13 | 15,11 | -14,0 % | J.MOUTARD | 42/107/288/115 |
-| 12 | SEPTIMUS | 13 | 14 | 13,82 | -5,9 % | C.BELMONT | 146/219/831/1236 |
-| 3 | BEETLEJUICE | 15 | 15 | 21,87 | -31,4 % | M.GRANDIN | 3/89/142/39 |
-| 8 | DORIANELLO | 16 | 16 | 19,25 | -16,9 % | T. PICCONE | 9/33/539/21 |
-| 2 | SATURDAY NIGHT | 20 | 20 | 28,52 | -29,9 % | A.CRASTUS | 15/81/4/434 |
-| 11 | EVER FAST | 24 | 24 | 35,19 | -31,8 % | J.CLAUDIC | 40/92/49/975 |
-| 13 | GRAN HABANO | 31 | 31 | 37,40 | -17,1 % | L.BAILS | 85/474/170/558 |
-| 7 | JACK O'BOY | 34 | 34 | 52,23 | -34,9 % | M.VELON | 27/121/290/405 |
-| 10 | WALDKAUZ | 39 | 40 | 60,86 | -35,9 % | A.MADAMET | 12/100/1144/1175 |
+| 12 | SEPTIMUS | 13 | 13 | 13,82 | -5,9 % | C.BELMONT | 146/219/831/1236 |
+| 6 | PRINCESSE BLONDE | 13 | 12 | 15,11 | -14,0 % | J.MOUTARD | 42/107/288/115 |
+| 3 | BEETLEJUICE | 15 | 13 | 21,87 | -31,4 % | M.GRANDIN | 3/89/142/39 |
+| 8 | DORIANELLO | 16 | 11 | 19,25 | -16,9 % | T. PICCONE | 9/33/539/21 |
+| 2 | SATURDAY NIGHT | 20 | 17 | 28,52 | -29,9 % | A.CRASTUS | 15/81/4/434 |
+| 11 | EVER FAST | 24 | 25 | 35,19 | -31,8 % | J.CLAUDIC | 40/92/49/975 |
+| 13 | GRAN HABANO | 31 | 47 | 37,40 | -17,1 % | L.BAILS | 85/474/170/558 |
+| 7 | JACK O'BOY | 34 | 43 | 52,23 | -34,9 % | M.VELON | 27/121/290/405 |
+| 10 | WALDKAUZ | 39 | 45 | 60,86 | -35,9 % | A.MADAMET | 12/100/1144/1175 |
 
 ### 8. PRIX DE LA MAISON DU CIRIER PLANTEFOR
 
-*18h00 · plat · 1900 m · 13 partants · cotes de l'extraction*
+*18h03 · plat · 1900 m · 13 partants · cotes de l'extraction*
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 1 | LAVENDIN | 6,2 | 6,06 | **+2,2 %** | C.SOUMILLON 5e | 8/28/43/116 |
-| 11 | CORONADO | 6,7 | 6,46 | **+3,7 %** | L.ROUSSEL | 18/81/108/188 |
-| 7 | WALMA | 7 | 8,32 | -15,9 % | T.TRULLIER | 24/52/323/554 |
-| 6 | AURA | 7,4 | 9,48 | -21,9 % | C.LECOEUVRE | 13/19/1425/5 |
-| 13 | ESCAPE GAME | 9,9 | 11,44 | -13,4 % | M.PROTTI | 29/6/75/105 |
-| 4 | BABY HARTWOOD | 10 | 11,57 | -13,6 % | M.GRANDIN | 3/141/512/1052 |
-| 12 | DRIMYS | 12 | 12,59 | -4,7 % | A.MADAMET | 12/349/441/604 |
-| 9 | STRATOVULCANO | 14 | 18,30 | -23,5 % | J.MOUTARD | 42/22/3316/166 |
-| 5 | SWEET DIANA | 19 | 22,41 | -15,2 % | A.LEMAITRE | 10/77/3226/632 |
-| 8 | SIMANCAS | 20 | 23,77 | -15,9 % | M.FAVRIAUX | 54/165/27/286 |
-| 2 | SOMMERBLAU | 21 | 32,37 | -35,1 % | A.BARON | 38/98/1113/2411 |
-| 3 | AQUILA VOLANTE | 23 | 27,91 | -17,6 % | D.PROVOST | 33/81/53/188 |
-| 10 | KING OF EYLAU | 47 | 74,64 | -37,0 % | H.LEBOUC | 22/47/10/45 |
+| 1 | LAVENDIN | 5 | 5,46 | -8,4 % | C.SOUMILLON 5e | 8/28/43/116 |
+| 7 | WALMA | 5,3 | 6,02 | -11,9 % | T.TRULLIER | 24/52/323/554 |
+| 6 | AURA | 5,8 | 7,10 | -18,3 % | C.LECOEUVRE | 13/19/1425/5 |
+| 11 | CORONADO | 8,8 | 9,53 | -7,7 % | L.ROUSSEL | 18/81/108/188 |
+| 13 | ESCAPE GAME | 11 | 12,86 | -14,5 % | M.PROTTI | 29/6/75/105 |
+| 9 | STRATOVULCANO | 12 | 13,89 | -13,6 % | J.MOUTARD | 42/22/3316/166 |
+| 12 | DRIMYS | 12 | 13,67 | -12,2 % | A.MADAMET | 12/349/441/604 |
+| 4 | BABY HARTWOOD | 15 | 17,66 | -15,1 % | M.GRANDIN | 3/141/512/1052 |
+| 2 | SOMMERBLAU | 21 | 32,19 | -34,8 % | A.BARON | 38/98/1113/2411 |
+| 5 | SWEET DIANA | 22 | 27,63 | -20,4 % | A.LEMAITRE | 10/77/3226/632 |
+| 8 | SIMANCAS | 43 | 55,98 | -23,2 % | M.FAVRIAUX | 54/165/27/286 |
+| 3 | AQUILA VOLANTE | 48 | 63,12 | -24,0 % | D.PROVOST | 33/81/53/188 |
+| 10 | KING OF EYLAU | 57 | 91,48 | -37,7 % | H.LEBOUC | 22/47/10/45 |
