@@ -1,6 +1,6 @@
 # DEAUVILLE — 02/12/2026
 
-8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -33,23 +33,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 2. PRIX DE LA MAISON DU 40 RUE DE LA PAIX
 
-*14h30 · plat · 1900 m · 13 partants · cotes de l'extraction*
+*14h30 · plat · 1900 m · 13 partants · cotes à T−29:54*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 5 | MANA SIS | 2,6 | 2,77 | -6,1 % | M.GRANDIN | 3/264/28/284 |
-| 2 | ROXANA OF CECCA | 7,6 | 8,08 | -6,0 % | J.CLAUDIC | 40/142/382/845 |
-| 6 | ZELINA | 7,9 | 7,77 | **+1,7 %** | S.PASQUIER | 20/96/1562/361 |
-| 12 | NOT SO SILLY | 8,6 | 10,57 | -18,6 % | L.BAILS | 85/474/13/558 |
-| 1 | SEDE VACANTE | 12 | 15,25 | -21,3 % | A.LEMAITRE | 10/77/13/5396 |
-| 11 | SECRET GLORY | 12 | 16,76 | -28,4 % | F.VALLE SKAR | 32/103/298/73 |
-| 3 | TIME TO PARLEY | 15 | 21,81 | -31,2 % | A.LE LAY MARTIN | 82/886/3885/2946 |
-| 9 | TOSCANE TEMPLE | 23 | 31,35 | -26,6 % | M.FLEURY | 126/525/1585/1634 |
-| 13 | PADDY WHITE HEART | 27 | 35,05 | -23,0 % | R.MANGIONE | 86/503/1858/3292 |
-| 8 | BLUE GARRETT | 31 | 45,73 | -32,2 % | L.NEUVILLE | 451/–/1542/– |
-| 4 | SEVEN TIMER | 38 | 58,99 | -35,6 % | J.MOUTARD | 42/96/1548/1877 |
-| 10 | PARMENIDE | 63 | 88,99 | -29,2 % | C.COLLET-VIDAL | 107/217/175/3360 |
-| 7 | PROXIMA CENTAURI | 95 | 124,05 | -23,4 % | C.GROSBOIS | 26/86/120/133 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 5 | MANA SIS | 1,7 | 2,6 | 1,75 | -3,0 % | M.GRANDIN | 3/264/28/284 |
+| 2 | ROXANA OF CECCA | 7,2 | 7,6 | 7,52 | -4,3 % | J.CLAUDIC | 40/142/382/845 |
+| 11 | SECRET GLORY | 16 | 12 | 23,29 | -31,3 % | F.VALLE SKAR | 32/103/298/73 |
+| 12 | NOT SO SILLY | 19 | 8,6 | 26,52 | -28,4 % | L.BAILS | 85/474/13/558 |
+| 6 | ZELINA | 20 | 7,9 | 22,45 | -10,9 % | S.PASQUIER | 20/96/1562/361 |
+| 3 | TIME TO PARLEY | 21 | 15 | 31,99 | -34,4 % | A.LE LAY MARTIN | 82/886/3885/2946 |
+| 13 | PADDY WHITE HEART | 21 | 27 | 26,03 | -19,3 % | R.MANGIONE | 86/503/1858/3292 |
+| 1 | SEDE VACANTE | 24 | 12 | 33,84 | -29,1 % | A.LEMAITRE | 10/77/13/5396 |
+| 7 | PROXIMA CENTAURI | 30 | 95 | 35,60 | -15,7 % | C.GROSBOIS | 26/86/120/133 |
+| 4 | SEVEN TIMER | 40 | 38 | 61,83 | -35,3 % | J.MOUTARD | 42/96/1548/1877 |
+| 10 | PARMENIDE | 46 | 63 | 62,83 | -26,8 % | C.COLLET-VIDAL | 107/217/175/3360 |
+| 8 | BLUE GARRETT | 52 | 31 | 80,21 | -35,2 % | L.NEUVILLE | 451/–/1542/– |
+| 9 | TOSCANE TEMPLE | 52 | 23 | 77,20 | -32,6 % | M.FLEURY | 126/525/1585/1634 |
 
 ### 3. PRIX DE BOITRON
 
