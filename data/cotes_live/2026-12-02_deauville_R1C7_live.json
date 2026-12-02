@@ -4,125 +4,125 @@
   "reunion": 1,
   "heure_depart": 1796228700000,
   "distance": 1900,
-  "scraped_at": "2026-12-02T16:55:02.989903+01:00",
-  "minutes_avant_depart": 30,
+  "scraped_at": "2026-12-02T16:59:02.844621+01:00",
+  "minutes_avant_depart": 26,
   "participants": [
     {
       "numPmu": 1,
       "nom": "RUBENESQUE",
-      "cote_live": 7.1,
-      "cote_reference": 5.6,
+      "cote_live": 5.9,
+      "cote_reference": 7.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796226357000
+      "timestamp_cote": 1796227133000
     },
     {
       "numPmu": 2,
       "nom": "SATURDAY NIGHT",
       "cote_live": 20.0,
-      "cote_reference": 14.0,
+      "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796226357000
+      "timestamp_cote": 1796227133000
     },
     {
       "numPmu": 3,
       "nom": "BEETLEJUICE",
       "cote_live": 15.0,
-      "cote_reference": 17.0,
+      "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796226357000
+      "timestamp_cote": 1796227133000
     },
     {
       "numPmu": 4,
       "nom": "EFFIRA",
-      "cote_live": 8.5,
-      "cote_reference": 6.1,
+      "cote_live": 9.4,
+      "cote_reference": 8.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796226357000
+      "timestamp_cote": 1796227133000
     },
     {
       "numPmu": 5,
       "nom": "DARI RIVER",
-      "cote_live": 2.8,
-      "cote_reference": 4.4,
+      "cote_live": 3.1,
+      "cote_reference": 2.9,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796226357000
+      "timestamp_cote": 1796227133000
     },
     {
       "numPmu": 6,
       "nom": "PRINCESSE BLONDE",
       "cote_live": 13.0,
-      "cote_reference": 9.5,
+      "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796226357000
+      "timestamp_cote": 1796227133000
     },
     {
       "numPmu": 7,
       "nom": "JACK O'BOY",
-      "cote_live": 37.0,
-      "cote_reference": 27.0,
+      "cote_live": 34.0,
+      "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796226357000
+      "timestamp_cote": 1796227133000
     },
     {
       "numPmu": 8,
       "nom": "DORIANELLO",
-      "cote_live": 17.0,
-      "cote_reference": 25.0,
+      "cote_live": 16.0,
+      "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796226357000
+      "timestamp_cote": 1796227133000
     },
     {
       "numPmu": 9,
       "nom": "DALYAMIX",
       "cote_live": 10.0,
-      "cote_reference": 12.0,
+      "cote_reference": 9.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796226357000
+      "timestamp_cote": 1796227133000
     },
     {
       "numPmu": 10,
       "nom": "WALDKAUZ",
-      "cote_live": 43.0,
-      "cote_reference": 37.0,
+      "cote_live": 39.0,
+      "cote_reference": 43.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796226357000
+      "timestamp_cote": 1796227133000
     },
     {
       "numPmu": 11,
       "nom": "EVER FAST",
-      "cote_live": 21.0,
-      "cote_reference": 54.0,
+      "cote_live": 24.0,
+      "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796226357000
+      "timestamp_cote": 1796227133000
     },
     {
       "numPmu": 12,
       "nom": "SEPTIMUS",
-      "cote_live": 17.0,
+      "cote_live": 13.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796226357000
+      "timestamp_cote": 1796227133000
     },
     {
       "numPmu": 13,
       "nom": "GRAN HABANO",
-      "cote_live": 36.0,
-      "cote_reference": 13.0,
+      "cote_live": 31.0,
+      "cote_reference": 33.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796226357000
+      "timestamp_cote": 1796227133000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -144,6 +144,25 @@
         "11": 21.0,
         "12": 17.0,
         "13": 36.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-02T16:59:02.844621+01:00",
+      "minutes_avant_depart": 25.956648233333333,
+      "cotes": {
+        "1": 5.9,
+        "2": 20.0,
+        "3": 15.0,
+        "4": 9.4,
+        "5": 3.1,
+        "6": 13.0,
+        "7": 34.0,
+        "8": 16.0,
+        "9": 10.0,
+        "10": 39.0,
+        "11": 24.0,
+        "12": 13.0,
+        "13": 31.0
       }
     }
   ]
