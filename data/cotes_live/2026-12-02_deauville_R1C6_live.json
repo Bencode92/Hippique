@@ -4,44 +4,44 @@
   "reunion": 1,
   "heure_depart": 1796226600000,
   "distance": 1900,
-  "scraped_at": "2026-12-02T16:33:02.999766+01:00",
-  "minutes_avant_depart": 17,
+  "scraped_at": "2026-12-02T16:37:03.225406+01:00",
+  "minutes_avant_depart": 13,
   "participants": [
     {
       "numPmu": 1,
       "nom": "ATANASIO",
-      "cote_live": 9.5,
+      "cote_live": 10.0,
       "cote_reference": 8.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796225559000
+      "timestamp_cote": 1796225801000
     },
     {
       "numPmu": 2,
       "nom": "BRAMANS",
-      "cote_live": 3.5,
+      "cote_live": 3.6,
       "cote_reference": 3.4,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796225559000
+      "timestamp_cote": 1796225801000
     },
     {
       "numPmu": 3,
       "nom": "WOFF",
-      "cote_live": 20.0,
+      "cote_live": 23.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796225559000
+      "timestamp_cote": 1796225801000
     },
     {
       "numPmu": 4,
       "nom": "AZ ZEIVA",
-      "cote_live": 13.0,
+      "cote_live": 10.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796225559000
+      "timestamp_cote": 1796225801000
     },
     {
       "numPmu": 5,
@@ -50,25 +50,25 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796225559000
+      "timestamp_cote": 1796225801000
     },
     {
       "numPmu": 6,
       "nom": "NOOTKA BAY",
-      "cote_live": 24.0,
+      "cote_live": 25.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796225559000
+      "timestamp_cote": 1796225801000
     },
     {
       "numPmu": 7,
       "nom": "MASSA CHOP",
-      "cote_live": 16.0,
+      "cote_live": 17.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796225559000
+      "timestamp_cote": 1796225801000
     },
     {
       "numPmu": 8,
@@ -77,34 +77,34 @@
       "cote_reference": 9.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796225559000
+      "timestamp_cote": 1796225801000
     },
     {
       "numPmu": 9,
       "nom": "NEUSCHWANSTEIN",
-      "cote_live": 6.1,
+      "cote_live": 6.0,
       "cote_reference": 6.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796225559000
+      "timestamp_cote": 1796225801000
     },
     {
       "numPmu": 10,
       "nom": "TAKE ME I'M YOURS",
-      "cote_live": 28.0,
+      "cote_live": 27.0,
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796225559000
+      "timestamp_cote": 1796225801000
     },
     {
       "numPmu": 11,
       "nom": "WARDAMA",
-      "cote_live": 24.0,
+      "cote_live": 27.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796225559000
+      "timestamp_cote": 1796225801000
     },
     {
       "numPmu": 12,
@@ -113,16 +113,16 @@
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796225559000
+      "timestamp_cote": 1796225801000
     },
     {
       "numPmu": 13,
       "nom": "SIN CITY",
-      "cote_live": 19.0,
+      "cote_live": 18.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796225559000
+      "timestamp_cote": 1796225801000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -201,6 +201,25 @@
         "11": 24.0,
         "12": 19.0,
         "13": 19.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-02T16:37:03.225406+01:00",
+      "minutes_avant_depart": 12.950637733333334,
+      "cotes": {
+        "1": 10.0,
+        "2": 3.6,
+        "3": 23.0,
+        "4": 10.0,
+        "5": 10.0,
+        "6": 25.0,
+        "7": 17.0,
+        "8": 11.0,
+        "9": 6.0,
+        "10": 27.0,
+        "11": 27.0,
+        "12": 19.0,
+        "13": 18.0
       }
     }
   ]
