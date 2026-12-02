@@ -1,6 +1,6 @@
 # DEAUVILLE — 02/12/2026
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -10,26 +10,26 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX DU MANOIR DE LA SALAMANDRE
 
-*13h55 · plat · 1900 m · 16 partants · cotes de l'extraction*
+*13h55 · plat · 1900 m · 16 partants · cotes à T−29:33*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 2 | QUIET KING | 6,6 | 6,33 | **+4,2 %** | T.BACHELOT | 16/17/9/32 |
-| 10 | EAST GREY | 8,6 | 10,07 | -14,6 % | M.FAVRIAUX | 54/63/1286/1712 |
-| 1 | JOHNNY HAMMER | 10 | 10,59 | -5,5 % | O.ANDIGNE | 77/76/766/1536 |
-| 4 | AL MAX | 10 | 11,02 | -9,2 % | A.LEMAITRE | 10/54/34/169 |
-| 7 | FAST RAAJ | 10 | 12,87 | -22,3 % | S.PASQUIER | 20/9/13/12 |
-| 14 | HER CHRISTOPHER | 10 | 9,71 | **+3,0 %** | D.PROVOST | 33/79/14/1080 |
-| 5 | BOTICELLI | 12 | 13,63 | -12,0 % | A.MADAMET | 12/71/22/222 |
-| 6 | ZELMAN | 19 | 22,35 | -15,0 % | T.PICCONE | 9/204/255/372 |
-| 13 | HERMES WOOD | 19 | 23,31 | -18,5 % | A.HAMELIN | 23/87/277/410 |
-| 12 | WHEELER | 21 | 28,70 | -26,8 % | L.BOISSEAU | 37/73/1/1794 |
-| 3 | MORPHEWAN | 22 | 26,47 | -16,9 % | M.BARZALONA 3e | 1/4/624/242 |
-| 9 | OPALUS ROAD | 22 | 30,29 | -27,4 % | M.GRANDIN | 3/215/2407/343 |
-| 11 | GUILLERETTE | 25 | 35,09 | -28,8 % | F.VALLE SKAR | 32/95/340/72 |
-| 15 | METS LE FEU | 31 | 48,20 | -35,7 % | J.CLAUDIC | 40/26/52/67 |
-| 8 | OLYMPIC GOAL | 38 | 52,82 | -28,1 % | J.MOUTARD | 42/149/81/301 |
-| 16 | INGEBORG | 53 | 71,93 | -26,3 % | H.LEBOUC | 22/47/265/432 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 10 | EAST GREY | 6,1 | 8,6 | 5,84 | **+4,4 %** | M.FAVRIAUX | 54/63/1286/1712 |
+| 2 | QUIET KING | 6,6 | 6,6 | 7,46 | -11,5 % | T.BACHELOT | 16/17/9/32 |
+| 7 | FAST RAAJ | 10 | 10 | 12,96 | -22,9 % | S.PASQUIER | 20/9/13/12 |
+| 14 | HER CHRISTOPHER | 12 | 10 | 12,07 | -0,6 % | D.PROVOST | 33/79/14/1080 |
+| 3 | MORPHEWAN | 13 | 22 | 14,47 | -10,2 % | M.BARZALONA 3e | 1/4/624/242 |
+| 4 | AL MAX | 13 | 10 | 15,08 | -13,8 % | A.LEMAITRE | 10/54/34/169 |
+| 5 | BOTICELLI | 13 | 12 | 15,08 | -13,8 % | A.MADAMET | 12/71/22/222 |
+| 1 | JOHNNY HAMMER | 16 | 10 | 18,44 | -13,2 % | O.ANDIGNE | 77/76/766/1536 |
+| 12 | WHEELER | 18 | 21 | 24,16 | -25,5 % | L.BOISSEAU | 37/73/1/1794 |
+| 13 | HERMES WOOD | 18 | 19 | 22,04 | -18,3 % | A.HAMELIN | 23/87/277/410 |
+| 6 | ZELMAN | 19 | 19 | 22,51 | -15,6 % | T.PICCONE | 9/204/255/372 |
+| 9 | OPALUS ROAD | 22 | 22 | 30,50 | -27,9 % | M.GRANDIN | 3/215/2407/343 |
+| 11 | GUILLERETTE | 25 | 25 | 35,34 | -29,3 % | F.VALLE SKAR | 32/95/340/72 |
+| 15 | METS LE FEU | 31 | 31 | 48,54 | -36,1 % | J.CLAUDIC | 40/26/52/67 |
+| 8 | OLYMPIC GOAL | 41 | 38 | 57,86 | -29,1 % | J.MOUTARD | 42/149/81/301 |
+| 16 | INGEBORG | 47 | 53 | 63,54 | -26,0 % | H.LEBOUC | 22/47/265/432 |
 
 ### 2. PRIX DE LA MAISON DU 40 RUE DE LA PAIX
 
