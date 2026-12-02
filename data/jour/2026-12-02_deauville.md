@@ -1,6 +1,6 @@
 # DEAUVILLE — 02/12/2026
 
-8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -67,16 +67,16 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX LUTHIER
 
-*15h40 · plat · 1500 m · 6 partants · cotes de l'extraction*
+*15h40 · plat · 1500 m · 6 partants · cotes à T−29:53*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 3 | VERTBOIS | 1,6 | 1,75 | -8,7 % | M.BARZALONA 3e | 1/3/101/9 |
-| 1 | FORT PAYNE | 3,3 | 3,69 | -10,5 % | C.SOUMILLON 5e | 8/23/187/12 |
-| 2 | DREAMLINER | 13 | 18,78 | -30,8 % | T.BACHELOT | 16/17/587/496 |
-| 5 | HEYBETLI | 14 | 20,50 | -31,7 % | C.LECOEUVRE | 13/73/3/168 |
-| 4 | LANZELOT GOLD | 16 | 19,57 | -18,2 % | M.GRANDIN | 3/15/141/277 |
-| 6 | TSUKI | 29 | 47,70 | -39,2 % | T.PICCONE | 9/13/–/1046 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 1 | FORT PAYNE | 2,4 | 3,3 | 2,54 | -5,5 % | C.SOUMILLON 5e | 8/23/187/12 |
+| 3 | VERTBOIS | 3,1 | 1,6 | 3,11 | -0,2 % | M.BARZALONA 3e | 1/3/101/9 |
+| 2 | DREAMLINER | 5,8 | 13 | 7,17 | -19,1 % | T.BACHELOT | 16/17/587/496 |
+| 5 | HEYBETLI | 9,5 | 14 | 12,78 | -25,7 % | C.LECOEUVRE | 13/73/3/168 |
+| 4 | LANZELOT GOLD | 14 | 16 | 16,52 | -15,3 % | M.GRANDIN | 3/15/141/277 |
+| 6 | TSUKI | 14 | 29 | 20,22 | -30,8 % | T.PICCONE | 9/13/–/1046 |
 
 ### 5. PRIX DE LA CASERNE DELAUNAY
 

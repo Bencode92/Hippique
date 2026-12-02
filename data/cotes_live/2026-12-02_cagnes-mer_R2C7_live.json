@@ -4,8 +4,8 @@
   "reunion": 2,
   "heure_depart": 1796221320000,
   "distance": 4000,
-  "scraped_at": "2026-12-02T15:05:26.799841+01:00",
-  "minutes_avant_depart": 17,
+  "scraped_at": "2026-12-02T15:09:27.520088+01:00",
+  "minutes_avant_depart": 13,
   "participants": [
     {
       "numPmu": 1,
@@ -14,25 +14,25 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220299000
+      "timestamp_cote": 1796220541000
     },
     {
       "numPmu": 2,
       "nom": "IGLOO IGLOO",
-      "cote_live": 3.5,
+      "cote_live": 3.8,
       "cote_reference": 5.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796220299000
+      "timestamp_cote": 1796220541000
     },
     {
       "numPmu": 3,
       "nom": "LIBRE ARBITRE",
-      "cote_live": 7.5,
+      "cote_live": 8.0,
       "cote_reference": 8.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220299000
+      "timestamp_cote": 1796220541000
     },
     {
       "numPmu": 4,
@@ -41,52 +41,52 @@
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220299000
+      "timestamp_cote": 1796220541000
     },
     {
       "numPmu": 5,
       "nom": "COW BOY",
-      "cote_live": 25.0,
+      "cote_live": 23.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220299000
+      "timestamp_cote": 1796220541000
     },
     {
       "numPmu": 6,
       "nom": "FANDERIK",
-      "cote_live": 7.7,
+      "cote_live": 7.8,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220299000
+      "timestamp_cote": 1796220541000
     },
     {
       "numPmu": 7,
       "nom": "CITY OF GOLD",
-      "cote_live": 13.0,
+      "cote_live": 11.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220299000
+      "timestamp_cote": 1796220541000
     },
     {
       "numPmu": 8,
       "nom": "LE ROI LOTH",
-      "cote_live": 17.0,
+      "cote_live": 15.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220299000
+      "timestamp_cote": 1796220541000
     },
     {
       "numPmu": 9,
       "nom": "LERIKA",
-      "cote_live": 21.0,
+      "cote_live": 16.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220299000
+      "timestamp_cote": 1796220541000
     },
     {
       "numPmu": 11,
@@ -95,16 +95,16 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220299000
+      "timestamp_cote": 1796220541000
     },
     {
       "numPmu": 13,
       "nom": "JEANNE DE GUYE",
-      "cote_live": 18.0,
+      "cote_live": 19.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220299000
+      "timestamp_cote": 1796220541000
     },
     {
       "numPmu": 14,
@@ -113,7 +113,7 @@
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220299000
+      "timestamp_cote": 1796220541000
     },
     {
       "numPmu": 15,
@@ -122,7 +122,7 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220299000
+      "timestamp_cote": 1796220541000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -199,6 +199,25 @@
         "9": 21.0,
         "11": 16.0,
         "13": 18.0,
+        "14": 13.0,
+        "15": 12.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-02T15:09:27.520088+01:00",
+      "minutes_avant_depart": 12.556525533333334,
+      "cotes": {
+        "1": 14.0,
+        "2": 3.8,
+        "3": 8.0,
+        "4": 30.0,
+        "5": 23.0,
+        "6": 7.8,
+        "7": 11.0,
+        "8": 15.0,
+        "9": 16.0,
+        "11": 16.0,
+        "13": 19.0,
         "14": 13.0,
         "15": 12.0
       }
