@@ -80,23 +80,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DE LA CASERNE DELAUNAY
 
-*16h15 · plat · 1900 m · 13 partants · cotes à T−29:57*
+*16h15 · plat · 1900 m · 13 partants · cotes à T−25:57*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | POLMINHAC | 5 | 4,8 | 6,28 | -20,4 % | A.VILCHIEN | 98/96/1393/1482 |
-| 5 | SIETE MISTERIOS | 6,9 | 4,4 | 8,19 | -15,8 % | L.BAILS | 85/147/37/1676 |
-| 9 | GREAT CHARLIE | 7,8 | 9,7 | 9,45 | -17,5 % | L.ROUSSEL | 18/348/85/593 |
-| 4 | SOLDIERS CHORUS | 10 | 5,1 | 13,54 | -26,2 % | T.PICCONE | 9/13/67/901 |
-| 7 | JOUKOVKA | 10 | 5,7 | 11,58 | -13,7 % | A.HAMELIN | 23/220/18/347 |
-| 11 | MISTER BRYAN | 11 | 48 | 15,16 | -27,5 % | D.SANTIAGO | 19/86/237/42 |
-| 3 | FURY BOXING | 12 | 19 | 15,68 | -23,5 % | M.GRANDIN | 3/103/2553/1479 |
-| 12 | HEY MAN | 12 | 97 | 16,81 | -28,6 % | D.PROVOST | 33/149/991/659 |
-| 13 | YASHAN FAL | 14 | 16 | 18,80 | -25,5 % | H.LEBOUC | 22/47/27/– |
-| 8 | CLEMENZA | 17 | 19 | 20,65 | -17,7 % | A.MOLINS | 28/433/39/1045 |
-| 10 | ANNA MANDARA | 22 | – | 25,36 | -13,2 % | J.GUILLOCHON | 61/420/930/971 |
-| 6 | VITESSE | 36 | 32 | 48,55 | -25,8 % | C.BELMONT | 146/353/7/1913 |
-| 2 | VESCO | 38 | 97 | 59,14 | -35,7 % | M.PROTTI | 29/349/1176/604 |
+| 1 | POLMINHAC | 4,9 | 4,8 | 6,15 | -20,3 % | A.VILCHIEN | 98/96/1393/1482 |
+| 9 | GREAT CHARLIE | 7,2 | 9,7 | 8,63 | -16,5 % | L.ROUSSEL | 18/348/85/593 |
+| 5 | SIETE MISTERIOS | 8 | 4,4 | 9,75 | -18,0 % | L.BAILS | 85/147/37/1676 |
+| 4 | SOLDIERS CHORUS | 8,1 | 5,1 | 10,58 | -23,4 % | T.PICCONE | 9/13/67/901 |
+| 3 | FURY BOXING | 11 | 19 | 14,18 | -22,4 % | M.GRANDIN | 3/103/2553/1479 |
+| 7 | JOUKOVKA | 11 | 5,7 | 12,98 | -15,2 % | A.HAMELIN | 23/220/18/347 |
+| 11 | MISTER BRYAN | 11 | 48 | 15,19 | -27,6 % | D.SANTIAGO | 19/86/237/42 |
+| 12 | HEY MAN | 11 | 97 | 15,19 | -27,6 % | D.PROVOST | 33/149/991/659 |
+| 13 | YASHAN FAL | 17 | 16 | 23,65 | -28,1 % | H.LEBOUC | 22/47/27/– |
+| 8 | CLEMENZA | 18 | 19 | 22,11 | -18,6 % | A.MOLINS | 28/433/39/1045 |
+| 10 | ANNA MANDARA | 24 | – | 28,06 | -14,5 % | J.GUILLOCHON | 61/420/930/971 |
+| 2 | VESCO | 37 | 97 | 57,52 | -35,7 % | M.PROTTI | 29/349/1176/604 |
+| 6 | VITESSE | 41 | 32 | 56,17 | -27,0 % | C.BELMONT | 146/353/7/1913 |
 
 ### 6. PRIX DE LA HALLE AU BLE
 
