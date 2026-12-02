@@ -1,6 +1,6 @@
 # DEAUVILLE — 02/12/2026
 
-8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 7 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -120,23 +120,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DE LA HALLE AU BEURRE
 
-*17h25 · plat · 1900 m · 13 partants · cotes de l'extraction*
+*17h25 · plat · 1900 m · 13 partants · cotes à T−29:57*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 5 | DARI RIVER | 1,9 | 1,89 | **+0,3 %** | D.PROVOST | 33/9/1006/2240 |
-| 1 | RUBENESQUE | 6,9 | 8,48 | -18,7 % | T.TRULLIER | 24/282/39/1184 |
-| 13 | GRAN HABANO | 13 | 13,73 | -5,4 % | L.BAILS | 85/474/170/558 |
-| 4 | EFFIRA | 14 | 16,37 | -14,5 % | A.MOLINS | 28/117/26/2219 |
-| 8 | DORIANELLO | 14 | 16,37 | -14,5 % | H.BOUTIN | 17/33/539/21 |
-| 2 | SATURDAY NIGHT | 16 | 21,85 | -26,8 % | A.CRASTUS | 15/81/4/434 |
-| 3 | BEETLEJUICE | 18 | 26,92 | -33,1 % | M.GRANDIN | 3/89/142/39 |
-| 6 | PRINCESSE BLONDE | 26 | 33,46 | -22,3 % | J.MOUTARD | 42/107/288/115 |
-| 7 | JACK O'BOY | 26 | 38,33 | -32,2 % | M.VELON | 27/121/290/405 |
-| 12 | SEPTIMUS | 44 | 54,80 | -19,7 % | C.BELMONT | 146/219/831/1236 |
-| 9 | DALYAMIX | 66 | 115,12 | -42,7 % | M.JUSTUM | 87/130/443/642 |
-| 10 | WALDKAUZ | 66 | 107,00 | -38,3 % | A.MADAMET | 12/100/1144/1175 |
-| 11 | EVER FAST | 66 | 107,00 | -38,3 % | J.CLAUDIC | 40/92/49/975 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 5 | DARI RIVER | 2,8 | 1,9 | 2,95 | -5,2 % | D.PROVOST | 33/9/1006/2240 |
+| 1 | RUBENESQUE | 7,1 | 6,9 | 8,76 | -18,9 % | T.TRULLIER | 24/282/39/1184 |
+| 4 | EFFIRA | 8,5 | 14 | 9,14 | -7,1 % | A.MOLINS | 28/117/26/2219 |
+| 9 | DALYAMIX | 10 | 66 | 13,43 | -25,6 % | M.JUSTUM | 87/130/443/642 |
+| 6 | PRINCESSE BLONDE | 13 | 26 | 14,99 | -13,3 % | J.MOUTARD | 42/107/288/115 |
+| 3 | BEETLEJUICE | 15 | 18 | 21,70 | -30,9 % | M.GRANDIN | 3/89/142/39 |
+| 8 | DORIANELLO | 17 | 14 | 20,49 | -17,0 % | H.BOUTIN | 17/33/539/21 |
+| 12 | SEPTIMUS | 17 | 44 | 18,71 | -9,1 % | C.BELMONT | 146/219/831/1236 |
+| 2 | SATURDAY NIGHT | 20 | 16 | 28,29 | -29,3 % | A.CRASTUS | 15/81/4/434 |
+| 11 | EVER FAST | 21 | 66 | 29,94 | -29,8 % | J.CLAUDIC | 40/92/49/975 |
+| 13 | GRAN HABANO | 36 | 13 | 43,86 | -17,9 % | L.BAILS | 85/474/170/558 |
+| 7 | JACK O'BOY | 37 | 26 | 56,97 | -35,1 % | M.VELON | 27/121/290/405 |
+| 10 | WALDKAUZ | 43 | 66 | 67,28 | -36,1 % | A.MADAMET | 12/100/1144/1175 |
 
 ### 8. PRIX DE LA MAISON DU CIRIER PLANTEFOR
 
