@@ -1,6 +1,6 @@
 # DEAUVILLE — 02/12/2026
 
-8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -100,23 +100,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DE LA HALLE AU BLE
 
-*16h50 · plat · 1900 m · 13 partants · cotes de l'extraction*
+*16h50 · plat · 1900 m · 13 partants · cotes à T−29:37*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 9 | NEUSCHWANSTEIN | 3,1 | 3,60 | -13,8 % | C.SOUMILLON 5e | 8/141/655/52 |
-| 5 | KIEVSKY | 5,5 | 5,58 | -1,5 % | A.MADAMET | 12/271/376/313 |
-| 2 | BRAMANS | 5,7 | 5,81 | -1,9 % | S.PASQUIER | 20/6/676/1235 |
-| 8 | TIMEA | 8,9 | 10,95 | -18,7 % | L.POGGIONOVO | 75/147/54/791 |
-| 1 | ATANASIO | 9,4 | 11,68 | -19,5 % | H.LEBOUC | 22/47/2243/5 |
-| 4 | AZ ZEIVA | 17 | 25,15 | -32,4 % | T.TRULLIER | 24/150/666/5 |
-| 3 | WOFF | 26 | 38,29 | -32,1 % | W.LEVESQUE | 88/96/1/167 |
-| 10 | TAKE ME I'M YOURS | 26 | 41,15 | -36,8 % | M.FAVRIAUX | 54/237/298/889 |
-| 12 | ANTINEA | 32 | 48,45 | -34,0 % | A.MOLINS | 28/103/169/1479 |
-| 13 | SIN CITY | 32 | 44,11 | -27,5 % | J.MOUTARD | 42/96/21/361 |
-| 7 | MASSA CHOP | 40 | 56,56 | -29,3 % | A.HAMELIN | 23/220/6/347 |
-| 6 | NOOTKA BAY | 53 | 73,65 | -28,0 % | C.LECOEUVRE | 13/121/488/3467 |
-| 11 | WARDAMA | 80 | 140,75 | -43,2 % | C.GROSBOIS | 26/98/1978/4236 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 2 | BRAMANS | 3,3 | 5,7 | 3,48 | -5,1 % | S.PASQUIER | 20/6/676/1235 |
+| 9 | NEUSCHWANSTEIN | 5,9 | 3,1 | 6,82 | -13,4 % | C.SOUMILLON 5e | 8/141/655/52 |
+| 1 | ATANASIO | 8,7 | 9,4 | 10,70 | -18,7 % | H.LEBOUC | 22/47/2243/5 |
+| 8 | TIMEA | 10 | 8,9 | 12,60 | -20,6 % | L.POGGIONOVO | 75/147/54/791 |
+| 4 | AZ ZEIVA | 12 | 17 | 16,74 | -28,3 % | T.TRULLIER | 24/150/666/5 |
+| 5 | KIEVSKY | 12 | 5,5 | 13,71 | -12,5 % | A.MADAMET | 12/271/376/313 |
+| 11 | WARDAMA | 19 | 80 | 28,73 | -33,9 % | C.GROSBOIS | 26/98/1978/4236 |
+| 7 | MASSA CHOP | 21 | 40 | 27,39 | -23,3 % | A.HAMELIN | 23/220/6/347 |
+| 3 | WOFF | 24 | 26 | 35,05 | -31,5 % | W.LEVESQUE | 88/96/1/167 |
+| 12 | ANTINEA | 24 | 32 | 35,05 | -31,5 % | A.MOLINS | 28/103/169/1479 |
+| 13 | SIN CITY | 24 | 32 | 31,93 | -24,8 % | J.MOUTARD | 42/96/21/361 |
+| 6 | NOOTKA BAY | 25 | 53 | 32,07 | -22,0 % | C.LECOEUVRE | 13/121/488/3467 |
+| 10 | TAKE ME I'M YOURS | 27 | 26 | 43,10 | -37,3 % | M.FAVRIAUX | 54/237/298/889 |
 
 ### 7. PRIX DE LA HALLE AU BEURRE
 
