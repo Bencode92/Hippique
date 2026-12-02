@@ -1,6 +1,6 @@
 # VALPARAISO — 02/12/2026
 
-5 courses (3 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+5 courses (4 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -12,12 +12,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 3 | MAX FOUR | 2,2 | GUILLERMO ANTONIO PEREZ ASTUDILL |
+| 4 | MAGIC FLAME | 4,4 | KEVIN DAN ESPINA LAZO |
+| 5 | DEEBA SPIRIT | 4,4 | NICOLAS ALEJANDRO RAMIREZ MUNOZ |
+| 6 | ALGO LE PASO | 4,4 | RAFAEL FRANCISCO CISTERNAS AYALA |
 | 1 | OSCURO Y SALVAJE | – | FELIPE TAPIA |
 | 2 | GOLDEN EAST | – | BENJAMIN  SANCHO |
-| 3 | MAX FOUR | – | GUILLERMO ANTONIO PEREZ ASTUDILL |
-| 4 | MAGIC FLAME | – | KEVIN DAN ESPINA LAZO |
-| 5 | DEEBA SPIRIT | – | NICOLAS ALEJANDRO RAMIREZ MUNOZ |
-| 6 | ALGO LE PASO | – | RAFAEL FRANCISCO CISTERNAS AYALA |
 | 7 | DALIKA | – | JOSE MATIAS EYZAGUIRRE CEPEDA |
 | 8 | KAPU | – | OSCAR ALEJANDRO ULLOA PEREZ |
 | 9 | PEGASUS FANTASIS | – | CARLOS ALEJANDRO ORTEGA TAPIA |
@@ -28,8 +28,8 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 6 | MICKY | 1,1 | NELSON ANDRES ROJAS |
-| 1 | TUTTO A PIACCERE | – | GERALD ANDRES RODRIGUEZ SEPULVED |
+| 1 | TUTTO A PIACCERE | 1,7 | GERALD ANDRES RODRIGUEZ SEPULVED |
+| 6 | MICKY | 1,7 | NELSON ANDRES ROJAS |
 | 2 | EL KING | – | IGNACIO ISAIAS VALDIVIA |
 | 3 | EL BOTICARIO | – | NICOLAS ALEJANDRO RAMIREZ MUNOZ |
 | 4 | AWARDED | – | PIERO IGNACIO REYES PODESTA |
@@ -47,7 +47,8 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 10 | CRAZY HORSE | 1,1 | OSCAR ALEJANDRO ULLOA PEREZ |
+| 9 | VERTIBENA | 1,7 | NELSON ANDRES ROJAS |
+| 10 | CRAZY HORSE | 1,7 | OSCAR ALEJANDRO ULLOA PEREZ |
 | 1 | VOLTURI | – | GUILLERMO ANTONIO PEREZ ASTUDILL |
 | 2 | MARMARIS | – | JONATHAN ANDRES CASTILLO TAPIA |
 | 3 | DON CICCIO | – | JOAQUIN ALEJANDRO HERRERA OLIVAR |
@@ -56,7 +57,6 @@
 | 6 | OTRA VEZ PITUCO | – | JORGE ALEJANDRO GONZALEZ MORENO |
 | 7 | DON TOMMASINO | – | HUGO ALEJANDRO OCHOA OLMOS |
 | 8 | CATTO | – | ALEJANDRO ISAIAS MAUREIRA |
-| 9 | VERTIBENA | – | NELSON ANDRES ROJAS |
 | 11 | FROZEN STORM | – | IGNACIO ISAIAS VALDIVIA |
 
 ### 4. OLIVE TRECE H.
