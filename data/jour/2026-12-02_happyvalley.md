@@ -1,8 +1,8 @@
 # HAPPY VALLEY — 02/12/2026
 
-9 courses.
+9 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,18 +12,18 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | GET FRIENDLY | – | WONG P.N. | –/–/–/– |
-| 2 | CASA BUDDY | – | YEUNG M.L. | –/–/–/– |
-| 3 | HAPPY UNITED | – | MCMONAGLE D.B. | –/–/–/– |
-| 4 | KING ALLOY | – | KINGSCOTE R. | –/–/–/– |
-| 5 | LIGHTNING ACE | – | RYAN R. | –/–/–/– |
-| 6 | JOY STAR | – | GUYON M. | –/–/–/– |
-| 7 | SEA DIAMOND | – | CHADWICK M. | –/–/–/– |
-| 8 | ALWAYS MY FOLKS | – | YUEN H.Y. | –/–/–/– |
-| 9 | MAPOGO | – | PURTON Z. | –/–/–/– |
-| 10 | LEAN MASTER | – | HO C.Y. | –/–/–/– |
-| 11 | HAPPY BOYS | – | LEUNG K.C. | –/–/–/– |
-| 12 | THOUSAND CUPS | – | TEETAN K. | –/–/–/– |
+| 9 | MAPOGO | 2,9 | PURTON Z. | –/–/–/– |
+| 10 | LEAN MASTER | 7,9 | HO C.Y. | –/–/–/– |
+| 1 | GET FRIENDLY | 8,4 | WONG P.N. | –/–/–/– |
+| 6 | JOY STAR | 9,3 | GUYON M. | –/–/–/– |
+| 4 | KING ALLOY | 9,9 | KINGSCOTE R. | –/–/–/– |
+| 3 | HAPPY UNITED | 11 | MCMONAGLE D.B. | –/–/–/– |
+| 5 | LIGHTNING ACE | 12 | RYAN R. | –/–/–/– |
+| 11 | HAPPY BOYS | 13 | LEUNG K.C. | –/–/–/– |
+| 12 | THOUSAND CUPS | 17 | TEETAN K. | –/–/–/– |
+| 8 | ALWAYS MY FOLKS | 19 | YUEN H.Y. | –/–/–/– |
+| 7 | SEA DIAMOND | 19 | CHADWICK M. | –/–/–/– |
+| 2 | CASA BUDDY | 76 | YEUNG M.L. | –/–/–/– |
 
 ### 2. LAU SHUI HEUNG HANDICAP
 
@@ -31,37 +31,36 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | APOLAR FIGHTER | – | TEETAN K. |
-| 2 | GOLDEN FORTUNE | – | ORMAN J. |
-| 3 | ON THE LASH | – | YUEN H.Y. |
-| 4 | CAN'T GO WONG | – | POON M.F. |
-| 5 | COOL BLUE | – | MCMONAGLE D.B. |
-| 6 | FORTUNE KINGO | – | PURTON Z. |
-| 7 | SMILING ONE | – | YEUNG M.L. |
-| 8 | YOUNG FIGHTER | – | RYAN R. |
-| 9 | ONLY U | – | DOYLE H. |
-| 10 | SPLENDID FORCE | – | LEUNG K.C. |
-| 11 | KASA PAPA | – | BADEL A. |
-| 12 | WINDICATOR FAMILY | – | HO C.Y. |
+| 9 | ONLY U | 2,7 | DOYLE H. |
+| 6 | FORTUNE KINGO | 3,4 | PURTON Z. |
+| 8 | YOUNG FIGHTER | 7,3 | RYAN R. |
+| 12 | WINDICATOR FAMILY | 9,3 | HO C.Y. |
+| 4 | CAN'T GO WONG | 10 | POON M.F. |
+| 5 | COOL BLUE | 18 | MCMONAGLE D.B. |
+| 11 | KASA PAPA | 22 | BADEL A. |
+| 2 | GOLDEN FORTUNE | 29 | ORMAN J. |
+| 3 | ON THE LASH | 36 | YUEN H.Y. |
+| 1 | APOLAR FIGHTER | 49 | TEETAN K. |
+| 10 | SPLENDID FORCE | 73 | LEUNG K.C. |
+| 7 | SMILING ONE | 97 | YEUNG M.L. |
 
 ### 3. TAI TAM HANDICAP - SECTION 1
 
-*12h40 · plat · 1200 m · 12 partants · cotes de l'extraction*
+*12h40 · plat · 1200 m · 11 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | LUCKY MCQUEEN | – | POON M.F. |
-| 2 | DOUBLE MONEY | – | MO H.T. |
-| 3 | ISLAND BUDDY | – | TEETAN K. |
-| 4 | TACTICAL ACE | – | YUEN H.Y. |
-| 5 | DAN ATTACK | – | AVDULLA B. |
-| 6 | SPEED BABY | – | CHADWICK M. |
-| 7 | TRIPLE ELITE | – | LEUNG K.C. |
-| 8 | MR INVINCIBLE | – | PURTON Z. |
-| 9 | SASSPHIRE | – | HEWITSON L. |
-| 10 | NEXT FORTUNE | – | HO C.Y. |
-| 11 | PRECISION MIND | – | BADEL A. |
-| 12 | THUNDER PRINCE | – | DOYLE H. |
+| 1 | LUCKY MCQUEEN | 2,3 | POON M.F. |
+| 5 | DAN ATTACK | 5,2 | AVDULLA B. |
+| 4 | TACTICAL ACE | 6,1 | YUEN H.Y. |
+| 11 | PRECISION MIND | 8,5 | BADEL A. |
+| 12 | THUNDER PRINCE | 9,2 | DOYLE H. |
+| 3 | ISLAND BUDDY | 18 | TEETAN K. |
+| 10 | NEXT FORTUNE | 19 | HO C.Y. |
+| 2 | DOUBLE MONEY | 33 | MO H.T. |
+| 7 | TRIPLE ELITE | 36 | LEUNG K.C. |
+| 6 | SPEED BABY | 55 | CHADWICK M. |
+| 9 | SASSPHIRE | 81 | HEWITSON L. |
 
 ### 4. SHEK PIK HANDICAP
 
@@ -69,18 +68,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | DOUBLE WIN | – | MCMONAGLE D.B. |
-| 2 | HAPPY TERCENTENARY | – | DOYLE H. |
-| 3 | LUCKY BALERION | – | POON M.F. |
-| 4 | YOUNG BRAVO | – | ORMAN J. |
-| 5 | EXCELLENCE VALUE | – | RYAN R. |
-| 6 | NOISY BOY | – | GUYON M. |
-| 7 | ROMANTIC LAOS | – | LEUNG K.C. |
-| 8 | STAR BROSE | – | PURTON Z. |
-| 9 | TAKE ACTION | – | TEETAN K. |
-| 10 | ROMANTIC FANTASY | – | OSBORNE S. |
-| 11 | PRESIDENT PEGASUS | – | HEWITSON L. |
-| 12 | POLAR PATCH | – | ATZENI A. |
+| 8 | STAR BROSE | 2,6 | PURTON Z. |
+| 3 | LUCKY BALERION | 7,4 | POON M.F. |
+| 12 | POLAR PATCH | 7,6 | ATZENI A. |
+| 2 | HAPPY TERCENTENARY | 8,9 | DOYLE H. |
+| 9 | TAKE ACTION | 9,6 | TEETAN K. |
+| 6 | NOISY BOY | 10 | GUYON M. |
+| 4 | YOUNG BRAVO | 16 | ORMAN J. |
+| 7 | ROMANTIC LAOS | 16 | LEUNG K.C. |
+| 1 | DOUBLE WIN | 25 | MCMONAGLE D.B. |
+| 11 | PRESIDENT PEGASUS | 26 | HEWITSON L. |
+| 10 | ROMANTIC FANTASY | 40 | OSBORNE S. |
+| 5 | EXCELLENCE VALUE | 46 | RYAN R. |
 
 ### 5. THE AMERICAN CLUB CHALLENGE CUP - SECTION 2
 
@@ -88,18 +87,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | ARGENTO OCEAN | – | AVDULLA B. |
-| 2 | KING MILES | – | FERRARIS L. |
-| 3 | GALLANT DESIGN | – | MCMONAGLE D.B. |
-| 4 | AMAZING ODYSSEY | – | TEETAN K. |
-| 5 | TELECOM FORTUNE | – | DOYLE H. |
-| 6 | FLOW RIDER | – | PURTON Z. |
-| 7 | IRON SECURITY | – | GUYON M. |
-| 8 | PARROT BLESSING | – | MO H.T. |
-| 9 | PERFECT TRIUMPH | – | HO C.Y. |
-| 10 | DAILY FUN | – | CHADWICK M. |
-| 11 | PHOENIX LIGHT | – | POON M.F. |
-| 12 | PODIUM | – | BADEL A. |
+| 3 | GALLANT DESIGN | 2,7 | MCMONAGLE D.B. |
+| 7 | IRON SECURITY | 6 | GUYON M. |
+| 6 | FLOW RIDER | 7 | PURTON Z. |
+| 1 | ARGENTO OCEAN | 8,1 | AVDULLA B. |
+| 10 | DAILY FUN | 12 | CHADWICK M. |
+| 12 | PODIUM | 13 | BADEL A. |
+| 2 | KING MILES | 14 | FERRARIS L. |
+| 8 | PARROT BLESSING | 21 | MO H.T. |
+| 11 | PHOENIX LIGHT | 22 | POON M.F. |
+| 4 | AMAZING ODYSSEY | 22 | TEETAN K. |
+| 9 | PERFECT TRIUMPH | 28 | HO C.Y. |
+| 5 | TELECOM FORTUNE | 89 | DOYLE H. |
 
 ### 6. TAI TAM HANDICAP - SECTION 3
 
@@ -107,18 +106,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | HOLMES A COURT | – | AVDULLA B. |
-| 2 | VECU | – | RYAN R. |
-| 3 | FIRE BABY | – | LEUNG K.C. |
-| 4 | VIGOR EYE | – | BENTLEY H. |
-| 5 | VICTOR THE RAPID | – | MCMONAGLE D.B. |
-| 6 | HAYDAY | – | YUEN H.Y. |
-| 7 | JOKER ORBIT | – | PURTON Z. |
-| 8 | RELENTLESS PURSUIT | – | FERRARIS L. |
-| 9 | LITTLE MONSTER | – | DOYLE H. |
-| 10 | PRIVATE WEALTH | – | ATZENI A. |
-| 11 | KING OBERON | – | WONG P.N. |
-| 12 | VERBIER | – | TEETAN K. |
+| 7 | JOKER ORBIT | 3,1 | PURTON Z. |
+| 12 | VERBIER | 4 | TEETAN K. |
+| 8 | RELENTLESS PURSUIT | 6,6 | FERRARIS L. |
+| 10 | PRIVATE WEALTH | 8,5 | ATZENI A. |
+| 4 | VIGOR EYE | 11 | BENTLEY H. |
+| 1 | HOLMES A COURT | 17 | AVDULLA B. |
+| 9 | LITTLE MONSTER | 17 | DOYLE H. |
+| 5 | VICTOR THE RAPID | 25 | MCMONAGLE D.B. |
+| 3 | FIRE BABY | 25 | LEUNG K.C. |
+| 11 | KING OBERON | 28 | WONG P.N. |
+| 6 | HAYDAY | 28 | YUEN H.Y. |
+| 2 | VECU | 50 | RYAN R. |
 
 ### 7. SHEK LEI PUI HANDICAP
 
@@ -126,18 +125,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | ETERNAL FORTUNE | – | TEETAN K. |
-| 2 | BAMBOO COPTER | – | LEUNG K.C. |
-| 3 | LUCKY CANDY | – | HO C.Y. |
-| 4 | CASA OF HONOR | – | POON M.F. |
-| 5 | MASK WARRIOR | – | BADEL A. |
-| 6 | MASTER OF SHANGHAI | – | ATZENI A. |
-| 7 | DYNAMIC BEAST | – | HEWITSON L. |
-| 8 | DYNAMIC BROSE | – | YEUNG M.L. |
-| 9 | PEGAS | – | GUYON M. |
-| 10 | RED ELEGANCE | – | CHADWICK M. |
-| 11 | DA AI | – | KINGSCOTE R. |
-| 12 | PARENTS' LOVE | – | WONG P.N. |
+| 1 | ETERNAL FORTUNE | 3,2 | TEETAN K. |
+| 3 | LUCKY CANDY | 5,9 | HO C.Y. |
+| 10 | RED ELEGANCE | 6,5 | CHADWICK M. |
+| 9 | PEGAS | 6,9 | GUYON M. |
+| 5 | MASK WARRIOR | 7,7 | BADEL A. |
+| 12 | PARENTS' LOVE | 11 | WONG P.N. |
+| 4 | CASA OF HONOR | 16 | POON M.F. |
+| 2 | BAMBOO COPTER | 20 | LEUNG K.C. |
+| 6 | MASTER OF SHANGHAI | 21 | ATZENI A. |
+| 7 | DYNAMIC BEAST | 31 | HEWITSON L. |
+| 11 | DA AI | 51 | KINGSCOTE R. |
+| 8 | DYNAMIC BROSE | 91 | YEUNG M.L. |
 
 ### 8. PLOVER COVE HANDICAP
 
@@ -145,34 +144,33 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | GRAND EAGLE | – | PURTON Z. |
-| 2 | MOTOR | – | LEUNG K.C. |
-| 3 | PERFECT GENERAL | – | WONG E.C.W. |
-| 4 | SYMBOL OF STRENGTH | – | FERRARIS L. |
-| 5 | GUSTOSISIMO | – | TEETAN K. |
-| 6 | HAR HAR POWER | – | YUEN H.Y. |
-| 7 | JUBILANT WINNER | – | AVDULLA B. |
-| 8 | HEAVEN'S TALENT | – | ORMAN J. |
-| 9 | HONG KONG SPIRIT | – | HEWITSON L. |
-| 10 | STAR COMMANDER | – | DOYLE H. |
-| 11 | WUKONG JEWELLERY | – | ATZENI A. |
-| 12 | NEW POWER | – | YEUNG M.L. |
+| 4 | SYMBOL OF STRENGTH | 4,5 | FERRARIS L. |
+| 1 | GRAND EAGLE | 6,2 | PURTON Z. |
+| 3 | PERFECT GENERAL | 6,9 | WONG E.C.W. |
+| 11 | WUKONG JEWELLERY | 8 | ATZENI A. |
+| 2 | MOTOR | 8,3 | LEUNG K.C. |
+| 9 | HONG KONG SPIRIT | 9,2 | HEWITSON L. |
+| 10 | STAR COMMANDER | 9,8 | DOYLE H. |
+| 7 | JUBILANT WINNER | 11 | AVDULLA B. |
+| 12 | NEW POWER | 16 | YEUNG M.L. |
+| 5 | GUSTOSISIMO | 19 | TEETAN K. |
+| 8 | HEAVEN'S TALENT | 56 | ORMAN J. |
+| 6 | HAR HAR POWER | 57 | YUEN H.Y. |
 
 ### 9. HIGH ISLAND HANDICAP
 
-*15h50 · plat · 1800 m · 12 partants · cotes de l'extraction*
+*15h50 · plat · 1800 m · 11 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | FIVEFORTWO | – | GUYON M. |
-| 2 | CHINA WIN | – | AVDULLA B. |
-| 3 | MISTER DAPPER | – | MCMONAGLE D.B. |
-| 4 | PRESTIGE GOOD | – | PURTON Z. |
-| 5 | FALLON | – | ORMAN J. |
-| 6 | GLITTERING LEGEND | – | WONG E.C.W. |
-| 7 | WIN BEAUTY VIVA | – | TEETAN K. |
-| 8 | MONEY GAMES | – | LEUNG K.C. |
-| 9 | FLYING FORTUNE | – | HO C.Y. |
-| 10 | PASS LINE | – | ATZENI A. |
-| 11 | SONIC LINER | – | HEWITSON L. |
-| 12 | CALL ME TOPSEED | – | DOYLE H. |
+| 4 | PRESTIGE GOOD | 2,9 | PURTON Z. |
+| 8 | MONEY GAMES | 3,5 | LEUNG K.C. |
+| 1 | FIVEFORTWO | 8,4 | GUYON M. |
+| 9 | FLYING FORTUNE | 11 | HO C.Y. |
+| 2 | CHINA WIN | 12 | AVDULLA B. |
+| 6 | GLITTERING LEGEND | 13 | WONG E.C.W. |
+| 3 | MISTER DAPPER | 14 | MCMONAGLE D.B. |
+| 7 | WIN BEAUTY VIVA | 17 | TEETAN K. |
+| 10 | PASS LINE | 18 | ATZENI A. |
+| 12 | CALL ME TOPSEED | 40 | DOYLE H. |
+| 11 | SONIC LINER | 65 | HEWITSON L. |

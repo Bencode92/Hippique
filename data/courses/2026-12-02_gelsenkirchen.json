@@ -1,7 +1,7 @@
 {
   "hippodrome": "GELSENKIRCHEN",
   "type_reunion": "ATTELE",
-  "date_extraction": "2026-12-02T08:30:15.333842",
+  "date_extraction": "2026-12-02T17:00:29.482549",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/02122026/R5",
   "courses": [
     {
@@ -30,7 +30,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 96.0,
+          "cote_tendance": "",
+          "cote_reference": 5.9
         },
         {
           "n°": "2",
@@ -51,8 +54,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 4.4,
-          "cote_tendance": ""
+          "cote": 41.0,
+          "cote_tendance": "",
+          "cote_reference": 5.7
         },
         {
           "n°": "3",
@@ -72,7 +76,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 51.0,
+          "cote_tendance": "",
+          "cote_reference": 47.0
         },
         {
           "n°": "4",
@@ -92,7 +99,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 384.0,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -112,7 +121,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 19.0,
+          "cote_tendance": "",
+          "cote_reference": 47.0
         },
         {
           "n°": "6",
@@ -133,8 +145,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 8.8,
-          "cote_tendance": ""
+          "cote": 128.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0
         },
         {
           "n°": "7",
@@ -155,8 +168,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 2.9,
-          "cote_tendance": ""
+          "cote": 76.0,
+          "cote_tendance": "",
+          "cote_reference": 5.9
         },
         {
           "n°": "8",
@@ -177,8 +191,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 4.4,
-          "cote_tendance": ""
+          "cote": 1.1,
+          "cote_tendance": "",
+          "cote_reference": 2.9
         },
         {
           "n°": "9",
@@ -199,10 +214,12 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 4.4,
-          "cote_tendance": ""
+          "cote": 9.3,
+          "cote_tendance": "",
+          "cote_reference": 4.7
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_DROITE"
     },
     {
       "nom": "PREIS NADJA BORCHARDT SOCIAL MEDIA      ALLEMAGNE",
@@ -231,8 +248,9 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 43.0,
-          "cote_tendance": ""
+          "cote": 4.9,
+          "cote_tendance": "",
+          "cote_reference": 7.4
         },
         {
           "n°": "2",
@@ -253,8 +271,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 14.0,
-          "cote_tendance": ""
+          "cote": 4.6,
+          "cote_tendance": "",
+          "cote_reference": 8.2
         },
         {
           "n°": "3",
@@ -275,8 +294,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 21.0,
-          "cote_tendance": ""
+          "cote": 5.0,
+          "cote_tendance": "",
+          "cote_reference": 10.0
         },
         {
           "n°": "4",
@@ -297,32 +317,12 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 1.1,
-          "cote_tendance": ""
-        },
-        {
-          "n°": "5",
-          "cheval": "CARLOFORTE FONT M.TR. 8 a.",
-          "cheval_url": "",
-          "père_mère": "Par: DJANGO RIFF et RAPSODIA GAMS (IT)",
-          "corde": "(Corde:05)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261202/GEL/2/20261202-GEL-2-5.png",
-          "propriétaire": "BERTON",
-          "entraineur": "J. ENGWERDA",
-          "éleveurs": "",
-          "jockey": "RIJN JAAP VAN",
-          "poids": "",
-          "gains": "26928600",
-          "musique": "0a1a2a2a1a5a1a3a3a1a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0,
-          "cote": 43.0,
-          "cote_tendance": ""
+          "cote": 1.9,
+          "cote_tendance": "",
+          "cote_reference": 1.2
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_DROITE"
     },
     {
       "nom": "PREIS START ZUR V6-WETTE MIT EINER      ALLEMAGNE",
@@ -350,7 +350,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 36.0,
+          "cote_tendance": "",
+          "cote_reference": 16.0
         },
         {
           "n°": "2",
@@ -371,8 +374,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 1.5,
-          "cote_tendance": ""
+          "cote": 6.0,
+          "cote_tendance": "",
+          "cote_reference": 4.1
         },
         {
           "n°": "3",
@@ -432,7 +436,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 18.0,
+          "cote_tendance": ""
         },
         {
           "n°": "6",
@@ -453,8 +459,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 6.1,
-          "cote_tendance": ""
+          "cote": 3.0,
+          "cote_tendance": "",
+          "cote_reference": 4.1
         },
         {
           "n°": "7",
@@ -474,7 +481,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 9.0,
+          "cote_tendance": "",
+          "cote_reference": 4.1
         },
         {
           "n°": "8",
@@ -515,8 +525,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 6.1,
-          "cote_tendance": ""
+          "cote": 3.2,
+          "cote_tendance": "",
+          "cote_reference": 3.3
         },
         {
           "n°": "10",
@@ -536,7 +547,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 36.0,
+          "cote_tendance": ""
         },
         {
           "n°": "11",
@@ -557,8 +570,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 6.1,
-          "cote_tendance": ""
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 16.0
         },
         {
           "n°": "12",
@@ -578,9 +592,12 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 18.0,
+          "cote_tendance": ""
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_DROITE"
     },
     {
       "nom": "PREIS NORBERT VOGES THOMAS VAN DER GIET ALLEMAGNE",
@@ -609,8 +626,9 @@
           "nb_courses": 43,
           "nb_victoires": 0,
           "nb_places": 24,
-          "cote": 3.0,
-          "cote_tendance": ""
+          "cote": 13.0,
+          "cote_tendance": "",
+          "cote_reference": 7.4
         },
         {
           "n°": "2",
@@ -631,8 +649,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 6.1,
-          "cote_tendance": ""
+          "cote": 6.8,
+          "cote_tendance": "",
+          "cote_reference": 3.7
         },
         {
           "n°": "3",
@@ -652,7 +671,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 5.4,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -692,7 +713,9 @@
           "equipement(s)": "",
           "nb_courses": 59,
           "nb_victoires": 2,
-          "nb_places": 31
+          "nb_places": 31,
+          "cote": 5.4,
+          "cote_tendance": ""
         },
         {
           "n°": "6",
@@ -713,8 +736,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 1.5,
-          "cote_tendance": ""
+          "cote": 5.4,
+          "cote_tendance": "",
+          "cote_reference": 3.7
         },
         {
           "n°": "7",
@@ -734,7 +758,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 27.0,
+          "cote_tendance": ""
         },
         {
           "n°": "8",
@@ -754,7 +780,10 @@
           "equipement(s)": "",
           "nb_courses": 8,
           "nb_victoires": 0,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 9.1,
+          "cote_tendance": "",
+          "cote_reference": 7.4
         },
         {
           "n°": "9",
@@ -774,7 +803,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 5.4,
+          "cote_tendance": "",
+          "cote_reference": 2.9
         },
         {
           "n°": "10",
@@ -794,9 +826,12 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 27.0,
+          "cote_tendance": ""
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_DROITE"
     },
     {
       "nom": "PREIS VIERERWETTEN                      ALLEMAGNE",
@@ -824,27 +859,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
-        },
-        {
-          "n°": "2",
-          "cheval": "UNE DE ZEUN F.TR. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: FOURTH DIMENSION (US) et KIRIN DE ZEUN (SE)",
-          "corde": "(Corde:02)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261202/GEL/5/20261202-GEL-5-2.png",
-          "propriétaire": "DIETMAR THELEN",
-          "entraineur": "D. THELEN",
-          "éleveurs": "",
-          "jockey": "Mme KALLEN KATHARINA",
-          "poids": "",
-          "gains": "930500",
-          "musique": "5aDa4aDa4a7a6a7a5a9a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 1.9,
+          "cote_tendance": ""
         },
         {
           "n°": "3",
@@ -885,8 +902,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 1.1,
-          "cote_tendance": ""
+          "cote": 9.7,
+          "cote_tendance": "",
+          "cote_reference": 4.4
         },
         {
           "n°": "5",
@@ -966,7 +984,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 9.7,
+          "cote_tendance": "",
+          "cote_reference": 4.4
         },
         {
           "n°": "9",
@@ -1026,7 +1047,9 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 9.7,
+          "cote_tendance": ""
         },
         {
           "n°": "12",
@@ -1046,9 +1069,13 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 3.2,
+          "cote_tendance": "",
+          "cote_reference": 1.4
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_DROITE"
     },
     {
       "nom": "PREIS GUTE BESSERUNG JOCHEN HOLZSCHUH   ALLEMAGNE",
@@ -1076,7 +1103,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 9.2,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -1097,8 +1126,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 5.2,
-          "cote_tendance": ""
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0
         },
         {
           "n°": "3",
@@ -1114,26 +1144,6 @@
           "poids": "",
           "gains": "4199000",
           "musique": "4a5a6a5a5a8a5a9a5a7a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0
-        },
-        {
-          "n°": "4",
-          "cheval": "MAVERICK F.TR. 7 a.",
-          "cheval_url": "",
-          "père_mère": "Par: VIRGILL BOKO et DACEY BOKO (NL)",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261202/GEL/6/20261202-GEL-6-4.png",
-          "propriétaire": "MARJOLEIN M. KRUIDER",
-          "entraineur": "B. CREBAS",
-          "éleveurs": "",
-          "jockey": "TOL NIELS VAN DER",
-          "poids": "",
-          "gains": "4546000",
-          "musique": "4a4a7a3a5a4a5a3aDa3a",
           "valeur": "",
           "equipement(s)": "",
           "nb_courses": 0,
@@ -1158,7 +1168,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0
         },
         {
           "n°": "6",
@@ -1199,8 +1212,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 5.2,
-          "cote_tendance": ""
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0
         },
         {
           "n°": "8",
@@ -1221,8 +1235,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 2.6,
-          "cote_tendance": ""
+          "cote": 6.1,
+          "cote_tendance": "",
+          "cote_reference": 6.6
         },
         {
           "n°": "9",
@@ -1243,8 +1258,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 2.6,
-          "cote_tendance": ""
+          "cote": 3.7,
+          "cote_tendance": "",
+          "cote_reference": 6.6
         },
         {
           "n°": "10",
@@ -1264,9 +1280,13 @@
           "equipement(s)": "",
           "nb_courses": 61,
           "nb_victoires": 21,
-          "nb_places": 25
+          "nb_places": 25,
+          "cote": 2.3,
+          "cote_tendance": "",
+          "cote_reference": 1.6
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_DROITE"
     },
     {
       "nom": "PREIS TRABER-HERZ E.V.                  ALLEMAGNE",
@@ -1294,7 +1314,10 @@
           "equipement(s)": "",
           "nb_courses": 1,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 6.7,
+          "cote_tendance": "",
+          "cote_reference": 12.0
         },
         {
           "n°": "2",
@@ -1315,8 +1338,9 @@
           "nb_courses": 47,
           "nb_victoires": 2,
           "nb_places": 31,
-          "cote": 7.9,
-          "cote_tendance": ""
+          "cote": 10.0,
+          "cote_tendance": "",
+          "cote_reference": 6.1
         },
         {
           "n°": "3",
@@ -1379,26 +1403,6 @@
           "nb_places": 0
         },
         {
-          "n°": "6",
-          "cheval": "INGOLF SEA H.TR. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: MAHARAJAH et CHIN CHIN (NO)",
-          "corde": "(Corde:06)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261202/GEL/7/20261202-GEL-7-6.png",
-          "propriétaire": "JEANET ARMAN",
-          "entraineur": "D. DEN DUBBELDEN",
-          "éleveurs": "",
-          "jockey": "DUBBELDEN DANNY DEN",
-          "poids": "",
-          "gains": "952000",
-          "musique": "6aDa6a7a3a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0
-        },
-        {
           "n°": "7",
           "cheval": "SIR THEO M.TR. 4 a.",
           "cheval_url": "",
@@ -1416,7 +1420,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 4.0,
+          "cote_tendance": ""
         },
         {
           "n°": "8",
@@ -1437,8 +1443,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 7.9,
-          "cote_tendance": ""
+          "cote": 20.0,
+          "cote_tendance": "",
+          "cote_reference": 12.0
         },
         {
           "n°": "9",
@@ -1459,8 +1466,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 1.1,
-          "cote_tendance": ""
+          "cote": 2.0,
+          "cote_tendance": "",
+          "cote_reference": 1.3
         },
         {
           "n°": "10",
@@ -1480,9 +1488,13 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 10.0,
+          "cote_tendance": "",
+          "cote_reference": 12.0
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_DROITE"
     },
     {
       "nom": "PREIS AUF WIEDERSEHEN AM 6. DEZEMBER    ALLEMAGNE",
@@ -1510,7 +1522,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 15.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0
         },
         {
           "n°": "2",
@@ -1530,7 +1545,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 1.1,
+          "cote_tendance": "",
+          "cote_reference": 1.1
         },
         {
           "n°": "3",
@@ -1550,7 +1568,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 45.0,
+          "cote_tendance": "",
+          "cote_reference": 41.0
         },
         {
           "n°": "4",
@@ -1590,7 +1611,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 90.0,
+          "cote_tendance": "",
+          "cote_reference": 83.0
         },
         {
           "n°": "6",
@@ -1610,7 +1634,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 11.0,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -1670,7 +1696,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 90.0,
+          "cote_tendance": "",
+          "cote_reference": 83.0
         },
         {
           "n°": "10",
@@ -1692,7 +1721,8 @@
           "nb_victoires": 0,
           "nb_places": 0
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_DROITE"
     }
   ]
 }
