@@ -4,44 +4,44 @@
   "reunion": 1,
   "heure_depart": 1796220360000,
   "distance": 2500,
-  "scraped_at": "2026-12-02T15:02:06.368265+01:00",
-  "minutes_avant_depart": 4,
+  "scraped_at": "2026-12-02T15:04:46.482949+01:00",
+  "minutes_avant_depart": 1,
   "participants": [
     {
       "numPmu": 1,
       "nom": "TRABUCO",
-      "cote_live": 25.0,
+      "cote_live": 26.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220116000
+      "timestamp_cote": 1796220277000
     },
     {
       "numPmu": 2,
       "nom": "KLIFF BERE",
-      "cote_live": 17.0,
+      "cote_live": 16.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220116000
+      "timestamp_cote": 1796220277000
     },
     {
       "numPmu": 3,
       "nom": "ASTROPARK",
-      "cote_live": 1.4,
+      "cote_live": 1.5,
       "cote_reference": 1.6,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796220116000
+      "timestamp_cote": 1796220277000
     },
     {
       "numPmu": 5,
       "nom": "COSY BEAR",
-      "cote_live": 6.6,
+      "cote_live": 6.1,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220116000
+      "timestamp_cote": 1796220277000
     },
     {
       "numPmu": 6,
@@ -50,25 +50,25 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220116000
+      "timestamp_cote": 1796220277000
     },
     {
       "numPmu": 7,
       "nom": "SET APART",
-      "cote_live": 8.9,
+      "cote_live": 7.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220116000
+      "timestamp_cote": 1796220277000
     },
     {
       "numPmu": 8,
       "nom": "FLINTSHEVA DUGROHO",
-      "cote_live": 25.0,
+      "cote_live": 26.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796220116000
+      "timestamp_cote": 1796220277000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -201,6 +201,58 @@
         "6": 18.0,
         "7": 8.9,
         "8": 25.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-02T15:02:46.811592+01:00",
+      "minutes_avant_depart": 3.2230204833333334,
+      "cotes": {
+        "1": 25.0,
+        "2": 17.0,
+        "3": 1.4,
+        "5": 7.0,
+        "6": 18.0,
+        "7": 9.1,
+        "8": 25.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-02T15:03:26.377430+01:00",
+      "minutes_avant_depart": 2.56306295,
+      "cotes": {
+        "1": 26.0,
+        "2": 17.0,
+        "3": 1.4,
+        "5": 6.8,
+        "6": 18.0,
+        "7": 8.9,
+        "8": 26.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-02T15:04:06.417850+01:00",
+      "minutes_avant_depart": 1.8963938833333331,
+      "cotes": {
+        "1": 28.0,
+        "2": 17.0,
+        "3": 1.4,
+        "5": 6.3,
+        "6": 18.0,
+        "7": 8.3,
+        "8": 26.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-02T15:04:46.482949+01:00",
+      "minutes_avant_depart": 1.2297252666666667,
+      "cotes": {
+        "1": 26.0,
+        "2": 16.0,
+        "3": 1.5,
+        "5": 6.1,
+        "6": 18.0,
+        "7": 7.0,
+        "8": 26.0
       }
     }
   ]
