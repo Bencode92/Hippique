@@ -1,6 +1,6 @@
 # DEAUVILLE — 02/12/2026
 
-8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -53,17 +53,17 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX DE BOITRON
 
-*15h05 · plat · 2500 m · 7 partants · cotes de l'extraction*
+*15h05 · plat · 2500 m · 7 partants · cotes à T−29:33*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 3 | ASTROPARK | 1,2 | 1,58 | -23,8 % | M.BARZALONA 3e | 1/3/1/2 |
-| 5 | COSY BEAR | 6,5 | 7,72 | -15,8 % | T.TRULLIER | 24/22/41/38 |
-| 6 | MY HABITUDE | 12 | 16,95 | -29,2 % | C.COLLET-VIDAL | 107/146/65/427 |
-| 1 | TRABUCO | 22 | 32,93 | -33,2 % | A.MOLINS | 28/93/431/1728 |
-| 7 | SET APART | 26 | 38,83 | -33,0 % | A.LEMAITRE | 10/91/329/13 |
-| 2 | KLIFF BERE | 30 | 43,97 | -31,8 % | J.MOUTARD | 42/102/96/1270 |
-| 8 | FLINTSHEVA DUGROHO | 242 | 419,42 | -42,3 % | O.ANDIGNE | 77/76/53/141 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 3 | ASTROPARK | 1,5 | 1,2 | 1,80 | -16,5 % | M.BARZALONA 3e | 1/3/1/2 |
+| 5 | COSY BEAR | 5,5 | 6,5 | 6,33 | -13,1 % | T.TRULLIER | 24/22/41/38 |
+| 7 | SET APART | 11 | 26 | 14,15 | -22,3 % | A.LEMAITRE | 10/91/329/13 |
+| 6 | MY HABITUDE | 12 | 12 | 16,80 | -28,6 % | C.COLLET-VIDAL | 107/146/65/427 |
+| 1 | TRABUCO | 14 | 22 | 19,28 | -27,4 % | A.MOLINS | 28/93/431/1728 |
+| 2 | KLIFF BERE | 16 | 30 | 21,17 | -24,4 % | J.MOUTARD | 42/102/96/1270 |
+| 8 | FLINTSHEVA DUGROHO | 38 | 242 | 63,42 | -40,1 % | O.ANDIGNE | 77/76/53/141 |
 
 ### 4. PRIX LUTHIER
 
