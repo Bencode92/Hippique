@@ -1,8 +1,8 @@
 # VALPARAISO — 02/12/2026
 
-5 courses.
+5 courses (3 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -28,12 +28,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | MICKY | 1,1 | NELSON ANDRES ROJAS |
 | 1 | TUTTO A PIACCERE | – | GERALD ANDRES RODRIGUEZ SEPULVED |
 | 2 | EL KING | – | IGNACIO ISAIAS VALDIVIA |
 | 3 | EL BOTICARIO | – | NICOLAS ALEJANDRO RAMIREZ MUNOZ |
 | 4 | AWARDED | – | PIERO IGNACIO REYES PODESTA |
 | 5 | BAPKIZA | – | BENJAMIN  SANCHO |
-| 6 | MICKY | – | NELSON ANDRES ROJAS |
 | 7 | LADY EMPER | – | CLAUDIO SEBASTIAN POBLETE BRAVO |
 | 8 | CRISTIANISIMO RED | – | GUILLERMO ANTONIO PEREZ ASTUDILL |
 | 9 | UNION ARMY | – | JOSE MATIAS EYZAGUIRRE CEPEDA |
@@ -47,6 +47,7 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 10 | CRAZY HORSE | 1,1 | OSCAR ALEJANDRO ULLOA PEREZ |
 | 1 | VOLTURI | – | GUILLERMO ANTONIO PEREZ ASTUDILL |
 | 2 | MARMARIS | – | JONATHAN ANDRES CASTILLO TAPIA |
 | 3 | DON CICCIO | – | JOAQUIN ALEJANDRO HERRERA OLIVAR |
@@ -56,7 +57,6 @@
 | 7 | DON TOMMASINO | – | HUGO ALEJANDRO OCHOA OLMOS |
 | 8 | CATTO | – | ALEJANDRO ISAIAS MAUREIRA |
 | 9 | VERTIBENA | – | NELSON ANDRES ROJAS |
-| 10 | CRAZY HORSE | – | OSCAR ALEJANDRO ULLOA PEREZ |
 | 11 | FROZEN STORM | – | IGNACIO ISAIAS VALDIVIA |
 
 ### 4. OLIVE TRECE H.
@@ -65,11 +65,11 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 5 | LA TIA ELENA | 1,1 | JOSE MATIAS EYZAGUIRRE CEPEDA |
 | 1 | TE QUIERO TODAVIA | – | ALBERTO JESUS VASQUEZ VASQUEZ |
 | 2 | EL OPORTUNO | – | GUILLERMO ANTONIO PEREZ ASTUDILL |
 | 3 | CLACO | – | CARLOS ALEJANDRO ORTEGA TAPIA |
 | 4 | DALE ISI | – | ALEJANDRO ISAIAS MAUREIRA |
-| 5 | LA TIA ELENA | – | JOSE MATIAS EYZAGUIRRE CEPEDA |
 | 6 | OMAYMAY | – | IGNACIO ISAIAS VALDIVIA |
 | 7 | CONDUCTA INFAME | – | RAFAEL FRANCISCO CISTERNAS AYALA |
 | 8 | STORMY LUCKY | – | NICOLAS ALEJANDRO RAMIREZ MUNOZ |

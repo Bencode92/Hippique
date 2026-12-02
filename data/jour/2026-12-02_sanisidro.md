@@ -1,8 +1,8 @@
 # SAN ISIDRO — 02/12/2026
 
-4 courses.
+4 courses (1 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -68,7 +68,7 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | CELEBRATE HAT | – | JORGE LUIS CORDOBA |
+| 1 | CELEBRATE HAT | 1,1 | JORGE LUIS CORDOBA |
 | 2 | DON MATERO | – | RODRIGO DANIEL BASCUNAN |
 | 3 | ISKENDER | – | BRIAN RODRIGO ENRIQUE |
 | 4 | LUCKY SHINE | – | MARTIN MONTOYA |
