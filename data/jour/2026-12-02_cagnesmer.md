@@ -101,21 +101,21 @@
 
 ### 6. PRIX ALVARADO
 
-*14h47 · haies · 3500 m · 11 partants · cotes à T−12:53*
+*14h47 · haies · 3500 m · 11 partants · cotes à T−8:14*
 
 | n° | cheval | cote | matin | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|:--|--:|
-| 4 | QUONSTANTINE | 2,7 | 4,7 | J.CHARRON | –/438/3131/356 |
-| 3 | BRUN DE TZAR | 6,2 | 8,1 | T.CHEVILLARD | 162/232/3085/2684 |
-| 6 | BRANDY CREEK | 8,1 | 14 | J.HONDIER | 438/405/–/2229 |
+| 4 | QUONSTANTINE | 2,2 | 4,7 | J.CHARRON | –/438/3131/356 |
+| 3 | BRUN DE TZAR | 7,5 | 8,1 | T.CHEVILLARD | 162/232/3085/2684 |
+| 6 | BRANDY CREEK | 8,4 | 14 | J.HONDIER | 438/405/–/2229 |
 | 9 | MOMENT DE GRACE | 9,3 | 14 | F.GILES | –/–/–/– |
 | 10 | STUPEFIANTE | 11 | 19 | G.CHAMPIER | 351/26/3/17 |
-| 2 | REGISTER | 12 | 2,8 | L.GUERACAGUE | –/373/1876/12 |
-| 1 | APRIL FLOWER | 14 | 8,1 | K.OUVRIER | 429/251/22/3688 |
-| 11 | BULLES DES ANGES | 16 | 28 | C.LEFEBVRE | 262/26/258/1271 |
-| 7 | CAETANA | 22 | 57 | B.CLAUDIC | –/251/2884/3631 |
-| 5 | SEA LINER | 40 | 19 | A.POLLIONI | –/–/116/– |
-| 8 | ANTINORI | 52 | 28 | G.FAIVRE-PICON | 300/–/3248/– |
+| 11 | BULLES DES ANGES | 13 | 28 | C.LEFEBVRE | 262/26/258/1271 |
+| 1 | APRIL FLOWER | 18 | 8,1 | K.OUVRIER | 429/251/22/3688 |
+| 2 | REGISTER | 19 | 2,8 | L.GUERACAGUE | –/373/1876/12 |
+| 7 | CAETANA | 29 | 57 | B.CLAUDIC | –/251/2884/3631 |
+| 8 | ANTINORI | 49 | 28 | G.FAIVRE-PICON | 300/–/3248/– |
+| 5 | SEA LINER | 55 | 19 | A.POLLIONI | –/–/116/– |
 
 ### 7. PRIX DU BELVEDERE
 
