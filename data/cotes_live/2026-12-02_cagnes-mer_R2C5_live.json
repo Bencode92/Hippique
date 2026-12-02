@@ -4,80 +4,80 @@
   "reunion": 2,
   "heure_depart": 1796217120000,
   "distance": 3800,
-  "scraped_at": "2026-12-02T13:50:46.822294+01:00",
-  "minutes_avant_depart": 21,
+  "scraped_at": "2026-12-02T13:54:47.390471+01:00",
+  "minutes_avant_depart": 17,
   "participants": [
     {
       "numPmu": 1,
       "nom": "ILLAHO",
-      "cote_live": 7.8,
+      "cote_live": 9.0,
       "cote_reference": 7.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215832000
+      "timestamp_cote": 1796216074000
     },
     {
       "numPmu": 2,
       "nom": "LE ROI DAVID",
-      "cote_live": 2.8,
+      "cote_live": 3.0,
       "cote_reference": 2.5,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796215832000
+      "timestamp_cote": 1796216074000
     },
     {
       "numPmu": 3,
       "nom": "NYIRI",
-      "cote_live": 5.7,
+      "cote_live": 3.8,
       "cote_reference": 8.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215832000
+      "timestamp_cote": 1796216074000
     },
     {
       "numPmu": 4,
       "nom": "STYLE D'EMIRS",
-      "cote_live": 9.3,
+      "cote_live": 9.7,
       "cote_reference": 9.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215832000
+      "timestamp_cote": 1796216074000
     },
     {
       "numPmu": 5,
       "nom": "SOPRAN MISTERY",
-      "cote_live": 31.0,
+      "cote_live": 35.0,
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215832000
+      "timestamp_cote": 1796216074000
     },
     {
       "numPmu": 6,
       "nom": "DJIN'S",
-      "cote_live": 5.5,
+      "cote_live": 6.1,
       "cote_reference": 5.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215832000
+      "timestamp_cote": 1796216074000
     },
     {
       "numPmu": 7,
       "nom": "GOOD GIRL DE FAUST",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215832000
+      "timestamp_cote": 1796216074000
     },
     {
       "numPmu": 8,
       "nom": "KAJA",
-      "cote_live": 15.0,
+      "cote_live": 17.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215832000
+      "timestamp_cote": 1796216074000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -122,6 +122,20 @@
         "6": 5.5,
         "7": 10.0,
         "8": 15.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-02T13:54:47.390471+01:00",
+      "minutes_avant_depart": 17.22995083333333,
+      "cotes": {
+        "1": 9.0,
+        "2": 3.0,
+        "3": 3.8,
+        "4": 9.7,
+        "5": 35.0,
+        "6": 6.1,
+        "7": 11.0,
+        "8": 17.0
       }
     }
   ]

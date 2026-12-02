@@ -10,26 +10,26 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX DU MANOIR DE LA SALAMANDRE
 
-*13h55 · plat · 1900 m · 16 partants · cotes à T−2:13*
+*13h55 · plat · 1900 m · 16 partants · cotes à T−0:13*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 10 | EAST GREY | 5,7 | 8,6 | 6,71 | -15,1 % | M.FAVRIAUX | 54/63/1286/1712 |
-| 2 | QUIET KING | 6 | 6,6 | 6,65 | -9,8 % | T.BACHELOT | 16/17/9/32 |
-| 7 | FAST RAAJ | 10 | 10 | 12,89 | -22,4 % | S.PASQUIER | 20/9/13/12 |
+| 2 | QUIET KING | 5,8 | 6,6 | 6,85 | -15,4 % | T.BACHELOT | 16/17/9/32 |
+| 10 | EAST GREY | 5,8 | 8,6 | 6,85 | -15,4 % | M.FAVRIAUX | 54/63/1286/1712 |
 | 12 | WHEELER | 10 | 21 | 12,05 | -17,0 % | L.BOISSEAU | 37/73/1/1794 |
-| 3 | MORPHEWAN | 12 | 22 | 13,11 | -8,5 % | M.BARZALONA 3e | 1/4/624/242 |
-| 4 | AL MAX | 15 | 10 | 17,73 | -15,4 % | A.LEMAITRE | 10/54/34/169 |
-| 14 | HER CHRISTOPHER | 15 | 10 | 15,54 | -3,5 % | D.PROVOST | 33/79/14/1080 |
-| 5 | BOTICELLI | 17 | 12 | 20,51 | -17,1 % | A.MADAMET | 12/71/22/222 |
-| 6 | ZELMAN | 17 | 19 | 19,68 | -13,6 % | T.PICCONE | 9/204/255/372 |
-| 1 | JOHNNY HAMMER | 19 | 10 | 22,39 | -15,1 % | O.ANDIGNE | 77/76/766/1536 |
-| 9 | OPALUS ROAD | 20 | 22 | 27,17 | -26,4 % | M.GRANDIN | 3/215/2407/343 |
-| 13 | HERMES WOOD | 25 | 19 | 32,03 | -21,9 % | A.HAMELIN | 23/87/277/410 |
-| 11 | GUILLERETTE | 30 | 25 | 43,28 | -30,7 % | F.VALLE SKAR | 32/95/340/72 |
-| 15 | METS LE FEU | 44 | 31 | 71,41 | -38,4 % | J.CLAUDIC | 40/26/52/67 |
-| 16 | INGEBORG | 51 | 53 | 69,10 | -26,2 % | H.LEBOUC | 22/47/265/432 |
-| 8 | OLYMPIC GOAL | 52 | 38 | 74,67 | -30,4 % | J.MOUTARD | 42/149/81/301 |
+| 7 | FAST RAAJ | 11 | 10 | 14,44 | -23,8 % | S.PASQUIER | 20/9/13/12 |
+| 14 | HER CHRISTOPHER | 12 | 10 | 12,01 | -0,1 % | D.PROVOST | 33/79/14/1080 |
+| 3 | MORPHEWAN | 13 | 22 | 14,41 | -9,8 % | M.BARZALONA 3e | 1/4/624/242 |
+| 4 | AL MAX | 15 | 10 | 17,74 | -15,4 % | A.LEMAITRE | 10/54/34/169 |
+| 5 | BOTICELLI | 16 | 12 | 19,13 | -16,4 % | A.MADAMET | 12/71/22/222 |
+| 6 | ZELMAN | 18 | 19 | 21,04 | -14,5 % | T.PICCONE | 9/204/255/372 |
+| 1 | JOHNNY HAMMER | 20 | 10 | 23,77 | -15,9 % | O.ANDIGNE | 77/76/766/1536 |
+| 9 | OPALUS ROAD | 20 | 22 | 27,19 | -26,4 % | M.GRANDIN | 3/215/2407/343 |
+| 13 | HERMES WOOD | 25 | 19 | 32,05 | -22,0 % | A.HAMELIN | 23/87/277/410 |
+| 11 | GUILLERETTE | 32 | 25 | 46,59 | -31,3 % | F.VALLE SKAR | 32/95/340/72 |
+| 15 | METS LE FEU | 42 | 31 | 67,88 | -38,1 % | J.CLAUDIC | 40/26/52/67 |
+| 16 | INGEBORG | 50 | 53 | 67,68 | -26,1 % | H.LEBOUC | 22/47/265/432 |
+| 8 | OLYMPIC GOAL | 53 | 38 | 76,28 | -30,5 % | J.MOUTARD | 42/149/81/301 |
 
 ### 2. PRIX DE LA MAISON DU 40 RUE DE LA PAIX
 
