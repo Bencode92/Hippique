@@ -86,18 +86,18 @@
 
 ### 5. PRIX JEAN GAILLY DE TAURINES
 
-*14h12 · steeple · 3800 m · 8 partants · cotes à T−5:53*
+*14h12 · steeple · 3800 m · 8 partants · cotes à T−3:13*
 
 | n° | cheval | cote | matin | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|:--|--:|
-| 2 | LE ROI DAVID | 2,7 | 5,4 | J.PHELIPPE | 345/75/956/999 |
-| 3 | NYIRI | 5,1 | 7,5 | T.CHEVILLARD | 162/642/–/4683 |
-| 6 | DJIN'S | 6,3 | 4,1 | C.LEFEBVRE | 262/75/2134/4083 |
-| 1 | ILLAHO | 10 | 16 | F.GILES | –/405/–/691 |
-| 4 | STYLE D'EMIRS | 10 | 5,8 | A.CHESNEAU | 251/373/1643/1023 |
-| 8 | KAJA | 10 | 24 | G.FAIVRE-PICON | 300/–/95/– |
-| 7 | GOOD GIRL DE FAUST | 13 | 4,2 | L.PHILIPPERON | 284/75/359/4340 |
-| 5 | SOPRAN MISTERY | 14 | 14 | L.NEPRASOVA | –/–/–/– |
+| 2 | LE ROI DAVID | 1,9 | 5,4 | J.PHELIPPE | 345/75/956/999 |
+| 3 | NYIRI | 7,4 | 7,5 | T.CHEVILLARD | 162/642/–/4683 |
+| 6 | DJIN'S | 8,1 | 4,1 | C.LEFEBVRE | 262/75/2134/4083 |
+| 4 | STYLE D'EMIRS | 11 | 5,8 | A.CHESNEAU | 251/373/1643/1023 |
+| 1 | ILLAHO | 12 | 16 | F.GILES | –/405/–/691 |
+| 8 | KAJA | 12 | 24 | G.FAIVRE-PICON | 300/–/95/– |
+| 5 | SOPRAN MISTERY | 16 | 14 | L.NEPRASOVA | –/–/–/– |
+| 7 | GOOD GIRL DE FAUST | 17 | 4,2 | L.PHILIPPERON | 284/75/359/4340 |
 
 ### 6. PRIX ALVARADO
 
