@@ -68,21 +68,21 @@
 
 ### 4. PRIX HYERES III
 
-*13h27 · steeple · 3800 m · 11 partants · cotes à T−19:34*
+*13h27 · steeple · 3800 m · 11 partants · cotes à T−15:34*
 
 | n° | cheval | cote | matin | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|:--|--:|
-| 2 | HAMANDIO | 3,4 | 4 | F.MULA | –/405/–/– |
-| 5 | KADOVER | 5,3 | 17 | J.CHARRON | –/47/2918/1671 |
-| 9 | LE COLOMBAR | 6,7 | 4,8 | L.PHILIPPERON | 284/75/–/– |
-| 1 | VOL D'ARGENT | 8 | 4,3 | J.PHELIPPE | 345/75/2871/999 |
-| 7 | LACRYMA CHRISTI | 9,7 | 6 | T.CHEVILLARD | 162/47/720/1069 |
-| 3 | KUCHARSKY | 12 | 12 | L.GUERACAGUE | –/373/196/– |
-| 6 | BILLY JANGO | 14 | 15 | F.GILES | –/–/–/– |
-| 12 | LINDA SLIDE | 20 | 46 | G.CHAMPIER | 351/26/415/1888 |
+| 2 | HAMANDIO | 3,8 | 4 | F.MULA | –/405/–/– |
+| 5 | KADOVER | 5,1 | 17 | J.CHARRON | –/47/2918/1671 |
+| 9 | LE COLOMBAR | 7 | 4,8 | L.PHILIPPERON | 284/75/–/– |
+| 1 | VOL D'ARGENT | 7,3 | 4,3 | J.PHELIPPE | 345/75/2871/999 |
+| 7 | LACRYMA CHRISTI | 10 | 6 | T.CHEVILLARD | 162/47/720/1069 |
+| 6 | BILLY JANGO | 12 | 15 | F.GILES | –/–/–/– |
+| 3 | KUCHARSKY | 13 | 12 | L.GUERACAGUE | –/373/196/– |
+| 12 | LINDA SLIDE | 19 | 46 | G.CHAMPIER | 351/26/415/1888 |
 | 8 | ROYAL PALOMA | 25 | 27 | O.LAUNAY | 413/438/–/– |
-| 10 | JANGO D'AIRY | 40 | 34 | G.FAIVRE-PICON | 300/–/1396/– |
-| 11 | LEANDRO NONANTAIS | 46 | – | L.BEAUBOIS | –/642/–/4683 |
+| 10 | JANGO D'AIRY | 30 | 34 | G.FAIVRE-PICON | 300/–/1396/– |
+| 11 | LEANDRO NONANTAIS | 43 | – | L.BEAUBOIS | –/642/–/4683 |
 
 ### 5. PRIX JEAN GAILLY DE TAURINES
 
