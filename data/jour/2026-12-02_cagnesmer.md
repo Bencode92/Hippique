@@ -1,6 +1,6 @@
 # CAGNES/MER — 02/12/2026
 
-7 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+7 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -86,18 +86,18 @@
 
 ### 5. PRIX JEAN GAILLY DE TAURINES
 
-*14h12 · steeple · 3800 m · 8 partants · cotes de l'extraction*
+*14h12 · steeple · 3800 m · 8 partants · cotes à T−29:53*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 6 | DJIN'S | 4,1 | C.LEFEBVRE | 262/75/2134/4083 |
-| 7 | GOOD GIRL DE FAUST | 4,2 | L.PHILIPPERON | 284/75/359/4340 |
-| 2 | LE ROI DAVID | 5,4 | J.PHELIPPE | 345/75/956/999 |
-| 4 | STYLE D'EMIRS | 5,8 | A.CHESNEAU | 251/373/1643/1023 |
-| 3 | NYIRI | 7,5 | T.CHEVILLARD | 162/642/–/4683 |
-| 5 | SOPRAN MISTERY | 14 | L.NEPRASOVA | –/–/–/– |
-| 1 | ILLAHO | 16 | F.GILES | –/405/–/691 |
-| 8 | KAJA | 24 | G.FAIVRE-PICON | 300/–/95/– |
+| n° | cheval | cote | matin | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|:--|--:|
+| 2 | LE ROI DAVID | 2,4 | 5,4 | J.PHELIPPE | 345/75/956/999 |
+| 6 | DJIN'S | 5,8 | 4,1 | C.LEFEBVRE | 262/75/2134/4083 |
+| 1 | ILLAHO | 7,1 | 16 | F.GILES | –/405/–/691 |
+| 3 | NYIRI | 8,2 | 7,5 | T.CHEVILLARD | 162/642/–/4683 |
+| 4 | STYLE D'EMIRS | 9,3 | 5,8 | A.CHESNEAU | 251/373/1643/1023 |
+| 7 | GOOD GIRL DE FAUST | 11 | 4,2 | L.PHILIPPERON | 284/75/359/4340 |
+| 8 | KAJA | 15 | 24 | G.FAIVRE-PICON | 300/–/95/– |
+| 5 | SOPRAN MISTERY | 28 | 14 | L.NEPRASOVA | –/–/–/– |
 
 ### 6. PRIX ALVARADO
 

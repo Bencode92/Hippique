@@ -4,26 +4,26 @@
   "reunion": 1,
   "heure_depart": 1796216100000,
   "distance": 1900,
-  "scraped_at": "2026-12-02T13:38:06.732193+01:00",
-  "minutes_avant_depart": 17,
+  "scraped_at": "2026-12-02T13:42:06.736054+01:00",
+  "minutes_avant_depart": 13,
   "participants": [
     {
       "numPmu": 1,
       "nom": "JOHNNY HAMMER",
-      "cote_live": 18.0,
+      "cote_live": 19.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 2,
       "nom": "QUIET KING",
-      "cote_live": 6.1,
+      "cote_live": 6.0,
       "cote_reference": 6.5,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 3,
@@ -32,16 +32,16 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 4,
       "nom": "AL MAX",
-      "cote_live": 14.0,
+      "cote_live": 13.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 5,
@@ -50,7 +50,7 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 6,
@@ -59,7 +59,7 @@
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 7,
@@ -68,7 +68,7 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 8,
@@ -77,34 +77,34 @@
       "cote_reference": 39.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 9,
       "nom": "OPALUS ROAD",
-      "cote_live": 21.0,
+      "cote_live": 20.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 10,
       "nom": "EAST GREY",
-      "cote_live": 6.5,
+      "cote_live": 6.6,
       "cote_reference": 6.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 11,
       "nom": "GUILLERETTE",
-      "cote_live": 27.0,
+      "cote_live": 28.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 12,
@@ -113,16 +113,16 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 13,
       "nom": "HERMES WOOD",
-      "cote_live": 19.0,
+      "cote_live": 20.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 14,
@@ -131,25 +131,25 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 15,
       "nom": "METS LE FEU",
-      "cote_live": 35.0,
+      "cote_live": 36.0,
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     },
     {
       "numPmu": 16,
       "nom": "INGEBORG",
-      "cote_live": 44.0,
+      "cote_live": 43.0,
       "cote_reference": 45.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796215079000
+      "timestamp_cote": 1796215321000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -240,6 +240,28 @@
         "14": 12.0,
         "15": 35.0,
         "16": 44.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-02T13:42:06.736054+01:00",
+      "minutes_avant_depart": 12.896665083333334,
+      "cotes": {
+        "1": 19.0,
+        "2": 6.0,
+        "3": 12.0,
+        "4": 13.0,
+        "5": 14.0,
+        "6": 15.0,
+        "7": 10.0,
+        "8": 39.0,
+        "9": 20.0,
+        "10": 6.6,
+        "11": 28.0,
+        "12": 19.0,
+        "13": 20.0,
+        "14": 12.0,
+        "15": 36.0,
+        "16": 43.0
       }
     }
   ]

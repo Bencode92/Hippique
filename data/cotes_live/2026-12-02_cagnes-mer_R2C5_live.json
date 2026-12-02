@@ -1,0 +1,100 @@
+{
+  "course": "PRIX JEAN GAILLY DE TAURINES",
+  "numero": 5,
+  "reunion": 2,
+  "heure_depart": 1796217120000,
+  "distance": 3800,
+  "scraped_at": "2026-12-02T13:42:06.944634+01:00",
+  "minutes_avant_depart": 30,
+  "participants": [
+    {
+      "numPmu": 1,
+      "nom": "ILLAHO",
+      "cote_live": 7.1,
+      "cote_reference": 7.3,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796214650000
+    },
+    {
+      "numPmu": 2,
+      "nom": "LE ROI DAVID",
+      "cote_live": 2.4,
+      "cote_reference": 2.5,
+      "tendance": "",
+      "favoris": true,
+      "timestamp_cote": 1796214650000
+    },
+    {
+      "numPmu": 3,
+      "nom": "NYIRI",
+      "cote_live": 8.2,
+      "cote_reference": 8.2,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796214650000
+    },
+    {
+      "numPmu": 4,
+      "nom": "STYLE D'EMIRS",
+      "cote_live": 9.3,
+      "cote_reference": 9.1,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796214650000
+    },
+    {
+      "numPmu": 5,
+      "nom": "SOPRAN MISTERY",
+      "cote_live": 28.0,
+      "cote_reference": 27.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796214650000
+    },
+    {
+      "numPmu": 6,
+      "nom": "DJIN'S",
+      "cote_live": 5.8,
+      "cote_reference": 5.5,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796214650000
+    },
+    {
+      "numPmu": 7,
+      "nom": "GOOD GIRL DE FAUST",
+      "cote_live": 11.0,
+      "cote_reference": 10.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796214650000
+    },
+    {
+      "numPmu": 8,
+      "nom": "KAJA",
+      "cote_live": 15.0,
+      "cote_reference": 14.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796214650000
+    }
+  ],
+  "hippodrome": "CAGNES/MER",
+  "releves": [
+    {
+      "scraped_at": "2026-12-02T13:42:06.944634+01:00",
+      "minutes_avant_depart": 29.896665083333335,
+      "cotes": {
+        "1": 7.1,
+        "2": 2.4,
+        "3": 8.2,
+        "4": 9.3,
+        "5": 28.0,
+        "6": 5.8,
+        "7": 11.0,
+        "8": 15.0
+      }
+    }
+  ]
+}
