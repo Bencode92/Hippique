@@ -98,23 +98,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DE LA FORET DE CARNELLE
 
-*14h47 · plat · 2700 m · 13 partants · cotes à T−29:27*
+*14h47 · plat · 2700 m · 13 partants · cotes à T−25:27*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 7 | MAESTRO CHOP | 5 | 4,7 | 6,72 | -25,6 % | T.PICCONE | 9/261/6/1477 |
-| 10 | SUCCESS STORY | 6,1 | 5,3 | 7,15 | -14,7 % | T.BACHELOT | 16/35/15/369 |
-| 8 | LANDARYNA | 6,2 | 5,8 | 7,28 | -14,9 % | A.DUQUESNOY | 122/126/180/239 |
-| 3 | SECULIER | 8,2 | 12 | 9,25 | -11,4 % | F.LEFEBVRE | 46/28/42/86 |
-| 2 | AND WE DANCED | 10 | 10 | 13,62 | -26,6 % | A.LEMAITRE | 10/447/1714/3377 |
-| 5 | DREAM IN NORMANDY | 10 | 10 | 12,72 | -21,4 % | J.CLAUDIC | 40/86/28/2284 |
-| 4 | MONTE CINTO | 11 | 11 | 11,93 | -7,8 % | D.SANTIAGO | 19/435/4069/1066 |
-| 9 | L'ENNEMI | 13 | 21 | 13,91 | -6,5 % | W.LEVESQUE | 88/206/10/4549 |
-| 6 | CHARLES LEGEND | 24 | 16 | 36,28 | -33,8 % | M.FAVRIAUX | 54/385/929/885 |
-| 13 | ROSE DIAMANT | 24 | 23 | 35,39 | -32,2 % | S.TISON | 108/310/366/509 |
-| 11 | PENNYWELL | 29 | 61 | 31,82 | -8,8 % | L.BOISSEAU | 37/413/2707/1163 |
-| 1 | CHERE TRESOR | 60 | 61 | 85,14 | -29,5 % | C.COLLET-VIDAL | 107/499/534/1451 |
-| 12 | KUNGSLAND | 60 | 53 | 77,50 | -22,6 % | X.BERGERON | 71/310/940/509 |
+| 7 | MAESTRO CHOP | 5,1 | 4,7 | 6,76 | -24,6 % | T.PICCONE | 9/261/6/1477 |
+| 10 | SUCCESS STORY | 6,1 | 5,3 | 7,03 | -13,2 % | T.BACHELOT | 16/35/15/369 |
+| 8 | LANDARYNA | 6,5 | 5,8 | 7,25 | -10,4 % | A.DUQUESNOY | 122/126/180/239 |
+| 3 | SECULIER | 8,4 | 12 | 9,35 | -10,2 % | F.LEFEBVRE | 46/28/42/86 |
+| 2 | AND WE DANCED | 9,7 | 10 | 12,91 | -24,9 % | A.LEMAITRE | 10/447/1714/3377 |
+| 5 | DREAM IN NORMANDY | 10 | 10 | 12,50 | -20,0 % | J.CLAUDIC | 40/86/28/2284 |
+| 4 | MONTE CINTO | 12 | 11 | 12,98 | -7,5 % | D.SANTIAGO | 19/435/4069/1066 |
+| 9 | L'ENNEMI | 13 | 21 | 13,67 | -4,9 % | W.LEVESQUE | 88/206/10/4549 |
+| 13 | ROSE DIAMANT | 21 | 23 | 29,83 | -29,6 % | S.TISON | 108/310/366/509 |
+| 6 | CHARLES LEGEND | 25 | 16 | 37,38 | -33,1 % | M.FAVRIAUX | 54/385/929/885 |
+| 11 | PENNYWELL | 30 | 61 | 32,50 | -7,7 % | L.BOISSEAU | 37/413/2707/1163 |
+| 1 | CHERE TRESOR | 63 | 61 | 88,26 | -28,6 % | C.COLLET-VIDAL | 107/499/534/1451 |
+| 12 | KUNGSLAND | 63 | 53 | 80,34 | -21,6 % | X.BERGERON | 71/310/940/509 |
 
 ### 7. PRIX DE L'ALLEE SANS SOUCIS
 
