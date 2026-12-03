@@ -12,12 +12,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 8 | VEKOMAX | 2,6 | D A HERRERA | –/–/–/– |
-| 9 | ALOHA LANI | 2,6 | R HUGHES | –/–/–/– |
-| 3 | EXPECTATIONS | 5,2 | J TORREALBA | –/–/–/– |
-| 10 | JUST BEACHY | 5,2 | M J HUSBANDS | –/–/–/– |
-| 1 | PAN HANDLE MICK | – | Y TORRES | –/–/–/– |
-| 2 | ACT THE PART | – | S LEON | –/–/–/– |
+| 1 | PAN HANDLE MICK | 1,4 | Y TORRES | –/–/–/– |
+| 9 | ALOHA LANI | 7,6 | R HUGHES | –/–/–/– |
+| 10 | JUST BEACHY | 7,6 | M J HUSBANDS | –/–/–/– |
+| 2 | ACT THE PART | 14 | S LEON | –/–/–/– |
+| 8 | VEKOMAX | 15 | D A HERRERA | –/–/–/– |
+| 3 | EXPECTATIONS | 30 | J TORREALBA | –/–/–/– |
 | 4 | ARMY PRINCESS | – | C MARAGH | –/–/–/– |
 | 5 | BUTTERKNIFE | – | J OCASIO | –/–/–/– |
 | 6 | NO MO | – | S CAMACHO | –/–/–/3268 |
@@ -29,13 +29,13 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 6 | ELSIE'S SMILE | 1,3 | I VILLALOBOS |
-| 7 | VIKING QUEST | 2,6 | M J HUSBANDS |
+| 5 | MISTY MONEY | 1,5 | J M RIOS |
+| 2 | UNSHAKABLE | 5,1 | P LOPEZ |
+| 4 | WINDRUSH | 7,3 | S CAMACHO, JR. |
+| 3 | WITH KINDNESS | 18 | L REYES |
+| 6 | ELSIE'S SMILE | 18 | I VILLALOBOS |
+| 7 | VIKING QUEST | 18 | M J HUSBANDS |
 | 1 | EVANORA | – | M MENESES |
-| 2 | UNSHAKABLE | – | P LOPEZ |
-| 3 | WITH KINDNESS | – | L REYES |
-| 4 | WINDRUSH | – | S CAMACHO, JR. |
-| 5 | MISTY MONEY | – | J M RIOS |
 
 ### 3. MAIDEN SPECIAL WEIGHT 1000
 
@@ -43,11 +43,11 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 2 | PEBBLE BEACH | 1,7 | M J HUSBANDS |
-| 6 | POLITE SOCIETY | 1,7 | L REYES |
+| 4 | ELUSIVE RING | 1,1 | M GUTIERREZ |
+| 2 | PEBBLE BEACH | 7,7 | M J HUSBANDS |
+| 6 | POLITE SOCIETY | 24 | L REYES |
 | 1 | SEI MIA | – | C MARAGH |
 | 3 | DELIGHTFUL DARLING | – | D A HERRERA |
-| 4 | ELUSIVE RING | – | M GUTIERREZ |
 | 5 | ALWAYS PRAISING | – | C MARTINEZ |
 | 7 | DAILY PRAYER | – | P LOPEZ |
 
@@ -57,12 +57,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | KING MORPHEUS | 2,6 | J E MORELOS |
-| 2 | MAHOVLICH | 2,6 | S CAMACHO |
-| 6 | DICEY BOY | 2,6 | B C BOULANGER |
-| 3 | EVIL EMPIRE | – | C CEDENO |
-| 4 | ZIRZOP | – | E GONZALEZ |
-| 5 | CLASSY PRINCE | – | L REYES |
+| 2 | MAHOVLICH | 1,4 | S CAMACHO |
+| 3 | EVIL EMPIRE | 5,9 | C CEDENO |
+| 4 | ZIRZOP | 6,8 | E GONZALEZ |
+| 6 | DICEY BOY | 13 | B C BOULANGER |
+| 1 | KING MORPHEUS | 20 | J E MORELOS |
+| 5 | CLASSY PRINCE | 41 | L REYES |
 
 ### 5. CLAIMING 1700
 
@@ -70,14 +70,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | LAUDABLE | 2,6 | J E MORELOS | –/–/–/– |
-| 4 | BIG DIVIDEND | 2,6 | L REYES | –/–/–/– |
-| 8 | MALBEC | 2,6 | M A VASQUEZ | –/–/–/– |
-| 1 | DROP SHOT | – | P LOPEZ | –/–/–/– |
+| 7 | CITY NIGHTS | 1,6 | N JUAREZ | –/–/–/– |
+| 1 | DROP SHOT | 4,3 | P LOPEZ | –/–/–/– |
+| 2 | LAUDABLE | 4,3 | J E MORELOS | –/–/–/– |
+| 4 | BIG DIVIDEND | 35 | L REYES | –/–/–/– |
+| 8 | MALBEC | 35 | M A VASQUEZ | –/–/–/– |
 | 3 | STAR OF THE GUN | – | J SANTOS | 245/–/–/– |
 | 5 | SKYLINER | – | S CAMACHO, JR. | –/–/–/– |
 | 6 | ENCHANTING TALE | – | S CAMACHO | –/–/–/– |
-| 7 | CITY NIGHTS | – | N JUAREZ | –/–/–/– |
 | 9 | GIURO | – | S LEON | –/–/–/– |
 
 ### 6. MAIDEN CLAIMING 1000
@@ -86,10 +86,10 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | SILVER MAGIC | 1,3 | E GONZALEZ | –/–/–/– |
-| 6 | GUERRERA | 2,6 | H FIGUEROA | –/–/–/– |
+| 2 | SILVER MAGIC | 1,2 | E GONZALEZ | –/–/–/– |
+| 3 | GREAT AMARU | 4,4 | P LOPEZ | –/–/–/– |
+| 6 | GUERRERA | 8,9 | H FIGUEROA | –/–/–/– |
 | 1 | MISS CACCIATORE | – | C CEDENO | –/–/–/– |
-| 3 | GREAT AMARU | – | P LOPEZ | –/–/–/– |
 | 4 | CIVIL LITIGATION | – | D A HERRERA | –/–/–/– |
 | 5 | ST MARGARET'S BAY | – | J E MORELOS | –/–/–/– |
 | 7 | EAGER GAL | – | N JUAREZ | –/–/–/– |
@@ -100,13 +100,13 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 7 | CAMIGOL | 1,9 | J E MORELOS |
-| 1 | WON FOR LOU | 2,1 | P LOPEZ |
-| 6 | KID TWIST | 10 | J M RIOS |
-| 3 | CLASSIC EQUATION | 21 | S LEON |
-| 2 | OVERSEER | – | N JUAREZ |
-| 4 | NOBLE SKY | – | L REYES |
-| 5 | SHINIGAMI | – | D A HERRERA |
+| 6 | KID TWIST | 2,3 | J M RIOS |
+| 1 | WON FOR LOU | 3,6 | P LOPEZ |
+| 7 | CAMIGOL | 5 | J E MORELOS |
+| 4 | NOBLE SKY | 11 | L REYES |
+| 5 | SHINIGAMI | 11 | D A HERRERA |
+| 2 | OVERSEER | 25 | N JUAREZ |
+| 3 | CLASSIC EQUATION | 55 | S LEON |
 | 8 | SCIENCE ROCKETS | – | J TORREALBA |
 
 ### 8. STARTER OPTIONAL CLAIMING 1000
@@ -115,14 +115,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | QUEEN ELLEN | 3,5 | J OCASIO | –/–/–/– |
-| 6 | CYNSTER | 3,5 | S CAMACHO | –/–/–/– |
-| 7 | TURCA | 3,5 | M MENESES | –/–/–/– |
-| 9 | MAKEITLOOKEZ | 3,5 | L REYES | –/–/–/– |
-| 1 | PARTY MIX | – | M A VASQUEZ | –/–/–/1124 |
+| 1 | PARTY MIX | 2,8 | M A VASQUEZ | –/–/–/1124 |
+| 5 | ARMY SALUTE | 2,8 | P LOPEZ | –/–/–/– |
+| 2 | QUEEN ELLEN | 4,5 | J OCASIO | –/–/–/– |
+| 6 | CYNSTER | 14 | S CAMACHO | –/–/–/– |
+| 7 | TURCA | 14 | M MENESES | –/–/–/– |
+| 9 | MAKEITLOOKEZ | 14 | L REYES | –/–/–/– |
 | 3 | BOOTS | – | J E MORELOS | –/–/–/– |
 | 4 | GODDESS OF BEAUTY | – | D A HERRERA | –/–/–/– |
-| 5 | ARMY SALUTE | – | P LOPEZ | –/–/–/– |
 | 8 | VITTORIA EVA | – | J TORREALBA | –/–/–/– |
 
 ### 9. MAIDEN CLAIMING 1100
@@ -131,11 +131,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 3 | STRIKE | 2,2 | D A HERRERA | –/–/–/– |
-| 1 | SWEET INTERVAL | 4,4 | N JUAREZ | –/–/–/– |
-| 5 | SAVE OUR SOUL | 4,4 | J E FELIX | –/–/–/– |
-| 6 | WIN JET WIN | 4,4 | J E MORELOS | –/–/–/– |
-| 2 | CILLIAN | – | H FIGUEROA | –/–/–/– |
+| 6 | WIN JET WIN | 3,2 | J E MORELOS | –/–/–/– |
+| 2 | CILLIAN | 3,5 | H FIGUEROA | –/–/–/– |
+| 7 | TSAVORITE | 5,1 | J TORREALBA | –/–/–/– |
+| 1 | SWEET INTERVAL | 6,4 | N JUAREZ | –/–/–/– |
+| 3 | STRIKE | 6,4 | D A HERRERA | –/–/–/– |
+| 5 | SAVE OUR SOUL | 25 | J E FELIX | –/–/–/– |
 | 4 | NO LOVE LOST | – | L REYES | –/–/–/– |
-| 7 | TSAVORITE | – | J TORREALBA | –/–/–/– |
 | 8 | BRO | – | J SANTOS | 245/–/–/– |
