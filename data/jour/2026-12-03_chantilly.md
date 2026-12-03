@@ -1,6 +1,6 @@
 # CHANTILLY — 03/12/2026
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -10,17 +10,17 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX DU PORCHENE
 
-*11h42 · plat · 1600 m · 7 partants · cotes de l'extraction*
+*11h42 · plat · 1600 m · 7 partants · cotes à T−29:46*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 5 | CHANSON DOUCE | 3,2 | 4,06 | -21,1 % | M.BARZALONA 2e | 1/4/34/10 |
-| 2 | TASHARRAFNA | 5,2 | 6,22 | -16,4 % | S.PASQUIER | 20/36/98/165 |
-| 1 | SULEO | 5,3 | 5,98 | -11,3 % | T.BACHELOT | 16/45/352/1265 |
-| 3 | GOLDEN RUN | 6,7 | 7,81 | -14,2 % | A.MADAMET | 12/82/177/21 |
-| 7 | JUICY LUCY | 8,5 | 9,46 | -10,1 % | B.MARIE | 63/166/86/5292 |
-| 4 | ACQUIRED | 10 | 13,35 | -25,1 % | M.GRANDIN | 3/45/–/– |
-| 6 | VENETIAN TEMPLE | 12 | 15,46 | -22,4 % | C.LECOEUVRE | 13/46/186/383 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 5 | CHANSON DOUCE | 2,9 | 3,2 | 3,70 | -21,5 % | M.BARZALONA 2e | 1/4/34/10 |
+| 1 | SULEO | 5,7 | 5,3 | 6,56 | -13,0 % | T.BACHELOT | 16/45/352/1265 |
+| 2 | TASHARRAFNA | 6,2 | 5,2 | 7,38 | -16,0 % | S.PASQUIER | 20/36/98/165 |
+| 3 | GOLDEN RUN | 6,7 | 6,7 | 7,89 | -15,1 % | A.MADAMET | 12/82/177/21 |
+| 7 | JUICY LUCY | 8,1 | 8,5 | 9,04 | -10,4 % | B.MARIE | 63/166/86/5292 |
+| 4 | ACQUIRED | 10 | 10 | 13,49 | -25,9 % | M.GRANDIN | 3/45/–/– |
+| 6 | VENETIAN TEMPLE | 10 | 12 | 11,55 | -13,4 % | C.LECOEUVRE | 13/46/186/383 |
 
 ### 2. PRIX DE LA COUR DES PRINCES
 
