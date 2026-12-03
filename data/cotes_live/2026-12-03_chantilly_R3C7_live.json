@@ -2,19 +2,19 @@
   "course": "PRIX DE L'ALLEE SANS SOUCIS",
   "numero": 7,
   "reunion": 3,
-  "heure_depart": 1796307720000,
+  "heure_depart": 1796307960000,
   "distance": 2700,
-  "scraped_at": "2026-12-03T15:00:52.248074+01:00",
-  "minutes_avant_depart": 21,
+  "scraped_at": "2026-12-03T15:08:52.421380+01:00",
+  "minutes_avant_depart": 17,
   "participants": [
     {
       "numPmu": 1,
       "nom": "FIRST CREATION",
-      "cote_live": 5.6,
+      "cote_live": 5.5,
       "cote_reference": 6.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     },
     {
       "numPmu": 2,
@@ -23,70 +23,70 @@
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     },
     {
       "numPmu": 3,
       "nom": "POTTER NICOLIERE",
-      "cote_live": 14.0,
+      "cote_live": 15.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     },
     {
       "numPmu": 4,
       "nom": "ROMAN SKIES",
-      "cote_live": 13.0,
+      "cote_live": 12.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     },
     {
       "numPmu": 5,
       "nom": "CAMELOR",
-      "cote_live": 21.0,
+      "cote_live": 22.0,
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     },
     {
       "numPmu": 6,
       "nom": "GO FOR IT",
-      "cote_live": 40.0,
+      "cote_live": 27.0,
       "cote_reference": 36.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     },
     {
       "numPmu": 7,
       "nom": "HADYA",
-      "cote_live": 6.8,
+      "cote_live": 8.1,
       "cote_reference": 5.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     },
     {
       "numPmu": 8,
       "nom": "MAC LA TAMBOUILLE",
-      "cote_live": 18.0,
+      "cote_live": 22.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     },
     {
       "numPmu": 9,
       "nom": "STARLIGHT",
-      "cote_live": 13.0,
+      "cote_live": 9.7,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     },
     {
       "numPmu": 10,
@@ -95,34 +95,34 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     },
     {
       "numPmu": 11,
       "nom": "MONSIEUR GEORGE",
-      "cote_live": 6.4,
+      "cote_live": 7.6,
       "cote_reference": 9.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     },
     {
       "numPmu": 12,
       "nom": "BETISE",
-      "cote_live": 24.0,
+      "cote_live": 25.0,
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     },
     {
       "numPmu": 13,
       "nom": "ANGE NOIR PELEM",
-      "cote_live": 21.0,
+      "cote_live": 17.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     },
     {
       "numPmu": 14,
@@ -131,7 +131,7 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796306437000
+      "timestamp_cote": 1796306921000
     }
   ],
   "hippodrome": "CHANTILLY",
@@ -193,6 +193,26 @@
         "11": 6.4,
         "12": 24.0,
         "13": 21.0,
+        "14": 12.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-03T15:08:52.421380+01:00",
+      "minutes_avant_depart": 17.132787333333333,
+      "cotes": {
+        "1": 5.5,
+        "2": 16.0,
+        "3": 15.0,
+        "4": 12.0,
+        "5": 22.0,
+        "6": 27.0,
+        "7": 8.1,
+        "8": 22.0,
+        "9": 9.7,
+        "10": 11.0,
+        "11": 7.6,
+        "12": 25.0,
+        "13": 17.0,
         "14": 12.0
       }
     }
