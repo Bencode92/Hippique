@@ -4,62 +4,62 @@
   "reunion": 3,
   "heure_depart": 1796296620000,
   "distance": 1900,
-  "scraped_at": "2026-12-03T11:51:33.726053+01:00",
-  "minutes_avant_depart": 25,
+  "scraped_at": "2026-12-03T11:55:33.517302+01:00",
+  "minutes_avant_depart": 21,
   "participants": [
     {
       "numPmu": 1,
       "nom": "MIA LOT",
-      "cote_live": 18.0,
+      "cote_live": 19.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796295068000
+      "timestamp_cote": 1796295310000
     },
     {
       "numPmu": 2,
       "nom": "GAME OF STARS",
-      "cote_live": 24.0,
+      "cote_live": 27.0,
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796295068000
+      "timestamp_cote": 1796295310000
     },
     {
       "numPmu": 3,
       "nom": "MEMORY",
-      "cote_live": 8.5,
+      "cote_live": 7.2,
       "cote_reference": 9.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796295068000
+      "timestamp_cote": 1796295310000
     },
     {
       "numPmu": 4,
       "nom": "MY WAY",
-      "cote_live": 24.0,
+      "cote_live": 27.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796295068000
+      "timestamp_cote": 1796295310000
     },
     {
       "numPmu": 5,
       "nom": "TREVILLY",
-      "cote_live": 9.3,
+      "cote_live": 10.0,
       "cote_reference": 9.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796295068000
+      "timestamp_cote": 1796295310000
     },
     {
       "numPmu": 6,
       "nom": "PACTIMACE",
-      "cote_live": 18.0,
+      "cote_live": 20.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796295068000
+      "timestamp_cote": 1796295310000
     },
     {
       "numPmu": 7,
@@ -68,52 +68,52 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796295068000
+      "timestamp_cote": 1796295310000
     },
     {
       "numPmu": 8,
       "nom": "COCO VANILLE",
-      "cote_live": 22.0,
+      "cote_live": 24.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796295068000
+      "timestamp_cote": 1796295310000
     },
     {
       "numPmu": 9,
       "nom": "CHILL Y FLAMA",
-      "cote_live": 15.0,
+      "cote_live": 14.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796295068000
+      "timestamp_cote": 1796295310000
     },
     {
       "numPmu": 10,
       "nom": "STELLA DU ORO",
-      "cote_live": 4.9,
+      "cote_live": 4.2,
       "cote_reference": 4.9,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1796295068000
+      "favoris": true,
+      "timestamp_cote": 1796295310000
     },
     {
       "numPmu": 11,
       "nom": "TAKERYA",
-      "cote_live": 4.7,
+      "cote_live": 5.1,
       "cote_reference": 5.1,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1796295068000
+      "favoris": false,
+      "timestamp_cote": 1796295310000
     },
     {
       "numPmu": 12,
       "nom": "SUNDARA",
-      "cote_live": 8.5,
+      "cote_live": 9.3,
       "cote_reference": 7.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796295068000
+      "timestamp_cote": 1796295310000
     }
   ],
   "hippodrome": "CHANTILLY",
@@ -152,6 +152,24 @@
         "10": 4.9,
         "11": 4.7,
         "12": 8.5
+      }
+    },
+    {
+      "scraped_at": "2026-12-03T11:55:33.517302+01:00",
+      "minutes_avant_depart": 21.44476416666667,
+      "cotes": {
+        "1": 19.0,
+        "2": 27.0,
+        "3": 7.2,
+        "4": 27.0,
+        "5": 10.0,
+        "6": 20.0,
+        "7": 12.0,
+        "8": 24.0,
+        "9": 14.0,
+        "10": 4.2,
+        "11": 5.1,
+        "12": 9.3
       }
     }
   ]
