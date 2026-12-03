@@ -4,17 +4,17 @@
   "reunion": 3,
   "heure_depart": 1796294520000,
   "distance": 1600,
-  "scraped_at": "2026-12-03T11:16:13.575175+01:00",
-  "minutes_avant_depart": 26,
+  "scraped_at": "2026-12-03T11:20:14.141174+01:00",
+  "minutes_avant_depart": 22,
   "participants": [
     {
       "numPmu": 1,
       "nom": "SULEO",
-      "cote_live": 6.1,
+      "cote_live": 6.3,
       "cote_reference": 5.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796292949000
+      "timestamp_cote": 1796293191000
     },
     {
       "numPmu": 2,
@@ -23,16 +23,16 @@
       "cote_reference": 6.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796292949000
+      "timestamp_cote": 1796293191000
     },
     {
       "numPmu": 3,
       "nom": "GOLDEN RUN",
-      "cote_live": 6.7,
+      "cote_live": 7.0,
       "cote_reference": 7.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796292949000
+      "timestamp_cote": 1796293191000
     },
     {
       "numPmu": 4,
@@ -41,7 +41,7 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796292949000
+      "timestamp_cote": 1796293191000
     },
     {
       "numPmu": 5,
@@ -50,25 +50,25 @@
       "cote_reference": 3.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796292949000
+      "timestamp_cote": 1796293191000
     },
     {
       "numPmu": 6,
       "nom": "VENETIAN TEMPLE",
-      "cote_live": 9.8,
+      "cote_live": 10.0,
       "cote_reference": 9.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796292949000
+      "timestamp_cote": 1796293191000
     },
     {
       "numPmu": 7,
       "nom": "JUICY LUCY",
-      "cote_live": 6.5,
+      "cote_live": 5.8,
       "cote_reference": 6.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796292949000
+      "timestamp_cote": 1796293191000
     }
   ],
   "hippodrome": "CHANTILLY",
@@ -97,6 +97,19 @@
         "5": 3.1,
         "6": 9.8,
         "7": 6.5
+      }
+    },
+    {
+      "scraped_at": "2026-12-03T11:20:14.141174+01:00",
+      "minutes_avant_depart": 21.770943900000002,
+      "cotes": {
+        "1": 6.3,
+        "2": 6.4,
+        "3": 7.0,
+        "4": 10.0,
+        "5": 3.1,
+        "6": 10.0,
+        "7": 5.8
       }
     }
   ]

@@ -10,17 +10,17 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX DU PORCHENE
 
-*11h42 · plat · 1600 m · 7 partants · cotes à T−25:46*
+*11h42 · plat · 1600 m · 7 partants · cotes à T−21:46*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 5 | CHANSON DOUCE | 3,1 | 3,2 | 3,94 | -21,3 % | M.BARZALONA 2e | 1/4/34/10 |
-| 1 | SULEO | 6,1 | 5,3 | 7,04 | -13,3 % | T.BACHELOT | 16/45/352/1265 |
-| 2 | TASHARRAFNA | 6,4 | 5,2 | 7,60 | -15,8 % | S.PASQUIER | 20/36/98/165 |
-| 7 | JUICY LUCY | 6,5 | 8,5 | 6,97 | -6,8 % | B.MARIE | 63/166/86/5292 |
-| 3 | GOLDEN RUN | 6,7 | 6,7 | 7,84 | -14,6 % | A.MADAMET | 12/82/177/21 |
-| 6 | VENETIAN TEMPLE | 9,8 | 12 | 11,21 | -12,6 % | C.LECOEUVRE | 13/46/186/383 |
-| 4 | ACQUIRED | 10 | 10 | 13,41 | -25,4 % | M.GRANDIN | 3/45/–/– |
+| 5 | CHANSON DOUCE | 3,1 | 3,2 | 3,96 | -21,6 % | M.BARZALONA 2e | 1/4/34/10 |
+| 7 | JUICY LUCY | 5,8 | 8,5 | 6,16 | -5,9 % | B.MARIE | 63/166/86/5292 |
+| 1 | SULEO | 6,3 | 5,3 | 7,34 | -14,2 % | T.BACHELOT | 16/45/352/1265 |
+| 2 | TASHARRAFNA | 6,4 | 5,2 | 7,64 | -16,3 % | S.PASQUIER | 20/36/98/165 |
+| 3 | GOLDEN RUN | 7 | 6,7 | 8,29 | -15,6 % | A.MADAMET | 12/82/177/21 |
+| 4 | ACQUIRED | 10 | 10 | 13,47 | -25,8 % | M.GRANDIN | 3/45/–/– |
+| 6 | VENETIAN TEMPLE | 10 | 12 | 11,54 | -13,3 % | C.LECOEUVRE | 13/46/186/383 |
 
 ### 2. PRIX DE LA COUR DES PRINCES
 
