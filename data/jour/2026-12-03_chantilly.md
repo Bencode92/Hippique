@@ -62,21 +62,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE LA PLACE COLBERT
 
-*13h27 · plat · 2700 m · 11 partants · cotes à T−25:27*
+*13h27 · plat · 2700 m · 11 partants · cotes à T−21:26*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 11 | AUSTRALIAN ROMANCE | 3,2 | 3,4 | 3,64 | -12,1 % | T.TRULLIER | 24/40/106/545 |
-| 5 | ASALET | 5,9 | 8,6 | 6,12 | -3,6 % | D.SANTIAGO | 19/625/4169/2810 |
-| 2 | SORELINO | 6,9 | 11 | 7,79 | -11,4 % | L.PLOMMEE | 36/77/1/1384 |
-| 10 | LILLY'S LIGHT | 9,6 | 9,1 | 11,67 | -17,7 % | A.MADAMET | 12/41/239/1359 |
-| 3 | NAGANO | 12 | 6,2 | 14,50 | -17,2 % | B.MARIE | 63/163/3832/4065 |
-| 7 | MISS HENGE | 12 | 19 | 14,87 | -19,3 % | F.VERON | 25/232/242/1643 |
-| 1 | SATAR | 13 | 11 | 17,86 | -27,2 % | M.BETL | –/160/10/1502 |
-| 9 | OCTOBRE ROSE | 18 | 31 | 22,26 | -19,1 % | C.PACAUT | 44/159/970/164 |
-| 6 | XTRAMOUR | 22 | 9,7 | 26,77 | -17,8 % | A.LEMAITRE | 10/69/86/1879 |
-| 4 | AL PASO | 24 | 19 | 32,45 | -26,0 % | P.BAZIRE | 57/23/22/91 |
-| 8 | SYDNEY SUNSET | 29 | 22 | 40,25 | -28,0 % | J.CLAUDIC | 40/119/22/1787 |
+| 11 | AUSTRALIAN ROMANCE | 3 | 3,4 | 3,42 | -12,3 % | T.TRULLIER | 24/40/106/545 |
+| 5 | ASALET | 6,8 | 8,6 | 7,21 | -5,7 % | D.SANTIAGO | 19/625/4169/2810 |
+| 2 | SORELINO | 7,1 | 11 | 8,08 | -12,1 % | L.PLOMMEE | 36/77/1/1384 |
+| 10 | LILLY'S LIGHT | 8,9 | 9,1 | 10,71 | -16,9 % | A.MADAMET | 12/41/239/1359 |
+| 7 | MISS HENGE | 11 | 19 | 13,46 | -18,3 % | F.VERON | 25/232/242/1643 |
+| 1 | SATAR | 12 | 11 | 14,91 | -19,5 % | M.BETL | –/160/10/1502 |
+| 3 | NAGANO | 13 | 6,2 | 15,97 | -18,6 % | B.MARIE | 63/163/3832/4065 |
+| 9 | OCTOBRE ROSE | 20 | 31 | 27,64 | -27,7 % | C.PACAUT | 44/159/970/164 |
+| 6 | XTRAMOUR | 22 | 9,7 | 26,85 | -18,1 % | A.LEMAITRE | 10/69/86/1879 |
+| 4 | AL PASO | 23 | 19 | 32,48 | -29,2 % | P.BAZIRE | 57/23/22/91 |
+| 8 | SYDNEY SUNSET | 32 | 22 | 45,12 | -29,1 % | J.CLAUDIC | 40/119/22/1787 |
 
 ### 5. PRIX DE LA BOUCLE D'EN BAS
 
