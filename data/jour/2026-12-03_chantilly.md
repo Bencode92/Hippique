@@ -24,22 +24,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 2. PRIX DE LA COUR DES PRINCES
 
-*12h17 · plat · 1900 m · 12 partants · cotes à T−3:26*
+*12h17 · plat · 1900 m · 12 partants · cotes à T−0:46*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 10 | STELLA DU ORO | 2,8 | 4,5 | 3,14 | -10,9 % | M.BARZALONA 3e | 1/11/100/106 |
-| 3 | MEMORY | 7,2 | 9,8 | 7,68 | -6,3 % | S.PASQUIER | 20/77/3/1855 |
-| 11 | TAKERYA | 8,5 | 9,2 | 10,13 | -16,1 % | A.MADAMET | 12/63/139/– |
-| 5 | TREVILLY | 9,9 | 8,2 | 11,59 | -14,6 % | A.MOLINS | 28/93/735/1881 |
-| 12 | SUNDARA | 12 | 14 | 14,88 | -19,4 % | M.GRANDIN | 3/89/1425/1679 |
-| 9 | CHILL Y FLAMA | 13 | 11 | 16,68 | -22,1 % | M.PROTTI | 29/6/1685/149 |
-| 7 | SODA ZABEEL | 14 | 9,4 | 18,20 | -23,1 % | A.LEMAITRE | 10/122/400/107 |
-| 2 | GAME OF STARS | 19 | 41 | 23,73 | -19,9 % | G.MEURY | 73/163/3305/2594 |
-| 6 | PACTIMACE | 21 | 10 | 27,87 | -24,6 % | T.PICCONE | 9/50/34/52 |
-| 1 | MIA LOT | 23 | 9,9 | 33,24 | -30,8 % | M.VELON | 27/92/40/1125 |
-| 4 | MY WAY | 27 | 27 | 35,50 | -24,0 % | H.LEBOUC | 22/89/1990/579 |
-| 8 | COCO VANILLE | 38 | 14 | 49,66 | -23,5 % | L.MABROUK | 208/10/29/1636 |
+| 10 | STELLA DU ORO | 2,4 | 4,5 | 2,38 | **+0,8 %** | M.BARZALONA 3e | 1/11/100/106 |
+| 3 | MEMORY | 7,7 | 9,8 | 8,33 | -7,6 % | S.PASQUIER | 20/77/3/1855 |
+| 11 | TAKERYA | 9,6 | 9,2 | 11,23 | -14,5 % | A.MADAMET | 12/63/139/– |
+| 5 | TREVILLY | 10 | 8,2 | 11,77 | -15,1 % | A.MOLINS | 28/93/735/1881 |
+| 12 | SUNDARA | 11 | 14 | 13,50 | -18,5 % | M.GRANDIN | 3/89/1425/1679 |
+| 9 | CHILL Y FLAMA | 13 | 11 | 16,75 | -22,4 % | M.PROTTI | 29/6/1685/149 |
+| 7 | SODA ZABEEL | 16 | 9,4 | 20,41 | -21,6 % | A.LEMAITRE | 10/122/400/107 |
+| 2 | GAME OF STARS | 23 | 41 | 29,69 | -22,5 % | G.MEURY | 73/163/3305/2594 |
+| 1 | MIA LOT | 25 | 9,9 | 36,73 | -31,9 % | M.VELON | 27/92/40/1125 |
+| 6 | PACTIMACE | 25 | 10 | 34,18 | -26,9 % | T.PICCONE | 9/50/34/52 |
+| 4 | MY WAY | 31 | 27 | 41,67 | -25,6 % | H.LEBOUC | 22/89/1990/579 |
+| 8 | COCO VANILLE | 48 | 14 | 64,42 | -25,5 % | L.MABROUK | 208/10/29/1636 |
 
 ### 3. PRIX DE LA VIEILLE ROUTE
 
