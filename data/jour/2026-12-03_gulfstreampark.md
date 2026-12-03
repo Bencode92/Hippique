@@ -106,29 +106,28 @@
 
 ### 8. STARTER OPTIONAL CLAIMING 1000
 
-*21h53 · plat · 1000 m · 9 partants · cotes de l'extraction*
+*21h55 · plat · 1000 m · 8 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | ARMY SALUTE | 2,6 | P LOPEZ | –/–/–/– |
-| 1 | PARTY MIX | 6,2 | M A VASQUEZ | –/–/–/1124 |
-| 4 | GODDESS OF BEAUTY | 9 | D A HERRERA | –/–/–/– |
-| 3 | BOOTS | 10 | J E MORELOS | –/–/–/– |
-| 7 | TURCA | 11 | M MENESES | –/–/–/– |
-| 9 | MAKEITLOOKEZ | 11 | L REYES | –/–/–/– |
-| 2 | QUEEN ELLEN | 13 | J OCASIO | –/–/–/– |
-| 6 | CYNSTER | 13 | S CAMACHO | –/–/–/– |
-| 8 | VITTORIA EVA | 16 | J TORREALBA | –/–/–/– |
+| 1 | PARTY MIX | 2,4 | M A VASQUEZ | –/–/–/1124 |
+| 5 | ARMY SALUTE | 3,9 | P LOPEZ | –/–/–/– |
+| 4 | GODDESS OF BEAUTY | 5 | D A HERRERA | –/–/–/– |
+| 8 | VITTORIA EVA | 12 | J TORREALBA | –/–/–/– |
+| 2 | QUEEN ELLEN | 17 | J OCASIO | –/–/–/– |
+| 3 | BOOTS | 21 | J E MORELOS | –/–/–/– |
+| 9 | MAKEITLOOKEZ | 25 | L REYES | –/–/–/– |
+| 6 | CYNSTER | 26 | S CAMACHO | –/–/–/– |
 
 ### 9. MAIDEN CLAIMING 1100
 
-*22h23 · plat · 1100 m · 6 partants · cotes de l'extraction*
+*22h25 · plat · 1100 m · 6 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 3 | STRIKE | 2,3 | D A HERRERA |
-| 1 | SWEET INTERVAL | 4,5 | N JUAREZ |
-| 4 | NO LOVE LOST | 7,7 | L REYES |
-| 6 | WIN JET WIN | 7,7 | J E MORELOS |
-| 2 | CILLIAN | 8,2 | H FIGUEROA |
-| 7 | TSAVORITE | 9,1 | J TORREALBA |
+| 3 | STRIKE | 1,9 | D A HERRERA |
+| 4 | NO LOVE LOST | 3,9 | L REYES |
+| 1 | SWEET INTERVAL | 6,7 | N JUAREZ |
+| 6 | WIN JET WIN | 10 | J E MORELOS |
+| 2 | CILLIAN | 12 | H FIGUEROA |
+| 7 | TSAVORITE | 18 | J TORREALBA |

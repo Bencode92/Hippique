@@ -146,11 +146,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | FANTASY OBSESSOR | 1,6 | JASON HART | 492/–/–/– |
-| 4 | OUR PLANET | 5,5 | CIEREN FALLON | 258/288/–/– |
-| 1 | WILLOLARUPI | 7,6 | ZAK WHEATLEY | –/–/–/– |
-| 6 | JESSE LUC | 12 | ROB HORNBY | 441/–/–/– |
-| 2 | HK FOURTEEN | 17 | DARRAGH O'SULLIVAN | –/–/–/– |
-| 9 | HARRY WHODEANIE | 29 | KIERAN O'NEILL | 373/–/–/– |
-| 7 | DELAGATE THIS LORD | 30 | BILLY GARRITTY | –/–/–/– |
-| 3 | BLUE FORCE | 33 | CAM HARDIE | –/–/–/– |
+| 4 | OUR PLANET | 2,8 | CIEREN FALLON | 258/288/–/– |
+| 1 | WILLOLARUPI | 4,7 | ZAK WHEATLEY | –/–/–/– |
+| 5 | FANTASY OBSESSOR | 4,7 | JASON HART | 492/–/–/– |
+| 6 | JESSE LUC | 6,4 | ROB HORNBY | 441/–/–/– |
+| 2 | HK FOURTEEN | 15 | DARRAGH O'SULLIVAN | –/–/–/– |
+| 7 | DELAGATE THIS LORD | 18 | BILLY GARRITTY | –/–/–/– |
+| 3 | BLUE FORCE | 19 | CAM HARDIE | –/–/–/– |
+| 9 | HARRY WHODEANIE | 28 | KIERAN O'NEILL | 373/–/–/– |
