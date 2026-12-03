@@ -1,6 +1,6 @@
 # CHANTILLY — 03/12/2026
 
-8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -79,42 +79,42 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DE LA BOUCLE D'EN BAS
 
-*14h12 · plat · 2700 m · 12 partants · cotes à T−5:08*
+*14h12 · plat · 2700 m · 12 partants · cotes à T−2:28*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 4 | CANOUANN | 5,7 | 5 | 6,14 | -7,1 % | C.LECOEUVRE | 13/163/–/5556 |
-| 2 | ARNAY LE DUC | 7,4 | 14 | 8,06 | -8,2 % | C.CARBONI | 111/124/280/1733 |
-| 1 | RINASCERO | 8 | 4,8 | 9,42 | -15,1 % | F.VALLE SKAR | 32/55/9/1640 |
-| 3 | STYLO | 8,2 | 7,4 | 10,56 | -22,4 % | M.GRANDIN | 3/625/3225/– |
-| 12 | BEAUTIFUL MEMORY | 8,7 | 10 | 8,58 | **+1,4 %** | A.MADAMET | 12/374/8/982 |
-| 10 | KOLUMBAN | 9,2 | 14 | 10,37 | -11,3 % | B.MARIE | 63/166/3212/1515 |
-| 7 | MON RICIN | 9,9 | 9,2 | 10,81 | -8,4 % | A.LEMAITRE | 10/46/81/74 |
-| 8 | QUALIAND | 11 | 10 | 12,27 | -10,3 % | A.MOLINS | 28/232/53/998 |
-| 5 | LIVIN | 13 | 26 | 15,54 | -16,3 % | L.PLOMMEE | 36/140/3793/3149 |
-| 6 | VINO SAURO | 26 | 26 | 38,05 | -31,7 % | H.LEBOUC | 22/–/3532/5087 |
-| 9 | NICLAS | 28 | 16 | 39,50 | -29,1 % | A.VILCHIEN | 98/395/3493/1160 |
-| 11 | FAN DE CHOP | 45 | 44 | 72,13 | -37,6 % | X.BERGERON | 71/787/6/4902 |
+| 4 | CANOUANN | 4,7 | 5 | 4,96 | -5,2 % | C.LECOEUVRE | 13/163/–/5556 |
+| 2 | ARNAY LE DUC | 7,6 | 14 | 8,31 | -8,6 % | C.CARBONI | 111/124/280/1733 |
+| 7 | MON RICIN | 7,9 | 9,2 | 8,69 | -9,1 % | A.LEMAITRE | 10/46/81/74 |
+| 12 | BEAUTIFUL MEMORY | 8,4 | 10 | 8,25 | **+1,9 %** | A.MADAMET | 12/374/8/982 |
+| 1 | RINASCERO | 9 | 4,8 | 10,81 | -16,8 % | F.VALLE SKAR | 32/55/9/1640 |
+| 3 | STYLO | 9,3 | 7,4 | 12,26 | -24,1 % | M.GRANDIN | 3/625/3225/– |
+| 10 | KOLUMBAN | 11 | 14 | 13,96 | -21,2 % | B.MARIE | 63/166/3212/1515 |
+| 5 | LIVIN | 14 | 26 | 18,55 | -24,5 % | L.PLOMMEE | 36/140/3793/3149 |
+| 8 | QUALIAND | 14 | 10 | 15,54 | -9,9 % | A.MOLINS | 28/232/53/998 |
+| 9 | NICLAS | 22 | 16 | 29,98 | -26,6 % | A.VILCHIEN | 98/395/3493/1160 |
+| 6 | VINO SAURO | 25 | 26 | 36,39 | -31,3 % | H.LEBOUC | 22/–/3532/5087 |
+| 11 | FAN DE CHOP | 53 | 44 | 86,23 | -38,5 % | X.BERGERON | 71/787/6/4902 |
 
 ### 6. PRIX DE LA FORET DE CARNELLE
 
-*14h47 · plat · 2700 m · 13 partants · cotes de l'extraction*
+*14h47 · plat · 2700 m · 13 partants · cotes à T−29:27*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 7 | MAESTRO CHOP | 4,7 | 6,18 | -24,0 % | T.PICCONE | 9/261/6/1477 |
-| 10 | SUCCESS STORY | 5,3 | 6,02 | -11,9 % | T.BACHELOT | 16/35/15/369 |
-| 8 | LANDARYNA | 5,8 | 6,66 | -13,0 % | A.DUQUESNOY | 122/126/180/239 |
-| 2 | AND WE DANCED | 10 | 13,45 | -25,6 % | A.LEMAITRE | 10/447/1714/3377 |
-| 5 | DREAM IN NORMANDY | 10 | 12,56 | -20,4 % | J.CLAUDIC | 40/86/28/2284 |
-| 4 | MONTE CINTO | 11 | 11,78 | -6,6 % | D.SANTIAGO | 19/435/4069/1066 |
-| 3 | SECULIER | 12 | 15,57 | -22,9 % | F.LEFEBVRE | 46/28/42/86 |
-| 6 | CHARLES LEGEND | 16 | 23,43 | -31,7 % | M.FAVRIAUX | 54/385/929/885 |
-| 9 | L'ENNEMI | 21 | 26,18 | -19,8 % | W.LEVESQUE | 88/206/10/4549 |
-| 13 | ROSE DIAMANT | 23 | 33,27 | -30,9 % | S.TISON | 108/310/366/509 |
-| 12 | KUNGSLAND | 53 | 67,06 | -21,0 % | X.BERGERON | 71/310/940/509 |
-| 1 | CHERE TRESOR | 61 | 85,63 | -28,8 % | C.COLLET-VIDAL | 107/499/534/1451 |
-| 11 | PENNYWELL | 61 | 77,89 | -21,7 % | L.BOISSEAU | 37/413/2707/1163 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 7 | MAESTRO CHOP | 5 | 4,7 | 6,72 | -25,6 % | T.PICCONE | 9/261/6/1477 |
+| 10 | SUCCESS STORY | 6,1 | 5,3 | 7,15 | -14,7 % | T.BACHELOT | 16/35/15/369 |
+| 8 | LANDARYNA | 6,2 | 5,8 | 7,28 | -14,9 % | A.DUQUESNOY | 122/126/180/239 |
+| 3 | SECULIER | 8,2 | 12 | 9,25 | -11,4 % | F.LEFEBVRE | 46/28/42/86 |
+| 2 | AND WE DANCED | 10 | 10 | 13,62 | -26,6 % | A.LEMAITRE | 10/447/1714/3377 |
+| 5 | DREAM IN NORMANDY | 10 | 10 | 12,72 | -21,4 % | J.CLAUDIC | 40/86/28/2284 |
+| 4 | MONTE CINTO | 11 | 11 | 11,93 | -7,8 % | D.SANTIAGO | 19/435/4069/1066 |
+| 9 | L'ENNEMI | 13 | 21 | 13,91 | -6,5 % | W.LEVESQUE | 88/206/10/4549 |
+| 6 | CHARLES LEGEND | 24 | 16 | 36,28 | -33,8 % | M.FAVRIAUX | 54/385/929/885 |
+| 13 | ROSE DIAMANT | 24 | 23 | 35,39 | -32,2 % | S.TISON | 108/310/366/509 |
+| 11 | PENNYWELL | 29 | 61 | 31,82 | -8,8 % | L.BOISSEAU | 37/413/2707/1163 |
+| 1 | CHERE TRESOR | 60 | 61 | 85,14 | -29,5 % | C.COLLET-VIDAL | 107/499/534/1451 |
+| 12 | KUNGSLAND | 60 | 53 | 77,50 | -22,6 % | X.BERGERON | 71/310/940/509 |
 
 ### 7. PRIX DE L'ALLEE SANS SOUCIS
 
