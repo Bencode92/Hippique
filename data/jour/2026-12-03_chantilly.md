@@ -1,6 +1,6 @@
 # CHANTILLY — 03/12/2026
 
-8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -62,21 +62,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE LA PLACE COLBERT
 
-*13h27 · plat · 2700 m · 11 partants · cotes de l'extraction*
+*13h27 · plat · 2700 m · 11 partants · cotes à T−29:26*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 11 | AUSTRALIAN ROMANCE | 3,4 | 3,87 | -12,1 % | T.TRULLIER | 24/40/106/545 |
-| 3 | NAGANO | 6,2 | 7,00 | -11,5 % | B.MARIE | 63/163/3832/4065 |
-| 5 | ASALET | 8,6 | 10,23 | -15,9 % | D.SANTIAGO | 19/625/4169/2810 |
-| 10 | LILLY'S LIGHT | 9,1 | 10,93 | -16,7 % | A.MADAMET | 12/41/239/1359 |
-| 6 | XTRAMOUR | 9,7 | 10,33 | -6,1 % | A.LEMAITRE | 10/69/86/1879 |
-| 1 | SATAR | 11 | 13,39 | -17,8 % | M.BETL | –/160/10/1502 |
-| 2 | SORELINO | 11 | 14,63 | -24,8 % | L.PLOMMEE | 36/77/1/1384 |
-| 4 | AL PASO | 19 | 25,90 | -26,7 % | P.BAZIRE | 57/23/22/91 |
-| 7 | MISS HENGE | 19 | 27,81 | -31,7 % | F.VERON | 25/232/242/1643 |
-| 8 | SYDNEY SUNSET | 22 | 29,30 | -24,9 % | J.CLAUDIC | 40/119/22/1787 |
-| 9 | OCTOBRE ROSE | 31 | 43,30 | -28,4 % | C.PACAUT | 44/159/970/164 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 11 | AUSTRALIAN ROMANCE | 2,7 | 3,4 | 2,88 | -6,3 % | T.TRULLIER | 24/40/106/545 |
+| 10 | LILLY'S LIGHT | 7,8 | 9,1 | 8,39 | -7,1 % | A.MADAMET | 12/41/239/1359 |
+| 5 | ASALET | 8,3 | 8,6 | 9,82 | -15,4 % | D.SANTIAGO | 19/625/4169/2810 |
+| 2 | SORELINO | 10 | 11 | 13,07 | -23,5 % | L.PLOMMEE | 36/77/1/1384 |
+| 1 | SATAR | 13 | 11 | 17,82 | -27,1 % | M.BETL | –/160/10/1502 |
+| 3 | NAGANO | 13 | 6,2 | 15,89 | -18,2 % | B.MARIE | 63/163/3832/4065 |
+| 6 | XTRAMOUR | 14 | 9,7 | 15,83 | -11,6 % | A.LEMAITRE | 10/69/86/1879 |
+| 7 | MISS HENGE | 15 | 19 | 19,27 | -22,2 % | F.VERON | 25/232/242/1643 |
+| 4 | AL PASO | 16 | 19 | 21,21 | -24,6 % | P.BAZIRE | 57/23/22/91 |
+| 9 | OCTOBRE ROSE | 24 | 31 | 33,93 | -29,3 % | C.PACAUT | 44/159/970/164 |
+| 8 | SYDNEY SUNSET | 29 | 22 | 40,17 | -27,8 % | J.CLAUDIC | 40/119/22/1787 |
 
 ### 5. PRIX DE LA BOUCLE D'EN BAS
 
