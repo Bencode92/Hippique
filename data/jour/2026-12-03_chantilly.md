@@ -1,6 +1,6 @@
 # CHANTILLY — 03/12/2026
 
-8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -79,22 +79,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DE LA BOUCLE D'EN BAS
 
-*14h12 · plat · 2700 m · 12 partants · cotes de l'extraction*
+*14h12 · plat · 2700 m · 12 partants · cotes à T−29:48*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 1 | RINASCERO | 4,8 | 5,87 | -18,3 % | F.VALLE SKAR | 32/55/9/1640 |
-| 4 | CANOUANN | 5 | 4,86 | **+2,9 %** | C.LECOEUVRE | 13/163/–/5556 |
-| 3 | STYLO | 7,4 | 9,46 | -21,8 % | M.GRANDIN | 3/625/3225/– |
-| 7 | MON RICIN | 9,2 | 10,03 | -8,3 % | A.LEMAITRE | 10/46/81/74 |
-| 8 | QUALIAND | 10 | 11,10 | -9,9 % | A.MOLINS | 28/232/53/998 |
-| 12 | BEAUTIFUL MEMORY | 10 | 11,10 | -9,9 % | A.MADAMET | 12/374/8/982 |
-| 2 | ARNAY LE DUC | 14 | 18,75 | -25,3 % | C.CARBONI | 111/124/280/1733 |
-| 10 | KOLUMBAN | 14 | 18,75 | -25,3 % | B.MARIE | 63/166/3212/1515 |
-| 9 | NICLAS | 16 | 21,92 | -27,0 % | A.VILCHIEN | 98/395/3493/1160 |
-| 5 | LIVIN | 26 | 36,69 | -29,1 % | L.PLOMMEE | 36/140/3793/3149 |
-| 6 | VINO SAURO | 26 | 38,45 | -32,4 % | H.LEBOUC | 22/–/3532/5087 |
-| 11 | FAN DE CHOP | 44 | 71,10 | -38,1 % | X.BERGERON | 71/787/6/4902 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 1 | RINASCERO | 4,7 | 4,8 | 5,70 | -17,6 % | F.VALLE SKAR | 32/55/9/1640 |
+| 4 | CANOUANN | 4,9 | 5 | 4,73 | **+3,6 %** | C.LECOEUVRE | 13/163/–/5556 |
+| 7 | MON RICIN | 8,7 | 9,2 | 9,76 | -10,9 % | A.LEMAITRE | 10/46/81/74 |
+| 3 | STYLO | 8,8 | 7,4 | 11,54 | -23,7 % | M.GRANDIN | 3/625/3225/– |
+| 8 | QUALIAND | 11 | 10 | 12,33 | -10,8 % | A.MOLINS | 28/232/53/998 |
+| 12 | BEAUTIFUL MEMORY | 11 | 10 | 12,33 | -10,8 % | A.MADAMET | 12/374/8/982 |
+| 10 | KOLUMBAN | 13 | 14 | 17,08 | -23,9 % | B.MARIE | 63/166/3212/1515 |
+| 2 | ARNAY LE DUC | 15 | 14 | 20,21 | -25,8 % | C.CARBONI | 111/124/280/1733 |
+| 6 | VINO SAURO | 17 | 26 | 21,36 | -20,4 % | H.LEBOUC | 22/–/3532/5087 |
+| 9 | NICLAS | 17 | 16 | 22,34 | -23,9 % | A.VILCHIEN | 98/395/3493/1160 |
+| 5 | LIVIN | 26 | 26 | 36,48 | -28,7 % | L.PLOMMEE | 36/140/3793/3149 |
+| 11 | FAN DE CHOP | 41 | 44 | 65,42 | -37,3 % | X.BERGERON | 71/787/6/4902 |
 
 ### 6. PRIX DE LA FORET DE CARNELLE
 
