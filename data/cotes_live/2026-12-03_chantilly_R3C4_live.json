@@ -2,28 +2,28 @@
   "course": "PRIX DE LA PLACE COLBERT",
   "numero": 4,
   "reunion": 3,
-  "heure_depart": 1796300940000,
+  "heure_depart": 1796301060000,
   "distance": 2700,
-  "scraped_at": "2026-12-03T13:16:52.966725+01:00",
-  "minutes_avant_depart": 12,
+  "scraped_at": "2026-12-03T13:21:32.918601+01:00",
+  "minutes_avant_depart": 9,
   "participants": [
     {
       "numPmu": 1,
       "nom": "SATAR",
-      "cote_live": 11.0,
+      "cote_live": 10.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796300195000
+      "timestamp_cote": 1796300478000
     },
     {
       "numPmu": 2,
       "nom": "SORELINO",
-      "cote_live": 6.4,
+      "cote_live": 7.2,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796300195000
+      "timestamp_cote": 1796300478000
     },
     {
       "numPmu": 3,
@@ -32,7 +32,7 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796300195000
+      "timestamp_cote": 1796300478000
     },
     {
       "numPmu": 4,
@@ -41,25 +41,25 @@
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796300195000
+      "timestamp_cote": 1796300478000
     },
     {
       "numPmu": 5,
       "nom": "ASALET",
-      "cote_live": 7.4,
+      "cote_live": 7.8,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796300195000
+      "timestamp_cote": 1796300478000
     },
     {
       "numPmu": 6,
       "nom": "XTRAMOUR",
-      "cote_live": 21.0,
+      "cote_live": 23.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796300195000
+      "timestamp_cote": 1796300478000
     },
     {
       "numPmu": 7,
@@ -68,43 +68,43 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796300195000
+      "timestamp_cote": 1796300478000
     },
     {
       "numPmu": 8,
       "nom": "SYDNEY SUNSET",
-      "cote_live": 36.0,
+      "cote_live": 37.0,
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796300195000
+      "timestamp_cote": 1796300478000
     },
     {
       "numPmu": 9,
       "nom": "OCTOBRE ROSE",
-      "cote_live": 16.0,
+      "cote_live": 15.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796300195000
+      "timestamp_cote": 1796300478000
     },
     {
       "numPmu": 10,
       "nom": "LILLY'S LIGHT",
-      "cote_live": 7.7,
+      "cote_live": 7.4,
       "cote_reference": 9.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796300195000
+      "timestamp_cote": 1796300478000
     },
     {
       "numPmu": 11,
       "nom": "AUSTRALIAN ROMANCE",
-      "cote_live": 3.5,
+      "cote_live": 3.3,
       "cote_reference": 2.7,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796300195000
+      "timestamp_cote": 1796300478000
     }
   ],
   "hippodrome": "CHANTILLY",
@@ -192,6 +192,23 @@
         "9": 16.0,
         "10": 7.7,
         "11": 3.5
+      }
+    },
+    {
+      "scraped_at": "2026-12-03T13:21:32.918601+01:00",
+      "minutes_avant_depart": 9.466435383333334,
+      "cotes": {
+        "1": 10.0,
+        "2": 7.2,
+        "3": 12.0,
+        "4": 19.0,
+        "5": 7.8,
+        "6": 23.0,
+        "7": 13.0,
+        "8": 37.0,
+        "9": 15.0,
+        "10": 7.4,
+        "11": 3.3
       }
     }
   ]

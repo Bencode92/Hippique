@@ -61,21 +61,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE LA PLACE COLBERT
 
-*13h29 · plat · 2700 m · 11 partants · cotes à T−12:07*
+*13h29 · plat · 2700 m · 11 partants · cotes à T−9:27*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 11 | AUSTRALIAN ROMANCE | 3,5 | 3,4 | 3,98 | -12,1 % | T.TRULLIER | 24/40/106/545 |
-| 2 | SORELINO | 6,4 | 7,5 | 7,12 | -10,2 % | L.PLOMMEE | 36/77/1/1384 |
-| 5 | ASALET | 7,4 | 7 | 8,58 | -13,7 % | D.SANTIAGO | 19/625/4169/2810 |
-| 10 | LILLY'S LIGHT | 7,7 | 7,1 | 8,98 | -14,3 % | A.MADAMET | 12/41/239/1359 |
-| 1 | SATAR | 11 | 11 | 14,61 | -24,7 % | M.BETL | –/160/10/1502 |
-| 3 | NAGANO | 12 | 13 | 15,12 | -20,6 % | B.MARIE | 63/163/3832/4065 |
-| 7 | MISS HENGE | 13 | 13 | 16,28 | -20,1 % | F.VERON | 25/232/242/1643 |
-| 9 | OCTOBRE ROSE | 16 | 16 | 19,35 | -17,3 % | C.PACAUT | 44/159/970/164 |
-| 4 | AL PASO | 19 | 19 | 25,88 | -26,6 % | P.BAZIRE | 57/23/22/91 |
-| 6 | XTRAMOUR | 21 | 22 | 26,50 | -20,7 % | A.LEMAITRE | 10/69/86/1879 |
-| 8 | SYDNEY SUNSET | 36 | 34 | 51,16 | -29,6 % | J.CLAUDIC | 40/119/22/1787 |
+| 11 | AUSTRALIAN ROMANCE | 3,3 | 3,4 | 3,77 | -12,5 % | T.TRULLIER | 24/40/106/545 |
+| 2 | SORELINO | 7,2 | 7,5 | 8,21 | -12,3 % | L.PLOMMEE | 36/77/1/1384 |
+| 10 | LILLY'S LIGHT | 7,4 | 7,1 | 8,64 | -14,3 % | A.MADAMET | 12/41/239/1359 |
+| 5 | ASALET | 7,8 | 7 | 9,18 | -15,1 % | D.SANTIAGO | 19/625/4169/2810 |
+| 1 | SATAR | 10 | 11 | 13,15 | -23,9 % | M.BETL | –/160/10/1502 |
+| 3 | NAGANO | 12 | 13 | 15,22 | -21,1 % | B.MARIE | 63/163/3832/4065 |
+| 7 | MISS HENGE | 13 | 13 | 16,39 | -20,7 % | F.VERON | 25/232/242/1643 |
+| 9 | OCTOBRE ROSE | 15 | 16 | 18,07 | -17,0 % | C.PACAUT | 44/159/970/164 |
+| 4 | AL PASO | 19 | 19 | 26,06 | -27,1 % | P.BAZIRE | 57/23/22/91 |
+| 6 | XTRAMOUR | 23 | 22 | 28,27 | -18,6 % | A.LEMAITRE | 10/69/86/1879 |
+| 8 | SYDNEY SUNSET | 37 | 34 | 53,09 | -30,3 % | J.CLAUDIC | 40/119/22/1787 |
 
 ### 5. PRIX DE LA BOUCLE D'EN BAS
 
