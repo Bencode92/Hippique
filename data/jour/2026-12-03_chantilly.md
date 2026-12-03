@@ -61,21 +61,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE LA PLACE COLBERT
 
-*13h29 · plat · 2700 m · 11 partants · cotes à T−5:07*
+*13h29 · plat · 2700 m · 11 partants · cotes à T−2:28*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 11 | AUSTRALIAN ROMANCE | 3,9 | 3,4 | 4,36 | -10,5 % | T.TRULLIER | 24/40/106/545 |
-| 2 | SORELINO | 5,5 | 7,5 | 6,08 | -9,5 % | L.PLOMMEE | 36/77/1/1384 |
-| 5 | ASALET | 6,8 | 7 | 7,89 | -13,8 % | D.SANTIAGO | 19/625/4169/2810 |
-| 10 | LILLY'S LIGHT | 8,2 | 7,1 | 9,80 | -16,3 % | A.MADAMET | 12/41/239/1359 |
-| 1 | SATAR | 10 | 11 | 13,24 | -24,5 % | M.BETL | –/160/10/1502 |
-| 3 | NAGANO | 12 | 13 | 15,32 | -21,7 % | B.MARIE | 63/163/3832/4065 |
-| 7 | MISS HENGE | 14 | 13 | 19,70 | -28,9 % | F.VERON | 25/232/242/1643 |
-| 4 | AL PASO | 15 | 19 | 19,91 | -24,7 % | P.BAZIRE | 57/23/22/91 |
-| 9 | OCTOBRE ROSE | 17 | 16 | 23,05 | -26,3 % | C.PACAUT | 44/159/970/164 |
-| 6 | XTRAMOUR | 21 | 22 | 26,85 | -21,8 % | A.LEMAITRE | 10/69/86/1879 |
-| 8 | SYDNEY SUNSET | 37 | 34 | 53,43 | -30,8 % | J.CLAUDIC | 40/119/22/1787 |
+| 11 | AUSTRALIAN ROMANCE | 4,6 | 3,4 | 5,30 | -13,3 % | T.TRULLIER | 24/40/106/545 |
+| 2 | SORELINO | 5,8 | 7,5 | 6,36 | -8,8 % | L.PLOMMEE | 36/77/1/1384 |
+| 1 | SATAR | 6,8 | 11 | 7,62 | -10,8 % | M.BETL | –/160/10/1502 |
+| 5 | ASALET | 7,1 | 7 | 8,16 | -13,0 % | D.SANTIAGO | 19/625/4169/2810 |
+| 10 | LILLY'S LIGHT | 8,9 | 7,1 | 10,62 | -16,2 % | A.MADAMET | 12/41/239/1359 |
+| 3 | NAGANO | 9,5 | 13 | 10,52 | -9,7 % | B.MARIE | 63/163/3832/4065 |
+| 7 | MISS HENGE | 14 | 13 | 19,39 | -27,8 % | F.VERON | 25/232/242/1643 |
+| 4 | AL PASO | 18 | 19 | 24,26 | -25,8 % | P.BAZIRE | 57/23/22/91 |
+| 6 | XTRAMOUR | 20 | 22 | 25,00 | -20,0 % | A.LEMAITRE | 10/69/86/1879 |
+| 9 | OCTOBRE ROSE | 21 | 16 | 29,02 | -27,6 % | C.PACAUT | 44/159/970/164 |
+| 8 | SYDNEY SUNSET | 37 | 34 | 52,66 | -29,7 % | J.CLAUDIC | 40/119/22/1787 |
 
 ### 5. PRIX DE LA BOUCLE D'EN BAS
 
