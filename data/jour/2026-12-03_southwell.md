@@ -12,18 +12,18 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | SOUTH SHORE | 1,7 | KIERAN SHOEMARK | 279/851/–/– |
-| 3 | ALONDRA | 9,5 | KIERAN O'NEILL | 373/–/–/– |
-| 7 | MATTICE | 9,5 | JASON HART | 492/–/–/– |
-| 5 | SAM'S HOPE | 11 | CIEREN FALLON | 258/–/–/– |
-| 8 | TEES SPIRIT | 11 | JACK GARRITTY | –/–/–/– |
-| 10 | GOT THE BOOTY | 11 | JOE LEAVY | –/528/–/– |
-| 2 | JAX EDGE | 18 | GINA MANGAN | –/–/–/– |
-| 11 | OPAL STORM | 28 | FAYE MCMANOMAN | –/–/–/– |
-| 1 | BLINKY | – | CAM HARDIE | –/–/–/– |
-| 6 | COURT DRIVE | – | CLIFFORD LEE | 250/–/–/– |
-| 9 | CASTAN | – | PAUL MULRENNAN | –/–/–/– |
-| 12 | POPULAR DREAM | – | JOANNA MASON | –/–/–/– |
+| 9 | CASTAN | 3,7 | PAUL MULRENNAN | –/–/–/– |
+| 4 | SOUTH SHORE | 6,3 | KIERAN SHOEMARK | 279/851/–/– |
+| 1 | BLINKY | 7,1 | CAM HARDIE | –/–/–/– |
+| 2 | JAX EDGE | 9,4 | GINA MANGAN | –/–/–/– |
+| 10 | GOT THE BOOTY | 10 | JOE LEAVY | –/528/–/– |
+| 8 | TEES SPIRIT | 13 | JACK GARRITTY | –/–/–/– |
+| 12 | POPULAR DREAM | 14 | JOANNA MASON | –/–/–/– |
+| 6 | COURT DRIVE | 14 | CLIFFORD LEE | 250/–/–/– |
+| 7 | MATTICE | 20 | JASON HART | 492/–/–/– |
+| 11 | OPAL STORM | 24 | FAYE MCMANOMAN | –/–/–/– |
+| 5 | SAM'S HOPE | 27 | CIEREN FALLON | 258/–/–/– |
+| 3 | ALONDRA | 30 | KIERAN O'NEILL | 373/–/–/– |
 
 ### 2. MAIDEN STAKES (CLASS 4)
 
@@ -31,13 +31,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | CASTING COACH | 1,1 | CALLUM RODRIGUEZ | 214/307/–/– |
-| 2 | GO FOR IT | 8,3 | SEAMUS CRONIN | –/–/–/– |
-| 1 | DUBAI JIMMY | 35 | CHRISTIAN HOWARTH | –/288/–/– |
-| 3 | APRICOT | 35 | CLIFFORD LEE | 250/–/–/– |
-| 6 | IRIS OLIVIA | 35 | ROWAN SCOTT | 509/561/–/79 |
-| 4 | BETTER YET | – | TOM EAVES | 486/–/–/– |
-| 7 | MIDNIGHT EMPRESS | – | JOANNA MASON | –/–/–/– |
+| 3 | APRICOT | 1,9 | CLIFFORD LEE | 250/–/–/– |
+| 6 | IRIS OLIVIA | 4,2 | ROWAN SCOTT | 509/561/–/79 |
+| 5 | CASTING COACH | 5,7 | CALLUM RODRIGUEZ | 214/307/–/– |
+| 4 | BETTER YET | 10 | TOM EAVES | 486/–/–/– |
+| 7 | MIDNIGHT EMPRESS | 19 | JOANNA MASON | –/–/–/– |
+| 1 | DUBAI JIMMY | 28 | CHRISTIAN HOWARTH | –/288/–/– |
+| 2 | GO FOR IT | 35 | SEAMUS CRONIN | –/–/–/– |
 
 ### 3. HANDICAP (CLASS 5)
 
@@ -45,16 +45,16 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | BONDI | 1,7 | ZAK WHEATLEY | –/–/–/– |
-| 7 | BRAVE LEADER | 1,7 | CIEREN FALLON | 258/288/–/– |
-| 1 | PAPPA LOUIS | – | ROB HORNBY | 441/–/–/– |
-| 2 | GANODIN | – | EDWARD GREATREX | 436/620/–/– |
-| 3 | MEET ME IN MERAKI | – | TOM EAVES | 486/–/–/– |
-| 5 | GOLSPIE | – | DYLAN HOGAN | –/–/–/– |
-| 6 | TORTURED SOUL | – | CLIFFORD LEE | 250/–/–/– |
-| 8 | CHESNEYS CHARM | – | ELLE-MAY CROOT | –/–/–/– |
-| 9 | LETMESEETHECOLTS | – | SHAY FARMER | –/424/–/– |
-| 10 | PARAONE | – | KIERAN O'NEILL | 373/–/–/– |
+| 7 | BRAVE LEADER | 2,6 | CIEREN FALLON | 258/288/–/– |
+| 5 | GOLSPIE | 4 | DYLAN HOGAN | –/–/–/– |
+| 6 | TORTURED SOUL | 8 | CLIFFORD LEE | 250/–/–/– |
+| 3 | MEET ME IN MERAKI | 9,8 | TOM EAVES | 486/–/–/– |
+| 2 | GANODIN | 14 | EDWARD GREATREX | 436/620/–/– |
+| 8 | CHESNEYS CHARM | 15 | ELLE-MAY CROOT | –/–/–/– |
+| 1 | PAPPA LOUIS | 15 | ROB HORNBY | 441/–/–/– |
+| 9 | LETMESEETHECOLTS | 23 | SHAY FARMER | –/424/–/– |
+| 4 | BONDI | 38 | ZAK WHEATLEY | –/–/–/– |
+| 10 | PARAONE | 79 | KIERAN O'NEILL | 373/–/–/– |
 
 ### 4. EBF NOVICE STAKES (CLASS 3)
 
@@ -62,17 +62,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | JAWEELL | 4,4 | CALLUM RODRIGUEZ | 214/289/–/510 |
-| 5 | NOBLE MARINER | 4,4 | CIEREN FALLON | 258/29/–/726 |
-| 6 | PENSELWOOD | 4,4 | RHYS CLUTTERBUCK | 407/–/–/– |
-| 8 | SEDDEEG | 4,4 | OISIN ORR | –/239/–/510 |
-| 10 | STEEL NATION | 4,4 | MEGAN SMITH | –/450/–/– |
-| 1 | BALMAIN | – | CONNOR PLANAS | –/104/–/50 |
-| 2 | CONSORTIUM | – | ROB HORNBY | 441/72/–/– |
-| 3 | EL MEQDAM | – | CLIFFORD LEE | 250/289/–/144 |
-| 7 | SAXON LAW | – | MARK WINN | –/841/–/– |
-| 9 | SIMPLY GEORGE | – | KIERAN SHOEMARK | 279/105/–/– |
-| 11 | PORT ELEONORA | – | GEORGE WOOD | –/448/–/4537 |
+| 4 | JAWEELL | 3,3 | CALLUM RODRIGUEZ | 214/289/–/510 |
+| 1 | BALMAIN | 4,3 | CONNOR PLANAS | –/104/–/50 |
+| 8 | SEDDEEG | 4,7 | OISIN ORR | –/239/–/510 |
+| 3 | EL MEQDAM | 5,5 | CLIFFORD LEE | 250/289/–/144 |
+| 5 | NOBLE MARINER | 11 | CIEREN FALLON | 258/29/–/726 |
+| 2 | CONSORTIUM | 22 | ROB HORNBY | 441/72/–/– |
+| 9 | SIMPLY GEORGE | 34 | KIERAN SHOEMARK | 279/105/–/– |
+| 10 | STEEL NATION | 46 | MEGAN SMITH | –/450/–/– |
+| 6 | PENSELWOOD | 52 | RHYS CLUTTERBUCK | 407/–/–/– |
+| 7 | SAXON LAW | 89 | MARK WINN | –/841/–/– |
+| 11 | PORT ELEONORA | 93 | GEORGE WOOD | –/448/–/4537 |
 
 ### 5. HANDICAP (CLASS 6) (DIV1)
 
@@ -80,16 +80,16 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | BURFORD BEAUTY | 2,6 | CIEREN FALLON | 258/561/–/– |
-| 6 | MYTHICAL ISLE | 2,6 | RHYS ELLIOTT | –/–/–/– |
-| 10 | AL SUIL EILE | 2,6 | TARYN LANGLEY | –/–/–/– |
-| 1 | KING OF YORK | – | KIERAN O'NEILL | 373/–/–/– |
-| 2 | TITAINIUM | – | OLIVER STAMMERS | 458/–/–/– |
-| 3 | IMOLA | – | CALLUM RODRIGUEZ | 214/–/–/– |
-| 4 | RELEVANT RANGE | – | ELLE-MAY CROOT | –/–/–/– |
-| 7 | KING OF CHARM | – | ALICE BOND | –/–/–/– |
-| 8 | CONCERT PARTY | – | CLIFFORD LEE | 250/230/–/– |
-| 9 | OSCAR'S SISTER | – | ROB HORNBY | 441/–/–/– |
+| 6 | MYTHICAL ISLE | 2,5 | RHYS ELLIOTT | –/–/–/– |
+| 2 | TITAINIUM | 3,8 | OLIVER STAMMERS | 458/–/–/– |
+| 3 | IMOLA | 6,3 | CALLUM RODRIGUEZ | 214/–/–/– |
+| 8 | CONCERT PARTY | 9 | CLIFFORD LEE | 250/230/–/– |
+| 5 | BURFORD BEAUTY | 15 | CIEREN FALLON | 258/561/–/– |
+| 10 | AL SUIL EILE | 25 | TARYN LANGLEY | –/–/–/– |
+| 1 | KING OF YORK | 30 | KIERAN O'NEILL | 373/–/–/– |
+| 7 | KING OF CHARM | 34 | ALICE BOND | –/–/–/– |
+| 9 | OSCAR'S SISTER | 37 | ROB HORNBY | 441/–/–/– |
+| 4 | RELEVANT RANGE | 42 | ELLE-MAY CROOT | –/–/–/– |
 
 ### 6. HANDICAP (CLASS 6) (DIV II)
 
@@ -97,15 +97,15 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | WILDE AND DANDY | 1,7 | JASON HART | 492/–/–/– |
-| 9 | HAVE YOU A MINUTE | 1,7 | CLIFFORD LEE | 250/–/–/– |
-| 1 | SYMPHONY OF JOY | – | JOE LEAVY | –/–/–/– |
-| 2 | UNDER THE SUN | – | KIERAN SHOEMARK | 279/288/–/– |
-| 3 | FOOLS RUSH IN | – | JAMES SULLIVAN | –/–/–/– |
-| 4 | KEATS HOUSE | – | JOANNA MASON | –/–/–/– |
-| 6 | SOAMES FORSYTE | – | DYLAN HOGAN | –/–/–/– |
-| 7 | TYPEFACE | – | EDWARD GREATREX | 436/620/–/– |
-| 8 | OILISA | – | RHYS ELLIOT | –/–/–/– |
+| 2 | UNDER THE SUN | 3 | KIERAN SHOEMARK | 279/288/–/– |
+| 4 | KEATS HOUSE | 4,1 | JOANNA MASON | –/–/–/– |
+| 5 | WILDE AND DANDY | 6,9 | JASON HART | 492/–/–/– |
+| 7 | TYPEFACE | 9 | EDWARD GREATREX | 436/620/–/– |
+| 3 | FOOLS RUSH IN | 10 | JAMES SULLIVAN | –/–/–/– |
+| 9 | HAVE YOU A MINUTE | 10 | CLIFFORD LEE | 250/–/–/– |
+| 6 | SOAMES FORSYTE | 15 | DYLAN HOGAN | –/–/–/– |
+| 1 | SYMPHONY OF JOY | 27 | JOE LEAVY | –/–/–/– |
+| 8 | OILISA | 37 | RHYS ELLIOT | –/–/–/– |
 
 ### 7. NOVICE STAKES (CLASS 4)
 
@@ -113,12 +113,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | ANNIE SIOUX | 3 | CIEREN FALLON | 258/–/–/– |
-| 6 | VERONIQUE | 4,2 | ROB HORNBY | 441/72/–/61 |
-| 1 | NOOZHAA | 5,2 | ROBBIE DOWNEY | –/449/–/510 |
-| 2 | EL PRESIDENTE | 7 | RHYS CLUTTERBUCK | 407/–/–/– |
-| 3 | SAVERNAKE | 7 | CAM HARDIE | –/–/–/– |
+| 1 | NOOZHAA | 1,7 | ROBBIE DOWNEY | –/449/–/510 |
+| 2 | EL PRESIDENTE | 4 | RHYS CLUTTERBUCK | 407/–/–/– |
+| 4 | ANNIE SIOUX | 8,4 | CIEREN FALLON | 258/–/–/– |
 | 5 | ARDANGEL | 10 | KIERAN SHOEMARK | 279/114/–/– |
+| 6 | VERONIQUE | 16 | ROB HORNBY | 441/72/–/61 |
+| 3 | SAVERNAKE | 27 | CAM HARDIE | –/–/–/– |
 
 ### 8. HANDICAP (CLASS 6)
 
@@ -126,19 +126,19 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 3 | ORANGE EMPEROR | 1,9 | KIERAN SHOEMARK | 279/105/–/– |
-| 2 | NAVONA GREY | 7,7 | JACK DACE | –/–/–/– |
-| 10 | TRIPLE P | 7,9 | DURAN FENTIMAN | –/451/–/– |
-| 1 | SUNDAY RIVER | 12 | SHAY FARMER | –/424/–/– |
-| 4 | COSMIC CLARETS | 12 | KIERAN O'NEILL | 373/–/–/– |
-| 7 | COOL DOC BOY | 12 | GEORGE WOOD | –/–/–/– |
-| 8 | LAVENDER BLOOM | 12 | CLIFFORD LEE | 250/–/–/– |
-| 13 | SPRINTING SPEED | 31 | JASON HART | 492/448/–/– |
-| 5 | MARCH OF TIME | 63 | GEORGE BASS | 367/884/–/– |
-| 6 | JENNY JEROME | – | ALISTAIR RAWLINSON | –/–/–/– |
-| 9 | HEAD FOR FREEDOM | – | JOANNA MASON | –/–/–/– |
-| 11 | MY MATE MACKLEY | – | TARYN LANGLEY | –/–/–/– |
-| 14 | ARC LA SHARI | – | JOE LEAVY | –/–/–/– |
+| 9 | HEAD FOR FREEDOM | 2,8 | JOANNA MASON | –/–/–/– |
+| 3 | ORANGE EMPEROR | 5,2 | KIERAN SHOEMARK | 279/105/–/– |
+| 11 | MY MATE MACKLEY | 8,5 | TARYN LANGLEY | –/–/–/– |
+| 13 | SPRINTING SPEED | 11 | JASON HART | 492/448/–/– |
+| 1 | SUNDAY RIVER | 11 | SHAY FARMER | –/424/–/– |
+| 7 | COOL DOC BOY | 13 | GEORGE WOOD | –/–/–/– |
+| 4 | COSMIC CLARETS | 16 | KIERAN O'NEILL | 373/–/–/– |
+| 5 | MARCH OF TIME | 20 | GEORGE BASS | 367/884/–/– |
+| 10 | TRIPLE P | 24 | DURAN FENTIMAN | –/451/–/– |
+| 2 | NAVONA GREY | 36 | JACK DACE | –/–/–/– |
+| 6 | JENNY JEROME | 51 | ALISTAIR RAWLINSON | –/–/–/– |
+| 8 | LAVENDER BLOOM | 53 | CLIFFORD LEE | 250/–/–/– |
+| 14 | ARC LA SHARI | 65 | JOE LEAVY | –/–/–/– |
 
 ### 9. HANDICAP (CLASS 6)
 
@@ -146,11 +146,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | HK FOURTEEN | 2,2 | DARRAGH O'SULLIVAN | –/–/–/– |
-| 3 | BLUE FORCE | 3,7 | CAM HARDIE | –/–/–/– |
-| 1 | WILLOLARUPI | 6,2 | ZAK WHEATLEY | –/–/–/– |
-| 4 | OUR PLANET | 6,2 | CIEREN FALLON | 258/288/–/– |
-| 6 | JESSE LUC | 18 | ROB HORNBY | 441/–/–/– |
-| 9 | HARRY WHODEANIE | 18 | KIERAN O'NEILL | 373/–/–/– |
-| 5 | FANTASY OBSESSOR | – | JASON HART | 492/–/–/– |
-| 7 | DELAGATE THIS LORD | – | BILLY GARRITTY | –/–/–/– |
+| 5 | FANTASY OBSESSOR | 1,6 | JASON HART | 492/–/–/– |
+| 4 | OUR PLANET | 5,5 | CIEREN FALLON | 258/288/–/– |
+| 1 | WILLOLARUPI | 7,6 | ZAK WHEATLEY | –/–/–/– |
+| 6 | JESSE LUC | 12 | ROB HORNBY | 441/–/–/– |
+| 2 | HK FOURTEEN | 17 | DARRAGH O'SULLIVAN | –/–/–/– |
+| 9 | HARRY WHODEANIE | 29 | KIERAN O'NEILL | 373/–/–/– |
+| 7 | DELAGATE THIS LORD | 30 | BILLY GARRITTY | –/–/–/– |
+| 3 | BLUE FORCE | 33 | CAM HARDIE | –/–/–/– |
