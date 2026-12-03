@@ -4,71 +4,71 @@
   "reunion": 3,
   "heure_depart": 1796303520000,
   "distance": 2700,
-  "scraped_at": "2026-12-03T13:58:52.384260+01:00",
-  "minutes_avant_depart": 13,
+  "scraped_at": "2026-12-03T14:02:52.373297+01:00",
+  "minutes_avant_depart": 9,
   "participants": [
     {
       "numPmu": 1,
       "nom": "RINASCERO",
-      "cote_live": 6.1,
+      "cote_live": 6.5,
       "cote_reference": 5.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796302724000
+      "timestamp_cote": 1796302962000
     },
     {
       "numPmu": 2,
       "nom": "ARNAY LE DUC",
-      "cote_live": 8.3,
+      "cote_live": 7.6,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796302724000
+      "timestamp_cote": 1796302962000
     },
     {
       "numPmu": 3,
       "nom": "STYLO",
-      "cote_live": 9.5,
+      "cote_live": 8.4,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796302724000
+      "timestamp_cote": 1796302962000
     },
     {
       "numPmu": 4,
       "nom": "CANOUANN",
-      "cote_live": 4.3,
+      "cote_live": 4.6,
       "cote_reference": 5.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796302724000
+      "timestamp_cote": 1796302962000
     },
     {
       "numPmu": 5,
       "nom": "LIVIN",
-      "cote_live": 18.0,
+      "cote_live": 16.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796302724000
+      "timestamp_cote": 1796302962000
     },
     {
       "numPmu": 6,
       "nom": "VINO SAURO",
-      "cote_live": 22.0,
+      "cote_live": 23.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796302724000
+      "timestamp_cote": 1796302962000
     },
     {
       "numPmu": 7,
       "nom": "MON RICIN",
-      "cote_live": 9.3,
+      "cote_live": 9.6,
       "cote_reference": 9.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796302724000
+      "timestamp_cote": 1796302962000
     },
     {
       "numPmu": 8,
@@ -77,34 +77,34 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796302724000
+      "timestamp_cote": 1796302962000
     },
     {
       "numPmu": 9,
       "nom": "NICLAS",
-      "cote_live": 28.0,
+      "cote_live": 26.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796302724000
+      "timestamp_cote": 1796302962000
     },
     {
       "numPmu": 10,
       "nom": "KOLUMBAN",
-      "cote_live": 12.0,
+      "cote_live": 11.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796302724000
+      "timestamp_cote": 1796302962000
     },
     {
       "numPmu": 11,
       "nom": "FAN DE CHOP",
-      "cote_live": 47.0,
+      "cote_live": 49.0,
       "cote_reference": 46.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796302724000
+      "timestamp_cote": 1796302962000
     },
     {
       "numPmu": 12,
@@ -113,7 +113,7 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796302724000
+      "timestamp_cote": 1796302962000
     }
   ],
   "hippodrome": "CHANTILLY",
@@ -205,6 +205,24 @@
         "9": 28.0,
         "10": 12.0,
         "11": 47.0,
+        "12": 11.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-03T14:02:52.373297+01:00",
+      "minutes_avant_depart": 9.132976166666667,
+      "cotes": {
+        "1": 6.5,
+        "2": 7.6,
+        "3": 8.4,
+        "4": 4.6,
+        "5": 16.0,
+        "6": 23.0,
+        "7": 9.6,
+        "8": 12.0,
+        "9": 26.0,
+        "10": 11.0,
+        "11": 49.0,
         "12": 11.0
       }
     }
