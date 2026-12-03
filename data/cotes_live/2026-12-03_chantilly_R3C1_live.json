@@ -4,71 +4,71 @@
   "reunion": 3,
   "heure_depart": 1796294520000,
   "distance": 1600,
-  "scraped_at": "2026-12-03T11:41:33.512301+01:00",
-  "minutes_avant_depart": 0,
+  "scraped_at": "2026-12-03T11:44:13.687067+01:00",
+  "minutes_avant_depart": -2,
   "participants": [
     {
       "numPmu": 1,
       "nom": "SULEO",
-      "cote_live": 7.3,
+      "cote_live": 6.1,
       "cote_reference": 5.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796294489000
+      "timestamp_cote": 1796294610000
     },
     {
       "numPmu": 2,
       "nom": "TASHARRAFNA",
-      "cote_live": 4.0,
+      "cote_live": 4.5,
       "cote_reference": 6.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796294489000
+      "timestamp_cote": 1796294610000
     },
     {
       "numPmu": 3,
       "nom": "GOLDEN RUN",
-      "cote_live": 15.0,
+      "cote_live": 14.0,
       "cote_reference": 8.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796294489000
+      "timestamp_cote": 1796294610000
     },
     {
       "numPmu": 4,
       "nom": "ACQUIRED",
-      "cote_live": 10.0,
+      "cote_live": 6.5,
       "cote_reference": 9.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796294489000
+      "timestamp_cote": 1796294610000
     },
     {
       "numPmu": 5,
       "nom": "CHANSON DOUCE",
-      "cote_live": 3.3,
+      "cote_live": 3.7,
       "cote_reference": 3.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796294489000
+      "timestamp_cote": 1796294610000
     },
     {
       "numPmu": 6,
       "nom": "VENETIAN TEMPLE",
-      "cote_live": 16.0,
+      "cote_live": 18.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796294489000
+      "timestamp_cote": 1796294610000
     },
     {
       "numPmu": 7,
       "nom": "JUICY LUCY",
-      "cote_live": 4.5,
+      "cote_live": 4.8,
       "cote_reference": 5.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796294489000
+      "timestamp_cote": 1796294610000
     }
   ],
   "hippodrome": "CHANTILLY",
@@ -266,6 +266,58 @@
         "5": 3.3,
         "6": 16.0,
         "7": 4.5
+      }
+    },
+    {
+      "scraped_at": "2026-12-03T11:42:13.697219+01:00",
+      "minutes_avant_depart": -0.22186519999999998,
+      "cotes": {
+        "1": 6.6,
+        "2": 4.0,
+        "3": 14.0,
+        "4": 10.0,
+        "5": 3.3,
+        "6": 17.0,
+        "7": 4.7
+      }
+    },
+    {
+      "scraped_at": "2026-12-03T11:42:53.551118+01:00",
+      "minutes_avant_depart": -0.8885335166666667,
+      "cotes": {
+        "1": 6.7,
+        "2": 4.2,
+        "3": 13.0,
+        "4": 9.9,
+        "5": 3.3,
+        "6": 18.0,
+        "7": 4.4
+      }
+    },
+    {
+      "scraped_at": "2026-12-03T11:43:33.897927+01:00",
+      "minutes_avant_depart": -1.5620241166666666,
+      "cotes": {
+        "1": 6.9,
+        "2": 4.1,
+        "3": 14.0,
+        "4": 9.1,
+        "5": 3.4,
+        "6": 18.0,
+        "7": 4.4
+      }
+    },
+    {
+      "scraped_at": "2026-12-03T11:44:13.687067+01:00",
+      "minutes_avant_depart": -2.2218708166666667,
+      "cotes": {
+        "1": 6.1,
+        "2": 4.5,
+        "3": 14.0,
+        "4": 6.5,
+        "5": 3.7,
+        "6": 18.0,
+        "7": 4.8
       }
     }
   ]
