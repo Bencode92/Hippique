@@ -79,22 +79,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DE LA BOUCLE D'EN BAS
 
-*14h12 · plat · 2700 m · 12 partants · cotes à T−29:48*
+*14h12 · plat · 2700 m · 12 partants · cotes à T−25:47*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | RINASCERO | 4,7 | 4,8 | 5,70 | -17,6 % | F.VALLE SKAR | 32/55/9/1640 |
-| 4 | CANOUANN | 4,9 | 5 | 4,73 | **+3,6 %** | C.LECOEUVRE | 13/163/–/5556 |
-| 7 | MON RICIN | 8,7 | 9,2 | 9,76 | -10,9 % | A.LEMAITRE | 10/46/81/74 |
-| 3 | STYLO | 8,8 | 7,4 | 11,54 | -23,7 % | M.GRANDIN | 3/625/3225/– |
-| 8 | QUALIAND | 11 | 10 | 12,33 | -10,8 % | A.MOLINS | 28/232/53/998 |
-| 12 | BEAUTIFUL MEMORY | 11 | 10 | 12,33 | -10,8 % | A.MADAMET | 12/374/8/982 |
-| 10 | KOLUMBAN | 13 | 14 | 17,08 | -23,9 % | B.MARIE | 63/166/3212/1515 |
-| 2 | ARNAY LE DUC | 15 | 14 | 20,21 | -25,8 % | C.CARBONI | 111/124/280/1733 |
-| 6 | VINO SAURO | 17 | 26 | 21,36 | -20,4 % | H.LEBOUC | 22/–/3532/5087 |
-| 9 | NICLAS | 17 | 16 | 22,34 | -23,9 % | A.VILCHIEN | 98/395/3493/1160 |
-| 5 | LIVIN | 26 | 26 | 36,48 | -28,7 % | L.PLOMMEE | 36/140/3793/3149 |
-| 11 | FAN DE CHOP | 41 | 44 | 65,42 | -37,3 % | X.BERGERON | 71/787/6/4902 |
+| 1 | RINASCERO | 4,5 | 4,8 | 5,40 | -16,7 % | F.VALLE SKAR | 32/55/9/1640 |
+| 4 | CANOUANN | 5,2 | 5 | 5,01 | **+3,7 %** | C.LECOEUVRE | 13/163/–/5556 |
+| 3 | STYLO | 8,7 | 7,4 | 11,31 | -23,1 % | M.GRANDIN | 3/625/3225/– |
+| 7 | MON RICIN | 9,1 | 9,2 | 9,79 | -7,0 % | A.LEMAITRE | 10/46/81/74 |
+| 2 | ARNAY LE DUC | 9,4 | 14 | 10,63 | -11,5 % | C.CARBONI | 111/124/280/1733 |
+| 10 | KOLUMBAN | 11 | 14 | 13,94 | -21,1 % | B.MARIE | 63/166/3212/1515 |
+| 8 | QUALIAND | 12 | 10 | 13,56 | -11,5 % | A.MOLINS | 28/232/53/998 |
+| 12 | BEAUTIFUL MEMORY | 13 | 10 | 14,89 | -12,7 % | A.MADAMET | 12/374/8/982 |
+| 6 | VINO SAURO | 21 | 26 | 29,73 | -29,4 % | H.LEBOUC | 22/–/3532/5087 |
+| 9 | NICLAS | 23 | 16 | 31,51 | -27,0 % | A.VILCHIEN | 98/395/3493/1160 |
+| 5 | LIVIN | 26 | 26 | 36,26 | -28,3 % | L.PLOMMEE | 36/140/3793/3149 |
+| 11 | FAN DE CHOP | 53 | 44 | 86,12 | -38,5 % | X.BERGERON | 71/787/6/4902 |
 
 ### 6. PRIX DE LA FORET DE CARNELLE
 
