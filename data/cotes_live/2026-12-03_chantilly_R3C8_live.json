@@ -4,98 +4,98 @@
   "reunion": 3,
   "heure_depart": 1796309820000,
   "distance": 2700,
-  "scraped_at": "2026-12-03T15:32:12.337837+01:00",
-  "minutes_avant_depart": 25,
+  "scraped_at": "2026-12-03T15:36:12.613591+01:00",
+  "minutes_avant_depart": 21,
   "participants": [
     {
       "numPmu": 1,
       "nom": "PACIFIC SKY",
-      "cote_live": 7.9,
+      "cote_live": 9.1,
       "cote_reference": 8.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308318000
+      "timestamp_cote": 1796308560000
     },
     {
       "numPmu": 2,
       "nom": "SUN ROCKET",
-      "cote_live": 21.0,
+      "cote_live": 18.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308318000
+      "timestamp_cote": 1796308560000
     },
     {
       "numPmu": 3,
       "nom": "EXCAVATE",
-      "cote_live": 9.4,
+      "cote_live": 9.3,
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308318000
+      "timestamp_cote": 1796308560000
     },
     {
       "numPmu": 4,
       "nom": "SAINTE MARTHE",
-      "cote_live": 6.6,
+      "cote_live": 5.8,
       "cote_reference": 6.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308318000
+      "timestamp_cote": 1796308560000
     },
     {
       "numPmu": 5,
       "nom": "FRAYA MAS",
-      "cote_live": 14.0,
+      "cote_live": 16.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308318000
+      "timestamp_cote": 1796308560000
     },
     {
       "numPmu": 6,
       "nom": "ASTRAL DREAM",
-      "cote_live": 6.7,
+      "cote_live": 7.2,
       "cote_reference": 6.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308318000
+      "timestamp_cote": 1796308560000
     },
     {
       "numPmu": 7,
       "nom": "EXELMANS",
-      "cote_live": 3.1,
+      "cote_live": 3.3,
       "cote_reference": 3.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796308318000
+      "timestamp_cote": 1796308560000
     },
     {
       "numPmu": 8,
       "nom": "MANAMA GOLD",
-      "cote_live": 13.0,
+      "cote_live": 11.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308318000
+      "timestamp_cote": 1796308560000
     },
     {
       "numPmu": 9,
       "nom": "FRENCH EXPRESS",
-      "cote_live": 13.0,
+      "cote_live": 12.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308318000
+      "timestamp_cote": 1796308560000
     },
     {
       "numPmu": 10,
       "nom": "ALPHA BOREAL",
-      "cote_live": 39.0,
+      "cote_live": 34.0,
       "cote_reference": 39.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308318000
+      "timestamp_cote": 1796308560000
     }
   ],
   "hippodrome": "CHANTILLY",
@@ -130,6 +130,22 @@
         "8": 13.0,
         "9": 13.0,
         "10": 39.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-03T15:36:12.613591+01:00",
+      "minutes_avant_depart": 20.799376133333332,
+      "cotes": {
+        "1": 9.1,
+        "2": 18.0,
+        "3": 9.3,
+        "4": 5.8,
+        "5": 16.0,
+        "6": 7.2,
+        "7": 3.3,
+        "8": 11.0,
+        "9": 12.0,
+        "10": 34.0
       }
     }
   ]

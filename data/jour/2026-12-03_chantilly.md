@@ -139,17 +139,17 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX DE LA BOUCLE D'EN HAUT
 
-*15h57 · plat · 2700 m · 10 partants · cotes à T−24:48*
+*15h57 · plat · 2700 m · 10 partants · cotes à T−20:47*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 7 | EXELMANS | 3,1 | 5,8 | 3,31 | -6,2 % | E.CORALLO | 59/7/144/387 |
-| 4 | SAINTE MARTHE | 6,6 | 9,4 | 7,43 | -11,1 % | T.TRULLIER | 24/40/11/5 |
-| 6 | ASTRAL DREAM | 6,7 | 3,3 | 7,38 | -9,3 % | M.FAVRIAUX | 54/3/3341/11 |
-| 1 | PACIFIC SKY | 7,9 | 7,2 | 9,96 | -20,7 % | C.COLLET-VIDAL | 107/146/5/17 |
-| 3 | EXCAVATE | 9,4 | 4,5 | 11,69 | -19,6 % | S.PASQUIER 1er | 20/46/182/324 |
-| 8 | MANAMA GOLD | 13 | 36 | 15,29 | -15,0 % | C.LECOEUVRE | 13/121/488/4717 |
-| 9 | FRENCH EXPRESS | 13 | 16 | 15,29 | -15,0 % | T.BACHELOT | 16/17/10/536 |
-| 5 | FRAYA MAS | 14 | 33 | 16,67 | -16,0 % | M.GRANDIN | 3/154/41/927 |
-| 2 | SUN ROCKET | 21 | 19 | 26,69 | -21,3 % | D.SANTIAGO | 19/73/168/234 |
-| 10 | ALPHA BOREAL | 39 | 31 | 59,01 | -33,9 % | F.VERON | 25/232/–/4024 |
+| 7 | EXELMANS | 3,3 | 5,8 | 3,51 | -6,1 % | E.CORALLO | 59/7/144/387 |
+| 4 | SAINTE MARTHE | 5,8 | 9,4 | 6,40 | -9,4 % | T.TRULLIER | 24/40/11/5 |
+| 6 | ASTRAL DREAM | 7,2 | 3,3 | 8,01 | -10,1 % | M.FAVRIAUX | 54/3/3341/11 |
+| 1 | PACIFIC SKY | 9,1 | 7,2 | 11,24 | -19,0 % | C.COLLET-VIDAL | 107/146/5/17 |
+| 3 | EXCAVATE | 9,3 | 4,5 | 11,53 | -19,3 % | S.PASQUIER 1er | 20/46/182/324 |
+| 8 | MANAMA GOLD | 11 | 36 | 12,56 | -12,4 % | C.LECOEUVRE | 13/121/488/4717 |
+| 9 | FRENCH EXPRESS | 12 | 16 | 13,91 | -13,7 % | T.BACHELOT | 16/17/10/536 |
+| 5 | FRAYA MAS | 16 | 33 | 19,46 | -17,8 % | M.GRANDIN | 3/154/41/927 |
+| 2 | SUN ROCKET | 18 | 19 | 22,31 | -19,3 % | D.SANTIAGO | 19/73/168/234 |
+| 10 | ALPHA BOREAL | 34 | 31 | 50,57 | -32,8 % | F.VERON | 25/232/–/4024 |
