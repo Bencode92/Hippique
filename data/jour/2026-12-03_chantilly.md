@@ -79,22 +79,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DE LA BOUCLE D'EN BAS
 
-*14h12 · plat · 2700 m · 12 partants · cotes à T−2:28*
+*14h12 · plat · 2700 m · 12 partants · cotes à T−0:28*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 4 | CANOUANN | 4,7 | 5 | 4,96 | -5,2 % | C.LECOEUVRE | 13/163/–/5556 |
-| 2 | ARNAY LE DUC | 7,6 | 14 | 8,31 | -8,6 % | C.CARBONI | 111/124/280/1733 |
-| 7 | MON RICIN | 7,9 | 9,2 | 8,69 | -9,1 % | A.LEMAITRE | 10/46/81/74 |
-| 12 | BEAUTIFUL MEMORY | 8,4 | 10 | 8,25 | **+1,9 %** | A.MADAMET | 12/374/8/982 |
-| 1 | RINASCERO | 9 | 4,8 | 10,81 | -16,8 % | F.VALLE SKAR | 32/55/9/1640 |
-| 3 | STYLO | 9,3 | 7,4 | 12,26 | -24,1 % | M.GRANDIN | 3/625/3225/– |
-| 10 | KOLUMBAN | 11 | 14 | 13,96 | -21,2 % | B.MARIE | 63/166/3212/1515 |
-| 5 | LIVIN | 14 | 26 | 18,55 | -24,5 % | L.PLOMMEE | 36/140/3793/3149 |
-| 8 | QUALIAND | 14 | 10 | 15,54 | -9,9 % | A.MOLINS | 28/232/53/998 |
-| 9 | NICLAS | 22 | 16 | 29,98 | -26,6 % | A.VILCHIEN | 98/395/3493/1160 |
-| 6 | VINO SAURO | 25 | 26 | 36,39 | -31,3 % | H.LEBOUC | 22/–/3532/5087 |
-| 11 | FAN DE CHOP | 53 | 44 | 86,23 | -38,5 % | X.BERGERON | 71/787/6/4902 |
+| 4 | CANOUANN | 5,3 | 5 | 5,71 | -7,2 % | C.LECOEUVRE | 13/163/–/5556 |
+| 2 | ARNAY LE DUC | 7,1 | 14 | 7,76 | -8,5 % | C.CARBONI | 111/124/280/1733 |
+| 12 | BEAUTIFUL MEMORY | 7,2 | 10 | 6,98 | **+3,1 %** | A.MADAMET | 12/374/8/982 |
+| 7 | MON RICIN | 7,9 | 9,2 | 8,77 | -9,9 % | A.LEMAITRE | 10/46/81/74 |
+| 3 | STYLO | 8,1 | 7,4 | 10,51 | -22,9 % | M.GRANDIN | 3/625/3225/– |
+| 5 | LIVIN | 10 | 26 | 11,54 | -13,4 % | L.PLOMMEE | 36/140/3793/3149 |
+| 1 | RINASCERO | 11 | 4,8 | 13,81 | -20,4 % | F.VALLE SKAR | 32/55/9/1640 |
+| 10 | KOLUMBAN | 12 | 14 | 15,61 | -23,1 % | B.MARIE | 63/166/3212/1515 |
+| 8 | QUALIAND | 14 | 10 | 15,68 | -10,7 % | A.MOLINS | 28/232/53/998 |
+| 9 | NICLAS | 23 | 16 | 31,84 | -27,8 % | A.VILCHIEN | 98/395/3493/1160 |
+| 6 | VINO SAURO | 30 | 26 | 43,10 | -30,4 % | H.LEBOUC | 22/–/3532/5087 |
+| 11 | FAN DE CHOP | 68 | 44 | 113,47 | -40,1 % | X.BERGERON | 71/787/6/4902 |
 
 ### 6. PRIX DE LA FORET DE CARNELLE
 
