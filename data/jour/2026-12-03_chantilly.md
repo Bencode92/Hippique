@@ -43,22 +43,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX DE LA VIEILLE ROUTE
 
-*12h52 · plat · 1300 m · 12 partants · cotes à T−29:46*
+*12h52 · plat · 1300 m · 12 partants · cotes à T−25:46*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | INTERACTIV | 3,3 | 6,7 | 3,57 | -7,5 % | J.MOUTARD | 42/73/3320/189 |
-| 10 | ZEROSTRESS | 5,2 | 6,4 | 5,42 | -4,1 % | T.BACHELOT | 16/163/3225/1820 |
-| 2 | CROWDFUNDING | 7,2 | 5,6 | 8,51 | -15,4 % | H.BOUTIN | 17/33/73/21 |
-| 7 | HERACLES | 7,3 | 6,8 | 8,65 | -15,6 % | L.POGGIONOVO | 75/71/1400/1594 |
-| 8 | BREIZHY BOY | 8 | 5,7 | 9,22 | -13,2 % | F.LEFEBVRE | 46/28/166/675 |
-| 9 | ANDARTIS | 17 | 12 | 20,93 | -18,8 % | M.VELON | 27/121/3252/727 |
-| 1 | SIR DAVID | 22 | 17 | 31,48 | -30,1 % | A.CRASTUS | 15/42/3/– |
-| 12 | KIMBIA | 24 | 10 | 37,39 | -35,8 % | J.CLAUDIC | 40/23/881/2382 |
-| 5 | RASCAL RECKNELL | 31 | 29 | 40,62 | -23,7 % | A.LEMAITRE | 10/42/254/223 |
-| 6 | BACKES | 33 | 20 | 41,57 | -20,6 % | A.MADAMET | 12/227/–/4334 |
-| 4 | BANOU | 39 | 64 | 57,40 | -32,1 % | A.GUILLOTEAU | 270/708/3265/3462 |
-| 11 | MATERIAL GIRL | 54 | 161 | 76,17 | -29,1 % | A.HAMELIN | 23/177/213/2062 |
+| 3 | INTERACTIV | 3,7 | 6,7 | 4,01 | -7,6 % | J.MOUTARD | 42/73/3320/189 |
+| 2 | CROWDFUNDING | 5,2 | 5,6 | 5,86 | -11,2 % | H.BOUTIN | 17/33/73/21 |
+| 10 | ZEROSTRESS | 5,3 | 6,4 | 5,53 | -4,1 % | T.BACHELOT | 16/163/3225/1820 |
+| 7 | HERACLES | 8,2 | 6,8 | 9,89 | -17,1 % | L.POGGIONOVO | 75/71/1400/1594 |
+| 8 | BREIZHY BOY | 8,3 | 5,7 | 9,61 | -13,6 % | F.LEFEBVRE | 46/28/166/675 |
+| 9 | ANDARTIS | 18 | 12 | 22,33 | -19,4 % | M.VELON | 27/121/3252/727 |
+| 1 | SIR DAVID | 20 | 17 | 28,15 | -29,0 % | A.CRASTUS | 15/42/3/– |
+| 12 | KIMBIA | 24 | 10 | 37,33 | -35,7 % | J.CLAUDIC | 40/23/881/2382 |
+| 5 | RASCAL RECKNELL | 30 | 29 | 39,09 | -23,3 % | A.LEMAITRE | 10/42/254/223 |
+| 6 | BACKES | 31 | 20 | 38,70 | -19,9 % | A.MADAMET | 12/227/–/4334 |
+| 4 | BANOU | 47 | 64 | 70,37 | -33,2 % | A.GUILLOTEAU | 270/708/3265/3462 |
+| 11 | MATERIAL GIRL | 51 | 161 | 71,51 | -28,7 % | A.HAMELIN | 23/177/213/2062 |
 
 ### 4. PRIX DE LA PLACE COLBERT
 
