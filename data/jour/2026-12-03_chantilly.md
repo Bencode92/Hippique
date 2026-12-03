@@ -1,6 +1,6 @@
 # CHANTILLY — 03/12/2026
 
-8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -24,22 +24,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 2. PRIX DE LA COUR DES PRINCES
 
-*12h17 · plat · 1900 m · 12 partants · cotes de l'extraction*
+*12h17 · plat · 1900 m · 12 partants · cotes à T−29:26*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 10 | STELLA DU ORO | 4,5 | 5,78 | -22,1 % | M.BARZALONA 3e | 1/11/100/106 |
-| 5 | TREVILLY | 8,2 | 9,34 | -12,2 % | A.MOLINS | 28/93/735/1881 |
-| 11 | TAKERYA | 9,2 | 11,16 | -17,5 % | A.MADAMET | 12/63/139/– |
-| 7 | SODA ZABEEL | 9,4 | 10,49 | -10,4 % | A.LEMAITRE | 10/122/400/107 |
-| 3 | MEMORY | 9,8 | 11,02 | -11,0 % | S.PASQUIER | 20/77/3/1855 |
-| 1 | MIA LOT | 9,9 | 13,02 | -23,9 % | M.VELON | 27/92/40/1125 |
-| 6 | PACTIMACE | 10 | 12,30 | -18,7 % | T.PICCONE | 9/50/34/52 |
-| 9 | CHILL Y FLAMA | 11 | 13,76 | -20,1 % | M.PROTTI | 29/6/1685/149 |
-| 8 | COCO VANILLE | 14 | 15,27 | -8,3 % | L.MABROUK | 208/10/29/1636 |
-| 12 | SUNDARA | 14 | 19,60 | -28,6 % | M.GRANDIN | 3/89/1425/1679 |
-| 4 | MY WAY | 27 | 35,65 | -24,3 % | H.LEBOUC | 22/89/1990/579 |
-| 2 | GAME OF STARS | 41 | 62,47 | -34,4 % | G.MEURY | 73/163/3305/2594 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 11 | TAKERYA | 5 | 9,2 | 5,66 | -11,7 % | A.MADAMET | 12/63/139/– |
+| 10 | STELLA DU ORO | 5,2 | 4,5 | 6,15 | -15,5 % | M.BARZALONA 3e | 1/11/100/106 |
+| 12 | SUNDARA | 7,6 | 14 | 8,76 | -13,3 % | M.GRANDIN | 3/89/1425/1679 |
+| 3 | MEMORY | 9,1 | 9,8 | 10,11 | -10,0 % | S.PASQUIER | 20/77/3/1855 |
+| 5 | TREVILLY | 9,2 | 8,2 | 10,69 | -13,9 % | A.MOLINS | 28/93/735/1881 |
+| 7 | SODA ZABEEL | 11 | 9,4 | 13,77 | -20,1 % | A.LEMAITRE | 10/122/400/107 |
+| 9 | CHILL Y FLAMA | 13 | 11 | 16,76 | -22,5 % | M.PROTTI | 29/6/1685/149 |
+| 1 | MIA LOT | 16 | 9,9 | 21,91 | -27,0 % | M.VELON | 27/92/40/1125 |
+| 6 | PACTIMACE | 16 | 10 | 20,43 | -21,7 % | T.PICCONE | 9/50/34/52 |
+| 8 | COCO VANILLE | 19 | 14 | 23,83 | -20,3 % | L.MABROUK | 208/10/29/1636 |
+| 2 | GAME OF STARS | 27 | 41 | 35,67 | -24,3 % | G.MEURY | 73/163/3305/2594 |
+| 4 | MY WAY | 30 | 27 | 40,19 | -25,4 % | H.LEBOUC | 22/89/1990/579 |
 
 ### 3. PRIX DE LA VIEILLE ROUTE
 
