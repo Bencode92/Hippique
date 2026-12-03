@@ -1,6 +1,6 @@
 # CHANTILLY — 03/12/2026
 
-8 courses. 7 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 8 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -139,17 +139,17 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX DE LA BOUCLE D'EN HAUT
 
-*15h57 · plat · 2700 m · 10 partants · cotes de l'extraction*
+*15h57 · plat · 2700 m · 10 partants · cotes à T−29:27*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 6 | ASTRAL DREAM | 3,3 | 3,75 | -12,0 % | M.FAVRIAUX | 54/3/3341/11 |
-| 3 | EXCAVATE | 4,5 | 4,81 | -6,4 % | S.PASQUIER 1er | 20/46/182/324 |
-| 7 | EXELMANS | 5,8 | 6,49 | -10,6 % | E.CORALLO | 59/7/144/387 |
-| 1 | PACIFIC SKY | 7,2 | 8,87 | -18,9 % | C.COLLET-VIDAL | 107/146/5/17 |
-| 4 | SAINTE MARTHE | 9,4 | 12,14 | -22,6 % | T.TRULLIER | 24/40/11/5 |
-| 9 | FRENCH EXPRESS | 16 | 21,19 | -24,5 % | T.BACHELOT | 16/17/10/536 |
-| 2 | SUN ROCKET | 19 | 23,63 | -19,6 % | D.SANTIAGO | 19/73/168/234 |
-| 10 | ALPHA BOREAL | 31 | 45,36 | -31,7 % | F.VERON | 25/232/–/4024 |
-| 5 | FRAYA MAS | 33 | 48,67 | -32,2 % | M.GRANDIN | 3/154/41/927 |
-| 8 | MANAMA GOLD | 36 | 53,65 | -32,9 % | C.LECOEUVRE | 13/121/488/4717 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 7 | EXELMANS | 3 | 5,8 | 3,20 | -6,1 % | E.CORALLO | 59/7/144/387 |
+| 4 | SAINTE MARTHE | 6,5 | 9,4 | 7,28 | -10,8 % | T.TRULLIER | 24/40/11/5 |
+| 6 | ASTRAL DREAM | 6,6 | 3,3 | 7,24 | -8,9 % | M.FAVRIAUX | 54/3/3341/11 |
+| 1 | PACIFIC SKY | 8,5 | 7,2 | 10,37 | -18,0 % | C.COLLET-VIDAL | 107/146/5/17 |
+| 3 | EXCAVATE | 8,8 | 4,5 | 10,80 | -18,5 % | S.PASQUIER 1er | 20/46/182/324 |
+| 9 | FRENCH EXPRESS | 12 | 16 | 13,90 | -13,7 % | T.BACHELOT | 16/17/10/536 |
+| 5 | FRAYA MAS | 14 | 33 | 16,64 | -15,9 % | M.GRANDIN | 3/154/41/927 |
+| 8 | MANAMA GOLD | 16 | 36 | 19,44 | -17,7 % | C.LECOEUVRE | 13/121/488/4717 |
+| 2 | SUN ROCKET | 25 | 19 | 32,54 | -23,2 % | D.SANTIAGO | 19/73/168/234 |
+| 10 | ALPHA BOREAL | 39 | 31 | 58,89 | -33,8 % | F.VERON | 25/232/–/4024 |
