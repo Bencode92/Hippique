@@ -1,6 +1,6 @@
 # CHANTILLY — 03/12/2026
 
-8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 7 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -98,44 +98,44 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DE LA FORET DE CARNELLE
 
-*14h47 · plat · 2700 m · 13 partants · cotes à T−2:27*
+*14h47 · plat · 2700 m · 13 partants · cotes à T−0:28*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 10 | SUCCESS STORY | 4,8 | 5,3 | 5,96 | -19,5 % | T.BACHELOT | 16/35/15/369 |
-| 7 | MAESTRO CHOP | 5,6 | 4,7 | 6,83 | -18,0 % | T.PICCONE | 9/261/6/1477 |
-| 2 | AND WE DANCED | 7 | 10 | 8,13 | -13,9 % | A.LEMAITRE | 10/447/1714/3377 |
-| 3 | SECULIER | 7,1 | 12 | 7,75 | -8,4 % | F.LEFEBVRE | 46/28/42/86 |
-| 8 | LANDARYNA | 10 | 5,8 | 12,03 | -16,9 % | A.DUQUESNOY | 122/126/180/239 |
-| 9 | L'ENNEMI | 10 | 21 | 10,15 | -1,5 % | W.LEVESQUE | 88/206/10/4549 |
-| 5 | DREAM IN NORMANDY | 14 | 10 | 17,86 | -21,6 % | J.CLAUDIC | 40/86/28/2284 |
-| 4 | MONTE CINTO | 15 | 11 | 16,92 | -11,3 % | D.SANTIAGO | 19/435/4069/1066 |
-| 13 | ROSE DIAMANT | 18 | 23 | 22,90 | -21,4 % | S.TISON | 108/310/366/509 |
-| 6 | CHARLES LEGEND | 23 | 16 | 34,16 | -32,7 % | M.FAVRIAUX | 54/385/929/885 |
-| 11 | PENNYWELL | 46 | 61 | 57,55 | -20,1 % | L.BOISSEAU | 37/413/2707/1163 |
-| 12 | KUNGSLAND | 75 | 53 | 97,03 | -22,7 % | X.BERGERON | 71/310/940/509 |
-| 1 | CHERE TRESOR | 84 | 61 | 114,33 | -26,5 % | C.COLLET-VIDAL | 107/499/534/1451 |
+| 10 | SUCCESS STORY | 4,3 | 5,3 | 5,31 | -19,0 % | T.BACHELOT | 16/35/15/369 |
+| 7 | MAESTRO CHOP | 6,5 | 4,7 | 7,83 | -17,0 % | T.PICCONE | 9/261/6/1477 |
+| 3 | SECULIER | 7,3 | 12 | 8,06 | -9,4 % | F.LEFEBVRE | 46/28/42/86 |
+| 2 | AND WE DANCED | 7,4 | 10 | 9,51 | -22,2 % | A.LEMAITRE | 10/447/1714/3377 |
+| 9 | L'ENNEMI | 10 | 21 | 10,23 | -2,2 % | W.LEVESQUE | 88/206/10/4549 |
+| 6 | CHARLES LEGEND | 11 | 16 | 13,90 | -20,9 % | M.FAVRIAUX | 54/385/929/885 |
+| 8 | LANDARYNA | 11 | 5,8 | 13,56 | -18,9 % | A.DUQUESNOY | 122/126/180/239 |
+| 5 | DREAM IN NORMANDY | 14 | 10 | 18,00 | -22,2 % | J.CLAUDIC | 40/86/28/2284 |
+| 4 | MONTE CINTO | 18 | 11 | 21,05 | -14,5 % | D.SANTIAGO | 19/435/4069/1066 |
+| 13 | ROSE DIAMANT | 20 | 23 | 26,07 | -23,3 % | S.TISON | 108/310/366/509 |
+| 11 | PENNYWELL | 44 | 61 | 55,22 | -20,3 % | L.BOISSEAU | 37/413/2707/1163 |
+| 12 | KUNGSLAND | 81 | 53 | 105,82 | -23,5 % | X.BERGERON | 71/310/940/509 |
+| 1 | CHERE TRESOR | 101 | 61 | 138,98 | -27,3 % | C.COLLET-VIDAL | 107/499/534/1451 |
 
 ### 7. PRIX DE L'ALLEE SANS SOUCIS
 
-*15h22 · plat · 2700 m · 14 partants · cotes de l'extraction*
+*15h22 · plat · 2700 m · 14 partants · cotes à T−29:48*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 1 | FIRST CREATION | 5,1 | 6,28 | -18,7 % | A.CRASTUS | 15/314/47/1086 |
-| 14 | SPRING WAY | 5,6 | 5,26 | **+6,5 %** | H.LEBOUC | 22/125/1366/4527 |
-| 10 | MY DARLING | 6,9 | 8,11 | -15,0 % | D.SANTIAGO | 19/463/1990/1266 |
-| 7 | HADYA | 7,4 | 8,30 | -10,9 % | A.HAMELIN | 23/197/317/2441 |
-| 8 | MAC LA TAMBOUILLE | 10 | 11,47 | -12,8 % | H.JOURNIAC | 41/77/215/267 |
-| 3 | POTTER NICOLIERE | 13 | 18,29 | -28,9 % | J.MOUTARD | 42/446/1782/1068 |
-| 11 | MONSIEUR GEORGE | 13 | 17,06 | -23,8 % | D.PROVOST | 33/170/2585/3853 |
-| 2 | BIALYSTOK | 18 | 24,98 | -27,9 % | A.NICCO | 158/213/168/4297 |
-| 4 | ROMAN SKIES | 20 | 26,96 | -25,8 % | T.TRULLIER | 24/52/1549/431 |
-| 9 | STARLIGHT | 24 | 27,74 | -13,5 % | L.PLOMMEE | 36/379/207/1326 |
-| 5 | CAMELOR | 33 | 50,04 | -34,0 % | P.CHEYER | 101/538/7/1837 |
-| 12 | BETISE | 37 | 51,75 | -28,5 % | T.PICCONE | 9/629/515/2600 |
-| 13 | ANGE NOIR PELEM | 37 | 54,24 | -31,8 % | M.VELON 5e | 27/28/973/1202 |
-| 6 | GO FOR IT | 92 | 137,16 | -32,9 % | L.GROSSO | 134/538/1209/1837 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 7 | HADYA | 5,5 | 7,4 | 5,95 | -7,5 % | A.HAMELIN | 23/197/317/2441 |
+| 1 | FIRST CREATION | 5,9 | 5,1 | 7,05 | -16,3 % | A.CRASTUS | 15/314/47/1086 |
+| 11 | MONSIEUR GEORGE | 9,5 | 13 | 12,01 | -20,9 % | D.PROVOST | 33/170/2585/3853 |
+| 14 | SPRING WAY | 10 | 5,6 | 11,22 | -10,9 % | H.LEBOUC | 22/125/1366/4527 |
+| 9 | STARLIGHT | 11 | 24 | 10,53 | **+4,5 %** | L.PLOMMEE | 36/379/207/1326 |
+| 10 | MY DARLING | 12 | 6,9 | 15,11 | -20,6 % | D.SANTIAGO | 19/463/1990/1266 |
+| 4 | ROMAN SKIES | 14 | 20 | 18,95 | -26,1 % | T.TRULLIER | 24/52/1549/431 |
+| 2 | BIALYSTOK | 15 | 18 | 20,55 | -27,0 % | A.NICCO | 158/213/168/4297 |
+| 3 | POTTER NICOLIERE | 16 | 13 | 23,79 | -32,7 % | J.MOUTARD | 42/446/1782/1068 |
+| 8 | MAC LA TAMBOUILLE | 16 | 10 | 19,32 | -17,2 % | H.JOURNIAC | 41/77/215/267 |
+| 5 | CAMELOR | 20 | 33 | 26,22 | -23,7 % | P.CHEYER | 101/538/7/1837 |
+| 12 | BETISE | 20 | 37 | 23,92 | -16,4 % | T.PICCONE | 9/629/515/2600 |
+| 13 | ANGE NOIR PELEM | 22 | 37 | 32,09 | -31,4 % | M.VELON 5e | 27/28/973/1202 |
+| 6 | GO FOR IT | 34 | 92 | 47,95 | -29,1 % | L.GROSSO | 134/538/1209/1837 |
 
 ### 8. PRIX DE LA BOUCLE D'EN HAUT
 
