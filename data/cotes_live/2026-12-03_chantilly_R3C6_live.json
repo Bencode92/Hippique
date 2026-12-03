@@ -4,80 +4,80 @@
   "reunion": 3,
   "heure_depart": 1796305920000,
   "distance": 2700,
-  "scraped_at": "2026-12-03T14:42:52.285469+01:00",
-  "minutes_avant_depart": 9,
+  "scraped_at": "2026-12-03T14:46:52.975275+01:00",
+  "minutes_avant_depart": 5,
   "participants": [
     {
       "numPmu": 1,
       "nom": "CHERE TRESOR",
-      "cote_live": 67.0,
+      "cote_live": 80.0,
       "cote_reference": 62.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796305361000
+      "timestamp_cote": 1796305603000
     },
     {
       "numPmu": 2,
       "nom": "AND WE DANCED",
-      "cote_live": 8.3,
+      "cote_live": 6.6,
       "cote_reference": 9.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796305361000
+      "timestamp_cote": 1796305603000
     },
     {
       "numPmu": 3,
       "nom": "SECULIER",
-      "cote_live": 9.7,
+      "cote_live": 9.3,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796305361000
+      "timestamp_cote": 1796305603000
     },
     {
       "numPmu": 4,
       "nom": "MONTE CINTO",
-      "cote_live": 17.0,
+      "cote_live": 19.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796305361000
+      "timestamp_cote": 1796305603000
     },
     {
       "numPmu": 5,
       "nom": "DREAM IN NORMANDY",
-      "cote_live": 15.0,
+      "cote_live": 13.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796305361000
+      "timestamp_cote": 1796305603000
     },
     {
       "numPmu": 6,
       "nom": "CHARLES LEGEND",
-      "cote_live": 18.0,
+      "cote_live": 20.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796305361000
+      "timestamp_cote": 1796305603000
     },
     {
       "numPmu": 7,
       "nom": "MAESTRO CHOP",
-      "cote_live": 4.0,
+      "cote_live": 5.1,
       "cote_reference": 5.0,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1796305361000
+      "favoris": false,
+      "timestamp_cote": 1796305603000
     },
     {
       "numPmu": 8,
       "nom": "LANDARYNA",
-      "cote_live": 12.0,
+      "cote_live": 10.0,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796305361000
+      "timestamp_cote": 1796305603000
     },
     {
       "numPmu": 9,
@@ -86,34 +86,34 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796305361000
+      "timestamp_cote": 1796305603000
     },
     {
       "numPmu": 10,
       "nom": "SUCCESS STORY",
-      "cote_live": 5.2,
+      "cote_live": 4.7,
       "cote_reference": 6.1,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1796305361000
+      "favoris": true,
+      "timestamp_cote": 1796305603000
     },
     {
       "numPmu": 11,
       "nom": "PENNYWELL",
-      "cote_live": 30.0,
+      "cote_live": 41.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796305361000
+      "timestamp_cote": 1796305603000
     },
     {
       "numPmu": 12,
       "nom": "KUNGSLAND",
-      "cote_live": 67.0,
+      "cote_live": 71.0,
       "cote_reference": 62.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796305361000
+      "timestamp_cote": 1796305603000
     },
     {
       "numPmu": 13,
@@ -122,7 +122,7 @@
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796305361000
+      "timestamp_cote": 1796305603000
     }
   ],
   "hippodrome": "CHANTILLY",
@@ -238,6 +238,44 @@
         "10": 5.2,
         "11": 30.0,
         "12": 67.0,
+        "13": 17.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-03T14:46:12.665784+01:00",
+      "minutes_avant_depart": 5.79952105,
+      "cotes": {
+        "1": 78.0,
+        "2": 6.6,
+        "3": 10.0,
+        "4": 20.0,
+        "5": 15.0,
+        "6": 22.0,
+        "7": 4.9,
+        "8": 10.0,
+        "9": 10.0,
+        "10": 4.4,
+        "11": 41.0,
+        "12": 69.0,
+        "13": 17.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-03T14:46:52.975275+01:00",
+      "minutes_avant_depart": 5.1249238,
+      "cotes": {
+        "1": 80.0,
+        "2": 6.6,
+        "3": 9.3,
+        "4": 19.0,
+        "5": 13.0,
+        "6": 20.0,
+        "7": 5.1,
+        "8": 10.0,
+        "9": 10.0,
+        "10": 4.7,
+        "11": 41.0,
+        "12": 71.0,
         "13": 17.0
       }
     }
