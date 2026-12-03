@@ -4,44 +4,44 @@
   "reunion": 3,
   "heure_depart": 1796309940000,
   "distance": 2700,
-  "scraped_at": "2026-12-03T15:40:12.945383+01:00",
-  "minutes_avant_depart": 19,
+  "scraped_at": "2026-12-03T15:44:52.359300+01:00",
+  "minutes_avant_depart": 14,
   "participants": [
     {
       "numPmu": 1,
       "nom": "PACIFIC SKY",
-      "cote_live": 9.5,
+      "cote_live": 9.0,
       "cote_reference": 8.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308797000
+      "timestamp_cote": 1796309083000
     },
     {
       "numPmu": 2,
       "nom": "SUN ROCKET",
-      "cote_live": 20.0,
+      "cote_live": 19.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308797000
+      "timestamp_cote": 1796309083000
     },
     {
       "numPmu": 3,
       "nom": "EXCAVATE",
-      "cote_live": 8.5,
+      "cote_live": 9.0,
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308797000
+      "timestamp_cote": 1796309083000
     },
     {
       "numPmu": 4,
       "nom": "SAINTE MARTHE",
-      "cote_live": 5.9,
+      "cote_live": 5.8,
       "cote_reference": 6.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308797000
+      "timestamp_cote": 1796309083000
     },
     {
       "numPmu": 5,
@@ -50,25 +50,25 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308797000
+      "timestamp_cote": 1796309083000
     },
     {
       "numPmu": 6,
       "nom": "ASTRAL DREAM",
-      "cote_live": 7.1,
+      "cote_live": 5.7,
       "cote_reference": 6.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308797000
+      "timestamp_cote": 1796309083000
     },
     {
       "numPmu": 7,
       "nom": "EXELMANS",
-      "cote_live": 3.2,
+      "cote_live": 3.6,
       "cote_reference": 3.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796308797000
+      "timestamp_cote": 1796309083000
     },
     {
       "numPmu": 8,
@@ -77,7 +77,7 @@
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308797000
+      "timestamp_cote": 1796309083000
     },
     {
       "numPmu": 9,
@@ -86,16 +86,16 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308797000
+      "timestamp_cote": 1796309083000
     },
     {
       "numPmu": 10,
       "nom": "ALPHA BOREAL",
-      "cote_live": 35.0,
+      "cote_live": 38.0,
       "cote_reference": 39.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796308797000
+      "timestamp_cote": 1796309083000
     }
   ],
   "hippodrome": "CHANTILLY",
@@ -162,6 +162,22 @@
         "8": 12.0,
         "9": 13.0,
         "10": 35.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-03T15:44:52.359300+01:00",
+      "minutes_avant_depart": 14.13268265,
+      "cotes": {
+        "1": 9.0,
+        "2": 19.0,
+        "3": 9.0,
+        "4": 5.8,
+        "5": 15.0,
+        "6": 5.7,
+        "7": 3.6,
+        "8": 12.0,
+        "9": 13.0,
+        "10": 38.0
       }
     }
   ]
