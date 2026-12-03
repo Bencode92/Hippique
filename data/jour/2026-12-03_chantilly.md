@@ -24,22 +24,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 2. PRIX DE LA COUR DES PRINCES
 
-*12h17 · plat · 1900 m · 12 partants · cotes à T−29:26*
+*12h17 · plat · 1900 m · 12 partants · cotes à T−25:26*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 11 | TAKERYA | 5 | 9,2 | 5,66 | -11,7 % | A.MADAMET | 12/63/139/– |
-| 10 | STELLA DU ORO | 5,2 | 4,5 | 6,15 | -15,5 % | M.BARZALONA 3e | 1/11/100/106 |
-| 12 | SUNDARA | 7,6 | 14 | 8,76 | -13,3 % | M.GRANDIN | 3/89/1425/1679 |
-| 3 | MEMORY | 9,1 | 9,8 | 10,11 | -10,0 % | S.PASQUIER | 20/77/3/1855 |
-| 5 | TREVILLY | 9,2 | 8,2 | 10,69 | -13,9 % | A.MOLINS | 28/93/735/1881 |
-| 7 | SODA ZABEEL | 11 | 9,4 | 13,77 | -20,1 % | A.LEMAITRE | 10/122/400/107 |
-| 9 | CHILL Y FLAMA | 13 | 11 | 16,76 | -22,5 % | M.PROTTI | 29/6/1685/149 |
-| 1 | MIA LOT | 16 | 9,9 | 21,91 | -27,0 % | M.VELON | 27/92/40/1125 |
-| 6 | PACTIMACE | 16 | 10 | 20,43 | -21,7 % | T.PICCONE | 9/50/34/52 |
-| 8 | COCO VANILLE | 19 | 14 | 23,83 | -20,3 % | L.MABROUK | 208/10/29/1636 |
-| 2 | GAME OF STARS | 27 | 41 | 35,67 | -24,3 % | G.MEURY | 73/163/3305/2594 |
-| 4 | MY WAY | 30 | 27 | 40,19 | -25,4 % | H.LEBOUC | 22/89/1990/579 |
+| 11 | TAKERYA | 4,7 | 9,2 | 5,24 | -10,3 % | A.MADAMET | 12/63/139/– |
+| 10 | STELLA DU ORO | 4,9 | 4,5 | 5,71 | -14,1 % | M.BARZALONA 3e | 1/11/100/106 |
+| 3 | MEMORY | 8,5 | 9,8 | 9,26 | -8,2 % | S.PASQUIER | 20/77/3/1855 |
+| 12 | SUNDARA | 8,5 | 14 | 9,90 | -14,1 % | M.GRANDIN | 3/89/1425/1679 |
+| 5 | TREVILLY | 9,3 | 8,2 | 10,73 | -13,3 % | A.MOLINS | 28/93/735/1881 |
+| 7 | SODA ZABEEL | 12 | 9,4 | 15,12 | -20,7 % | A.LEMAITRE | 10/122/400/107 |
+| 9 | CHILL Y FLAMA | 15 | 11 | 18,78 | -20,1 % | M.PROTTI | 29/6/1685/149 |
+| 1 | MIA LOT | 18 | 9,9 | 24,92 | -27,8 % | M.VELON | 27/92/40/1125 |
+| 6 | PACTIMACE | 18 | 10 | 23,22 | -22,5 % | T.PICCONE | 9/50/34/52 |
+| 8 | COCO VANILLE | 22 | 14 | 27,97 | -21,3 % | L.MABROUK | 208/10/29/1636 |
+| 2 | GAME OF STARS | 24 | 41 | 30,93 | -22,4 % | G.MEURY | 73/163/3305/2594 |
+| 4 | MY WAY | 24 | 27 | 30,93 | -22,4 % | H.LEBOUC | 22/89/1990/579 |
 
 ### 3. PRIX DE LA VIEILLE ROUTE
 
