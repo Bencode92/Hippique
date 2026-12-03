@@ -1,6 +1,6 @@
 # CHANTILLY — 03/12/2026
 
-8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -43,22 +43,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX DE LA VIEILLE ROUTE
 
-*12h52 · plat · 1300 m · 12 partants · cotes de l'extraction*
+*12h52 · plat · 1300 m · 12 partants · cotes à T−29:46*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 2 | CROWDFUNDING | 5,6 | 7,12 | -21,3 % | H.BOUTIN | 17/33/73/21 |
-| 8 | BREIZHY BOY | 5,7 | 6,55 | -12,9 % | F.LEFEBVRE | 46/28/166/675 |
-| 10 | ZEROSTRESS | 6,4 | 6,88 | -7,0 % | T.BACHELOT | 16/163/3225/1820 |
-| 3 | INTERACTIV | 6,7 | 7,88 | -15,0 % | J.MOUTARD | 42/73/3320/189 |
-| 7 | HERACLES | 6,8 | 8,02 | -15,2 % | L.POGGIONOVO | 75/71/1400/1594 |
-| 12 | KIMBIA | 10 | 12,34 | -19,0 % | J.CLAUDIC | 40/23/881/2382 |
-| 9 | ANDARTIS | 12 | 14,67 | -18,2 % | M.VELON | 27/121/3252/727 |
-| 1 | SIR DAVID | 17 | 23,48 | -27,6 % | A.CRASTUS | 15/42/3/– |
-| 6 | BACKES | 20 | 23,68 | -15,5 % | A.MADAMET | 12/227/–/4334 |
-| 5 | RASCAL RECKNELL | 29 | 37,91 | -23,5 % | A.LEMAITRE | 10/42/254/223 |
-| 4 | BANOU | 64 | 98,82 | -35,2 % | A.GUILLOTEAU | 270/708/3265/3462 |
-| 11 | MATERIAL GIRL | 161 | 245,08 | -34,3 % | A.HAMELIN | 23/177/213/2062 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 3 | INTERACTIV | 3,3 | 6,7 | 3,57 | -7,5 % | J.MOUTARD | 42/73/3320/189 |
+| 10 | ZEROSTRESS | 5,2 | 6,4 | 5,42 | -4,1 % | T.BACHELOT | 16/163/3225/1820 |
+| 2 | CROWDFUNDING | 7,2 | 5,6 | 8,51 | -15,4 % | H.BOUTIN | 17/33/73/21 |
+| 7 | HERACLES | 7,3 | 6,8 | 8,65 | -15,6 % | L.POGGIONOVO | 75/71/1400/1594 |
+| 8 | BREIZHY BOY | 8 | 5,7 | 9,22 | -13,2 % | F.LEFEBVRE | 46/28/166/675 |
+| 9 | ANDARTIS | 17 | 12 | 20,93 | -18,8 % | M.VELON | 27/121/3252/727 |
+| 1 | SIR DAVID | 22 | 17 | 31,48 | -30,1 % | A.CRASTUS | 15/42/3/– |
+| 12 | KIMBIA | 24 | 10 | 37,39 | -35,8 % | J.CLAUDIC | 40/23/881/2382 |
+| 5 | RASCAL RECKNELL | 31 | 29 | 40,62 | -23,7 % | A.LEMAITRE | 10/42/254/223 |
+| 6 | BACKES | 33 | 20 | 41,57 | -20,6 % | A.MADAMET | 12/227/–/4334 |
+| 4 | BANOU | 39 | 64 | 57,40 | -32,1 % | A.GUILLOTEAU | 270/708/3265/3462 |
+| 11 | MATERIAL GIRL | 54 | 161 | 76,17 | -29,1 % | A.HAMELIN | 23/177/213/2062 |
 
 ### 4. PRIX DE LA PLACE COLBERT
 
