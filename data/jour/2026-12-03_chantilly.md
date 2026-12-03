@@ -118,24 +118,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DE L'ALLEE SANS SOUCIS
 
-*15h22 · plat · 2700 m · 14 partants · cotes à T−29:48*
+*15h22 · plat · 2700 m · 14 partants · cotes à T−25:47*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 7 | HADYA | 5,5 | 7,4 | 5,95 | -7,5 % | A.HAMELIN | 23/197/317/2441 |
-| 1 | FIRST CREATION | 5,9 | 5,1 | 7,05 | -16,3 % | A.CRASTUS | 15/314/47/1086 |
-| 11 | MONSIEUR GEORGE | 9,5 | 13 | 12,01 | -20,9 % | D.PROVOST | 33/170/2585/3853 |
-| 14 | SPRING WAY | 10 | 5,6 | 11,22 | -10,9 % | H.LEBOUC | 22/125/1366/4527 |
-| 9 | STARLIGHT | 11 | 24 | 10,53 | **+4,5 %** | L.PLOMMEE | 36/379/207/1326 |
-| 10 | MY DARLING | 12 | 6,9 | 15,11 | -20,6 % | D.SANTIAGO | 19/463/1990/1266 |
-| 4 | ROMAN SKIES | 14 | 20 | 18,95 | -26,1 % | T.TRULLIER | 24/52/1549/431 |
-| 2 | BIALYSTOK | 15 | 18 | 20,55 | -27,0 % | A.NICCO | 158/213/168/4297 |
-| 3 | POTTER NICOLIERE | 16 | 13 | 23,79 | -32,7 % | J.MOUTARD | 42/446/1782/1068 |
-| 8 | MAC LA TAMBOUILLE | 16 | 10 | 19,32 | -17,2 % | H.JOURNIAC | 41/77/215/267 |
-| 5 | CAMELOR | 20 | 33 | 26,22 | -23,7 % | P.CHEYER | 101/538/7/1837 |
-| 12 | BETISE | 20 | 37 | 23,92 | -16,4 % | T.PICCONE | 9/629/515/2600 |
-| 13 | ANGE NOIR PELEM | 22 | 37 | 32,09 | -31,4 % | M.VELON 5e | 27/28/973/1202 |
-| 6 | GO FOR IT | 34 | 92 | 47,95 | -29,1 % | L.GROSSO | 134/538/1209/1837 |
+| 7 | HADYA | 6,2 | 7,4 | 5,45 | **+13,8 %** | A.HAMELIN | 23/197/317/2441 |
+| 1 | FIRST CREATION | 6,3 | 5,1 | 7,58 | -16,9 % | A.CRASTUS | 15/314/47/1086 |
+| 11 | MONSIEUR GEORGE | 7,5 | 13 | 8,34 | -10,1 % | D.PROVOST | 33/170/2585/3853 |
+| 14 | SPRING WAY | 10 | 5,6 | 11,19 | -10,6 % | H.LEBOUC | 22/125/1366/4527 |
+| 4 | ROMAN SKIES | 12 | 20 | 15,76 | -23,9 % | T.TRULLIER | 24/52/1549/431 |
+| 9 | STARLIGHT | 12 | 24 | 11,60 | **+3,4 %** | L.PLOMMEE | 36/379/207/1326 |
+| 10 | MY DARLING | 12 | 6,9 | 15,07 | -20,4 % | D.SANTIAGO | 19/463/1990/1266 |
+| 3 | POTTER NICOLIERE | 13 | 13 | 18,57 | -30,0 % | J.MOUTARD | 42/446/1782/1068 |
+| 2 | BIALYSTOK | 16 | 18 | 22,10 | -27,6 % | A.NICCO | 158/213/168/4297 |
+| 8 | MAC LA TAMBOUILLE | 17 | 10 | 20,67 | -17,8 % | H.JOURNIAC | 41/77/215/267 |
+| 5 | CAMELOR | 20 | 33 | 26,15 | -23,5 % | P.CHEYER | 101/538/7/1837 |
+| 12 | BETISE | 22 | 37 | 26,60 | -17,3 % | T.PICCONE | 9/629/515/2600 |
+| 13 | ANGE NOIR PELEM | 24 | 37 | 35,36 | -32,1 % | M.VELON 5e | 27/28/973/1202 |
+| 6 | GO FOR IT | 37 | 92 | 52,53 | -29,6 % | L.GROSSO | 134/538/1209/1837 |
 
 ### 8. PRIX DE LA BOUCLE D'EN HAUT
 
