@@ -92,8 +92,8 @@
 | 1 | EL NASSEEB | 6,7 | JULES MOBIAN | 213/–/–/– |
 | 8 | JAMILA MAF | 6,8 | SULTAN PSHIZOV | –/–/–/– |
 | 4 | COLOUR UP | 9,5 | PATRICK DOBBS | –/–/–/– |
-| 5 | WORLD RECORD | 15 | OISIN MURPHY | 124/–/–/– |
 | 6 | MA YETAL | 15 | CONNOR BEASLEY | –/–/–/– |
+| 5 | WORLD RECORD | 15 | OISIN MURPHY | 124/–/–/– |
 | 7 | RABAAH | 17 | SILVESTRE DE SOUSA | 181/–/–/– |
 
 ### 7. HUAWEI
@@ -102,14 +102,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | ASAD ZABEEL | 4,8 | JULES MOBIAN | 213/–/–/– |
-| 2 | MORNING | 5,6 | TADHG O'SHEA | –/–/–/– |
-| 7 | FLOOD ZONE | 5,9 | DANIEL TUDHOPE | 460/192/–/8 |
-| 1 | PRAGUE | 6,5 | JACK MITCHELL | 295/481/–/– |
-| 3 | SALAM ALKHAIR | 7,8 | RICHARD MULLEN | –/–/–/956 |
-| 8 | LEGALAIZED | 8,2 | SILVESTRE DE SOUSA | 181/–/–/– |
-| 5 | MASMAK | 9 | BERNARDO PINHEIRO | –/–/–/– |
-| 6 | OASIS BOY | 14 | HAMED AL BUSAIDI | 419/–/–/– |
+| 7 | FLOOD ZONE | 4,3 | DANIEL TUDHOPE | 460/192/–/8 |
+| 2 | MORNING | 4,6 | TADHG O'SHEA | –/–/–/– |
+| 8 | LEGALAIZED | 4,8 | SILVESTRE DE SOUSA | 181/–/–/– |
+| 4 | ASAD ZABEEL | 7,1 | JULES MOBIAN | 213/–/–/– |
+| 3 | SALAM ALKHAIR | 7,2 | RICHARD MULLEN | –/–/–/956 |
+| 1 | PRAGUE | 11 | JACK MITCHELL | 295/481/–/– |
+| 5 | MASMAK | 12 | BERNARDO PINHEIRO | –/–/–/– |
+| 6 | OASIS BOY | 25 | HAMED AL BUSAIDI | 419/–/–/– |
 
 ### 8. PHI ADVERTISING
 
@@ -117,14 +117,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 8 | KEY OF MAGIC | 4,3 | JACK MITCHELL | 295/44/–/1917 |
-| 2 | MUTAZ | 5,7 | TADHG O'SHEA | –/–/–/956 |
-| 4 | DESERT FOX | 6,5 | PATRICK DOBBS | –/–/–/– |
-| 7 | JABAL JAIS | 7,9 | BERNARDO PINHEIRO | –/–/–/– |
-| 10 | MENAKI | 8,9 | SILVESTRE DE SOUSA | 181/–/–/1222 |
-| 5 | DEVILISH ACT | 12 | JULES MOBIAN | 213/–/–/– |
-| 12 | YAMDEEK | 13 | CONNOR BEASLEY | –/–/–/510 |
-| 1 | INNER WISDOM | 14 | GIOVANNI SIAS | 100/–/–/– |
-| 3 | STORM DARRAGH | 26 | HAMED AL BUSAIDI | 419/–/–/– |
-| 6 | HICKMAN CREEK | 26 | RICHARD MULLEN | –/–/–/– |
-| 11 | SUCETTE | 26 | ANDREW SLATTERY | 457/–/–/84 |
+| 7 | JABAL JAIS | 3,7 | BERNARDO PINHEIRO | –/–/–/– |
+| 2 | MUTAZ | 5,2 | TADHG O'SHEA | –/–/–/956 |
+| 8 | KEY OF MAGIC | 7,7 | JACK MITCHELL | 295/44/–/1917 |
+| 11 | SUCETTE | 8,1 | ANDREW SLATTERY | 457/–/–/84 |
+| 3 | STORM DARRAGH | 9,2 | HAMED AL BUSAIDI | 419/–/–/– |
+| 10 | MENAKI | 10 | SILVESTRE DE SOUSA | 181/–/–/1222 |
+| 12 | YAMDEEK | 14 | CONNOR BEASLEY | –/–/–/510 |
+| 4 | DESERT FOX | 19 | PATRICK DOBBS | –/–/–/– |
+| 5 | DEVILISH ACT | 22 | JULES MOBIAN | 213/–/–/– |
+| 6 | HICKMAN CREEK | 34 | RICHARD MULLEN | –/–/–/– |
+| 1 | INNER WISDOM | 37 | GIOVANNI SIAS | 100/–/–/– |
