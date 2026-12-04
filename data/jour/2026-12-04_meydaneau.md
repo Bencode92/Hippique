@@ -43,13 +43,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | MOOEADD | 1,7 | OISIN MURPHY | 124/44/–/510 |
-| 3 | OPS | 4,1 | TADHG O'SHEA | –/–/–/84 |
-| 1 | IRON MICH | 7,4 | SULTAN PSHIZOV | –/–/–/– |
-| 7 | RUNWAY ROYAL | 17 | BERNARDO PINHEIRO | –/–/–/– |
-| 6 | GOLDEN MAJESTIC | 21 | CONNOR BEASLEY | –/–/–/– |
-| 4 | ROMANTIC DUBAI | 25 | JACK MITCHELL | 295/185/–/152 |
-| 8 | WADDY SINJAR | 27 | SILVESTRE DE SOUSA | 181/–/–/– |
+| 2 | MOOEADD | 2,3 | OISIN MURPHY | 124/44/–/510 |
+| 3 | OPS | 3,1 | TADHG O'SHEA | –/–/–/84 |
+| 1 | IRON MICH | 8,7 | SULTAN PSHIZOV | –/–/–/– |
+| 7 | RUNWAY ROYAL | 9,3 | BERNARDO PINHEIRO | –/–/–/– |
+| 4 | ROMANTIC DUBAI | 17 | JACK MITCHELL | 295/185/–/152 |
+| 8 | WADDY SINJAR | 17 | SILVESTRE DE SOUSA | 181/–/–/– |
+| 6 | GOLDEN MAJESTIC | 20 | CONNOR BEASLEY | –/–/–/– |
 
 ### 4. DUBAI RACING EDUCATION PROGRAMME
 
@@ -57,15 +57,15 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | VALDIVIA | 4,8 | CONNOR BEASLEY | –/–/–/– |
-| 7 | SALEETT | 5,2 | OISIN MURPHY | 124/44/–/510 |
-| 6 | NA EEM | 5,3 | TADHG O'SHEA | –/–/–/– |
-| 3 | AL AMIR | 6,6 | PATRICK DOBBS | –/–/–/– |
-| 4 | DESERT HORIZON | 8,6 | JULES MOBIAN | 213/–/–/– |
-| 2 | NORATO | 10 | SILVESTRE DE SOUSA | 181/–/–/– |
-| 5 | MUNTASIR | 10 | SAIF AL BALUSHI | –/–/–/1296 |
-| 8 | SARY SHAYAN | 20 | JAMIE POWELL | –/–/–/– |
-| 9 | AWESOME FLEET | 20 | BERNARDO PINHEIRO | –/–/–/– |
+| 7 | SALEETT | 2,9 | OISIN MURPHY | 124/44/–/510 |
+| 4 | DESERT HORIZON | 7 | JULES MOBIAN | 213/–/–/– |
+| 3 | AL AMIR | 7,7 | PATRICK DOBBS | –/–/–/– |
+| 1 | VALDIVIA | 8,1 | CONNOR BEASLEY | –/–/–/– |
+| 2 | NORATO | 8,9 | SILVESTRE DE SOUSA | 181/–/–/– |
+| 6 | NA EEM | 12 | TADHG O'SHEA | –/–/–/– |
+| 9 | AWESOME FLEET | 13 | BERNARDO PINHEIRO | –/–/–/– |
+| 8 | SARY SHAYAN | 14 | JAMIE POWELL | –/–/–/– |
+| 5 | MUNTASIR | 15 | SAIF AL BALUSHI | –/–/–/1296 |
 
 ### 5. DUBAI WORLD CUP DIGITAL SALE
 
@@ -73,13 +73,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | BROTHERLY LOVE | 1,6 | PATRICK DOBBS | –/–/–/– |
-| 3 | ENEMY AGENT | 6,5 | SILVESTRE DE SOUSA | 181/–/–/– |
-| 6 | RAASIL | 6,7 | TADHG O'SHEA | –/–/–/– |
-| 7 | WATCH COLLECTOR | 14 | ANDREW SLATTERY | 457/–/–/– |
-| 4 | MAGIC ART | 16 | RICHARD MULLEN | –/–/–/– |
-| 2 | UNION SECURITY | 19 | CONNOR BEASLEY | –/–/–/– |
-| 5 | MUSIC THEORY | 29 | GIOVANNI SIAS | 100/–/–/– |
+| 1 | BROTHERLY LOVE | 2,5 | PATRICK DOBBS | –/–/–/– |
+| 2 | UNION SECURITY | 3,2 | CONNOR BEASLEY | –/–/–/– |
+| 6 | RAASIL | 6,3 | TADHG O'SHEA | –/–/–/– |
+| 4 | MAGIC ART | 6,5 | RICHARD MULLEN | –/–/–/– |
+| 3 | ENEMY AGENT | 19 | SILVESTRE DE SOUSA | 181/–/–/– |
+| 7 | WATCH COLLECTOR | 19 | ANDREW SLATTERY | 457/–/–/– |
+| 5 | MUSIC THEORY | 38 | GIOVANNI SIAS | 100/–/–/– |
 
 ### 6. AL GARHOUD SPRINT
 
@@ -87,14 +87,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | WORLD RECORD | 3 | OISIN MURPHY | 124/–/–/– |
-| 1 | EL NASSEEB | 5,3 | JULES MOBIAN | 213/–/–/– |
-| 2 | TUZ | 5,5 | TADHG O'SHEA | –/–/–/– |
-| 4 | COLOUR UP | 6,8 | PATRICK DOBBS | –/–/–/– |
-| 7 | RABAAH | 9,6 | SILVESTRE DE SOUSA | 181/–/–/– |
-| 3 | CATS BY FIVE | 12 | DANIEL TUDHOPE | 460/–/–/– |
-| 6 | MA YETAL | 12 | CONNOR BEASLEY | –/–/–/– |
-| 8 | JAMILA MAF | 48 | SULTAN PSHIZOV | –/–/–/– |
+| 2 | TUZ | 3,3 | TADHG O'SHEA | –/–/–/– |
+| 3 | CATS BY FIVE | 4 | DANIEL TUDHOPE | 460/–/–/– |
+| 1 | EL NASSEEB | 6,7 | JULES MOBIAN | 213/–/–/– |
+| 8 | JAMILA MAF | 6,8 | SULTAN PSHIZOV | –/–/–/– |
+| 4 | COLOUR UP | 9,5 | PATRICK DOBBS | –/–/–/– |
+| 5 | WORLD RECORD | 15 | OISIN MURPHY | 124/–/–/– |
+| 6 | MA YETAL | 15 | CONNOR BEASLEY | –/–/–/– |
+| 7 | RABAAH | 17 | SILVESTRE DE SOUSA | 181/–/–/– |
 
 ### 7. HUAWEI
 
@@ -102,14 +102,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | MORNING | 3,4 | TADHG O'SHEA | –/–/–/– |
-| 1 | PRAGUE | 4,8 | JACK MITCHELL | 295/481/–/– |
-| 4 | ASAD ZABEEL | 6,2 | JULES MOBIAN | 213/–/–/– |
-| 8 | LEGALAIZED | 6,2 | SILVESTRE DE SOUSA | 181/–/–/– |
-| 5 | MASMAK | 8,7 | BERNARDO PINHEIRO | –/–/–/– |
-| 7 | FLOOD ZONE | 8,7 | DANIEL TUDHOPE | 460/192/–/8 |
-| 3 | SALAM ALKHAIR | 21 | RICHARD MULLEN | –/–/–/956 |
-| 6 | OASIS BOY | 21 | HAMED AL BUSAIDI | 419/–/–/– |
+| 4 | ASAD ZABEEL | 4,8 | JULES MOBIAN | 213/–/–/– |
+| 2 | MORNING | 5,6 | TADHG O'SHEA | –/–/–/– |
+| 7 | FLOOD ZONE | 5,9 | DANIEL TUDHOPE | 460/192/–/8 |
+| 1 | PRAGUE | 6,5 | JACK MITCHELL | 295/481/–/– |
+| 3 | SALAM ALKHAIR | 7,8 | RICHARD MULLEN | –/–/–/956 |
+| 8 | LEGALAIZED | 8,2 | SILVESTRE DE SOUSA | 181/–/–/– |
+| 5 | MASMAK | 9 | BERNARDO PINHEIRO | –/–/–/– |
+| 6 | OASIS BOY | 14 | HAMED AL BUSAIDI | 419/–/–/– |
 
 ### 8. PHI ADVERTISING
 
@@ -117,14 +117,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | MUTAZ | 4,2 | TADHG O'SHEA | –/–/–/956 |
-| 1 | INNER WISDOM | 5 | GIOVANNI SIAS | 100/–/–/– |
-| 8 | KEY OF MAGIC | 6,5 | JACK MITCHELL | 295/44/–/1917 |
-| 12 | YAMDEEK | 7,5 | CONNOR BEASLEY | –/–/–/510 |
-| 5 | DEVILISH ACT | 9,1 | JULES MOBIAN | 213/–/–/– |
-| 4 | DESERT FOX | 11 | PATRICK DOBBS | –/–/–/– |
-| 10 | MENAKI | 15 | SILVESTRE DE SOUSA | 181/–/–/1222 |
-| 3 | STORM DARRAGH | 22 | HAMED AL BUSAIDI | 419/–/–/– |
-| 6 | HICKMAN CREEK | 22 | RICHARD MULLEN | –/–/–/– |
-| 7 | JABAL JAIS | 22 | BERNARDO PINHEIRO | –/–/–/– |
-| 11 | SUCETTE | 45 | ANDREW SLATTERY | 457/–/–/84 |
+| 8 | KEY OF MAGIC | 4,3 | JACK MITCHELL | 295/44/–/1917 |
+| 2 | MUTAZ | 5,7 | TADHG O'SHEA | –/–/–/956 |
+| 4 | DESERT FOX | 6,5 | PATRICK DOBBS | –/–/–/– |
+| 7 | JABAL JAIS | 7,9 | BERNARDO PINHEIRO | –/–/–/– |
+| 10 | MENAKI | 8,9 | SILVESTRE DE SOUSA | 181/–/–/1222 |
+| 5 | DEVILISH ACT | 12 | JULES MOBIAN | 213/–/–/– |
+| 12 | YAMDEEK | 13 | CONNOR BEASLEY | –/–/–/510 |
+| 1 | INNER WISDOM | 14 | GIOVANNI SIAS | 100/–/–/– |
+| 3 | STORM DARRAGH | 26 | HAMED AL BUSAIDI | 419/–/–/– |
+| 6 | HICKMAN CREEK | 26 | RICHARD MULLEN | –/–/–/– |
+| 11 | SUCETTE | 26 | ANDREW SLATTERY | 457/–/–/84 |
