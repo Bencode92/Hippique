@@ -74,20 +74,20 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 16 | WITHAL FAL | 3,3 | MADIHI ZOUHAIR | –/–/–/– |
-| 2 | SAFETY WEST ROCH | 6,4 | LAFRAM MOHCINE | –/–/–/– |
-| 11 | MONAMA FAL | 10 | AMENAI RACHID | –/–/–/35 |
-| 10 | ALMONDE FAL | 13 | JBILOU MHAMMED | –/–/–/35 |
-| 5 | FAYADE | 14 | MADIHI WASSIM | –/–/–/– |
-| 13 | BADRA BIS | 14 | EL BAHRY ALI | –/–/–/– |
-| 1 | MONATENDU | 17 | BYAHAJ AYOUB | –/–/–/– |
-| 4 | DANSPIRIT FAL | 17 | LAKJAL OMAR | –/–/–/– |
-| 8 | GHALI LISIO | 26 | ZABOUT MOURAD | –/–/–/– |
-| 15 | MAGNIFICO | 29 | BANDOUKIA RACHID | –/–/–/– |
-| 12 | HERWATIK | 31 | EL MAYMOUNY TIBARI | –/–/–/– |
-| 14 | COLBAK FAL | 32 | EL GARCH TARIK | –/–/–/– |
-| 9 | GOOD JEER | 33 | LAKJAL OUTHMANE | –/–/–/– |
-| 6 | ESVILLE FAL | 34 | MOUSSA REDA | –/–/–/– |
-| 3 | SERENA ZEMMOUR | 44 | MOUGHAT AMINE | –/–/–/– |
-| 7 | FAOUAZ ROCH | 48 | AL GARCH ABDELMAJID | –/–/–/– |
-| 17 | ZEYNA ZH | 48 | EL BRIOUIL KAWTHAR | –/–/–/– |
+| 16 | WITHAL FAL | 4,6 | MADIHI ZOUHAIR | –/–/–/– |
+| 2 | SAFETY WEST ROCH | 5,2 | LAFRAM MOHCINE | –/–/–/– |
+| 11 | MONAMA FAL | 9,4 | AMENAI RACHID | –/–/–/35 |
+| 5 | FAYADE | 12 | MADIHI WASSIM | –/–/–/– |
+| 13 | BADRA BIS | 13 | EL BAHRY ALI | –/–/–/– |
+| 10 | ALMONDE FAL | 14 | JBILOU MHAMMED | –/–/–/35 |
+| 4 | DANSPIRIT FAL | 16 | LAKJAL OMAR | –/–/–/– |
+| 1 | MONATENDU | 16 | BYAHAJ AYOUB | –/–/–/– |
+| 12 | HERWATIK | 25 | EL MAYMOUNY TIBARI | –/–/–/– |
+| 17 | ZEYNA ZH | 25 | EL BRIOUIL KAWTHAR | –/–/–/– |
+| 15 | MAGNIFICO | 26 | BANDOUKIA RACHID | –/–/–/– |
+| 6 | ESVILLE FAL | 29 | MOUSSA REDA | –/–/–/– |
+| 8 | GHALI LISIO | 32 | ZABOUT MOURAD | –/–/–/– |
+| 9 | GOOD JEER | 35 | LAKJAL OUTHMANE | –/–/–/– |
+| 14 | COLBAK FAL | 37 | EL GARCH TARIK | –/–/–/– |
+| 3 | SERENA ZEMMOUR | 46 | MOUGHAT AMINE | –/–/–/– |
+| 7 | FAOUAZ ROCH | 52 | AL GARCH ABDELMAJID | –/–/–/– |
