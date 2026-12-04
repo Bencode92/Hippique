@@ -4,116 +4,116 @@
   "reunion": 4,
   "heure_depart": 1796394780000,
   "distance": 1600,
-  "scraped_at": "2026-12-04T15:22:13.898330+01:00",
-  "minutes_avant_depart": 11,
+  "scraped_at": "2026-12-04T15:27:33.849480+01:00",
+  "minutes_avant_depart": 5,
   "participants": [
     {
       "numPmu": 1,
       "nom": "KOHAKOU",
-      "cote_live": 17.0,
+      "cote_live": 15.0,
       "cote_reference": 37.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796394131000
+      "timestamp_cote": 1796394439000
     },
     {
       "numPmu": 2,
       "nom": "SOCIETY PRINCESSE",
-      "cote_live": 3.6,
+      "cote_live": 3.7,
       "cote_reference": 6.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796394131000
+      "timestamp_cote": 1796394439000
     },
     {
       "numPmu": 3,
       "nom": "CIAO NENE",
-      "cote_live": 10.0,
+      "cote_live": 9.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796394131000
+      "timestamp_cote": 1796394439000
     },
     {
       "numPmu": 4,
       "nom": "EQUULEUS",
-      "cote_live": 6.1,
+      "cote_live": 5.8,
       "cote_reference": 4.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796394131000
+      "timestamp_cote": 1796394439000
     },
     {
       "numPmu": 5,
       "nom": "LE LEGIONNAIRE",
-      "cote_live": 7.1,
+      "cote_live": 5.8,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796394131000
+      "timestamp_cote": 1796394439000
     },
     {
       "numPmu": 6,
       "nom": "THE BLACK STONE",
-      "cote_live": 19.0,
+      "cote_live": 20.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796394131000
+      "timestamp_cote": 1796394439000
     },
     {
       "numPmu": 7,
       "nom": "TEN ICE",
-      "cote_live": 28.0,
+      "cote_live": 32.0,
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796394131000
+      "timestamp_cote": 1796394439000
     },
     {
       "numPmu": 8,
       "nom": "LEHA",
-      "cote_live": 12.0,
+      "cote_live": 14.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796394131000
+      "timestamp_cote": 1796394439000
     },
     {
       "numPmu": 9,
       "nom": "BAYOUQUEEN",
-      "cote_live": 12.0,
+      "cote_live": 18.0,
       "cote_reference": 6.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796394131000
+      "timestamp_cote": 1796394439000
     },
     {
       "numPmu": 10,
       "nom": "WOOD ROSE",
-      "cote_live": 12.0,
+      "cote_live": 14.0,
       "cote_reference": 7.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796394131000
+      "timestamp_cote": 1796394439000
     },
     {
       "numPmu": 11,
       "nom": "SPIRIT GIRL",
-      "cote_live": 22.0,
+      "cote_live": 27.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796394131000
+      "timestamp_cote": 1796394439000
     },
     {
       "numPmu": 12,
       "nom": "MERLE",
-      "cote_live": 23.0,
+      "cote_live": 21.0,
       "cote_reference": 50.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796394109000
+      "timestamp_cote": 1796394439000
     }
   ],
   "hippodrome": "PAU",
@@ -152,6 +152,42 @@
         "10": 12.0,
         "11": 22.0,
         "12": 23.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-04T15:26:13.921907+01:00",
+      "minutes_avant_depart": 6.77497555,
+      "cotes": {
+        "1": 15.0,
+        "2": 3.6,
+        "3": 9.5,
+        "4": 6.3,
+        "5": 6.0,
+        "6": 20.0,
+        "7": 32.0,
+        "8": 12.0,
+        "9": 16.0,
+        "10": 14.0,
+        "11": 24.0,
+        "12": 26.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-04T15:27:33.849480+01:00",
+      "minutes_avant_depart": 5.439077516666667,
+      "cotes": {
+        "1": 15.0,
+        "2": 3.7,
+        "3": 9.0,
+        "4": 5.8,
+        "5": 5.8,
+        "6": 20.0,
+        "7": 32.0,
+        "8": 14.0,
+        "9": 18.0,
+        "10": 14.0,
+        "11": 27.0,
+        "12": 21.0
       }
     }
   ]
