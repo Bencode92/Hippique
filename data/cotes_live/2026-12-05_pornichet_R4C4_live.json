@@ -2,73 +2,73 @@
   "course": "PRIX VILLA BOURBONNAIS",
   "numero": 4,
   "reunion": 4,
-  "heure_depart": 1796491620000,
+  "heure_depart": 1796491740000,
   "distance": 2100,
-  "scraped_at": "2026-12-05T18:17:48.720582+01:00",
-  "minutes_avant_depart": 9,
+  "scraped_at": "2026-12-05T18:21:48.981527+01:00",
+  "minutes_avant_depart": 7,
   "participants": [
     {
       "numPmu": 1,
       "nom": "CHRISJONH",
-      "cote_live": 28.0,
+      "cote_live": 29.0,
       "cote_reference": 31.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796491052000
+      "timestamp_cote": 1796491294000
     },
     {
       "numPmu": 2,
       "nom": "ERA CHO",
-      "cote_live": 54.0,
+      "cote_live": 70.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796491052000
+      "timestamp_cote": 1796491294000
     },
     {
       "numPmu": 3,
       "nom": "SANKT PAULI",
-      "cote_live": 114.0,
+      "cote_live": 146.0,
       "cote_reference": 66.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796491052000
+      "timestamp_cote": 1796491294000
     },
     {
       "numPmu": 4,
       "nom": "OSER ROSE",
-      "cote_live": 6.1,
+      "cote_live": 5.6,
       "cote_reference": 7.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796491052000
+      "timestamp_cote": 1796491294000
     },
     {
       "numPmu": 5,
       "nom": "FAZAYAH",
-      "cote_live": 34.0,
+      "cote_live": 37.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796491052000
+      "timestamp_cote": 1796491294000
     },
     {
       "numPmu": 6,
       "nom": "AUSPICIOUS",
-      "cote_live": 2.1,
+      "cote_live": 2.6,
       "cote_reference": 2.5,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796491052000
+      "timestamp_cote": 1796491294000
     },
     {
       "numPmu": 7,
       "nom": "ROYALE UNION",
-      "cote_live": 26.0,
+      "cote_live": 17.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796491052000
+      "timestamp_cote": 1796491294000
     },
     {
       "numPmu": 8,
@@ -77,52 +77,52 @@
       "cote_reference": 7.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796491052000
+      "timestamp_cote": 1796491294000
     },
     {
       "numPmu": 9,
       "nom": "SAINT PHONIE",
-      "cote_live": 11.0,
+      "cote_live": 15.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796491052000
+      "timestamp_cote": 1796491294000
     },
     {
       "numPmu": 10,
       "nom": "ZANINA",
-      "cote_live": 12.0,
+      "cote_live": 5.8,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796491052000
+      "timestamp_cote": 1796491294000
     },
     {
       "numPmu": 11,
       "nom": "GERAULU",
-      "cote_live": 59.0,
+      "cote_live": 75.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796491052000
+      "timestamp_cote": 1796491294000
     },
     {
       "numPmu": 12,
       "nom": "PIETASPEAR FAL",
-      "cote_live": 21.0,
+      "cote_live": 26.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796491052000
+      "timestamp_cote": 1796491294000
     },
     {
       "numPmu": 13,
       "nom": "CARA MIA",
-      "cote_live": 54.0,
+      "cote_live": 75.0,
       "cote_reference": 51.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796491052000
+      "timestamp_cote": 1796491294000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -239,6 +239,25 @@
         "11": 59.0,
         "12": 21.0,
         "13": 54.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-05T18:21:48.981527+01:00",
+      "minutes_avant_depart": 7.187224,
+      "cotes": {
+        "1": 29.0,
+        "2": 70.0,
+        "3": 146.0,
+        "4": 5.6,
+        "5": 37.0,
+        "6": 2.6,
+        "7": 17.0,
+        "8": 7.4,
+        "9": 15.0,
+        "10": 5.8,
+        "11": 75.0,
+        "12": 26.0,
+        "13": 75.0
       }
     }
   ]
