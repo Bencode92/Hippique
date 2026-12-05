@@ -4,17 +4,17 @@
   "reunion": 4,
   "heure_depart": 1796491620000,
   "distance": 2100,
-  "scraped_at": "2026-12-05T18:09:48.808345+01:00",
-  "minutes_avant_depart": 17,
+  "scraped_at": "2026-12-05T18:13:48.369722+01:00",
+  "minutes_avant_depart": 13,
   "participants": [
     {
       "numPmu": 1,
       "nom": "CHRISJONH",
-      "cote_live": 26.0,
+      "cote_live": 25.0,
       "cote_reference": 31.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796490572000
+      "timestamp_cote": 1796490814000
     },
     {
       "numPmu": 2,
@@ -23,34 +23,34 @@
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796490572000
+      "timestamp_cote": 1796490814000
     },
     {
       "numPmu": 3,
       "nom": "SANKT PAULI",
-      "cote_live": 88.0,
+      "cote_live": 102.0,
       "cote_reference": 66.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796490572000
+      "timestamp_cote": 1796490814000
     },
     {
       "numPmu": 4,
       "nom": "OSER ROSE",
-      "cote_live": 5.8,
+      "cote_live": 5.9,
       "cote_reference": 7.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796490572000
+      "timestamp_cote": 1796490814000
     },
     {
       "numPmu": 5,
       "nom": "FAZAYAH",
-      "cote_live": 29.0,
+      "cote_live": 32.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796490572000
+      "timestamp_cote": 1796490814000
     },
     {
       "numPmu": 6,
@@ -59,7 +59,7 @@
       "cote_reference": 2.5,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796490572000
+      "timestamp_cote": 1796490814000
     },
     {
       "numPmu": 7,
@@ -68,16 +68,16 @@
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796490572000
+      "timestamp_cote": 1796490814000
     },
     {
       "numPmu": 8,
       "nom": "LADY YORK",
-      "cote_live": 8.2,
+      "cote_live": 8.1,
       "cote_reference": 7.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796490572000
+      "timestamp_cote": 1796490814000
     },
     {
       "numPmu": 9,
@@ -86,7 +86,7 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796490572000
+      "timestamp_cote": 1796490814000
     },
     {
       "numPmu": 10,
@@ -95,34 +95,34 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796490572000
+      "timestamp_cote": 1796490814000
     },
     {
       "numPmu": 11,
       "nom": "GERAULU",
-      "cote_live": 59.0,
+      "cote_live": 58.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796490572000
+      "timestamp_cote": 1796490814000
     },
     {
       "numPmu": 12,
       "nom": "PIETASPEAR FAL",
-      "cote_live": 18.0,
+      "cote_live": 20.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796490572000
+      "timestamp_cote": 1796490814000
     },
     {
       "numPmu": 13,
       "nom": "CARA MIA",
-      "cote_live": 76.0,
+      "cote_live": 53.0,
       "cote_reference": 51.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796490572000
+      "timestamp_cote": 1796490814000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -201,6 +201,25 @@
         "11": 59.0,
         "12": 18.0,
         "13": 76.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-05T18:13:48.369722+01:00",
+      "minutes_avant_depart": 13.197385716666668,
+      "cotes": {
+        "1": 25.0,
+        "2": 53.0,
+        "3": 102.0,
+        "4": 5.9,
+        "5": 32.0,
+        "6": 2.2,
+        "7": 25.0,
+        "8": 8.1,
+        "9": 10.0,
+        "10": 12.0,
+        "11": 58.0,
+        "12": 20.0,
+        "13": 53.0
       }
     }
   ]
