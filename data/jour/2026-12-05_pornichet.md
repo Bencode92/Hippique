@@ -88,17 +88,17 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DOCTEUR ROGER SIMON (PRIX VILLA ROSA)
 
-*19h02 · plat · 2100 m · 7 partants · cotes à T−14:11*
+*19h02 · plat · 2100 m · 7 partants · cotes à T−10:11*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 5 | RUSH TO WAIT | 3,3 | 3,8 | 4,03 | -18,2 % | T.BREBION | 84/45/487/275 |
-| 7 | LAKE DREAM | 3,8 | 5,9 | 3,86 | -1,5 % | H.LEBOUC | 22/203/2199/1485 |
-| 1 | MARIA JOANA | 4 | 4,9 | 4,07 | -1,7 % | J.GUILLOCHON | 61/42/233/3235 |
-| 2 | CIRCION CHOP | 8,7 | 3,1 | 11,28 | -22,8 % | D.SANTIAGO | 19/261/6/2132 |
-| 4 | VILLA ADRIENNE | 10 | 24 | 11,38 | -12,1 % | A.DUQUESNOY | 122/33/14/51 |
-| 3 | QERDIE DES ROSES | 11 | 10 | 12,72 | -13,5 % | L.ROUSSEL | 18/145/310/2206 |
-| 6 | ARVEN GLAZ | 31 | 19 | 47,37 | -34,6 % | A.SUBIAS | 102/147/274/1676 |
+| 7 | LAKE DREAM | 3,4 | 5,9 | 3,81 | -10,8 % | H.LEBOUC | 22/203/2199/1485 |
+| 5 | RUSH TO WAIT | 3,5 | 3,8 | 3,89 | -9,9 % | T.BREBION | 84/45/487/275 |
+| 1 | MARIA JOANA | 4,1 | 4,9 | 4,19 | -2,1 % | J.GUILLOCHON | 61/42/233/3235 |
+| 2 | CIRCION CHOP | 8,3 | 3,1 | 10,70 | -22,4 % | D.SANTIAGO | 19/261/6/2132 |
+| 3 | QERDIE DES ROSES | 11 | 10 | 12,76 | -13,8 % | L.ROUSSEL | 18/145/310/2206 |
+| 4 | VILLA ADRIENNE | 11 | 24 | 12,76 | -13,8 % | A.DUQUESNOY | 122/33/14/51 |
+| 6 | ARVEN GLAZ | 32 | 19 | 49,24 | -35,0 % | A.SUBIAS | 102/147/274/1676 |
 
 ### 6. PRIX VILLA L'ORIENTALE
 
