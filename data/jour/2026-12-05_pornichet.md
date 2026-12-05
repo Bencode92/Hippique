@@ -10,22 +10,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX VILLA KER-YETTE
 
-*16h42 · plat · 2100 m · 12 partants · cotes à T−29:39*
+*16h42 · plat · 2100 m · 12 partants · cotes à T−25:39*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | BAILEYS ECLAIR | 4,5 | 14 | 5,29 | -14,9 % | D.SANTIAGO | 19/276/131/349 |
-| 3 | GOLDEN RIVER | 6,5 | – | 6,79 | -4,3 % | Y.BARILLE | 81/116/662/2160 |
-| 6 | ROSALIE | 6,6 | – | 8,32 | -20,6 % | H.LEBOUC | 22/233/115/2376 |
-| 11 | DIAMONDS | 8,2 | 14 | 10,04 | -18,3 % | A.SUBIAS | 102/116/115/819 |
-| 8 | LADY DU SAPHIR | 9,5 | – | 10,50 | -9,6 % | J.GUILLOCHON | 61/130/1679/3795 |
-| 5 | TOOGOODTOBEROOD | 10 | – | 13,57 | -26,3 % | M.JUSTUM | 87/130/528/424 |
-| 7 | MURANO | 10 | 7 | 10,22 | -2,2 % | J.LACROIX | 97/144/444/1550 |
-| 1 | MEARAS STYLE | 13 | 1,1 | 17,27 | -24,7 % | A.PIHERY | 327/144/379/– |
-| 9 | PICANES | 21 | – | 26,43 | -20,6 % | G.ROTH LE VAILLANT | 130/233/149/3873 |
-| 12 | BANMA | 22 | – | 31,92 | -31,1 % | T.BREBION | 84/524/21/1625 |
-| 10 | ZEPHYR SONG | 50 | – | 80,19 | -37,6 % | F.VERON | 25/613/747/2433 |
-| 4 | SEDITION | 138 | – | 229,30 | -39,8 % | E.CRUBLET | 137/188/14/365 |
+| 2 | BAILEYS ECLAIR | 4,5 | 14 | 5,31 | -15,3 % | D.SANTIAGO | 19/276/131/349 |
+| 3 | GOLDEN RIVER | 7,4 | – | 7,91 | -6,4 % | Y.BARILLE | 81/116/662/2160 |
+| 6 | ROSALIE | 7,8 | – | 10,16 | -23,2 % | H.LEBOUC | 22/233/115/2376 |
+| 11 | DIAMONDS | 7,9 | 14 | 9,65 | -18,2 % | A.SUBIAS | 102/116/115/819 |
+| 7 | MURANO | 8,9 | 7 | 8,98 | -0,9 % | J.LACROIX | 97/144/444/1550 |
+| 8 | LADY DU SAPHIR | 9,4 | – | 10,42 | -9,8 % | J.GUILLOCHON | 61/130/1679/3795 |
+| 1 | MEARAS STYLE | 10 | 1,1 | 12,73 | -21,5 % | A.PIHERY | 327/144/379/– |
+| 5 | TOOGOODTOBEROOD | 10 | – | 13,63 | -26,6 % | M.JUSTUM | 87/130/528/424 |
+| 12 | BANMA | 23 | – | 33,75 | -31,9 % | T.BREBION | 84/524/21/1625 |
+| 9 | PICANES | 25 | – | 32,42 | -22,9 % | G.ROTH LE VAILLANT | 130/233/149/3873 |
+| 10 | ZEPHYR SONG | 38 | – | 59,57 | -36,2 % | F.VERON | 25/613/747/2433 |
+| 4 | SEDITION | 63 | – | 103,23 | -39,0 % | E.CRUBLET | 137/188/14/365 |
 
 ### 2. PRIX VILLA MARIE-LOUISE
 
