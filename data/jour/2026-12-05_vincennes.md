@@ -173,22 +173,22 @@
 
 ### 9. PRIX DE DARVAULT
 
-*18h10 · attelé · 2100 m · 15 partants · cotes de l'extraction*
+*18h12 · attelé · 2100 m · 15 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 4 | NOTRE HISTOIRE | 4,5 | M. ABRIVARD |
-| 2 | NIGHT SESSION | 5 | W. BIGEON |
-| 3 | NEW GRASS | 5,3 | E. RAFFIN |
-| 6 | NUIT DE MAI | 5,6 | S. BAUDE |
-| 8 | NEW APPROACH | 14 | M. MOTTIER |
-| 7 | NASHVILLE BLUE | 16 | L. BAUDRON |
-| 16 | NAHIA DIBAH | 17 | B. ROCHARD |
-| 1 | NEWZIRA JOSSELYN | 20 | A. BARRIER |
+| 3 | NEW GRASS | 2,7 | E. RAFFIN |
+| 4 | NOTRE HISTOIRE | 4,4 | M. ABRIVARD |
+| 6 | NUIT DE MAI | 6,7 | S. BAUDE |
+| 2 | NIGHT SESSION | 8,1 | W. BIGEON |
+| 8 | NEW APPROACH | 16 | M. MOTTIER |
+| 16 | NAHIA DIBAH | 21 | B. ROCHARD |
+| 7 | NASHVILLE BLUE | 23 | L. BAUDRON |
 | 5 | NOORDZEE | 24 | D. THOMAIN |
-| 12 | NEW YORK CITY | 46 | P.PH. PLOQUIN |
-| 11 | NAUSICAA | 54 | A. COLLETTE |
-| 15 | NEEDREAM | 68 | J. CONDETTE |
-| 14 | NUANCE CASTELETS | 84 | G. GELORMINI |
-| 9 | NAIADE DE LA NADE | 205 | E. DOUANEAU |
-| 10 | NICE HEIDY SANTA | 252 | A. MARION |
+| 1 | NEWZIRA JOSSELYN | 25 | A. BARRIER |
+| 12 | NEW YORK CITY | 52 | P.PH. PLOQUIN |
+| 11 | NAUSICAA | 123 | A. COLLETTE |
+| 14 | NUANCE CASTELETS | 133 | G. GELORMINI |
+| 9 | NAIADE DE LA NADE | 231 | E. DOUANEAU |
+| 10 | NICE HEIDY SANTA | 247 | A. MARION |
+| 15 | NEEDREAM | 253 | J. CONDETTE |

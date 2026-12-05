@@ -52,73 +52,73 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | QUIET SEA | 4,2 | 10 | 4,80 | -12,6 % | A.MOLINS | 28/93/9/296 |
-| 3 | MONSIEUR SHELBY | 5,3 | 7,9 | 5,98 | -11,4 % | L.ROUSSEL | 18/31/1919/2141 |
-| 9 | DRIP | 6,4 | 3,8 | 7,24 | -11,6 % | A.WERLE | 34/485/1/1381 |
-| 5 | SOGYNT | 9,3 | 9,4 | 11,68 | -20,4 % | F.VERON | 25/86/922/2166 |
-| 1 | CICCIO BOY | 11 | 8,5 | 14,58 | -24,6 % | J.LACROIX | 97/130/398/388 |
-| 4 | GOGUEN SPAISE | 11 | 11 | 10,51 | **+4,7 %** | Y.BARILLE | 81/31/17/1344 |
-| 10 | BAIKAL | 12 | 8,2 | 13,79 | -13,0 % | H.LEBOUC | 22/233/585/3655 |
-| 11 | GABYLOU | 17 | 17 | 23,27 | -26,9 % | E.CRUBLET | 137/188/420/269 |
-| 13 | CAZADERO | 20 | 16 | 28,69 | -30,3 % | T.BREBION | 84/404/174/880 |
-| 7 | CATHERINE'S GIFT | 24 | 26 | 32,29 | -25,7 % | J.GUILLOCHON | 61/42/57/1559 |
-| 8 | INTENTION BORGET | 55 | 25 | 85,05 | -35,3 % | G.MEURY | 73/217/268/4353 |
-| 6 | DENISJONH | 58 | 72 | 74,87 | -22,5 % | M.ROMARY | 52/477/1228/2434 |
-| 12 | MAESTRAL | 69 | 68 | 108,28 | -36,3 % | C.POIRIER | 154/447/506/3343 |
+| 2 | QUIET SEA | 4,2 | 3,7 | 4,80 | -12,6 % | A.MOLINS | 28/93/9/296 |
+| 3 | MONSIEUR SHELBY | 5,3 | 4,6 | 5,98 | -11,4 % | L.ROUSSEL | 18/31/1919/2141 |
+| 9 | DRIP | 6,4 | 7,2 | 7,24 | -11,6 % | A.WERLE | 34/485/1/1381 |
+| 5 | SOGYNT | 9,3 | 12 | 11,68 | -20,4 % | F.VERON | 25/86/922/2166 |
+| 1 | CICCIO BOY | 11 | 8,3 | 14,58 | -24,6 % | J.LACROIX | 97/130/398/388 |
+| 4 | GOGUEN SPAISE | 11 | 12 | 10,51 | **+4,7 %** | Y.BARILLE | 81/31/17/1344 |
+| 10 | BAIKAL | 12 | 15 | 13,79 | -13,0 % | H.LEBOUC | 22/233/585/3655 |
+| 11 | GABYLOU | 17 | 21 | 23,27 | -26,9 % | E.CRUBLET | 137/188/420/269 |
+| 13 | CAZADERO | 20 | 24 | 28,69 | -30,3 % | T.BREBION | 84/404/174/880 |
+| 7 | CATHERINE'S GIFT | 24 | 23 | 32,29 | -25,7 % | J.GUILLOCHON | 61/42/57/1559 |
+| 8 | INTENTION BORGET | 55 | 76 | 85,05 | -35,3 % | G.MEURY | 73/217/268/4353 |
+| 6 | DENISJONH | 58 | 59 | 74,87 | -22,5 % | M.ROMARY | 52/477/1228/2434 |
+| 12 | MAESTRAL | 69 | 93 | 108,28 | -36,3 % | C.POIRIER | 154/447/506/3343 |
 
 ### 4. PRIX VILLA BOURBONNAIS
 
-*18h27 · plat · 2100 m · 13 partants · cotes à T−0:31*
+*18h29 · plat · 2100 m · 13 partants · cotes à T−0:31*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 6 | AUSPICIOUS | 2 | 2,8 | 2,11 | -5,2 % | T.BREBION | 84/45/298/1670 |
-| 8 | LADY YORK | 5,7 | 6,2 | 6,53 | -12,7 % | D.SANTIAGO | 19/321/3899/3393 |
-| 4 | OSER ROSE | 7 | 6,5 | 7,61 | -8,0 % | A.SUBIAS | 102/90/247/4019 |
-| 10 | ZANINA | 10 | 17 | 11,50 | -13,0 % | F.VERON | 25/86/1/133 |
-| 7 | ROYALE UNION | 17 | 23 | 19,50 | -12,8 % | J.GUILLOCHON | 61/42/3697/1011 |
-| 9 | SAINT PHONIE | 20 | 9,9 | 26,97 | -25,9 % | L.ROUSSEL | 18/217/582/1038 |
-| 1 | CHRISJONH | 24 | 26 | 34,15 | -29,7 % | M.ROMARY | 52/477/1228/1842 |
-| 12 | PIETASPEAR FAL | 25 | 12 | 39,25 | -36,3 % | H.LEBOUC | 22/298/31/35 |
-| 5 | FAZAYAH | 47 | 21 | 70,55 | -33,4 % | Y.BARILLE | 81/251/292/2823 |
-| 13 | CARA MIA | 82 | 41 | 121,65 | -32,6 % | M.JUSTUM | 87/–/2839/– |
-| 11 | GERAULU | 99 | 28 | 140,54 | -29,6 % | C.BOUTTIER | 196/666/2204/4524 |
-| 2 | ERA CHO | 116 | 24 | 190,26 | -39,0 % | J.LACROIX | 97/271/1404/313 |
-| 3 | SANKT PAULI | 164 | 123 | 287,56 | -43,0 % | T.LIMAYRAC | 372/733/833/4951 |
+| 6 | AUSPICIOUS | 2 | 2,5 | 2,01 | -0,4 % | T.BREBION | 84/45/298/1670 |
+| 8 | LADY YORK | 5,7 | 5,5 | 6,03 | -5,5 % | D.SANTIAGO | 19/321/3899/3393 |
+| 4 | OSER ROSE | 7 | 4,8 | 8,27 | -15,3 % | A.SUBIAS | 102/90/247/4019 |
+| 10 | ZANINA | 10 | 12 | 11,50 | -13,0 % | F.VERON | 25/86/1/133 |
+| 7 | ROYALE UNION | 17 | 15 | 21,34 | -20,3 % | J.GUILLOCHON | 61/42/3697/1011 |
+| 9 | SAINT PHONIE | 20 | 18 | 26,97 | -25,9 % | L.ROUSSEL | 18/217/582/1038 |
+| 1 | CHRISJONH | 24 | 18 | 34,15 | -29,7 % | M.ROMARY | 52/477/1228/1842 |
+| 12 | PIETASPEAR FAL | 25 | 21 | 37,45 | -33,3 % | H.LEBOUC | 22/298/31/35 |
+| 5 | FAZAYAH | 47 | 56 | 70,55 | -33,4 % | Y.BARILLE | 81/251/292/2823 |
+| 13 | CARA MIA | 82 | 114 | 127,45 | -35,7 % | M.JUSTUM | 87/–/2839/– |
+| 11 | GERAULU | 99 | 91 | 140,54 | -29,6 % | C.BOUTTIER | 196/666/2204/4524 |
+| 2 | ERA CHO | 116 | 132 | 181,35 | -36,0 % | J.LACROIX | 97/271/1404/313 |
+| 3 | SANKT PAULI | 164 | 194 | 274,08 | -40,2 % | T.LIMAYRAC | 372/733/833/4951 |
 
 ### 5. PRIX DOCTEUR ROGER SIMON (PRIX VILLA ROSA)
 
-*19h02 · plat · 2100 m · 7 partants · cotes à T−0:12*
+*19h04 · plat · 2100 m · 7 partants · cotes à T−0:12*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 5 | RUSH TO WAIT | 3,2 | 3,8 | 3,89 | -17,7 % | T.BREBION | 84/45/487/275 |
-| 1 | MARIA JOANA | 3,4 | 4,9 | 3,44 | -1,1 % | J.GUILLOCHON | 61/42/233/3235 |
-| 7 | LAKE DREAM | 4 | 5,9 | 4,05 | -1,3 % | H.LEBOUC | 22/203/2199/1485 |
-| 2 | CIRCION CHOP | 9,2 | 3,1 | 12,00 | -23,3 % | D.SANTIAGO | 19/261/6/2132 |
-| 3 | QERDIE DES ROSES | 10 | 10 | 11,34 | -11,8 % | L.ROUSSEL | 18/145/310/2206 |
-| 4 | VILLA ADRIENNE | 16 | 24 | 19,63 | -18,5 % | A.DUQUESNOY | 122/33/14/51 |
-| 6 | ARVEN GLAZ | 44 | 19 | 69,71 | -36,9 % | A.SUBIAS | 102/147/274/1676 |
+| 5 | RUSH TO WAIT | 3,2 | 3,8 | 4,03 | -20,7 % | T.BREBION | 84/45/487/275 |
+| 1 | MARIA JOANA | 3,4 | 2,9 | 3,55 | -4,3 % | J.GUILLOCHON | 61/42/233/3235 |
+| 7 | LAKE DREAM | 4 | 4,4 | 4,05 | -1,3 % | H.LEBOUC | 22/203/2199/1485 |
+| 2 | CIRCION CHOP | 9,2 | 9,1 | 11,48 | -19,9 % | D.SANTIAGO | 19/261/6/2132 |
+| 3 | QERDIE DES ROSES | 10 | 7,8 | 12,37 | -19,2 % | L.ROUSSEL | 18/145/310/2206 |
+| 4 | VILLA ADRIENNE | 16 | 20 | 19,63 | -18,5 % | A.DUQUESNOY | 122/33/14/51 |
+| 6 | ARVEN GLAZ | 44 | 43 | 69,71 | -36,9 % | A.SUBIAS | 102/147/274/1676 |
 
 ### 6. PRIX VILLA L'ORIENTALE
 
-*19h34 · plat · 1700 m · 13 partants · cotes à T−0:12*
+*19h36 · plat · 1700 m · 13 partants · cotes à T−0:12*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | KARLOVSKY | 3,6 | 6,6 | 4,24 | -15,1 % | A.MOLINS | 28/59/18/3312 |
-| 9 | SUCRERIE | 4,6 | 8,1 | 4,80 | -4,2 % | T.BREBION | 84/45/47/1086 |
-| 8 | TINY DANCER | 8,4 | 13 | 10,14 | -17,1 % | H.LEBOUC | 22/47/20/10 |
-| 12 | COSMIC MALPIC | 8,5 | 19 | 10,28 | -17,3 % | J.GUILLOCHON | 61/41/460/2639 |
-| 5 | HERMES DU HAUT | 15 | 19 | 20,45 | -26,6 % | E.CRUBLET | 137/41/2065/2156 |
-| 10 | LADY LUCKY CHARM | 15 | 28 | 18,68 | -19,7 % | L.DENUAULT | 151/47/2202/170 |
-| 2 | LILY ANGEL | 18 | 5,6 | 25,31 | -28,9 % | A.WERLE | 34/174/1381/3597 |
-| 6 | FERRA CHOPE | 18 | 23 | 25,31 | -28,9 % | A.SUBIAS | 102/174/6/397 |
-| 4 | DICANTO | 20 | 4,8 | 27,31 | -26,8 % | D.SANTIAGO | 19/86/545/42 |
-| 11 | STELLA BEAUTY | 23 | 8,6 | 32,09 | -28,3 % | G.MEURY | 73/25/29/818 |
-| 3 | JAMINUS | 25 | 14 | 33,71 | -25,8 % | F.VERON | 25/86/3742/1737 |
-| 7 | COME MAI | 36 | 43 | 60,10 | -40,1 % | L.ROUSSEL | 18/28/4137/5275 |
-| 13 | REZELIA | 64 | 64 | 86,58 | -26,1 % | Z.EL BRIOUIL | 320/47/174/2437 |
+| 1 | KARLOVSKY | 3,6 | 3,6 | 3,95 | -8,7 % | A.MOLINS | 28/59/18/3312 |
+| 9 | SUCRERIE | 4,6 | 4,8 | 4,80 | -4,2 % | T.BREBION | 84/45/47/1086 |
+| 8 | TINY DANCER | 8,4 | 7,6 | 11,05 | -24,0 % | H.LEBOUC | 22/47/20/10 |
+| 12 | COSMIC MALPIC | 8,5 | 8,4 | 11,20 | -24,1 % | J.GUILLOCHON | 61/41/460/2639 |
+| 5 | HERMES DU HAUT | 15 | 14 | 20,45 | -26,6 % | E.CRUBLET | 137/41/2065/2156 |
+| 10 | LADY LUCKY CHARM | 15 | 16 | 20,45 | -26,6 % | L.DENUAULT | 151/47/2202/170 |
+| 2 | LILY ANGEL | 18 | 19 | 24,17 | -25,5 % | A.WERLE | 34/174/1381/3597 |
+| 6 | FERRA CHOPE | 18 | 19 | 25,31 | -28,9 % | A.SUBIAS | 102/174/6/397 |
+| 4 | DICANTO | 20 | 19 | 27,31 | -26,8 % | D.SANTIAGO | 19/86/545/42 |
+| 11 | STELLA BEAUTY | 23 | 24 | 32,09 | -28,3 % | G.MEURY | 73/25/29/818 |
+| 3 | JAMINUS | 25 | 25 | 32,17 | -22,3 % | F.VERON | 25/86/3742/1737 |
+| 7 | COME MAI | 36 | 37 | 60,10 | -40,1 % | L.ROUSSEL | 18/28/4137/5275 |
+| 13 | REZELIA | 64 | 67 | 90,69 | -29,4 % | Z.EL BRIOUIL | 320/47/174/2437 |
 
 ### 7. PRIX VILLA KER-SOUVERAINE
 
@@ -126,18 +126,18 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | DORIANELLO | 4,1 | 5,7 | 4,49 | -8,6 % | A.DUQUESNOY | 122/33/539/21 |
-| 8 | MY QUEEN | 4,7 | 5,7 | 5,17 | -9,1 % | W.LEVESQUE | 88/158/1161/861 |
-| 1 | MANA MAHA | 5,6 | 5 | 6,55 | -14,4 % | D.SANTIAGO | 19/43/28/42 |
-| 11 | DAVALLIA | 12 | 6,6 | 15,94 | -24,7 % | G.MEURY | 73/102/367/4217 |
-| 5 | ON Y CROIT | 13 | 9,2 | 15,73 | -17,4 % | F.VERON | 25/138/29/3945 |
-| 2 | CALIFANO | 14 | 8,6 | 19,11 | -26,7 % | A.MOLINS | 28/123/35/148 |
-| 4 | CHESTER SKY | 15 | 27 | 16,59 | -9,6 % | L.ROUSSEL | 18/145/211/388 |
-| 6 | BON ESPRIT | 15 | 21 | 17,29 | -13,2 % | L.DAVID | 149/28/15/562 |
-| 10 | MAPLE TAFFY | 20 | 39 | 26,45 | -24,4 % | H.LEBOUC | 22/130/1315/2598 |
-| 12 | KATHALINA | 22 | 25 | 29,52 | -25,5 % | C.POIRIER | 154/196/607/4520 |
-| 7 | MARSIHO | 24 | 46 | 35,77 | -32,9 % | M.JUSTUM | 87/130/72/2219 |
-| 9 | MISS YORKSHIRE | 35 | 23 | 58,98 | -40,7 % | J.GUILLOCHON | 61/42/35/2295 |
+| 3 | DORIANELLO | 4,1 | 4 | 4,84 | -15,2 % | A.DUQUESNOY | 122/33/539/21 |
+| 8 | MY QUEEN | 4,7 | 4,5 | 5,38 | -12,6 % | W.LEVESQUE | 88/158/1161/861 |
+| 1 | MANA MAHA | 5,6 | 5,4 | 6,55 | -14,4 % | D.SANTIAGO | 19/43/28/42 |
+| 11 | DAVALLIA | 12 | 12 | 15,94 | -24,7 % | G.MEURY | 73/102/367/4217 |
+| 5 | ON Y CROIT | 13 | 12 | 16,46 | -21,0 % | F.VERON | 25/138/29/3945 |
+| 2 | CALIFANO | 14 | 14 | 19,11 | -26,7 % | A.MOLINS | 28/123/35/148 |
+| 4 | CHESTER SKY | 15 | 21 | 18,15 | -17,4 % | L.ROUSSEL | 18/145/211/388 |
+| 6 | BON ESPRIT | 15 | 15 | 18,92 | -20,7 % | L.DAVID | 149/28/15/562 |
+| 10 | MAPLE TAFFY | 20 | 35 | 28,99 | -31,0 % | H.LEBOUC | 22/130/1315/2598 |
+| 12 | KATHALINA | 22 | 21 | 32,37 | -32,0 % | C.POIRIER | 154/196/607/4520 |
+| 7 | MARSIHO | 24 | 24 | 35,77 | -32,9 % | M.JUSTUM | 87/130/72/2219 |
+| 9 | MISS YORKSHIRE | 35 | 33 | 58,98 | -40,7 % | J.GUILLOCHON | 61/42/35/2295 |
 
 ### 8. PRIX VILLA YMABAS
 
@@ -145,11 +145,11 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 1 | MICKAEL D'OO | 2,7 | 3,28 | -17,7 % | J.GUILLOCHON | 61/42/270/223 |
-| 5 | ADVENTURA | 4,5 | 5,06 | -11,1 % | L.ROUSSEL | 18/62/15/25 |
-| 4 | NELSONN | 5,1 | 5,27 | -3,2 % | F.VERON | 25/76/204/2484 |
-| 3 | POWDER | 6,8 | 7,28 | -6,5 % | E.CRUBLET | 137/63/139/1121 |
-| 2 | ALLEZ FRERES | 9,2 | 12,03 | -23,5 % | M.GRONDIN | 148/15/110/1145 |
-| 7 | MUST BE CRACKERS | 23 | 31,33 | -26,6 % | A.WERLE | 34/13/520/1542 |
-| 6 | DESERONTO | 26 | 34,44 | -24,5 % | H.LEBOUC | 22/28/177/2409 |
-| 8 | SEGOVIA | 37 | 56,24 | -34,2 % | A.SUBIAS | 102/147/14/3220 |
+| 5 | ADVENTURA | 3,2 | 4,04 | -20,8 % | L.ROUSSEL | 18/62/15/25 |
+| 1 | MICKAEL D'OO | 4,8 | 5,43 | -11,6 % | J.GUILLOCHON | 61/42/270/223 |
+| 4 | NELSONN | 5,9 | 6,19 | -4,7 % | F.VERON | 25/76/204/2484 |
+| 2 | ALLEZ FRERES | 6,1 | 6,84 | -10,8 % | M.GRONDIN | 148/15/110/1145 |
+| 3 | POWDER | 7,7 | 8,38 | -8,1 % | E.CRUBLET | 137/63/139/1121 |
+| 6 | DESERONTO | 12 | 14,05 | -14,6 % | H.LEBOUC | 22/28/177/2409 |
+| 7 | MUST BE CRACKERS | 18 | 24,69 | -27,1 % | A.WERLE | 34/13/520/1542 |
+| 8 | SEGOVIA | 34 | 51,12 | -33,5 % | A.SUBIAS | 102/147/14/3220 |
