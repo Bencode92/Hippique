@@ -1,29 +1,31 @@
 # PORNICHET — 05/12/2026
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
-*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
+**Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
+La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
+Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classements ci-dessus.
 
 ---
 
 ### 1. PRIX VILLA KER-YETTE
 
-*16h42 · plat · 2100 m · 12 partants · cotes de l'extraction*
+*16h42 · plat · 2100 m · 12 partants · cotes à T−29:39*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 1 | MEARAS STYLE | 1,1 | A.PIHERY | 327/144/379/– |
-| 7 | MURANO | 7 | J.LACROIX | 97/144/444/1550 |
-| 2 | BAILEYS ECLAIR | 14 | D.SANTIAGO | 19/276/131/349 |
-| 11 | DIAMONDS | 14 | A.SUBIAS | 102/116/115/819 |
-| 3 | GOLDEN RIVER | – | Y.BARILLE | 81/116/662/2160 |
-| 4 | SEDITION | – | E.CRUBLET | 137/188/14/365 |
-| 5 | TOOGOODTOBEROOD | – | M.JUSTUM | 87/130/528/424 |
-| 6 | ROSALIE | – | H.LEBOUC | 22/233/115/2376 |
-| 8 | LADY DU SAPHIR | – | J.GUILLOCHON | 61/130/1679/3795 |
-| 9 | PICANES | – | G.ROTH LE VAILLANT | 130/233/149/3873 |
-| 10 | ZEPHYR SONG | – | F.VERON | 25/613/747/2433 |
-| 12 | BANMA | – | T.BREBION | 84/524/21/1625 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 2 | BAILEYS ECLAIR | 4,5 | 14 | 5,29 | -14,9 % | D.SANTIAGO | 19/276/131/349 |
+| 3 | GOLDEN RIVER | 6,5 | – | 6,79 | -4,3 % | Y.BARILLE | 81/116/662/2160 |
+| 6 | ROSALIE | 6,6 | – | 8,32 | -20,6 % | H.LEBOUC | 22/233/115/2376 |
+| 11 | DIAMONDS | 8,2 | 14 | 10,04 | -18,3 % | A.SUBIAS | 102/116/115/819 |
+| 8 | LADY DU SAPHIR | 9,5 | – | 10,50 | -9,6 % | J.GUILLOCHON | 61/130/1679/3795 |
+| 5 | TOOGOODTOBEROOD | 10 | – | 13,57 | -26,3 % | M.JUSTUM | 87/130/528/424 |
+| 7 | MURANO | 10 | 7 | 10,22 | -2,2 % | J.LACROIX | 97/144/444/1550 |
+| 1 | MEARAS STYLE | 13 | 1,1 | 17,27 | -24,7 % | A.PIHERY | 327/144/379/– |
+| 9 | PICANES | 21 | – | 26,43 | -20,6 % | G.ROTH LE VAILLANT | 130/233/149/3873 |
+| 12 | BANMA | 22 | – | 31,92 | -31,1 % | T.BREBION | 84/524/21/1625 |
+| 10 | ZEPHYR SONG | 50 | – | 80,19 | -37,6 % | F.VERON | 25/613/747/2433 |
+| 4 | SEDITION | 138 | – | 229,30 | -39,8 % | E.CRUBLET | 137/188/14/365 |
 
 ### 2. PRIX VILLA MARIE-LOUISE
 
