@@ -122,22 +122,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX VILLA KER-SOUVERAINE
 
-*20h06 · plat · 1700 m · 12 partants · cotes à T−28:37*
+*20h06 · plat · 1700 m · 12 partants · cotes à T−23:58*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | DORIANELLO | 3,9 | 4 | 4,39 | -11,2 % | A.DUQUESNOY | 122/33/539/21 |
-| 8 | MY QUEEN | 4,8 | 4,5 | 5,44 | -11,7 % | W.LEVESQUE | 88/158/1161/861 |
-| 1 | MANA MAHA | 5,8 | 5,4 | 6,73 | -13,8 % | D.SANTIAGO | 19/43/28/42 |
-| 5 | ON Y CROIT | 13 | 12 | 16,25 | -20,0 % | F.VERON | 25/138/29/3945 |
-| 11 | DAVALLIA | 13 | 12 | 17,29 | -24,8 % | G.MEURY | 73/102/367/4217 |
-| 2 | CALIFANO | 15 | 14 | 20,46 | -26,7 % | A.MOLINS | 28/123/35/148 |
-| 4 | CHESTER SKY | 16 | 21 | 19,32 | -17,2 % | L.ROUSSEL | 18/145/211/388 |
-| 6 | BON ESPRIT | 16 | 15 | 20,14 | -20,5 % | L.DAVID | 149/28/15/562 |
-| 10 | MAPLE TAFFY | 20 | 35 | 28,62 | -30,1 % | H.LEBOUC | 22/130/1315/2598 |
-| 12 | KATHALINA | 23 | 21 | 33,64 | -31,6 % | C.POIRIER | 154/196/607/4520 |
-| 7 | MARSIHO | 25 | 24 | 37,02 | -32,5 % | M.JUSTUM | 87/130/72/2219 |
-| 9 | MISS YORKSHIRE | 27 | 33 | 39,59 | -31,8 % | J.GUILLOCHON | 61/42/35/2295 |
+| 3 | DORIANELLO | 4,1 | 4 | 4,77 | -14,0 % | A.DUQUESNOY | 122/33/539/21 |
+| 1 | MANA MAHA | 4,8 | 5,4 | 5,42 | -11,5 % | D.SANTIAGO | 19/43/28/42 |
+| 8 | MY QUEEN | 5,5 | 4,5 | 6,32 | -13,0 % | W.LEVESQUE | 88/158/1161/861 |
+| 11 | DAVALLIA | 9,7 | 12 | 11,20 | -13,4 % | G.MEURY | 73/102/367/4217 |
+| 5 | ON Y CROIT | 13 | 12 | 16,21 | -19,8 % | F.VERON | 25/138/29/3945 |
+| 2 | CALIFANO | 14 | 14 | 18,82 | -25,6 % | A.MOLINS | 28/123/35/148 |
+| 4 | CHESTER SKY | 17 | 21 | 20,68 | -17,8 % | L.ROUSSEL | 18/145/211/388 |
+| 6 | BON ESPRIT | 18 | 15 | 23,04 | -21,9 % | L.DAVID | 149/28/15/562 |
+| 10 | MAPLE TAFFY | 23 | 35 | 33,56 | -31,5 % | H.LEBOUC | 22/130/1315/2598 |
+| 12 | KATHALINA | 26 | 21 | 38,63 | -32,7 % | C.POIRIER | 154/196/607/4520 |
+| 7 | MARSIHO | 28 | 24 | 42,03 | -33,4 % | M.JUSTUM | 87/130/72/2219 |
+| 9 | MISS YORKSHIRE | 30 | 33 | 48,86 | -38,6 % | J.GUILLOCHON | 61/42/35/2295 |
 
 ### 8. PRIX VILLA YMABAS
 
