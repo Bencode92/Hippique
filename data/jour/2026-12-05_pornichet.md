@@ -1,6 +1,6 @@
 # PORNICHET — 05/12/2026
 
-8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 7 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -122,34 +122,34 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX VILLA KER-SOUVERAINE
 
-*20h06 · plat · 1700 m · 12 partants · cotes à T−2:38*
+*20h06 · plat · 1700 m · 12 partants · cotes à T−0:38*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | DORIANELLO | 4,2 | 4 | 4,87 | -13,8 % | A.DUQUESNOY | 122/33/539/21 |
-| 1 | MANA MAHA | 4,4 | 5,4 | 4,55 | -3,3 % | D.SANTIAGO | 19/43/28/42 |
-| 8 | MY QUEEN | 4,5 | 4,5 | 5,03 | -10,5 % | W.LEVESQUE | 88/158/1161/861 |
-| 11 | DAVALLIA | 9,1 | 12 | 10,34 | -12,0 % | G.MEURY | 73/102/367/4217 |
-| 2 | CALIFANO | 12 | 14 | 15,62 | -23,2 % | A.MOLINS | 28/123/35/148 |
-| 5 | ON Y CROIT | 19 | 12 | 24,00 | -20,8 % | F.VERON | 25/138/29/3945 |
-| 6 | BON ESPRIT | 20 | 15 | 24,74 | -19,2 % | L.DAVID | 149/28/15/562 |
-| 9 | MISS YORKSHIRE | 24 | 33 | 34,37 | -30,2 % | J.GUILLOCHON | 61/42/35/2295 |
-| 10 | MAPLE TAFFY | 24 | 35 | 35,09 | -31,6 % | H.LEBOUC | 22/130/1315/2598 |
-| 4 | CHESTER SKY | 31 | 21 | 39,09 | -20,7 % | L.ROUSSEL | 18/145/211/388 |
-| 7 | MARSIHO | 37 | 24 | 54,62 | -32,3 % | M.JUSTUM | 87/130/72/2219 |
-| 12 | KATHALINA | 49 | 21 | 74,41 | -34,2 % | C.POIRIER | 154/196/607/4520 |
+| 1 | MANA MAHA | 4 | 5,4 | 4,53 | -11,7 % | D.SANTIAGO | 19/43/28/42 |
+| 8 | MY QUEEN | 4,2 | 4,5 | 4,68 | -10,2 % | W.LEVESQUE | 88/158/1161/861 |
+| 3 | DORIANELLO | 4,5 | 4 | 4,79 | -6,0 % | A.DUQUESNOY | 122/33/539/21 |
+| 11 | DAVALLIA | 11 | 12 | 14,15 | -22,3 % | G.MEURY | 73/102/367/4217 |
+| 2 | CALIFANO | 15 | 14 | 20,38 | -26,4 % | A.MOLINS | 28/123/35/148 |
+| 7 | MARSIHO | 17 | 24 | 21,55 | -21,1 % | M.JUSTUM | 87/130/72/2219 |
+| 6 | BON ESPRIT | 19 | 15 | 24,50 | -22,5 % | L.DAVID | 149/28/15/562 |
+| 5 | ON Y CROIT | 21 | 12 | 27,03 | -22,3 % | F.VERON | 25/138/29/3945 |
+| 10 | MAPLE TAFFY | 26 | 35 | 36,81 | -29,4 % | H.LEBOUC | 22/130/1315/2598 |
+| 9 | MISS YORKSHIRE | 28 | 33 | 41,12 | -31,9 % | J.GUILLOCHON | 61/42/35/2295 |
+| 4 | CHESTER SKY | 35 | 21 | 44,91 | -22,1 % | L.ROUSSEL | 18/145/211/388 |
+| 12 | KATHALINA | 50 | 21 | 76,30 | -34,5 % | C.POIRIER | 154/196/607/4520 |
 
 ### 8. PRIX VILLA YMABAS
 
-*20h36 · plat · 3100 m · 8 partants · cotes de l'extraction*
+*20h36 · plat · 3100 m · 8 partants · cotes à T−29:58*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 5 | ADVENTURA | 3,2 | 4,04 | -20,8 % | L.ROUSSEL | 18/62/15/25 |
-| 1 | MICKAEL D'OO | 4,8 | 5,43 | -11,6 % | J.GUILLOCHON | 61/42/270/223 |
-| 4 | NELSONN | 5,9 | 6,19 | -4,7 % | F.VERON | 25/76/204/2484 |
-| 2 | ALLEZ FRERES | 6,1 | 6,84 | -10,8 % | M.GRONDIN | 148/15/110/1145 |
-| 3 | POWDER | 7,7 | 8,38 | -8,1 % | E.CRUBLET | 137/63/139/1121 |
-| 6 | DESERONTO | 12 | 14,05 | -14,6 % | H.LEBOUC | 22/28/177/2409 |
-| 7 | MUST BE CRACKERS | 18 | 24,69 | -27,1 % | A.WERLE | 34/13/520/1542 |
-| 8 | SEGOVIA | 34 | 51,12 | -33,5 % | A.SUBIAS | 102/147/14/3220 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 5 | ADVENTURA | 3,3 | 3,2 | 4,17 | -20,9 % | L.ROUSSEL | 18/62/15/25 |
+| 1 | MICKAEL D'OO | 5,1 | 4,8 | 5,81 | -12,2 % | J.GUILLOCHON | 61/42/270/223 |
+| 2 | ALLEZ FRERES | 5,5 | 6,1 | 6,08 | -9,6 % | M.GRONDIN | 148/15/110/1145 |
+| 4 | NELSONN | 5,6 | 5,9 | 5,83 | -4,0 % | F.VERON | 25/76/204/2484 |
+| 3 | POWDER | 7,8 | 7,7 | 8,50 | -8,3 % | E.CRUBLET | 137/63/139/1121 |
+| 6 | DESERONTO | 13 | 12 | 15,42 | -15,7 % | H.LEBOUC | 22/28/177/2409 |
+| 7 | MUST BE CRACKERS | 20 | 18 | 27,89 | -28,3 % | A.WERLE | 34/13/520/1542 |
+| 8 | SEGOVIA | 27 | 34 | 35,89 | -24,8 % | A.SUBIAS | 102/147/14/3220 |
