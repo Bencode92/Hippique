@@ -102,23 +102,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX VILLA L'ORIENTALE
 
-*19h34 · plat · 1700 m · 13 partants · cotes à T−29:31*
+*19h34 · plat · 1700 m · 13 partants · cotes à T−25:31*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | KARLOVSKY | 5,5 | 6,6 | 7,05 | -22,0 % | A.MOLINS | 28/59/18/3312 |
-| 9 | SUCRERIE | 6,4 | 8,1 | 6,96 | -8,1 % | T.BREBION | 84/45/47/1086 |
-| 8 | TINY DANCER | 8,1 | 13 | 9,75 | -17,0 % | H.LEBOUC | 22/47/20/10 |
-| 12 | COSMIC MALPIC | 9,9 | 19 | 12,34 | -19,8 % | J.GUILLOCHON | 61/41/460/2639 |
-| 4 | DICANTO | 10 | 4,8 | 12,19 | -17,9 % | D.SANTIAGO | 19/86/545/42 |
-| 2 | LILY ANGEL | 11 | 5,6 | 13,05 | -15,7 % | A.WERLE | 34/174/1381/3597 |
-| 5 | HERMES DU HAUT | 13 | 19 | 17,35 | -25,1 % | E.CRUBLET | 137/41/2065/2156 |
-| 6 | FERRA CHOPE | 14 | 23 | 17,31 | -19,1 % | A.SUBIAS | 102/174/6/397 |
-| 10 | LADY LUCKY CHARM | 14 | 28 | 17,31 | -19,1 % | L.DENUAULT | 151/47/2202/170 |
-| 11 | STELLA BEAUTY | 16 | 8,6 | 21,15 | -24,4 % | G.MEURY | 73/25/29/818 |
-| 3 | JAMINUS | 17 | 14 | 19,81 | -14,2 % | F.VERON | 25/86/3742/1737 |
-| 7 | COME MAI | 28 | 43 | 41,41 | -32,4 % | L.ROUSSEL | 18/28/4137/5275 |
-| 13 | REZELIA | 37 | 64 | 47,96 | -22,8 % | Z.EL BRIOUIL | 320/47/174/2437 |
+| 1 | KARLOVSKY | 5,7 | 6,6 | 7,37 | -22,6 % | A.MOLINS | 28/59/18/3312 |
+| 9 | SUCRERIE | 6,7 | 8,1 | 7,36 | -9,0 % | T.BREBION | 84/45/47/1086 |
+| 8 | TINY DANCER | 8,5 | 13 | 10,35 | -17,9 % | H.LEBOUC | 22/47/20/10 |
+| 5 | HERMES DU HAUT | 10 | 19 | 11,71 | -14,6 % | E.CRUBLET | 137/41/2065/2156 |
+| 12 | COSMIC MALPIC | 10 | 19 | 12,53 | -20,2 % | J.GUILLOCHON | 61/41/460/2639 |
+| 4 | DICANTO | 11 | 4,8 | 13,67 | -19,5 % | D.SANTIAGO | 19/86/545/42 |
+| 2 | LILY ANGEL | 12 | 5,6 | 14,49 | -17,2 % | A.WERLE | 34/174/1381/3597 |
+| 3 | JAMINUS | 13 | 14 | 14,55 | -10,7 % | F.VERON | 25/86/3742/1737 |
+| 10 | LADY LUCKY CHARM | 13 | 28 | 15,92 | -18,3 % | L.DENUAULT | 151/47/2202/170 |
+| 6 | FERRA CHOPE | 15 | 23 | 20,60 | -27,2 % | A.SUBIAS | 102/174/6/397 |
+| 11 | STELLA BEAUTY | 16 | 8,6 | 21,22 | -24,6 % | G.MEURY | 73/25/29/818 |
+| 7 | COME MAI | 28 | 43 | 41,53 | -32,6 % | L.ROUSSEL | 18/28/4137/5275 |
+| 13 | REZELIA | 40 | 64 | 52,43 | -23,7 % | Z.EL BRIOUIL | 320/47/174/2437 |
 
 ### 7. PRIX VILLA KER-SOUVERAINE
 
