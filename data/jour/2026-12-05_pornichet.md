@@ -48,23 +48,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX AMICALE AGENTS TERRITORIAUX MONTOIR DE BRETAGNE (PRIX D. PAYSAGE)
 
-*17h52 · plat · 2100 m · 13 partants · cotes à T−2:12*
+*17h52 · plat · 2100 m · 13 partants · cotes à T−0:11*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | MONSIEUR SHELBY | 5,5 | 7,9 | 6,89 | -20,2 % | L.ROUSSEL | 18/31/1919/2141 |
-| 9 | DRIP | 5,7 | 3,8 | 6,33 | -9,9 % | A.WERLE | 34/485/1/1381 |
-| 2 | QUIET SEA | 6,1 | 10 | 6,57 | -7,1 % | A.MOLINS | 28/93/9/296 |
-| 5 | SOGYNT | 7,9 | 9,4 | 8,83 | -10,6 % | F.VERON | 25/86/922/2166 |
-| 1 | CICCIO BOY | 9,7 | 8,5 | 13,10 | -25,9 % | J.LACROIX | 97/130/398/388 |
-| 4 | GOGUEN SPAISE | 10 | 11 | 9,39 | **+6,5 %** | Y.BARILLE | 81/31/17/1344 |
-| 10 | BAIKAL | 12 | 8,2 | 13,75 | -12,7 % | H.LEBOUC | 22/233/585/3655 |
-| 11 | GABYLOU | 18 | 17 | 24,79 | -27,4 % | E.CRUBLET | 137/188/420/269 |
-| 13 | CAZADERO | 19 | 16 | 26,95 | -29,5 % | T.BREBION | 84/404/174/880 |
-| 7 | CATHERINE'S GIFT | 21 | 26 | 27,61 | -23,9 % | J.GUILLOCHON | 61/42/57/1559 |
-| 8 | INTENTION BORGET | 43 | 25 | 64,88 | -33,7 % | G.MEURY | 73/217/268/4353 |
-| 6 | DENISJONH | 48 | 72 | 60,88 | -21,2 % | M.ROMARY | 52/477/1228/2434 |
-| 12 | MAESTRAL | 53 | 68 | 85,46 | -38,0 % | C.POIRIER | 154/447/506/3343 |
+| 2 | QUIET SEA | 4,2 | 10 | 4,80 | -12,6 % | A.MOLINS | 28/93/9/296 |
+| 3 | MONSIEUR SHELBY | 5,3 | 7,9 | 5,98 | -11,4 % | L.ROUSSEL | 18/31/1919/2141 |
+| 9 | DRIP | 6,4 | 3,8 | 7,24 | -11,6 % | A.WERLE | 34/485/1/1381 |
+| 5 | SOGYNT | 9,3 | 9,4 | 11,68 | -20,4 % | F.VERON | 25/86/922/2166 |
+| 1 | CICCIO BOY | 11 | 8,5 | 14,58 | -24,6 % | J.LACROIX | 97/130/398/388 |
+| 4 | GOGUEN SPAISE | 11 | 11 | 10,51 | **+4,7 %** | Y.BARILLE | 81/31/17/1344 |
+| 10 | BAIKAL | 12 | 8,2 | 13,79 | -13,0 % | H.LEBOUC | 22/233/585/3655 |
+| 11 | GABYLOU | 17 | 17 | 23,27 | -26,9 % | E.CRUBLET | 137/188/420/269 |
+| 13 | CAZADERO | 20 | 16 | 28,69 | -30,3 % | T.BREBION | 84/404/174/880 |
+| 7 | CATHERINE'S GIFT | 24 | 26 | 32,29 | -25,7 % | J.GUILLOCHON | 61/42/57/1559 |
+| 8 | INTENTION BORGET | 55 | 25 | 85,05 | -35,3 % | G.MEURY | 73/217/268/4353 |
+| 6 | DENISJONH | 58 | 72 | 74,87 | -22,5 % | M.ROMARY | 52/477/1228/2434 |
+| 12 | MAESTRAL | 69 | 68 | 108,28 | -36,3 % | C.POIRIER | 154/447/506/3343 |
 
 ### 4. PRIX VILLA BOURBONNAIS
 
