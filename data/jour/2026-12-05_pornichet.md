@@ -1,6 +1,6 @@
 # PORNICHET — 05/12/2026
 
-8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -88,37 +88,37 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DOCTEUR ROGER SIMON (PRIX VILLA ROSA)
 
-*19h02 · plat · 2100 m · 7 partants · cotes à T−2:11*
+*19h02 · plat · 2100 m · 7 partants · cotes à T−0:12*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 5 | RUSH TO WAIT | 3,2 | 3,8 | 3,90 | -17,9 % | T.BREBION | 84/45/487/275 |
-| 7 | LAKE DREAM | 3,4 | 5,9 | 3,44 | -1,2 % | H.LEBOUC | 22/203/2199/1485 |
-| 1 | MARIA JOANA | 4,7 | 4,9 | 5,20 | -9,6 % | J.GUILLOCHON | 61/42/233/3235 |
-| 2 | CIRCION CHOP | 8,3 | 3,1 | 10,64 | -22,0 % | D.SANTIAGO | 19/261/6/2132 |
-| 3 | QERDIE DES ROSES | 8,5 | 10 | 9,40 | -9,6 % | L.ROUSSEL | 18/145/310/2206 |
-| 4 | VILLA ADRIENNE | 15 | 24 | 18,24 | -17,7 % | A.DUQUESNOY | 122/33/14/51 |
-| 6 | ARVEN GLAZ | 36 | 19 | 55,90 | -35,6 % | A.SUBIAS | 102/147/274/1676 |
+| 5 | RUSH TO WAIT | 3,2 | 3,8 | 3,89 | -17,7 % | T.BREBION | 84/45/487/275 |
+| 1 | MARIA JOANA | 3,4 | 4,9 | 3,44 | -1,1 % | J.GUILLOCHON | 61/42/233/3235 |
+| 7 | LAKE DREAM | 4 | 5,9 | 4,05 | -1,3 % | H.LEBOUC | 22/203/2199/1485 |
+| 2 | CIRCION CHOP | 9,2 | 3,1 | 12,00 | -23,3 % | D.SANTIAGO | 19/261/6/2132 |
+| 3 | QERDIE DES ROSES | 10 | 10 | 11,34 | -11,8 % | L.ROUSSEL | 18/145/310/2206 |
+| 4 | VILLA ADRIENNE | 16 | 24 | 19,63 | -18,5 % | A.DUQUESNOY | 122/33/14/51 |
+| 6 | ARVEN GLAZ | 44 | 19 | 69,71 | -36,9 % | A.SUBIAS | 102/147/274/1676 |
 
 ### 6. PRIX VILLA L'ORIENTALE
 
-*19h34 · plat · 1700 m · 13 partants · cotes de l'extraction*
+*19h34 · plat · 1700 m · 13 partants · cotes à T−29:31*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 4 | DICANTO | 4,8 | 5,75 | -16,6 % | D.SANTIAGO | 19/86/545/42 |
-| 2 | LILY ANGEL | 5,6 | 5,95 | -5,8 % | A.WERLE | 34/174/1381/3597 |
-| 1 | KARLOVSKY | 6,6 | 7,46 | -11,5 % | A.MOLINS | 28/59/18/3312 |
-| 9 | SUCRERIE | 8,1 | 9,87 | -17,9 % | T.BREBION | 84/45/47/1086 |
-| 11 | STELLA BEAUTY | 8,6 | 10,59 | -18,8 % | G.MEURY | 73/25/29/818 |
-| 8 | TINY DANCER | 13 | 16,88 | -23,0 % | H.LEBOUC | 22/47/20/10 |
-| 3 | JAMINUS | 14 | 15,70 | -10,8 % | F.VERON | 25/86/3742/1737 |
-| 5 | HERMES DU HAUT | 19 | 26,87 | -29,3 % | E.CRUBLET | 137/41/2065/2156 |
-| 12 | COSMIC MALPIC | 19 | 26,32 | -27,8 % | J.GUILLOCHON | 61/41/460/2639 |
-| 6 | FERRA CHOPE | 23 | 33,51 | -31,4 % | A.SUBIAS | 102/174/6/397 |
-| 10 | LADY LUCKY CHARM | 28 | 41,97 | -33,3 % | L.DENUAULT | 151/47/2202/170 |
-| 7 | COME MAI | 43 | 72,95 | -41,1 % | L.ROUSSEL | 18/28/4137/5275 |
-| 13 | REZELIA | 64 | 86,31 | -25,8 % | Z.EL BRIOUIL | 320/47/174/2437 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 1 | KARLOVSKY | 5,5 | 6,6 | 7,05 | -22,0 % | A.MOLINS | 28/59/18/3312 |
+| 9 | SUCRERIE | 6,4 | 8,1 | 6,96 | -8,1 % | T.BREBION | 84/45/47/1086 |
+| 8 | TINY DANCER | 8,1 | 13 | 9,75 | -17,0 % | H.LEBOUC | 22/47/20/10 |
+| 12 | COSMIC MALPIC | 9,9 | 19 | 12,34 | -19,8 % | J.GUILLOCHON | 61/41/460/2639 |
+| 4 | DICANTO | 10 | 4,8 | 12,19 | -17,9 % | D.SANTIAGO | 19/86/545/42 |
+| 2 | LILY ANGEL | 11 | 5,6 | 13,05 | -15,7 % | A.WERLE | 34/174/1381/3597 |
+| 5 | HERMES DU HAUT | 13 | 19 | 17,35 | -25,1 % | E.CRUBLET | 137/41/2065/2156 |
+| 6 | FERRA CHOPE | 14 | 23 | 17,31 | -19,1 % | A.SUBIAS | 102/174/6/397 |
+| 10 | LADY LUCKY CHARM | 14 | 28 | 17,31 | -19,1 % | L.DENUAULT | 151/47/2202/170 |
+| 11 | STELLA BEAUTY | 16 | 8,6 | 21,15 | -24,4 % | G.MEURY | 73/25/29/818 |
+| 3 | JAMINUS | 17 | 14 | 19,81 | -14,2 % | F.VERON | 25/86/3742/1737 |
+| 7 | COME MAI | 28 | 43 | 41,41 | -32,4 % | L.ROUSSEL | 18/28/4137/5275 |
+| 13 | REZELIA | 37 | 64 | 47,96 | -22,8 % | Z.EL BRIOUIL | 320/47/174/2437 |
 
 ### 7. PRIX VILLA KER-SOUVERAINE
 
