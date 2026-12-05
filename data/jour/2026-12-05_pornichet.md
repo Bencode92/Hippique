@@ -1,6 +1,6 @@
 # PORNICHET — 05/12/2026
 
-8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -68,23 +68,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX VILLA BOURBONNAIS
 
-*18h27 · plat · 2100 m · 13 partants · cotes de l'extraction*
+*18h27 · plat · 2100 m · 13 partants · cotes à T−29:52*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 6 | AUSPICIOUS | 2,8 | 3,11 | -10,1 % | T.BREBION | 84/45/298/1670 |
-| 8 | LADY YORK | 6,2 | 7,10 | -12,7 % | D.SANTIAGO | 19/321/3899/3393 |
-| 4 | OSER ROSE | 6,5 | 6,91 | -5,9 % | A.SUBIAS | 102/90/247/4019 |
-| 9 | SAINT PHONIE | 9,9 | 11,23 | -11,8 % | L.ROUSSEL | 18/217/582/1038 |
-| 12 | PIETASPEAR FAL | 12 | 15,05 | -20,3 % | H.LEBOUC | 22/298/31/35 |
-| 10 | ZANINA | 17 | 21,10 | -19,4 % | F.VERON | 25/86/1/133 |
-| 5 | FAZAYAH | 21 | 29,54 | -28,9 % | Y.BARILLE | 81/251/292/2823 |
-| 7 | ROYALE UNION | 23 | 29,89 | -23,1 % | J.GUILLOCHON | 61/42/3697/1011 |
-| 2 | ERA CHO | 24 | 31,41 | -23,6 % | J.LACROIX | 97/271/1404/313 |
-| 1 | CHRISJONH | 26 | 36,97 | -29,7 % | M.ROMARY | 52/477/1228/1842 |
-| 11 | GERAULU | 28 | 35,69 | -21,6 % | C.BOUTTIER | 196/666/2204/4524 |
-| 13 | CARA MIA | 41 | 57,34 | -28,5 % | M.JUSTUM | 87/–/2839/– |
-| 3 | SANKT PAULI | 123 | 214,81 | -42,7 % | T.LIMAYRAC | 372/733/833/4951 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 6 | AUSPICIOUS | 2,7 | 2,8 | 3,02 | -10,5 % | T.BREBION | 84/45/298/1670 |
+| 8 | LADY YORK | 6,8 | 6,2 | 7,94 | -14,3 % | D.SANTIAGO | 19/321/3899/3393 |
+| 4 | OSER ROSE | 7,1 | 6,5 | 7,68 | -7,5 % | A.SUBIAS | 102/90/247/4019 |
+| 9 | SAINT PHONIE | 10 | 9,9 | 11,41 | -12,4 % | L.ROUSSEL | 18/217/582/1038 |
+| 10 | ZANINA | 12 | 17 | 14,12 | -15,0 % | F.VERON | 25/86/1/133 |
+| 12 | PIETASPEAR FAL | 14 | 12 | 18,13 | -22,8 % | H.LEBOUC | 22/298/31/35 |
+| 7 | ROYALE UNION | 19 | 23 | 22,00 | -13,6 % | J.GUILLOCHON | 61/42/3697/1011 |
+| 5 | FAZAYAH | 20 | 21 | 28,05 | -28,7 % | Y.BARILLE | 81/251/292/2823 |
+| 2 | ERA CHO | 25 | 24 | 33,06 | -24,4 % | J.LACROIX | 97/271/1404/313 |
+| 1 | CHRISJONH | 27 | 26 | 38,77 | -30,4 % | M.ROMARY | 52/477/1228/1842 |
+| 11 | GERAULU | 31 | 28 | 40,21 | -22,9 % | C.BOUTTIER | 196/666/2204/4524 |
+| 13 | CARA MIA | 45 | 41 | 63,79 | -29,5 % | M.JUSTUM | 87/–/2839/– |
+| 3 | SANKT PAULI | 81 | 123 | 141,09 | -42,6 % | T.LIMAYRAC | 372/733/833/4951 |
 
 ### 5. PRIX DOCTEUR ROGER SIMON (PRIX VILLA ROSA)
 
