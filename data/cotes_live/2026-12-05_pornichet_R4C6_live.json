@@ -4,125 +4,125 @@
   "reunion": 4,
   "heure_depart": 1796495760000,
   "distance": 1700,
-  "scraped_at": "2026-12-05T19:36:28.555199+01:00",
-  "minutes_avant_depart": 0,
+  "scraped_at": "2026-12-05T19:39:21.678355+01:00",
+  "minutes_avant_depart": -3,
   "participants": [
     {
       "numPmu": 1,
       "nom": "KARLOVSKY",
-      "cote_live": 3.3,
+      "cote_live": 3.1,
       "cote_reference": 5.5,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796495778000
+      "timestamp_cote": 1796495840000
     },
     {
       "numPmu": 2,
       "nom": "LILY ANGEL",
-      "cote_live": 19.0,
+      "cote_live": 22.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796495778000
+      "timestamp_cote": 1796495840000
     },
     {
       "numPmu": 3,
       "nom": "JAMINUS",
-      "cote_live": 27.0,
+      "cote_live": 22.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796495778000
+      "timestamp_cote": 1796495840000
     },
     {
       "numPmu": 4,
       "nom": "DICANTO",
-      "cote_live": 19.0,
+      "cote_live": 22.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796495778000
+      "timestamp_cote": 1796495840000
     },
     {
       "numPmu": 5,
       "nom": "HERMES DU HAUT",
-      "cote_live": 15.0,
+      "cote_live": 17.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796495778000
+      "timestamp_cote": 1796495840000
     },
     {
       "numPmu": 6,
       "nom": "FERRA CHOPE",
-      "cote_live": 20.0,
+      "cote_live": 22.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796495778000
+      "timestamp_cote": 1796495840000
     },
     {
       "numPmu": 7,
       "nom": "COME MAI",
-      "cote_live": 38.0,
+      "cote_live": 33.0,
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796495778000
+      "timestamp_cote": 1796495840000
     },
     {
       "numPmu": 8,
       "nom": "TINY DANCER",
-      "cote_live": 8.2,
+      "cote_live": 8.8,
       "cote_reference": 8.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796495778000
+      "timestamp_cote": 1796495840000
     },
     {
       "numPmu": 9,
       "nom": "SUCRERIE",
-      "cote_live": 5.0,
+      "cote_live": 6.2,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796495778000
+      "timestamp_cote": 1796495840000
     },
     {
       "numPmu": 10,
       "nom": "LADY LUCKY CHARM",
-      "cote_live": 17.0,
+      "cote_live": 11.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796495778000
+      "timestamp_cote": 1796495840000
     },
     {
       "numPmu": 11,
       "nom": "STELLA BEAUTY",
-      "cote_live": 25.0,
+      "cote_live": 20.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796495778000
+      "timestamp_cote": 1796495840000
     },
     {
       "numPmu": 12,
       "nom": "COSMIC MALPIC",
-      "cote_live": 7.5,
+      "cote_live": 7.7,
       "cote_reference": 9.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796495778000
+      "timestamp_cote": 1796495840000
     },
     {
       "numPmu": 13,
       "nom": "REZELIA",
-      "cote_live": 71.0,
+      "cote_live": 54.0,
       "cote_reference": 37.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796495778000
+      "timestamp_cote": 1796495840000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -448,6 +448,82 @@
         "11": 25.0,
         "12": 7.5,
         "13": 71.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-05T19:37:22.331624+01:00",
+      "minutes_avant_depart": -1.3685467333333332,
+      "cotes": {
+        "1": 3.1,
+        "2": 22.0,
+        "3": 22.0,
+        "4": 22.0,
+        "5": 17.0,
+        "6": 22.0,
+        "7": 33.0,
+        "8": 8.8,
+        "9": 6.2,
+        "10": 11.0,
+        "11": 22.0,
+        "12": 7.7,
+        "13": 53.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-05T19:38:01.733938+01:00",
+      "minutes_avant_depart": -2.02453355,
+      "cotes": {
+        "1": 3.1,
+        "2": 22.0,
+        "3": 22.0,
+        "4": 22.0,
+        "5": 17.0,
+        "6": 22.0,
+        "7": 33.0,
+        "8": 8.8,
+        "9": 6.2,
+        "10": 11.0,
+        "11": 20.0,
+        "12": 7.7,
+        "13": 54.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-05T19:38:41.728921+01:00",
+      "minutes_avant_depart": -2.6912016,
+      "cotes": {
+        "1": 3.1,
+        "2": 22.0,
+        "3": 22.0,
+        "4": 22.0,
+        "5": 17.0,
+        "6": 22.0,
+        "7": 33.0,
+        "8": 8.8,
+        "9": 6.2,
+        "10": 11.0,
+        "11": 20.0,
+        "12": 7.7,
+        "13": 54.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-05T19:39:21.678355+01:00",
+      "minutes_avant_depart": -3.3578701666666664,
+      "cotes": {
+        "1": 3.1,
+        "2": 22.0,
+        "3": 22.0,
+        "4": 22.0,
+        "5": 17.0,
+        "6": 22.0,
+        "7": 33.0,
+        "8": 8.8,
+        "9": 6.2,
+        "10": 11.0,
+        "11": 20.0,
+        "12": 7.7,
+        "13": 54.0
       }
     }
   ]
