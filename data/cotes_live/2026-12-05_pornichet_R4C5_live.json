@@ -4,8 +4,8 @@
   "reunion": 4,
   "heure_depart": 1796493840000,
   "distance": 2100,
-  "scraped_at": "2026-12-05T18:59:08.834362+01:00",
-  "minutes_avant_depart": 5,
+  "scraped_at": "2026-12-05T19:01:48.846351+01:00",
+  "minutes_avant_depart": 2,
   "participants": [
     {
       "numPmu": 1,
@@ -14,61 +14,61 @@
       "cote_reference": 2.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796493542000
+      "timestamp_cote": 1796493693000
     },
     {
       "numPmu": 2,
       "nom": "CIRCION CHOP",
-      "cote_live": 8.9,
+      "cote_live": 8.3,
       "cote_reference": 6.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796493542000
+      "timestamp_cote": 1796493693000
     },
     {
       "numPmu": 3,
       "nom": "QERDIE DES ROSES",
-      "cote_live": 9.0,
+      "cote_live": 8.5,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796493542000
+      "timestamp_cote": 1796493693000
     },
     {
       "numPmu": 4,
       "nom": "VILLA ADRIENNE",
-      "cote_live": 14.0,
+      "cote_live": 15.0,
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796493542000
+      "timestamp_cote": 1796493693000
     },
     {
       "numPmu": 5,
       "nom": "RUSH TO WAIT",
-      "cote_live": 3.1,
+      "cote_live": 3.2,
       "cote_reference": 4.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796493542000
+      "timestamp_cote": 1796493693000
     },
     {
       "numPmu": 6,
       "nom": "ARVEN GLAZ",
-      "cote_live": 39.0,
+      "cote_live": 36.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796493542000
+      "timestamp_cote": 1796493693000
     },
     {
       "numPmu": 7,
       "nom": "LAKE DREAM",
-      "cote_live": 3.5,
+      "cote_live": 3.4,
       "cote_reference": 6.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796493542000
+      "timestamp_cote": 1796493693000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -188,6 +188,58 @@
         "5": 3.1,
         "6": 39.0,
         "7": 3.5
+      }
+    },
+    {
+      "scraped_at": "2026-12-05T18:59:48.394071+01:00",
+      "minutes_avant_depart": 4.197252183333333,
+      "cotes": {
+        "1": 4.5,
+        "2": 8.9,
+        "3": 9.1,
+        "4": 14.0,
+        "5": 3.1,
+        "6": 36.0,
+        "7": 3.5
+      }
+    },
+    {
+      "scraped_at": "2026-12-05T19:00:28.544867+01:00",
+      "minutes_avant_depart": 3.5305834833333334,
+      "cotes": {
+        "1": 4.5,
+        "2": 8.8,
+        "3": 9.3,
+        "4": 14.0,
+        "5": 3.3,
+        "6": 37.0,
+        "7": 3.3
+      }
+    },
+    {
+      "scraped_at": "2026-12-05T19:01:08.375817+01:00",
+      "minutes_avant_depart": 2.8639148166666666,
+      "cotes": {
+        "1": 4.8,
+        "2": 8.5,
+        "3": 8.3,
+        "4": 15.0,
+        "5": 3.4,
+        "6": 34.0,
+        "7": 3.3
+      }
+    },
+    {
+      "scraped_at": "2026-12-05T19:01:48.846351+01:00",
+      "minutes_avant_depart": 2.193870416666667,
+      "cotes": {
+        "1": 4.7,
+        "2": 8.3,
+        "3": 8.5,
+        "4": 15.0,
+        "5": 3.2,
+        "6": 36.0,
+        "7": 3.4
       }
     }
   ]
