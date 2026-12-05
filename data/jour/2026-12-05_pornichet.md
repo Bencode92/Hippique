@@ -141,15 +141,15 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX VILLA YMABAS
 
-*20h36 · plat · 3100 m · 8 partants · cotes à T−29:58*
+*20h36 · plat · 3100 m · 8 partants · cotes à T−25:58*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 5 | ADVENTURA | 3,3 | 3,2 | 4,17 | -20,9 % | L.ROUSSEL | 18/62/15/25 |
-| 1 | MICKAEL D'OO | 5,1 | 4,8 | 5,81 | -12,2 % | J.GUILLOCHON | 61/42/270/223 |
-| 2 | ALLEZ FRERES | 5,5 | 6,1 | 6,08 | -9,6 % | M.GRONDIN | 148/15/110/1145 |
-| 4 | NELSONN | 5,6 | 5,9 | 5,83 | -4,0 % | F.VERON | 25/76/204/2484 |
-| 3 | POWDER | 7,8 | 7,7 | 8,50 | -8,3 % | E.CRUBLET | 137/63/139/1121 |
-| 6 | DESERONTO | 13 | 12 | 15,42 | -15,7 % | H.LEBOUC | 22/28/177/2409 |
-| 7 | MUST BE CRACKERS | 20 | 18 | 27,89 | -28,3 % | A.WERLE | 34/13/520/1542 |
-| 8 | SEGOVIA | 27 | 34 | 35,89 | -24,8 % | A.SUBIAS | 102/147/14/3220 |
+| 5 | ADVENTURA | 3,5 | 3,2 | 4,42 | -20,9 % | L.ROUSSEL | 18/62/15/25 |
+| 1 | MICKAEL D'OO | 4 | 4,8 | 4,43 | -9,7 % | J.GUILLOCHON | 61/42/270/223 |
+| 2 | ALLEZ FRERES | 5,9 | 6,1 | 6,55 | -10,0 % | M.GRONDIN | 148/15/110/1145 |
+| 4 | NELSONN | 6,4 | 5,9 | 6,75 | -5,2 % | F.VERON | 25/76/204/2484 |
+| 3 | POWDER | 8,6 | 7,7 | 9,48 | -9,2 % | E.CRUBLET | 137/63/139/1121 |
+| 6 | DESERONTO | 13 | 12 | 15,35 | -15,3 % | H.LEBOUC | 22/28/177/2409 |
+| 7 | MUST BE CRACKERS | 18 | 18 | 24,56 | -26,7 % | A.WERLE | 34/13/520/1542 |
+| 8 | SEGOVIA | 27 | 34 | 35,73 | -24,4 % | A.SUBIAS | 102/147/14/3220 |
