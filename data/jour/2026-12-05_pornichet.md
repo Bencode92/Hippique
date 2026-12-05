@@ -1,6 +1,6 @@
 # PORNICHET — 05/12/2026
 
-8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -102,42 +102,42 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX VILLA L'ORIENTALE
 
-*19h34 · plat · 1700 m · 13 partants · cotes à T−2:12*
+*19h34 · plat · 1700 m · 13 partants · cotes à T−0:12*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | KARLOVSKY | 4,2 | 6,6 | 5,16 | -18,7 % | A.MOLINS | 28/59/18/3312 |
-| 9 | SUCRERIE | 4,2 | 8,1 | 4,79 | -12,2 % | T.BREBION | 84/45/47/1086 |
-| 12 | COSMIC MALPIC | 7,6 | 19 | 9,01 | -15,6 % | J.GUILLOCHON | 61/41/460/2639 |
-| 8 | TINY DANCER | 8,4 | 13 | 10,12 | -17,0 % | H.LEBOUC | 22/47/20/10 |
-| 10 | LADY LUCKY CHARM | 14 | 28 | 17,21 | -18,7 % | L.DENUAULT | 151/47/2202/170 |
-| 2 | LILY ANGEL | 17 | 5,6 | 23,65 | -28,1 % | A.WERLE | 34/174/1381/3597 |
-| 5 | HERMES DU HAUT | 17 | 19 | 23,65 | -28,1 % | E.CRUBLET | 137/41/2065/2156 |
-| 4 | DICANTO | 18 | 4,8 | 24,14 | -25,4 % | D.SANTIAGO | 19/86/545/42 |
-| 6 | FERRA CHOPE | 19 | 23 | 26,92 | -29,4 % | A.SUBIAS | 102/174/6/397 |
-| 11 | STELLA BEAUTY | 25 | 8,6 | 35,26 | -29,1 % | G.MEURY | 73/25/29/818 |
-| 3 | JAMINUS | 29 | 14 | 39,85 | -27,2 % | F.VERON | 25/86/3742/1737 |
-| 7 | COME MAI | 29 | 43 | 42,86 | -32,3 % | L.ROUSSEL | 18/28/4137/5275 |
-| 13 | REZELIA | 53 | 64 | 70,69 | -25,0 % | Z.EL BRIOUIL | 320/47/174/2437 |
+| 1 | KARLOVSKY | 3,6 | 6,6 | 4,24 | -15,1 % | A.MOLINS | 28/59/18/3312 |
+| 9 | SUCRERIE | 4,6 | 8,1 | 4,80 | -4,2 % | T.BREBION | 84/45/47/1086 |
+| 8 | TINY DANCER | 8,4 | 13 | 10,14 | -17,1 % | H.LEBOUC | 22/47/20/10 |
+| 12 | COSMIC MALPIC | 8,5 | 19 | 10,28 | -17,3 % | J.GUILLOCHON | 61/41/460/2639 |
+| 5 | HERMES DU HAUT | 15 | 19 | 20,45 | -26,6 % | E.CRUBLET | 137/41/2065/2156 |
+| 10 | LADY LUCKY CHARM | 15 | 28 | 18,68 | -19,7 % | L.DENUAULT | 151/47/2202/170 |
+| 2 | LILY ANGEL | 18 | 5,6 | 25,31 | -28,9 % | A.WERLE | 34/174/1381/3597 |
+| 6 | FERRA CHOPE | 18 | 23 | 25,31 | -28,9 % | A.SUBIAS | 102/174/6/397 |
+| 4 | DICANTO | 20 | 4,8 | 27,31 | -26,8 % | D.SANTIAGO | 19/86/545/42 |
+| 11 | STELLA BEAUTY | 23 | 8,6 | 32,09 | -28,3 % | G.MEURY | 73/25/29/818 |
+| 3 | JAMINUS | 25 | 14 | 33,71 | -25,8 % | F.VERON | 25/86/3742/1737 |
+| 7 | COME MAI | 36 | 43 | 60,10 | -40,1 % | L.ROUSSEL | 18/28/4137/5275 |
+| 13 | REZELIA | 64 | 64 | 86,58 | -26,1 % | Z.EL BRIOUIL | 320/47/174/2437 |
 
 ### 7. PRIX VILLA KER-SOUVERAINE
 
-*20h06 · plat · 1700 m · 12 partants · cotes de l'extraction*
+*20h06 · plat · 1700 m · 12 partants · cotes à T−29:31*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 1 | MANA MAHA | 5 | 6,23 | -19,7 % | D.SANTIAGO | 19/43/28/42 |
-| 3 | DORIANELLO | 5,7 | 6,18 | -7,7 % | A.DUQUESNOY | 122/33/539/21 |
-| 8 | MY QUEEN | 5,7 | 6,27 | -9,1 % | W.LEVESQUE | 88/158/1161/861 |
-| 11 | DAVALLIA | 6,6 | 7,11 | -7,2 % | G.MEURY | 73/102/367/4217 |
-| 2 | CALIFANO | 8,6 | 9,65 | -10,9 % | A.MOLINS | 28/123/35/148 |
-| 5 | ON Y CROIT | 9,2 | 10,72 | -14,2 % | F.VERON | 25/138/29/3945 |
-| 6 | BON ESPRIT | 21 | 27,32 | -23,1 % | L.DAVID | 149/28/15/562 |
-| 9 | MISS YORKSHIRE | 23 | 32,61 | -29,5 % | J.GUILLOCHON | 61/42/35/2295 |
-| 12 | KATHALINA | 25 | 33,40 | -25,2 % | C.POIRIER | 154/196/607/4520 |
-| 4 | CHESTER SKY | 27 | 34,92 | -22,7 % | L.ROUSSEL | 18/145/211/388 |
-| 10 | MAPLE TAFFY | 39 | 55,11 | -29,2 % | H.LEBOUC | 22/130/1315/2598 |
-| 7 | MARSIHO | 46 | 72,59 | -36,6 % | M.JUSTUM | 87/130/72/2219 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 3 | DORIANELLO | 4,1 | 5,7 | 4,49 | -8,6 % | A.DUQUESNOY | 122/33/539/21 |
+| 8 | MY QUEEN | 4,7 | 5,7 | 5,17 | -9,1 % | W.LEVESQUE | 88/158/1161/861 |
+| 1 | MANA MAHA | 5,6 | 5 | 6,55 | -14,4 % | D.SANTIAGO | 19/43/28/42 |
+| 11 | DAVALLIA | 12 | 6,6 | 15,94 | -24,7 % | G.MEURY | 73/102/367/4217 |
+| 5 | ON Y CROIT | 13 | 9,2 | 15,73 | -17,4 % | F.VERON | 25/138/29/3945 |
+| 2 | CALIFANO | 14 | 8,6 | 19,11 | -26,7 % | A.MOLINS | 28/123/35/148 |
+| 4 | CHESTER SKY | 15 | 27 | 16,59 | -9,6 % | L.ROUSSEL | 18/145/211/388 |
+| 6 | BON ESPRIT | 15 | 21 | 17,29 | -13,2 % | L.DAVID | 149/28/15/562 |
+| 10 | MAPLE TAFFY | 20 | 39 | 26,45 | -24,4 % | H.LEBOUC | 22/130/1315/2598 |
+| 12 | KATHALINA | 22 | 25 | 29,52 | -25,5 % | C.POIRIER | 154/196/607/4520 |
+| 7 | MARSIHO | 24 | 46 | 35,77 | -32,9 % | M.JUSTUM | 87/130/72/2219 |
+| 9 | MISS YORKSHIRE | 35 | 23 | 58,98 | -40,7 % | J.GUILLOCHON | 61/42/35/2295 |
 
 ### 8. PRIX VILLA YMABAS
 
