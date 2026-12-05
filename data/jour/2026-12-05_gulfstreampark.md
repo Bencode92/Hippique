@@ -1,8 +1,8 @@
 # GULFSTREAM PARK — 05/12/2026
 
-11 courses.
+11 courses (4 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,6 +12,7 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 9 | ELENIQUE | 1,1 | J ALVARADO | –/–/–/– |
 | 1 | VANISH | – | M MENESES | –/–/–/– |
 | 2 | SMART LISA | – | J M RIOS | –/–/–/– |
 | 3 | NICKEL SAVER | – | D A HERRERA | –/–/–/– |
@@ -20,7 +21,6 @@
 | 6 | ILIANA | – | J E MORELOS | –/–/–/– |
 | 7 | CATHOLIC VICE | – | E A MALDONADO | –/–/–/– |
 | 8 | MISS BEETHOVEN | – | L REYES | –/–/–/2348 |
-| 9 | ELENIQUE | – | J ALVARADO | –/–/–/– |
 
 ### 2. MAIDEN CLAIMING 1700M
 
@@ -85,9 +85,9 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 3 | NOBLE FACTOR | 1,1 | J ALVARADO | –/–/–/– |
 | 1 | VERSUS | – | M MENESES | –/–/–/– |
 | 2 | PADIDDLE | – | L REYES | –/–/–/– |
-| 3 | NOBLE FACTOR | – | J ALVARADO | –/–/–/– |
 | 4 | STEAL SUNSHINE | – | D A HERRERA | –/–/–/– |
 | 5 | GOLDENEYE | – | E A MALDONADO | –/–/–/– |
 | 6 | VERSAILLES ROAD | – | J A TORRES | –/–/–/3268 |
@@ -148,12 +148,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | I KNOW I KNOW | 1,1 | J TORREALBA |
 | 1 | PAPA GOLF | – | L REYES |
 | 2 | DISCREET DANCER | – | M GUTIERREZ |
 | 3 | PREVENT | – | D A HERRERA |
 | 4 | SMOKEY MANDATE | – | J ALVARADO |
 | 5 | TANK | – | M A VASQUEZ |
-| 6 | I KNOW I KNOW | – | J TORREALBA |
 | 7 | DIVIN PROPOS | – | M J HUSBANDS |
 
 ### 11. ALLOWANCE OPTIONAL CLAIMING 1600M
@@ -162,10 +162,10 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 4 | SENOR ROBERTO | 1,1 | H FIGUEROA |
 | 1 | ONE TIME WILLARD | – | M MENESES |
 | 2 | NO MORE WAR | – | J M RIOS |
 | 3 | TIME PASSES | – | M A VASQUEZ |
-| 4 | SENOR ROBERTO | – | H FIGUEROA |
 | 5 | BRONZE BULLET | – | M GUTIERREZ |
 | 6 | SHERIFF BART | – | J ALVARADO |
 | 7 | NAME IT | – | D A HERRERA |

@@ -1,8 +1,8 @@
 # SANDOWN PARK — 05/12/2026
 
-7 courses.
+7 courses (4 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,13 +12,13 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | ST JAMES'S FINEST | 1,1 | HARRY SKELTON |
+| 2 | MIDNIGHT JUKEBOX | 29 | JONATHAN BURKE |
+| 4 | PLANTERS PUNCH | 29 | NICO DE BOINVILLE |
+| 7 | TOO SOON | 29 | CAOILIN QUINN |
 | 1 | COWBOY CASANOVA | – | GAVIN SHEEHAN |
-| 2 | MIDNIGHT JUKEBOX | – | JONATHAN BURKE |
 | 3 | NOT WITHOUT DANGER | – | ROBERT DUNNE |
-| 4 | PLANTERS PUNCH | – | NICO DE BOINVILLE |
 | 5 | RED METAL | – | PAUL O'BRIEN |
-| 6 | ST JAMES'S FINEST | – | HARRY SKELTON |
-| 7 | TOO SOON | – | CAOILIN QUINN |
 
 ### 2. MARES' HANDICAP HURDLE (CLASS 3)
 
@@ -26,18 +26,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 7 | BALLYMOREEN | 1,1 | BEN JONES |
+| 12 | TUNISYA | 25 | HARRY COBDEN |
 | 1 | KINGSTON QUEEN | – | CONOR O'FARRELL |
 | 2 | DELLA CASA LUNGA | – | MISS CLARA BREWITT |
 | 3 | HONKY TONK HIGHWAY | – | HARRY SKELTON |
 | 4 | PISMO BEACH | – | MURRAY DODD |
 | 5 | EDITH PELHAM | – | JACK QUINLAN |
 | 6 | QUEEN'S THEATRE | – | CHAD BAMENT |
-| 7 | BALLYMOREEN | – | BEN JONES |
 | 8 | FRESH AS A DAISY | – | NICO DE BOINVILLE |
 | 9 | LADY MAGIC | – | GAVIN SHEEHAN |
 | 10 | CONNELLS CROSS | – | CIARAN GETHINGS |
 | 11 | MISS CARBO | – | BRADLEY HARRIS |
-| 12 | TUNISYA | – | HARRY COBDEN |
 
 ### 3. HANDICAP HURDLE (CLASS 2) (PERTEMPS HURDLE SERIES QUALIFIER)
 
@@ -62,7 +62,7 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | CRISTAL D'ESTRUVAL | – | PAUL O'BRIEN | –/–/–/– |
+| 1 | CRISTAL D'ESTRUVAL | 1,1 | PAUL O'BRIEN | –/–/–/– |
 | 2 | HURRICANE PAT | – | JONATHAN BURKE | –/–/–/– |
 | 3 | KABRAL DU MATHAN | – | HARRY SKELTON | –/–/–/– |
 | 4 | NEWTOWN RAMBLER | – | OAKLEY BROWN | –/690/–/– |
@@ -86,11 +86,11 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 5 | KNICKERBOCKERGLORY | 1,1 | HARRY SKELTON |
 | 1 | NEMEAN LION | – | CONOR O'FARRELL |
 | 2 | IBERICO LORD | – | NICO DE BOINVILLE |
 | 3 | LADY VEGA ALLEN | – | MISS HEIDI PALIN |
 | 4 | GIVE IT TO ME OJ | – | ROBERT DUNNE |
-| 5 | KNICKERBOCKERGLORY | – | HARRY SKELTON |
 | 6 | MACKTOAD | – | CAOILIN QUINN |
 | 7 | MUSTANG DU BREUIL | – | HARRY COBDEN |
 | 8 | DOUBLE MEASURE | – | PAUL O'BRIEN |

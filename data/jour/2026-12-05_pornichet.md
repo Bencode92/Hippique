@@ -1,8 +1,8 @@
 # PORNICHET — 05/12/2026
 
-8 courses.
+8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,17 +12,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | MEARAS STYLE | – | A.PIHERY | 327/144/379/– |
-| 2 | BAILEYS ECLAIR | – | D.SANTIAGO | 19/276/131/349 |
+| 1 | MEARAS STYLE | 1,1 | A.PIHERY | 327/144/379/– |
+| 7 | MURANO | 7 | J.LACROIX | 97/144/444/1550 |
+| 2 | BAILEYS ECLAIR | 14 | D.SANTIAGO | 19/276/131/349 |
+| 11 | DIAMONDS | 14 | A.SUBIAS | 102/116/115/819 |
 | 3 | GOLDEN RIVER | – | Y.BARILLE | 81/116/662/2160 |
 | 4 | SEDITION | – | E.CRUBLET | 137/188/14/365 |
 | 5 | TOOGOODTOBEROOD | – | M.JUSTUM | 87/130/528/424 |
 | 6 | ROSALIE | – | H.LEBOUC | 22/233/115/2376 |
-| 7 | MURANO | – | J.LACROIX | 97/144/444/1550 |
 | 8 | LADY DU SAPHIR | – | J.GUILLOCHON | 61/130/1679/3795 |
 | 9 | PICANES | – | G.ROTH LE VAILLANT | 130/233/149/3873 |
 | 10 | ZEPHYR SONG | – | F.VERON | 25/613/747/2433 |
-| 11 | DIAMONDS | – | A.SUBIAS | 102/116/115/819 |
 | 12 | BANMA | – | T.BREBION | 84/524/21/1625 |
 
 ### 2. PRIX VILLA MARIE-LOUISE
@@ -31,10 +31,10 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | LA MOMY | – | A.MOLINS | 28/459/1525/1223 |
+| 4 | RIVER DAVEN | 1,1 | E.CRUBLET | 137/296/1100/566 |
+| 1 | LA MOMY | 4,4 | A.MOLINS | 28/459/1525/1223 |
 | 2 | COMTESSE VERA | – | L.ROUSSEL | 18/353/237/42 |
 | 3 | BRONTE SISTER | – | W.LEVESQUE | 88/310/1857/509 |
-| 4 | RIVER DAVEN | – | E.CRUBLET | 137/296/1100/566 |
 | 5 | JOHNNY JANE | – | T.BREBION | 84/116/1783/124 |
 | 6 | SANPEDRO | – | D.SANTIAGO | 19/414/5/946 |
 | 7 | SEMEUR | – | H.LEBOUC | 22/116/1371/4145 |
@@ -50,7 +50,7 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | CICCIO BOY | – | J.LACROIX | 97/130/398/388 |
+| 1 | CICCIO BOY | 1,1 | J.LACROIX | 97/130/398/388 |
 | 2 | QUIET SEA | – | A.MOLINS | 28/93/9/296 |
 | 3 | MONSIEUR SHELBY | – | L.ROUSSEL | 18/31/1919/2141 |
 | 4 | GOGUEN SPAISE | – | Y.BARILLE | 81/31/17/1344 |
@@ -70,14 +70,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 6 | AUSPICIOUS | 1,1 | T.BREBION | 84/45/298/1670 |
+| 8 | LADY YORK | 5,5 | D.SANTIAGO | 19/321/3899/3393 |
 | 1 | CHRISJONH | – | M.ROMARY | 52/477/1228/1842 |
 | 2 | ERA CHO | – | J.LACROIX | 97/271/1404/313 |
 | 3 | SANKT PAULI | – | T.LIMAYRAC | 372/733/833/4951 |
 | 4 | OSER ROSE | – | A.SUBIAS | 102/90/247/4019 |
 | 5 | FAZAYAH | – | Y.BARILLE | 81/251/292/2823 |
-| 6 | AUSPICIOUS | – | T.BREBION | 84/45/298/1670 |
 | 7 | ROYALE UNION | – | J.GUILLOCHON | 61/42/3697/1011 |
-| 8 | LADY YORK | – | D.SANTIAGO | 19/321/3899/3393 |
 | 9 | SAINT PHONIE | – | L.ROUSSEL | 18/217/582/1038 |
 | 10 | ZANINA | – | F.VERON | 25/86/1/133 |
 | 11 | GERAULU | – | C.BOUTTIER | 196/666/2204/4524 |
@@ -90,11 +90,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 5 | RUSH TO WAIT | 1,1 | T.BREBION | 84/45/487/275 |
 | 1 | MARIA JOANA | – | J.GUILLOCHON | 61/42/233/3235 |
 | 2 | CIRCION CHOP | – | D.SANTIAGO | 19/261/6/2132 |
 | 3 | QERDIE DES ROSES | – | L.ROUSSEL | 18/145/310/2206 |
 | 4 | VILLA ADRIENNE | – | A.DUQUESNOY | 122/33/14/51 |
-| 5 | RUSH TO WAIT | – | T.BREBION | 84/45/487/275 |
 | 6 | ARVEN GLAZ | – | A.SUBIAS | 102/147/274/1676 |
 | 7 | LAKE DREAM | – | H.LEBOUC | 22/203/2199/1485 |
 
@@ -104,12 +104,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | KARLOVSKY | – | A.MOLINS | 28/59/18/3312 |
+| 6 | FERRA CHOPE | 1,1 | A.SUBIAS | 102/174/6/397 |
+| 1 | KARLOVSKY | 3,5 | A.MOLINS | 28/59/18/3312 |
 | 2 | LILY ANGEL | – | A.WERLE | 34/174/1381/3597 |
 | 3 | JAMINUS | – | F.VERON | 25/86/3742/1737 |
 | 4 | DICANTO | – | D.SANTIAGO | 19/86/545/42 |
 | 5 | HERMES DU HAUT | – | E.CRUBLET | 137/41/2065/2156 |
-| 6 | FERRA CHOPE | – | A.SUBIAS | 102/174/6/397 |
 | 7 | COME MAI | – | L.ROUSSEL | 18/28/4137/5275 |
 | 8 | TINY DANCER | – | H.LEBOUC | 22/47/20/10 |
 | 9 | SUCRERIE | – | T.BREBION | 84/45/47/1086 |
@@ -124,17 +124,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | MANA MAHA | – | D.SANTIAGO | 19/43/28/42 |
-| 2 | CALIFANO | – | A.MOLINS | 28/123/35/148 |
+| 1 | MANA MAHA | 2 | D.SANTIAGO | 19/43/28/42 |
+| 8 | MY QUEEN | 3 | W.LEVESQUE | 88/158/1161/861 |
+| 2 | CALIFANO | 6,1 | A.MOLINS | 28/123/35/148 |
+| 11 | DAVALLIA | 6,1 | G.MEURY | 73/102/367/4217 |
 | 3 | DORIANELLO | – | A.DUQUESNOY | 122/33/539/21 |
 | 4 | CHESTER SKY | – | L.ROUSSEL | 18/145/211/388 |
 | 5 | ON Y CROIT | – | F.VERON | 25/138/29/3945 |
 | 6 | BON ESPRIT | – | L.DAVID | 149/28/15/562 |
 | 7 | MARSIHO | – | M.JUSTUM | 87/130/72/2219 |
-| 8 | MY QUEEN | – | W.LEVESQUE | 88/158/1161/861 |
 | 9 | MISS YORKSHIRE | – | J.GUILLOCHON | 61/42/35/2295 |
 | 10 | MAPLE TAFFY | – | H.LEBOUC | 22/130/1315/2598 |
-| 11 | DAVALLIA | – | G.MEURY | 73/102/367/4217 |
 | 12 | KATHALINA | – | C.POIRIER | 154/196/607/4520 |
 
 ### 8. PRIX VILLA YMABAS
@@ -143,11 +143,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | MICKAEL D'OO | – | J.GUILLOCHON | 61/42/270/223 |
-| 2 | ALLEZ FRERES | – | M.GRONDIN | 148/15/110/1145 |
+| 1 | MICKAEL D'OO | 1,1 | J.GUILLOCHON | 61/42/270/223 |
+| 2 | ALLEZ FRERES | 29 | M.GRONDIN | 148/15/110/1145 |
+| 7 | MUST BE CRACKERS | 29 | A.WERLE | 34/13/520/1542 |
 | 3 | POWDER | – | E.CRUBLET | 137/63/139/1121 |
 | 4 | NELSONN | – | F.VERON | 25/76/204/2484 |
 | 5 | ADVENTURA | – | L.ROUSSEL | 18/62/15/25 |
 | 6 | DESERONTO | – | H.LEBOUC | 22/28/177/2409 |
-| 7 | MUST BE CRACKERS | – | A.WERLE | 34/13/520/1542 |
 | 8 | SEGOVIA | – | A.SUBIAS | 102/147/14/3220 |
