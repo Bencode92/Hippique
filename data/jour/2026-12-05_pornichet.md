@@ -1,6 +1,6 @@
 # PORNICHET — 05/12/2026
 
-8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -88,17 +88,17 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DOCTEUR ROGER SIMON (PRIX VILLA ROSA)
 
-*19h02 · plat · 2100 m · 7 partants · cotes de l'extraction*
+*19h02 · plat · 2100 m · 7 partants · cotes à T−29:31*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 2 | CIRCION CHOP | 3,1 | 3,65 | -15,0 % | D.SANTIAGO | 19/261/6/2132 |
-| 5 | RUSH TO WAIT | 3,8 | 4,22 | -10,0 % | T.BREBION | 84/45/487/275 |
-| 1 | MARIA JOANA | 4,9 | 5,45 | -10,1 % | J.GUILLOCHON | 61/42/233/3235 |
-| 7 | LAKE DREAM | 5,9 | 6,20 | -4,8 % | H.LEBOUC | 22/203/2199/1485 |
-| 3 | QERDIE DES ROSES | 10 | 11,37 | -12,1 % | L.ROUSSEL | 18/145/310/2206 |
-| 6 | ARVEN GLAZ | 19 | 27,00 | -29,6 % | A.SUBIAS | 102/147/274/1676 |
-| 4 | VILLA ADRIENNE | 24 | 31,46 | -23,7 % | A.DUQUESNOY | 122/33/14/51 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 1 | MARIA JOANA | 2,5 | 4,9 | 2,83 | -11,6 % | J.GUILLOCHON | 61/42/233/3235 |
+| 5 | RUSH TO WAIT | 4 | 3,8 | 4,49 | -10,9 % | T.BREBION | 84/45/487/275 |
+| 7 | LAKE DREAM | 6,1 | 5,9 | 6,49 | -5,9 % | H.LEBOUC | 22/203/2199/1485 |
+| 2 | CIRCION CHOP | 6,8 | 3,1 | 8,50 | -20,0 % | D.SANTIAGO | 19/261/6/2132 |
+| 3 | QERDIE DES ROSES | 10 | 10 | 11,46 | -12,8 % | L.ROUSSEL | 18/145/310/2206 |
+| 6 | ARVEN GLAZ | 19 | 19 | 27,21 | -30,2 % | A.SUBIAS | 102/147/274/1676 |
+| 4 | VILLA ADRIENNE | 21 | 24 | 27,19 | -22,8 % | A.DUQUESNOY | 122/33/14/51 |
 
 ### 6. PRIX VILLA L'ORIENTALE
 

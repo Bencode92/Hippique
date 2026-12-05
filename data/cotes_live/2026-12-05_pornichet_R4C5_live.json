@@ -1,0 +1,90 @@
+{
+  "course": "PRIX DOCTEUR ROGER SIMON (PRIX VILLA ROSA)",
+  "numero": 5,
+  "reunion": 4,
+  "heure_depart": 1796493720000,
+  "distance": 2100,
+  "scraped_at": "2026-12-05T18:32:29.230838+01:00",
+  "minutes_avant_depart": 30,
+  "participants": [
+    {
+      "numPmu": 1,
+      "nom": "MARIA JOANA",
+      "cote_live": 2.5,
+      "cote_reference": 2.5,
+      "tendance": "",
+      "favoris": true,
+      "timestamp_cote": 1796491926000
+    },
+    {
+      "numPmu": 2,
+      "nom": "CIRCION CHOP",
+      "cote_live": 6.8,
+      "cote_reference": 6.8,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796491926000
+    },
+    {
+      "numPmu": 3,
+      "nom": "QERDIE DES ROSES",
+      "cote_live": 10.0,
+      "cote_reference": 10.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796491926000
+    },
+    {
+      "numPmu": 4,
+      "nom": "VILLA ADRIENNE",
+      "cote_live": 21.0,
+      "cote_reference": 21.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796491926000
+    },
+    {
+      "numPmu": 5,
+      "nom": "RUSH TO WAIT",
+      "cote_live": 4.0,
+      "cote_reference": 4.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796491926000
+    },
+    {
+      "numPmu": 6,
+      "nom": "ARVEN GLAZ",
+      "cote_live": 19.0,
+      "cote_reference": 19.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796491926000
+    },
+    {
+      "numPmu": 7,
+      "nom": "LAKE DREAM",
+      "cote_live": 6.1,
+      "cote_reference": 6.1,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796491926000
+    }
+  ],
+  "hippodrome": "PORNICHET",
+  "releves": [
+    {
+      "scraped_at": "2026-12-05T18:32:29.230838+01:00",
+      "minutes_avant_depart": 29.530665266666666,
+      "cotes": {
+        "1": 2.5,
+        "2": 6.8,
+        "3": 10.0,
+        "4": 21.0,
+        "5": 4.0,
+        "6": 19.0,
+        "7": 6.1
+      }
+    }
+  ]
+}
