@@ -68,23 +68,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX VILLA BOURBONNAIS
 
-*18h27 · plat · 2100 m · 13 partants · cotes à T−13:12*
+*18h27 · plat · 2100 m · 13 partants · cotes à T−9:11*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 6 | AUSPICIOUS | 2,2 | 2,8 | 2,26 | -2,5 % | T.BREBION | 84/45/298/1670 |
-| 4 | OSER ROSE | 5,9 | 6,5 | 6,20 | -4,9 % | A.SUBIAS | 102/90/247/4019 |
-| 8 | LADY YORK | 8,1 | 6,2 | 9,29 | -12,8 % | D.SANTIAGO | 19/321/3899/3393 |
-| 9 | SAINT PHONIE | 10 | 9,9 | 11,38 | -12,1 % | L.ROUSSEL | 18/217/582/1038 |
-| 10 | ZANINA | 12 | 17 | 14,08 | -14,8 % | F.VERON | 25/86/1/133 |
-| 12 | PIETASPEAR FAL | 20 | 12 | 27,40 | -27,0 % | H.LEBOUC | 22/298/31/35 |
-| 1 | CHRISJONH | 25 | 26 | 35,42 | -29,4 % | M.ROMARY | 52/477/1228/1842 |
-| 7 | ROYALE UNION | 25 | 23 | 32,95 | -24,1 % | J.GUILLOCHON | 61/42/3697/1011 |
-| 5 | FAZAYAH | 32 | 21 | 45,65 | -29,9 % | Y.BARILLE | 81/251/292/2823 |
-| 2 | ERA CHO | 53 | 24 | 76,00 | -30,3 % | J.LACROIX | 97/271/1404/313 |
-| 13 | CARA MIA | 53 | 41 | 76,00 | -30,3 % | M.JUSTUM | 87/–/2839/– |
-| 11 | GERAULU | 58 | 28 | 79,77 | -27,3 % | C.BOUTTIER | 196/666/2204/4524 |
-| 3 | SANKT PAULI | 102 | 123 | 178,30 | -42,8 % | T.LIMAYRAC | 372/733/833/4951 |
+| 6 | AUSPICIOUS | 2,1 | 2,8 | 2,18 | -3,9 % | T.BREBION | 84/45/298/1670 |
+| 4 | OSER ROSE | 6,1 | 6,5 | 6,48 | -5,9 % | A.SUBIAS | 102/90/247/4019 |
+| 8 | LADY YORK | 7,4 | 6,2 | 8,42 | -12,1 % | D.SANTIAGO | 19/321/3899/3393 |
+| 9 | SAINT PHONIE | 11 | 9,9 | 12,81 | -14,1 % | L.ROUSSEL | 18/217/582/1038 |
+| 10 | ZANINA | 12 | 17 | 14,18 | -15,4 % | F.VERON | 25/86/1/133 |
+| 12 | PIETASPEAR FAL | 21 | 12 | 29,18 | -28,0 % | H.LEBOUC | 22/298/31/35 |
+| 7 | ROYALE UNION | 26 | 23 | 34,68 | -25,0 % | J.GUILLOCHON | 61/42/3697/1011 |
+| 1 | CHRISJONH | 28 | 26 | 40,57 | -31,0 % | M.ROMARY | 52/477/1228/1842 |
+| 5 | FAZAYAH | 34 | 21 | 49,18 | -30,9 % | Y.BARILLE | 81/251/292/2823 |
+| 2 | ERA CHO | 54 | 24 | 78,02 | -30,8 % | J.LACROIX | 97/271/1404/313 |
+| 13 | CARA MIA | 54 | 41 | 78,02 | -30,8 % | M.JUSTUM | 87/–/2839/– |
+| 11 | GERAULU | 59 | 28 | 81,73 | -27,8 % | C.BOUTTIER | 196/666/2204/4524 |
+| 3 | SANKT PAULI | 114 | 123 | 200,60 | -43,2 % | T.LIMAYRAC | 372/733/833/4951 |
 
 ### 5. PRIX DOCTEUR ROGER SIMON (PRIX VILLA ROSA)
 
