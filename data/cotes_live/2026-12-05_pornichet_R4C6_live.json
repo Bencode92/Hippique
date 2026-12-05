@@ -4,35 +4,35 @@
   "reunion": 4,
   "heure_depart": 1796495640000,
   "distance": 1700,
-  "scraped_at": "2026-12-05T19:08:29.421926+01:00",
-  "minutes_avant_depart": 26,
+  "scraped_at": "2026-12-05T19:13:08.559100+01:00",
+  "minutes_avant_depart": 21,
   "participants": [
     {
       "numPmu": 1,
       "nom": "KARLOVSKY",
-      "cote_live": 5.7,
+      "cote_live": 5.4,
       "cote_reference": 5.5,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796494094000
+      "timestamp_cote": 1796494380000
     },
     {
       "numPmu": 2,
       "nom": "LILY ANGEL",
-      "cote_live": 12.0,
+      "cote_live": 14.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796494094000
+      "timestamp_cote": 1796494380000
     },
     {
       "numPmu": 3,
       "nom": "JAMINUS",
-      "cote_live": 13.0,
+      "cote_live": 12.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796494094000
+      "timestamp_cote": 1796494380000
     },
     {
       "numPmu": 4,
@@ -41,16 +41,16 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796494094000
+      "timestamp_cote": 1796494380000
     },
     {
       "numPmu": 5,
       "nom": "HERMES DU HAUT",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796494094000
+      "timestamp_cote": 1796494380000
     },
     {
       "numPmu": 6,
@@ -59,43 +59,43 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796494094000
+      "timestamp_cote": 1796494380000
     },
     {
       "numPmu": 7,
       "nom": "COME MAI",
-      "cote_live": 28.0,
+      "cote_live": 20.0,
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796494094000
+      "timestamp_cote": 1796494380000
     },
     {
       "numPmu": 8,
       "nom": "TINY DANCER",
-      "cote_live": 8.5,
+      "cote_live": 7.6,
       "cote_reference": 8.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796494094000
+      "timestamp_cote": 1796494380000
     },
     {
       "numPmu": 9,
       "nom": "SUCRERIE",
-      "cote_live": 6.7,
+      "cote_live": 7.0,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796494094000
+      "timestamp_cote": 1796494380000
     },
     {
       "numPmu": 10,
       "nom": "LADY LUCKY CHARM",
-      "cote_live": 13.0,
+      "cote_live": 15.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796494094000
+      "timestamp_cote": 1796494380000
     },
     {
       "numPmu": 11,
@@ -104,7 +104,7 @@
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796494094000
+      "timestamp_cote": 1796494380000
     },
     {
       "numPmu": 12,
@@ -113,16 +113,16 @@
       "cote_reference": 9.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796494094000
+      "timestamp_cote": 1796494380000
     },
     {
       "numPmu": 13,
       "nom": "REZELIA",
-      "cote_live": 40.0,
+      "cote_live": 41.0,
       "cote_reference": 37.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796494094000
+      "timestamp_cote": 1796494380000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -163,6 +163,25 @@
         "11": 16.0,
         "12": 10.0,
         "13": 40.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-05T19:13:08.559100+01:00",
+      "minutes_avant_depart": 20.863879583333336,
+      "cotes": {
+        "1": 5.4,
+        "2": 14.0,
+        "3": 12.0,
+        "4": 11.0,
+        "5": 11.0,
+        "6": 15.0,
+        "7": 20.0,
+        "8": 7.6,
+        "9": 7.0,
+        "10": 15.0,
+        "11": 16.0,
+        "12": 10.0,
+        "13": 41.0
       }
     }
   ]
