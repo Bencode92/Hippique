@@ -1,6 +1,6 @@
 # PORNICHET — 05/12/2026
 
-8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -48,23 +48,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX AMICALE AGENTS TERRITORIAUX MONTOIR DE BRETAGNE (PRIX D. PAYSAGE)
 
-*17h52 · plat · 2100 m · 13 partants · cotes de l'extraction*
+*17h52 · plat · 2100 m · 13 partants · cotes à T−4:52*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 9 | DRIP | 3,8 | 4,34 | -12,3 % | A.WERLE | 34/485/1/1381 |
-| 3 | MONSIEUR SHELBY | 7,9 | 9,45 | -16,4 % | L.ROUSSEL | 18/31/1919/2141 |
-| 10 | BAIKAL | 8,2 | 9,23 | -11,2 % | H.LEBOUC | 22/233/585/3655 |
-| 1 | CICCIO BOY | 8,5 | 11,22 | -24,3 % | J.LACROIX | 97/130/398/388 |
-| 5 | SOGYNT | 9,4 | 11,82 | -20,4 % | F.VERON | 25/86/922/2166 |
-| 2 | QUIET SEA | 10 | 12,71 | -21,3 % | A.MOLINS | 28/93/9/296 |
-| 4 | GOGUEN SPAISE | 11 | 10,49 | **+4,8 %** | Y.BARILLE | 81/31/17/1344 |
-| 13 | CAZADERO | 16 | 20,18 | -20,7 % | T.BREBION | 84/404/174/880 |
-| 11 | GABYLOU | 17 | 23,24 | -26,9 % | E.CRUBLET | 137/188/420/269 |
-| 8 | INTENTION BORGET | 25 | 37,07 | -32,6 % | G.MEURY | 73/217/268/4353 |
-| 7 | CATHERINE'S GIFT | 26 | 35,34 | -26,4 % | J.GUILLOCHON | 61/42/57/1559 |
-| 12 | MAESTRAL | 68 | 106,52 | -36,2 % | C.POIRIER | 154/447/506/3343 |
-| 6 | DENISJONH | 72 | 94,01 | -23,4 % | M.ROMARY | 52/477/1228/2434 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 3 | MONSIEUR SHELBY | 5,3 | 7,9 | 6,64 | -20,2 % | L.ROUSSEL | 18/31/1919/2141 |
+| 9 | DRIP | 5,3 | 3,8 | 6,49 | -18,3 % | A.WERLE | 34/485/1/1381 |
+| 2 | QUIET SEA | 7,2 | 10 | 7,98 | -9,7 % | A.MOLINS | 28/93/9/296 |
+| 1 | CICCIO BOY | 8,2 | 8,5 | 10,79 | -24,0 % | J.LACROIX | 97/130/398/388 |
+| 5 | SOGYNT | 9,7 | 9,4 | 12,30 | -21,1 % | F.VERON | 25/86/922/2166 |
+| 4 | GOGUEN SPAISE | 10 | 11 | 9,44 | **+5,9 %** | Y.BARILLE | 81/31/17/1344 |
+| 10 | BAIKAL | 10 | 8,2 | 11,17 | -10,5 % | H.LEBOUC | 22/233/585/3655 |
+| 11 | GABYLOU | 17 | 17 | 23,32 | -27,1 % | E.CRUBLET | 137/188/420/269 |
+| 13 | CAZADERO | 21 | 16 | 30,43 | -31,0 % | T.BREBION | 84/404/174/880 |
+| 7 | CATHERINE'S GIFT | 24 | 26 | 32,36 | -25,8 % | J.GUILLOCHON | 61/42/57/1559 |
+| 8 | INTENTION BORGET | 35 | 25 | 51,91 | -32,6 % | G.MEURY | 73/217/268/4353 |
+| 6 | DENISJONH | 46 | 72 | 58,42 | -21,3 % | M.ROMARY | 52/477/1228/2434 |
+| 12 | MAESTRAL | 54 | 68 | 87,63 | -38,4 % | C.POIRIER | 154/447/506/3343 |
 
 ### 4. PRIX VILLA BOURBONNAIS
 
