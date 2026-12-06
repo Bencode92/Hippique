@@ -12,17 +12,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | BUSTER'S BABE | 3,7 | PAUL HARVEY | –/–/–/– |
-| 2 | ALL LACED UP | 7,3 | VICTORIA CORVER | –/–/–/– |
-| 3 | IHTSAKING | 7,3 | CLINT JOHNSTON-PORTER | –/–/–/– |
-| 9 | LUNA ASCENDING | 7,5 | ZEPHEN JOHNSTON-PORTER | –/456/–/– |
-| 1 | SKYHIGH JOURNEY | 9,1 | JORDAN TURNER | –/–/–/– |
-| 10 | ASTONISHER | 12 | HOLLY NOTTLE | –/–/–/– |
-| 11 | MILLY'S CLEVER TOO | 12 | JADE MCNAUGHT | –/–/–/– |
-| 7 | SPIRITART | 15 | LAQDAR RAMOLY | –/–/–/– |
-| 6 | SIR TUA | 16 | CHANEL COOPER | –/–/–/– |
-| 8 | GOOD SHOW | 18 | JASON LYON | –/–/–/– |
-| 12 | SO MANY STORIES | 24 | CHLOE AZZOPARDI | –/–/–/– |
+| 5 | BUSTER'S BABE | 3,6 | PAUL HARVEY | –/–/–/– |
+| 3 | IHTSAKING | 6,2 | CLINT JOHNSTON-PORTER | –/–/–/– |
+| 2 | ALL LACED UP | 6,9 | VICTORIA CORVER | –/–/–/– |
+| 9 | LUNA ASCENDING | 7,2 | ZEPHEN JOHNSTON-PORTER | –/456/–/– |
+| 1 | SKYHIGH JOURNEY | 10 | JORDAN TURNER | –/–/–/– |
+| 10 | ASTONISHER | 11 | HOLLY NOTTLE | –/–/–/– |
+| 7 | SPIRITART | 14 | LAQDAR RAMOLY | –/–/–/– |
+| 11 | MILLY'S CLEVER TOO | 14 | JADE MCNAUGHT | –/–/–/– |
+| 6 | SIR TUA | 19 | CHANEL COOPER | –/–/–/– |
+| 8 | GOOD SHOW | 25 | JASON LYON | –/–/–/– |
+| 12 | SO MANY STORIES | 25 | CHLOE AZZOPARDI | –/–/–/– |
 | 4 | SHOW ON THE ROAD | – | BRAD PARNHAM | –/–/–/– |
 
 ### 7. ALCOA PINJARRA GRANDSTAND CUP (1500 METRES)

@@ -1,8 +1,8 @@
 # SAN ISIDRO — 06/12/2026
 
-10 courses.
+10 courses (1 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -69,11 +69,11 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 5 | LIVE IT UP | 1,1 | IVAN MONASTEROLO |
 | 1 | STRALDINA | – | KEVIN BANEGAS |
 | 2 | DESCONFIADA INC | – | OSVALDO ADRIAN ALDERETE |
 | 3 | DONA CUCHA | – | NON COMMUNIQUE |
 | 4 | MUJER PERDIDA | – | BRIAN RODRIGO ENRIQUE |
-| 5 | LIVE IT UP | – | IVAN MONASTEROLO |
 | 6 | SIZZLING HOT | – | SANTINO GIL |
 
 ### 7. PREMIO POLEMARCH
