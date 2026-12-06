@@ -1,0 +1,168 @@
+{
+  "course": "PRIX JEAN LAUMAIN",
+  "numero": 9,
+  "reunion": 4,
+  "heure_depart": 1796569860000,
+  "distance": 3500,
+  "scraped_at": "2026-12-06T16:13:10.662442+01:00",
+  "minutes_avant_depart": -2,
+  "participants": [
+    {
+      "numPmu": 1,
+      "nom": "FILE AU POTEAU",
+      "cote_live": 3.5,
+      "cote_reference": 4.5,
+      "tendance": "",
+      "favoris": true,
+      "timestamp_cote": 1796569980000
+    },
+    {
+      "numPmu": 2,
+      "nom": "DUNSTALL RAMBLER",
+      "cote_live": 4.0,
+      "cote_reference": 4.5,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796569980000
+    },
+    {
+      "numPmu": 3,
+      "nom": "BENOU",
+      "cote_live": 30.0,
+      "cote_reference": 18.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796569980000
+    },
+    {
+      "numPmu": 4,
+      "nom": "KATE DES GENIEVRES",
+      "cote_live": 12.0,
+      "cote_reference": 11.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796569980000
+    },
+    {
+      "numPmu": 5,
+      "nom": "SHANNON POWER",
+      "cote_live": 6.7,
+      "cote_reference": 16.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796569980000
+    },
+    {
+      "numPmu": 6,
+      "nom": "JACKSON VILLE",
+      "cote_live": 11.0,
+      "cote_reference": 12.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796569980000
+    },
+    {
+      "numPmu": 7,
+      "nom": "L'ARRABIATO",
+      "cote_live": 9.6,
+      "cote_reference": 8.2,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796569980000
+    },
+    {
+      "numPmu": 8,
+      "nom": "KARAM LE ROUGE",
+      "cote_live": 12.0,
+      "cote_reference": 8.2,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796569980000
+    },
+    {
+      "numPmu": 9,
+      "nom": "HERALISTE",
+      "cote_live": 17.0,
+      "cote_reference": 6.8,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796569980000
+    },
+    {
+      "numPmu": 10,
+      "nom": "ITIEPY",
+      "cote_live": 71.0,
+      "cote_reference": 39.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796569980000
+    }
+  ],
+  "hippodrome": "AUTEUIL",
+  "releves": [
+    {
+      "scraped_at": "2026-12-06T16:11:10.841134+01:00",
+      "minutes_avant_depart": -0.17836765000000002,
+      "cotes": {
+        "1": 2.8,
+        "2": 4.1,
+        "3": 33.0,
+        "4": 13.0,
+        "5": 7.7,
+        "6": 13.0,
+        "7": 9.3,
+        "8": 15.0,
+        "9": 20.0,
+        "10": 64.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-06T16:11:50.770980+01:00",
+      "minutes_avant_depart": -0.8421245666666667,
+      "cotes": {
+        "1": 3.1,
+        "2": 3.8,
+        "3": 29.0,
+        "4": 13.0,
+        "5": 7.7,
+        "6": 13.0,
+        "7": 10.0,
+        "8": 13.0,
+        "9": 18.0,
+        "10": 65.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-06T16:12:30.799664+01:00",
+      "minutes_avant_depart": -1.5087933,
+      "cotes": {
+        "1": 3.4,
+        "2": 4.0,
+        "3": 29.0,
+        "4": 13.0,
+        "5": 6.7,
+        "6": 11.0,
+        "7": 9.7,
+        "8": 12.0,
+        "9": 18.0,
+        "10": 67.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-06T16:13:10.662442+01:00",
+      "minutes_avant_depart": -2.1754618333333338,
+      "cotes": {
+        "1": 3.5,
+        "2": 4.0,
+        "3": 30.0,
+        "4": 12.0,
+        "5": 6.7,
+        "6": 11.0,
+        "7": 9.6,
+        "8": 12.0,
+        "9": 17.0,
+        "10": 71.0
+      }
+    }
+  ]
+}
