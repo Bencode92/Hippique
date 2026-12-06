@@ -4,143 +4,143 @@
   "reunion": 10,
   "heure_depart": 1796571000000,
   "distance": 3025,
-  "scraped_at": "2026-12-06T16:15:50.757687+01:00",
-  "minutes_avant_depart": 14,
+  "scraped_at": "2026-12-06T16:20:30.912433+01:00",
+  "minutes_avant_depart": 9,
   "participants": [
     {
       "numPmu": 1,
       "nom": "KOPEK BOURBON",
-      "cote_live": 11.0,
+      "cote_live": 12.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 2,
       "nom": "KALINDA SPOKEN",
-      "cote_live": 23.0,
+      "cote_live": 27.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 3,
       "nom": "KAPELLA FABULET",
-      "cote_live": 30.0,
+      "cote_live": 19.0,
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 4,
       "nom": "KELROC",
-      "cote_live": 9.3,
+      "cote_live": 8.7,
       "cote_reference": 7.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 5,
       "nom": "KASIMODO DREAM",
-      "cote_live": 14.0,
+      "cote_live": 15.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 6,
       "nom": "KANTARO DU TRESOR",
-      "cote_live": 6.2,
+      "cote_live": 7.0,
       "cote_reference": 8.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 7,
       "nom": "KINCI DE BERCE",
-      "cote_live": 15.0,
+      "cote_live": 10.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 8,
       "nom": "KERIDA BEST",
-      "cote_live": 17.0,
+      "cote_live": 14.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 9,
       "nom": "KISS THE MOON",
-      "cote_live": null,
+      "cote_live": 298.0,
       "cote_reference": null,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": null
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 10,
       "nom": "KALINE DU LEVANT",
-      "cote_live": 57.0,
+      "cote_live": 47.0,
       "cote_reference": 59.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 11,
       "nom": "KERIDA DE MARZY",
-      "cote_live": 16.0,
+      "cote_live": 17.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 12,
       "nom": "KADIX DEL PHEDO",
-      "cote_live": 86.0,
+      "cote_live": 68.0,
       "cote_reference": 52.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 13,
       "nom": "KING DE CHAMPIGNY",
-      "cote_live": 4.2,
+      "cote_live": 4.6,
       "cote_reference": 4.8,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 14,
       "nom": "KADOR DES TITHAIS",
-      "cote_live": 6.3,
+      "cote_live": 7.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     },
     {
       "numPmu": 15,
       "nom": "KARLIE MALCO",
-      "cote_live": 31.0,
+      "cote_live": 35.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1796570136000
+      "timestamp_cote": 1796570422000
     }
   ],
   "hippodrome": "NANTES",
@@ -185,6 +185,27 @@
         "13": 4.2,
         "14": 6.3,
         "15": 31.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-06T16:20:30.912433+01:00",
+      "minutes_avant_depart": 9.491183533333333,
+      "cotes": {
+        "1": 12.0,
+        "2": 27.0,
+        "3": 19.0,
+        "4": 8.7,
+        "5": 15.0,
+        "6": 7.0,
+        "7": 10.0,
+        "8": 14.0,
+        "9": 298.0,
+        "10": 47.0,
+        "11": 17.0,
+        "12": 68.0,
+        "13": 4.6,
+        "14": 7.0,
+        "15": 35.0
       }
     }
   ]
