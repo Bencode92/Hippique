@@ -1,6 +1,6 @@
 # LYON LA SOIE — 07/12/2026
 
-7 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+7 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -119,15 +119,15 @@
 
 ### 7. PRIX LA COMBATTANTE
 
-*19h27 · plat · 1800 m · 8 partants · cotes de l'extraction*
+*19h27 · plat · 1800 m · 8 partants · cotes à T−5:29*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 4 | NINA'S VICTORIA | 1,1 | PC.BOUDOT 2e | 7/3/3543/– |
-| 7 | LATE NIGHT | 4,4 | M.VELON | 27/603/192/529 |
-| 1 | SHANVICTUS | – | B.LABATE | 106/88/57/451 |
-| 2 | CROHNE | – | T.TRULLIER | 24/100/1483/1059 |
-| 3 | GAITA | – | H.BESNIER | 11/306/3305/3965 |
-| 5 | PRINCESS ALICE | – | B.FLANDRIN | 103/363/597/1109 |
-| 6 | NONNABELLA | – | T.BACHELOT | 16/59/626/2082 |
-| 8 | ZENATA | – | D.PROVOST | 33/79/99/620 |
+| n° | cheval | cote | matin | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|:--|--:|
+| 4 | NINA'S VICTORIA | 1,5 | 1,1 | PC.BOUDOT 2e | 7/3/3543/– |
+| 6 | NONNABELLA | 4 | – | T.BACHELOT | 16/59/626/2082 |
+| 7 | LATE NIGHT | 16 | 4,4 | M.VELON | 27/603/192/529 |
+| 3 | GAITA | 17 | – | H.BESNIER | 11/306/3305/3965 |
+| 8 | ZENATA | 26 | – | D.PROVOST | 33/79/99/620 |
+| 1 | SHANVICTUS | 27 | – | B.LABATE | 106/88/57/451 |
+| 2 | CROHNE | 34 | – | T.TRULLIER | 24/100/1483/1059 |
+| 5 | PRINCESS ALICE | 71 | – | B.FLANDRIN | 103/363/597/1109 |
