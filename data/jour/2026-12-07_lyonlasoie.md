@@ -119,15 +119,15 @@
 
 ### 7. PRIX LA COMBATTANTE
 
-*19h27 · plat · 1800 m · 8 partants · cotes à T−2:49*
+*19h27 · plat · 1800 m · 8 partants · cotes à T−0:09*
 
 | n° | cheval | cote | matin | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|:--|--:|
 | 4 | NINA'S VICTORIA | 1,5 | 1,1 | PC.BOUDOT 2e | 7/3/3543/– |
-| 6 | NONNABELLA | 4,5 | – | T.BACHELOT | 16/59/626/2082 |
-| 7 | LATE NIGHT | 11 | 4,4 | M.VELON | 27/603/192/529 |
-| 3 | GAITA | 18 | – | H.BESNIER | 11/306/3305/3965 |
+| 6 | NONNABELLA | 3,9 | – | T.BACHELOT | 16/59/626/2082 |
+| 7 | LATE NIGHT | 12 | 4,4 | M.VELON | 27/603/192/529 |
+| 3 | GAITA | 19 | – | H.BESNIER | 11/306/3305/3965 |
 | 8 | ZENATA | 23 | – | D.PROVOST | 33/79/99/620 |
-| 1 | SHANVICTUS | 29 | – | B.LABATE | 106/88/57/451 |
-| 2 | CROHNE | 42 | – | T.TRULLIER | 24/100/1483/1059 |
-| 5 | PRINCESS ALICE | 90 | – | B.FLANDRIN | 103/363/597/1109 |
+| 1 | SHANVICTUS | 32 | – | B.LABATE | 106/88/57/451 |
+| 2 | CROHNE | 49 | – | T.TRULLIER | 24/100/1483/1059 |
+| 5 | PRINCESS ALICE | 101 | – | B.FLANDRIN | 103/363/597/1109 |
