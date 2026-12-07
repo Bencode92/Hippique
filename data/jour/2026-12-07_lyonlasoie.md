@@ -1,8 +1,8 @@
 # LYON LA SOIE — 07/12/2026
 
-7 courses.
+7 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,17 +12,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | I AM MAELIA | – | A.DAIFI | 209/100/572/1616 |
+| 11 | MARIZONA | 2,2 | J.CLAUDIC | 40/26/1686/783 |
+| 7 | EMAAR | 3,8 | A.ORANI | 5/140/2948/800 |
+| 1 | I AM MAELIA | 11 | A.DAIFI | 209/100/572/1616 |
+| 3 | JOYPHORIA | 11 | H.BESNIER | 11/4/312/1539 |
+| 4 | FANTASTIC FIGHTER | 11 | D.SANTIAGO | 19/155/628/572 |
+| 8 | MON COEUR ALLEMAND | 11 | M.FAVRIAUX | 54/163/1172/1961 |
+| 9 | MARANELLO | 11 | T.BACHELOT | 16/176/274/– |
 | 2 | PEGASUS D'AZUR | – | B.FLANDRIN | 103/272/1435/1631 |
-| 3 | JOYPHORIA | – | H.BESNIER | 11/4/312/1539 |
-| 4 | FANTASTIC FIGHTER | – | D.SANTIAGO | 19/155/628/572 |
 | 5 | NOUS TROIS | – | M.GRANDIN | 3/56/28/2451 |
 | 6 | GHENGIS KHAN | – | B.LABATE | 106/88/580/451 |
-| 7 | EMAAR | – | A.ORANI | 5/140/2948/800 |
-| 8 | MON COEUR ALLEMAND | – | M.FAVRIAUX | 54/163/1172/1961 |
-| 9 | MARANELLO | – | T.BACHELOT | 16/176/274/– |
 | 10 | KAILALI | – | T.TRULLIER | 24/434/2947/4625 |
-| 11 | MARIZONA | – | J.CLAUDIC | 40/26/1686/783 |
 | 12 | TEMADIVA | – | A.CRASTUS | 15/56/3/1822 |
 | 13 | CHARLES KEN | – | M.WALDHAUSER | 45/284/7/3174 |
 
@@ -32,15 +32,15 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | BOOGIE | – | A.CRASTUS | 15/20/115/2754 |
+| 7 | ROULETTE | 1,7 | PC.BOUDOT | 7/75/86/485 |
+| 1 | BOOGIE | 3,8 | A.CRASTUS | 15/20/115/2754 |
+| 8 | MACHETE | 10 | M.GRANDIN | 3/221/25/192 |
+| 6 | ZILYA | 15 | D.PROVOST 5e | 33/79/99/692 |
+| 9 | KAPANI | 15 | J.CLAUDIC | 40/26/209/1017 |
+| 4 | PINK MONDAY | 30 | A.ORANI | 5/162/802/– |
+| 5 | I AM PARADOU | 30 | A.DAIFI | 209/100/572/1616 |
 | 2 | SAINT AQUILIN | – | F.VERON | 25/200/29/319 |
 | 3 | ONKEL VOLLI | – | B.FLANDRIN | 103/140/3274/800 |
-| 4 | PINK MONDAY | – | A.ORANI | 5/162/802/– |
-| 5 | I AM PARADOU | – | A.DAIFI | 209/100/572/1616 |
-| 6 | ZILYA | – | D.PROVOST 5e | 33/79/99/692 |
-| 7 | ROULETTE | – | PC.BOUDOT | 7/75/86/485 |
-| 8 | MACHETE | – | M.GRANDIN | 3/221/25/192 |
-| 9 | KAPANI | – | J.CLAUDIC | 40/26/209/1017 |
 | 10 | DREAM IN BROOKE | – | M.BRUNELLI | 125/35/1357/4398 |
 | 11 | SONNAZ | – | T.BACHELOT | 16/54/685/1033 |
 
@@ -50,17 +50,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 6 | COGOLIN | 3,5 | L.PLOMMEE | 36/163/413/338 |
+| 5 | REDSIA FAL | 4,2 | M.VELON | 27/576/422/2148 |
+| 10 | THE CHARMER | 4,2 | M.WALDHAUSER | 45/162/–/616 |
+| 3 | J'AURAIS DU | 5,2 | H.BOUTIN | 17/33/21/51 |
+| 8 | MASINDHAL | 10 | H.BESNIER | 11/100/244/755 |
+| 7 | SPIRIT GREY | 21 | A.ORANI 3e | 5/35/123/182 |
+| 11 | BUISSON ROND | 21 | J.CLAUDIC | 40/–/280/903 |
 | 1 | CANET DE SALARS | – | T.TRULLIER | 24/77/743/843 |
 | 2 | ZENBATI | – | L.GALLO | 47/215/674/343 |
-| 3 | J'AURAIS DU | – | H.BOUTIN | 17/33/21/51 |
 | 4 | ANTICIPATION ZERO | – | M.GRANDIN | 3/306/7/468 |
-| 5 | REDSIA FAL | – | M.VELON | 27/576/422/2148 |
-| 6 | COGOLIN | – | L.PLOMMEE | 36/163/413/338 |
-| 7 | SPIRIT GREY | – | A.ORANI 3e | 5/35/123/182 |
-| 8 | MASINDHAL | – | H.BESNIER | 11/100/244/755 |
 | 9 | CANDY CHERIE | – | B.LABATE | 106/88/212/355 |
-| 10 | THE CHARMER | – | M.WALDHAUSER | 45/162/–/616 |
-| 11 | BUISSON ROND | – | J.CLAUDIC | 40/–/280/903 |
 | 12 | MR RIEM | – | A.CRASTUS | 15/272/1083/1714 |
 
 ### 4. PRIX DE LA SUCRERIE
@@ -69,10 +69,10 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 4 | BIG ENERGY | 1,3 | A.ORANI 3e | 5/162/107/616 |
+| 3 | BELLO LEO | 2,6 | D.PROVOST | 33/26/279/398 |
 | 1 | GALIMIX | – | F.VERON | 25/265/–/2881 |
 | 2 | MAPLE GIRL | – | T.BACHELOT | 16/180/193/992 |
-| 3 | BELLO LEO | – | D.PROVOST | 33/26/279/398 |
-| 4 | BIG ENERGY | – | A.ORANI 3e | 5/162/107/616 |
 | 5 | TIME TO GALI | – | T.TRULLIER | 24/363/291/1109 |
 | 6 | PAS DE VELOURS | – | C.CARBONI | 111/180/2338/4572 |
 | 7 | BERINGIA | – | D.SANTIAGO | 19/416/3229/4049 |
@@ -88,10 +88,10 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | GWO KA | – | L.PLOMMEE | 36/163/1066/338 |
-| 2 | LADY MANA | – | D.SANTIAGO | 19/49/51/1053 |
+| 1 | GWO KA | 2,6 | L.PLOMMEE | 36/163/1066/338 |
+| 2 | LADY MANA | 2,6 | D.SANTIAGO | 19/49/51/1053 |
+| 4 | VOILA POURQUOI | 2,6 | A.ORANI | 5/56/115/203 |
 | 3 | BONNY WAY | – | B.FLANDRIN | 103/363/152/3282 |
-| 4 | VOILA POURQUOI | – | A.ORANI | 5/56/115/203 |
 | 5 | DSCHINGIS HEIGHTS | – | T.TRULLIER | 24/247/76/1853 |
 | 6 | JUPITER DES ROCS | – | S.AKARI-SOUIDANE | 120/530/1065/1727 |
 | 7 | JOEY UP | – | C.CARBONI | 111/506/307/1400 |
@@ -105,17 +105,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 8 | PAJERO | 2,2 | T.BACHELOT | 16/176/1076/– |
+| 2 | BINOTTO | 4,4 | A.ORANI 3e | 5/57/20/10 |
+| 10 | ILES VANILLE | 4,4 | D.PROVOST | 33/100/864/1758 |
+| 11 | AMORE BELLA | 4,4 | J.CLAUDIC | 40/26/34/407 |
 | 1 | REGAL CHOP | – | H.BOUTIN | 17/33/6/21 |
-| 2 | BINOTTO | – | A.ORANI 3e | 5/57/20/10 |
 | 3 | EMPEREURDAVIGNON | – | S.AKARI-SOUIDANE | 120/530/3649/1727 |
 | 4 | YOU GOT GLORY | – | B.FLANDRIN | 103/100/572/755 |
 | 5 | CHOUPY TREZY | – | T.TRULLIER | 24/77/132/883 |
 | 6 | MINX | – | H.BESNIER | 11/26/1686/783 |
 | 7 | CERERE | – | A.CRASTUS | 15/505/2090/1478 |
-| 8 | PAJERO | – | T.BACHELOT | 16/176/1076/– |
 | 9 | MAKA DES GRANGES | – | F.VERON | 25/173/3573/2458 |
-| 10 | ILES VANILLE | – | D.PROVOST | 33/100/864/1758 |
-| 11 | AMORE BELLA | – | J.CLAUDIC | 40/26/34/407 |
 
 ### 7. PRIX LA COMBATTANTE
 
@@ -123,11 +123,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 4 | NINA'S VICTORIA | 1,1 | PC.BOUDOT 2e | 7/3/3543/– |
+| 7 | LATE NIGHT | 4,4 | M.VELON | 27/603/192/529 |
 | 1 | SHANVICTUS | – | B.LABATE | 106/88/57/451 |
 | 2 | CROHNE | – | T.TRULLIER | 24/100/1483/1059 |
 | 3 | GAITA | – | H.BESNIER | 11/306/3305/3965 |
-| 4 | NINA'S VICTORIA | – | PC.BOUDOT 2e | 7/3/3543/– |
 | 5 | PRINCESS ALICE | – | B.FLANDRIN | 103/363/597/1109 |
 | 6 | NONNABELLA | – | T.BACHELOT | 16/59/626/2082 |
-| 7 | LATE NIGHT | – | M.VELON | 27/603/192/529 |
 | 8 | ZENATA | – | D.PROVOST | 33/79/99/620 |

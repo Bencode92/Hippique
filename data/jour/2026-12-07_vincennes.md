@@ -1,8 +1,8 @@
 # VINCENNES — 07/12/2026
 
-8 courses.
+8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,22 +12,22 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | L'AMOUR | – | N. BAZIRE |
+| 16 | LORD TURGOT | 3,2 | M. ABRIVARD |
+| 12 | LE BILLET VERT | 5,5 | CL. DUVALDESTIN |
+| 9 | LUSANIO DE WARNOC | 8,7 | P.Y. VERVA |
+| 10 | LINNA DE VANDEL | 9,5 | A. ABRIVARD |
+| 13 | LADY BIRD JENILAT | 9,5 | A. BARRIER |
+| 6 | LEGACY JIEL | 11 | B. ROCHARD |
+| 4 | LOCO FLIGNY | 23 | A. COLLETTE |
+| 3 | LUCKY MESLOIS | 26 | G. GELORMINI |
+| 14 | LAMONT DU DOUET | 35 | R. LAMY |
+| 7 | LERIKA DU CHENE | 42 | E. RAFFIN |
+| 8 | LAGNU MAG | 42 | M. MOTTIER |
+| 15 | LEADER DE JOUDES | 70 | D. THOMAIN |
+| 1 | L'AMOUR | 105 | N. BAZIRE |
+| 11 | LORD DE LOIRON | 210 | CH. MARTENS |
 | 2 | L'ENVIE D'HERFRAIE | – | CL. THOMAIN |
-| 3 | LUCKY MESLOIS | – | G. GELORMINI |
-| 4 | LOCO FLIGNY | – | A. COLLETTE |
 | 5 | LIVANTO KALOUMA | – | A. BLONDEAU |
-| 6 | LEGACY JIEL | – | B. ROCHARD |
-| 7 | LERIKA DU CHENE | – | E. RAFFIN |
-| 8 | LAGNU MAG | – | M. MOTTIER |
-| 9 | LUSANIO DE WARNOC | – | P.Y. VERVA |
-| 10 | LINNA DE VANDEL | – | A. ABRIVARD |
-| 11 | LORD DE LOIRON | – | CH. MARTENS |
-| 12 | LE BILLET VERT | – | CL. DUVALDESTIN |
-| 13 | LADY BIRD JENILAT | – | A. BARRIER |
-| 14 | LAMONT DU DOUET | – | R. LAMY |
-| 15 | LEADER DE JOUDES | – | D. THOMAIN |
-| 16 | LORD TURGOT | – | M. ABRIVARD |
 
 ### 2. PRIX DE GEX
 
@@ -35,18 +35,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 12 | OURAGAN DE BEYLEV | 1,7 | B. ROCHARD |
+| 11 | ORPAILLEUR PECE | 4,7 | M. MOTTIER |
+| 10 | ORELSAN DU PONT | 5,9 | A. ABRIVARD |
+| 2 | OOKER DES GLENAN | 15 | A. COLLETTE |
+| 8 | ONE GIGOLO D'ERI | 15 | G. LENAIN |
+| 3 | OXFORD DE BANVILLE | 23 | Mme C. LEVESQUE |
+| 7 | OMEGA DU FER | 47 | J. FERRON |
 | 1 | OBELIX QUICK | – | P.PH. PLOQUIN |
-| 2 | OOKER DES GLENAN | – | A. COLLETTE |
-| 3 | OXFORD DE BANVILLE | – | Mme C. LEVESQUE |
 | 4 | OXYGENE PLANCHETTE | – | Mlle ALEXIANE LEPAGE |
 | 5 | OCKNEY | – | V. SAUSSAYE |
 | 6 | OFFENBACH SONG | – | P.Y. VERVA |
-| 7 | OMEGA DU FER | – | J. FERRON |
-| 8 | ONE GIGOLO D'ERI | – | G. LENAIN |
 | 9 | ODIN JOME | – | J.Y. RICART |
-| 10 | ORELSAN DU PONT | – | A. ABRIVARD |
-| 11 | ORPAILLEUR PECE | – | M. MOTTIER |
-| 12 | OURAGAN DE BEYLEV | – | B. ROCHARD |
 
 ### 3. PRIX DE LA REOLE
 
@@ -54,21 +54,21 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NARCISSE DE BLAY | – | B. ROCHARD |
+| 3 | NEVADA HAUFOR | 1,9 | D. THOMAIN |
+| 6 | NON STOP BOY | 4,1 | E. RAFFIN |
+| 9 | NORMAN DE BLARY | 9,1 | M. MOTTIER |
+| 1 | NARCISSE DE BLAY | 11 | B. ROCHARD |
+| 11 | NECTAR DE MONTCEAU | 15 | G.A. POU POU |
+| 15 | NUEVO MANNETOT | 15 | P.PH. PLOQUIN |
+| 4 | NEVER D'AVE | 22 | A. BARRIER |
+| 8 | NEW CHAPTER | 45 | J. DUBOIS |
 | 2 | NOTORIOUS ERCA | – | S. ERNAULT |
-| 3 | NEVADA HAUFOR | – | D. THOMAIN |
-| 4 | NEVER D'AVE | – | A. BARRIER |
 | 5 | NARCISSO BELLO | – | M. LELIEVRE |
-| 6 | NON STOP BOY | – | E. RAFFIN |
 | 7 | NARSEO | – | T. PARTAIX |
-| 8 | NEW CHAPTER | – | J. DUBOIS |
-| 9 | NORMAN DE BLARY | – | M. MOTTIER |
 | 10 | NOOKER BERRY | – | F. GUERINEAU |
-| 11 | NECTAR DE MONTCEAU | – | G.A. POU POU |
 | 12 | NEW BOOST | – | Mme LANA HENRY |
 | 13 | NORRINGTON | – | GUILLAUME MARTIN |
 | 14 | NEW FRIEND | – | N. BAZIRE |
-| 15 | NUEVO MANNETOT | – | P.PH. PLOQUIN |
 
 ### 4. PRIX DES CAMELIAS
 
@@ -76,16 +76,16 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | OBLADI OBLADA | 1,4 | D. THOMAIN |
+| 2 | OURAGANE JENILOU | 9,2 | E. RAFFIN |
+| 10 | OMBRE DU CHOQUEL | 9,2 | P.PH. PLOQUIN |
+| 3 | OLADYLADYLAY | 18 | A. ABRIVARD |
+| 7 | OLGA STAR | 18 | R. LAMY |
+| 8 | OLA VALLIERE | 18 | B. ROBIN |
+| 9 | OVATION DU CHOQUEL | 18 | F. LAGADEUC |
 | 1 | OLIVIA DE MER | – | M. ABRIVARD |
-| 2 | OURAGANE JENILOU | – | E. RAFFIN |
-| 3 | OLADYLADYLAY | – | A. ABRIVARD |
 | 4 | OF AMERICA | – | J. DUBOIS |
 | 5 | ONLY AFRICA | – | A. REBECHE |
-| 6 | OBLADI OBLADA | – | D. THOMAIN |
-| 7 | OLGA STAR | – | R. LAMY |
-| 8 | OLA VALLIERE | – | B. ROBIN |
-| 9 | OVATION DU CHOQUEL | – | F. LAGADEUC |
-| 10 | OMBRE DU CHOQUEL | – | P.PH. PLOQUIN |
 | 11 | OBJECTION AR | – | A. BARRIER |
 
 ### 5. PRIX DE MAGNY EN VEXIN
@@ -94,18 +94,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 5 | MITRI SALIBA | 1,9 | R. VILAULT |
+| 6 | MAGNUM | 3,8 | MAXENCE DUVEAU |
+| 7 | MATCHO MESLOIS | 5,7 | N. CORMY |
+| 11 | MARIEKE'S BOY | 11 | TH. BELLET |
+| 12 | MEKONG | 11 | Mlle C. LEGRAIN |
 | 1 | MERCURE | – | Mlle E. KARLEN |
 | 2 | MYSTIC HAUFOR | – | G. GANNE |
 | 3 | MY HERO | – | J. MAILLARD |
 | 4 | MEETING MESLOIS | – | E. CIVE |
-| 5 | MITRI SALIBA | – | R. VILAULT |
-| 6 | MAGNUM | – | MAXENCE DUVEAU |
-| 7 | MATCHO MESLOIS | – | N. CORMY |
 | 8 | MILLE SOUS GEKA | – | Q. MICHEL |
 | 9 | MATRIX SAUTREUIL | – | L. PITON |
 | 10 | MILTON DU CHATELET | – | J. MINEE |
-| 11 | MARIEKE'S BOY | – | TH. BELLET |
-| 12 | MEKONG | – | Mlle C. LEGRAIN |
 | 13 | MEXICAIN | – | A.A. BOULARD |
 | 14 | METEORE ETOILE | – | G. DESPREZ |
 
@@ -115,17 +115,17 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MILORD DE LA FONTE | – | A. COLLETTE |
+| 1 | MILORD DE LA FONTE | 2,3 | A. COLLETTE |
+| 9 | MODJO CHEF | 3,5 | E. RAFFIN |
+| 11 | MISTIGRI JIBE | 6,6 | LILIAN BERTIN |
+| 7 | MATISSE DU PONT | 7,7 | A. ABRIVARD |
+| 3 | MILLENIUM JIEL | 15 | M. LELIEVRE |
+| 4 | MONEY DU CORTA | 15 | M. MOTTIER |
+| 10 | MAESTRO MUSIC | 46 | J. MAILLARD |
 | 2 | MAMBO BLANC | – | M. CHAMPENOIS |
-| 3 | MILLENIUM JIEL | – | M. LELIEVRE |
-| 4 | MONEY DU CORTA | – | M. MOTTIER |
 | 5 | MERCATO D'OLIVERIE | – | GUILLAUME MARTIN |
 | 6 | MONTGENEVE | – | W. DERSOIR-HABIB |
-| 7 | MATISSE DU PONT | – | A. ABRIVARD |
 | 8 | MAKE FOR JUMP | – | P.Y. VERVA |
-| 9 | MODJO CHEF | – | E. RAFFIN |
-| 10 | MAESTRO MUSIC | – | J. MAILLARD |
-| 11 | MISTIGRI JIBE | – | LILIAN BERTIN |
 
 ### 7. PRIX DES ALPES
 
@@ -133,19 +133,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 5 | JUGEMENT D'AVE | 2,2 | A. ABRIVARD |
+| 9 | JADE RENARDIER | 3,9 | A. BARRIER |
+| 11 | JAG HAUFOR | 5,4 | D. THOMAIN |
+| 4 | JACKSON D'ARC | 13 | F. LAGADEUC |
+| 10 | INSERT BOY | 13 | E. RAFFIN |
+| 3 | JUST A COUET | 27 | B. ROCHARD |
+| 6 | JOVIAL HAUFOR | 27 | D. BONNE |
+| 13 | JOB DES LOUANGES | 27 | M. ABRIVARD |
 | 1 | JAMAIS | – | CEDRIC TERRY |
 | 2 | JUSTICIA GLAM | – | H. SIONNEAU |
-| 3 | JUST A COUET | – | B. ROCHARD |
-| 4 | JACKSON D'ARC | – | F. LAGADEUC |
-| 5 | JUGEMENT D'AVE | – | A. ABRIVARD |
-| 6 | JOVIAL HAUFOR | – | D. BONNE |
 | 7 | INFIEL | – | P.Y. VERVA |
 | 8 | ISIS DE POULINE | – | P.PH. PLOQUIN |
-| 9 | JADE RENARDIER | – | A. BARRIER |
-| 10 | INSERT BOY | – | E. RAFFIN |
-| 11 | JAG HAUFOR | – | D. THOMAIN |
 | 12 | JACKPOT D'ORGUEIL | – | CH. MARTENS |
-| 13 | JOB DES LOUANGES | – | M. ABRIVARD |
 
 ### 8. PRIX DE BRASSAC LES MINES
 
@@ -153,18 +153,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | TROGIR | – | M. NIMCZYK |
+| 7 | INDY BOY | 2,1 | E. RAFFIN |
+| 13 | TRETIAK | 2,1 | M. MOTTIER |
+| 1 | TROGIR | 14 | M. NIMCZYK |
+| 3 | KRACKER PIYA | 14 | A. COLLETTE |
+| 6 | KEIGHT BLESS | 14 | F. LAGADEUC |
 | 2 | KARAT DEFF | – | D. THOMAIN |
-| 3 | KRACKER PIYA | – | A. COLLETTE |
 | 4 | EBANO D'ARC | – | A. ABRIVARD |
 | 5 | JUBII VANG | – | CH. ERIKSSON |
-| 6 | KEIGHT BLESS | – | F. LAGADEUC |
-| 7 | INDY BOY | – | E. RAFFIN |
 | 8 | DANIEL HAZELAAR | – | J. JUEL |
 | 9 | CAUGHTREDHANDED | – | F. OUVRIE |
 | 10 | EK DEL RONCO | – | A. REBECHE |
 | 12 | I CAN WIN GARDENIA | – | P.Y. VERVA |
-| 13 | TRETIAK | – | M. MOTTIER |
 | 14 | NO TALKING YOU | – | R. LAMY |
 | 15 | KEITHOS DU RHIN | – | P.PH. PLOQUIN |
 | 16 | KILGORE | – | CH. MARTENS |
