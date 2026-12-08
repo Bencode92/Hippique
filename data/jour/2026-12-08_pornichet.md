@@ -1,6 +1,6 @@
 # PORNICHET — 08/12/2026
 
-8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -142,16 +142,16 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX FINALE DU CHALLENGE APGO
 
-*21h03 · plat · 2400 m · 9 partants · cotes de l'extraction*
+*21h03 · plat · 2400 m · 9 partants · cotes à T−3:17*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 6 | ALWAYS WELCOME | 3,3 | 4,05 | -18,5 % | JD.MANCEAU | –/89/142/39 |
-| 2 | NEPALAIS | 4,6 | 5,54 | -16,9 % | F.GUY | –/50/98/110 |
-| 4 | BLACK SAXON | 6,1 | 6,37 | -4,2 % | A.FERLAND | –/94/67/322 |
-| 1 | LE SAGE | 10 | 12,02 | -16,8 % | P.LOTOUT | –/117/25/757 |
-| 5 | I GOT RHYTHM | 10 | 12,77 | -21,7 % | N.GUARNIERI | –/221/88/192 |
-| 7 | SERGENT DU PIN | 11 | 14,01 | -21,5 % | A.LEMAIRE | –/553/2463/2300 |
-| 3 | DEVIL IN THE SKY | 12 | 13,29 | -9,7 % | GA.ANCENYS | –/24/8/1413 |
-| 9 | LORCAN | 16 | 19,44 | -17,7 % | MAX .DENUAULT | –/47/87/2601 |
-| 8 | IRISH MAXIMUS | 27 | 40,67 | -33,6 % | TH.LIMAYRAC | –/713/698/3527 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 6 | ALWAYS WELCOME | 2,9 | 3,3 | 3,50 | -17,2 % | JD.MANCEAU | –/89/142/39 |
+| 2 | NEPALAIS | 6 | 4,6 | 7,11 | -15,6 % | F.GUY | –/50/98/110 |
+| 7 | SERGENT DU PIN | 7 | 11 | 8,15 | -14,1 % | A.LEMAIRE | –/553/2463/2300 |
+| 4 | BLACK SAXON | 7,1 | 6,1 | 7,47 | -5,0 % | A.FERLAND | –/94/67/322 |
+| 5 | I GOT RHYTHM | 9,7 | 10 | 12,17 | -20,3 % | N.GUARNIERI | –/221/88/192 |
+| 1 | LE SAGE | 12 | 10 | 14,06 | -14,6 % | P.LOTOUT | –/117/25/757 |
+| 3 | DEVIL IN THE SKY | 13 | 12 | 14,41 | -9,8 % | GA.ANCENYS | –/24/8/1413 |
+| 9 | LORCAN | 17 | 16 | 20,60 | -17,5 % | MAX .DENUAULT | –/47/87/2601 |
+| 8 | IRISH MAXIMUS | 35 | 27 | 51,38 | -31,9 % | TH.LIMAYRAC | –/713/698/3527 |
