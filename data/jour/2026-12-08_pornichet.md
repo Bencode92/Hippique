@@ -65,23 +65,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX "LE CONSERVATEUR" (T2K PATRIMOINE)
 
-*18h20 · plat · 2400 m · 13 partants · cotes à T−12:54*
+*18h20 · plat · 2400 m · 13 partants · cotes à T−8:54*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | KINGORI | 6,7 | 4,5 | 6,47 | **+3,5 %** | C.PACAUT | 44/333/571/463 |
-| 10 | RIGEL | 6,8 | 15 | 8,08 | -15,8 % | L.ROUSSEL | 18/31/120/2693 |
-| 5 | MY EDEN JAMES | 7 | 15 | 8,35 | -16,2 % | L.BAILS | 85/147/576/2072 |
-| 4 | LOLLIPOP DES PINS | 8,7 | 14 | 9,49 | -8,4 % | C.GROSBOIS | 26/102/673/897 |
-| 9 | AMIRAL D'AUMONT | 10 | 23 | 11,62 | -13,9 % | F.VERON | 25/138/1952/150 |
-| 7 | BLANCHE EPINE | 12 | 2,4 | 16,86 | -28,8 % | A.MOLINS | 28/41/1164/1751 |
-| 3 | MY SECRET LIGHT | 13 | 28 | 17,29 | -24,8 % | J.GUILLOCHON | 61/42/59/3509 |
-| 8 | KEEN APPROACH | 13 | 140 | 15,16 | -14,3 % | M.JUSTUM | 87/145/1246/972 |
-| 12 | BYGOUDINE | 13 | 12 | 18,53 | -29,9 % | H.LEBOUC | 22/202/1462/307 |
-| 6 | OVER THE CLOUDS | 15 | 14 | 20,45 | -26,7 % | A.BARON | 38/98/45/811 |
-| 13 | ELAUNEIL | 23 | 17 | 31,55 | -27,1 % | M.FLEURY | 126/398/180/838 |
-| 11 | RHIPPER | 24 | 70 | 35,32 | -32,0 % | T.BREBION | 84/335/540/780 |
-| 1 | SHALOHA | 30 | – | 39,73 | -24,5 % | R.JUTEAU | 144/285/462/1443 |
+| 2 | KINGORI | 6,3 | 4,5 | 6,07 | **+3,9 %** | C.PACAUT | 44/333/571/463 |
+| 4 | LOLLIPOP DES PINS | 6,9 | 14 | 7,30 | -5,5 % | C.GROSBOIS | 26/102/673/897 |
+| 10 | RIGEL | 7,2 | 15 | 8,67 | -16,9 % | L.ROUSSEL | 18/31/120/2693 |
+| 5 | MY EDEN JAMES | 7,6 | 15 | 9,23 | -17,7 % | L.BAILS | 85/147/576/2072 |
+| 9 | AMIRAL D'AUMONT | 11 | 23 | 13,04 | -15,7 % | F.VERON | 25/138/1952/150 |
+| 3 | MY SECRET LIGHT | 12 | 28 | 15,80 | -24,0 % | J.GUILLOCHON | 61/42/59/3509 |
+| 7 | BLANCHE EPINE | 12 | 2,4 | 16,93 | -29,1 % | A.MOLINS | 28/41/1164/1751 |
+| 8 | KEEN APPROACH | 15 | 140 | 17,99 | -16,6 % | M.JUSTUM | 87/145/1246/972 |
+| 12 | BYGOUDINE | 15 | 12 | 22,04 | -31,9 % | H.LEBOUC | 22/202/1462/307 |
+| 6 | OVER THE CLOUDS | 16 | 14 | 22,16 | -27,8 % | A.BARON | 38/98/45/811 |
+| 11 | RHIPPER | 20 | 70 | 28,74 | -30,4 % | T.BREBION | 84/335/540/780 |
+| 13 | ELAUNEIL | 24 | 17 | 33,27 | -27,9 % | M.FLEURY | 126/398/180/838 |
+| 1 | SHALOHA | 26 | – | 33,93 | -23,4 % | R.JUTEAU | 144/285/462/1443 |
 
 ### 5. PRIX JOBIC SEVERE
 
