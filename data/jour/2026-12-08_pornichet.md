@@ -142,16 +142,16 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX FINALE DU CHALLENGE APGO
 
-*21h03 · plat · 2400 m · 9 partants · cotes à T−3:17*
+*21h03 · plat · 2400 m · 9 partants · cotes à T−0:37*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 6 | ALWAYS WELCOME | 2,9 | 3,3 | 3,50 | -17,2 % | JD.MANCEAU | –/89/142/39 |
-| 2 | NEPALAIS | 6 | 4,6 | 7,11 | -15,6 % | F.GUY | –/50/98/110 |
-| 7 | SERGENT DU PIN | 7 | 11 | 8,15 | -14,1 % | A.LEMAIRE | –/553/2463/2300 |
-| 4 | BLACK SAXON | 7,1 | 6,1 | 7,47 | -5,0 % | A.FERLAND | –/94/67/322 |
-| 5 | I GOT RHYTHM | 9,7 | 10 | 12,17 | -20,3 % | N.GUARNIERI | –/221/88/192 |
-| 1 | LE SAGE | 12 | 10 | 14,06 | -14,6 % | P.LOTOUT | –/117/25/757 |
-| 3 | DEVIL IN THE SKY | 13 | 12 | 14,41 | -9,8 % | GA.ANCENYS | –/24/8/1413 |
-| 9 | LORCAN | 17 | 16 | 20,60 | -17,5 % | MAX .DENUAULT | –/47/87/2601 |
-| 8 | IRISH MAXIMUS | 35 | 27 | 51,38 | -31,9 % | TH.LIMAYRAC | –/713/698/3527 |
+| 6 | ALWAYS WELCOME | 3,2 | 3,3 | 3,88 | -17,6 % | JD.MANCEAU | –/89/142/39 |
+| 2 | NEPALAIS | 3,9 | 4,6 | 4,57 | -14,7 % | F.GUY | –/50/98/110 |
+| 4 | BLACK SAXON | 8,1 | 6,1 | 8,71 | -7,0 % | A.FERLAND | –/94/67/322 |
+| 5 | I GOT RHYTHM | 9,2 | 10 | 11,45 | -19,7 % | N.GUARNIERI | –/221/88/192 |
+| 3 | DEVIL IN THE SKY | 9,6 | 12 | 10,60 | -9,4 % | GA.ANCENYS | –/24/8/1413 |
+| 7 | SERGENT DU PIN | 10 | 11 | 12,39 | -19,3 % | A.LEMAIRE | –/553/2463/2300 |
+| 1 | LE SAGE | 15 | 10 | 18,28 | -17,9 % | P.LOTOUT | –/117/25/757 |
+| 9 | LORCAN | 19 | 16 | 23,48 | -19,1 % | MAX .DENUAULT | –/47/87/2601 |
+| 8 | IRISH MAXIMUS | 43 | 27 | 64,67 | -33,5 % | TH.LIMAYRAC | –/713/698/3527 |
