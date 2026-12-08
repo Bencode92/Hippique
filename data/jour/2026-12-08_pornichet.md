@@ -146,12 +146,12 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 6 | ALWAYS WELCOME | 3,2 | 3,3 | 3,88 | -17,6 % | JD.MANCEAU | –/89/142/39 |
-| 2 | NEPALAIS | 3,9 | 4,6 | 4,57 | -14,7 % | F.GUY | –/50/98/110 |
-| 4 | BLACK SAXON | 8,1 | 6,1 | 8,71 | -7,0 % | A.FERLAND | –/94/67/322 |
-| 5 | I GOT RHYTHM | 9,2 | 10 | 11,45 | -19,7 % | N.GUARNIERI | –/221/88/192 |
-| 3 | DEVIL IN THE SKY | 9,6 | 12 | 10,60 | -9,4 % | GA.ANCENYS | –/24/8/1413 |
+| 6 | ALWAYS WELCOME | 3,2 | 4,8 | 3,88 | -17,6 % | JD.MANCEAU | –/89/142/39 |
+| 2 | NEPALAIS | 3,9 | 4,1 | 4,57 | -14,7 % | F.GUY | –/50/98/110 |
+| 4 | BLACK SAXON | 8,1 | 3,8 | 8,71 | -7,0 % | A.FERLAND | –/94/67/322 |
+| 5 | I GOT RHYTHM | 9,2 | 7,3 | 11,45 | -19,7 % | N.GUARNIERI | –/221/88/192 |
+| 3 | DEVIL IN THE SKY | 9,6 | 9,6 | 10,60 | -9,4 % | GA.ANCENYS | –/24/8/1413 |
 | 7 | SERGENT DU PIN | 10 | 11 | 12,39 | -19,3 % | A.LEMAIRE | –/553/2463/2300 |
-| 1 | LE SAGE | 15 | 10 | 18,28 | -17,9 % | P.LOTOUT | –/117/25/757 |
-| 9 | LORCAN | 19 | 16 | 23,48 | -19,1 % | MAX .DENUAULT | –/47/87/2601 |
-| 8 | IRISH MAXIMUS | 43 | 27 | 64,67 | -33,5 % | TH.LIMAYRAC | –/713/698/3527 |
+| 1 | LE SAGE | 15 | 23 | 18,28 | -17,9 % | P.LOTOUT | –/117/25/757 |
+| 9 | LORCAN | 19 | 24 | 23,48 | -19,1 % | MAX .DENUAULT | –/47/87/2601 |
+| 8 | IRISH MAXIMUS | 43 | 69 | 64,67 | -33,5 % | TH.LIMAYRAC | –/713/698/3527 |
