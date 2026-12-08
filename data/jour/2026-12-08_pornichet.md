@@ -1,6 +1,6 @@
 # PORNICHET — 08/12/2026
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -65,23 +65,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX "LE CONSERVATEUR" (T2K PATRIMOINE)
 
-*18h20 · plat · 2400 m · 13 partants · cotes de l'extraction*
+*18h20 · plat · 2400 m · 13 partants · cotes à T−17:33*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 7 | BLANCHE EPINE | 2,4 | 2,58 | -7,0 % | A.MOLINS | 28/41/1164/1751 |
-| 2 | KINGORI | 4,5 | 4,71 | -4,5 % | C.PACAUT | 44/333/571/463 |
-| 12 | BYGOUDINE | 12 | 16,94 | -29,2 % | H.LEBOUC | 22/202/1462/307 |
-| 4 | LOLLIPOP DES PINS | 14 | 16,61 | -15,7 % | C.GROSBOIS | 26/102/673/897 |
-| 6 | OVER THE CLOUDS | 14 | 18,95 | -26,1 % | A.BARON | 38/98/45/811 |
-| 5 | MY EDEN JAMES | 15 | 20,55 | -27,0 % | L.BAILS | 85/147/576/2072 |
-| 10 | RIGEL | 15 | 20,55 | -27,0 % | L.ROUSSEL | 18/31/120/2693 |
-| 13 | ELAUNEIL | 17 | 22,34 | -23,9 % | M.FLEURY | 126/398/180/838 |
-| 9 | AMIRAL D'AUMONT | 23 | 30,79 | -25,3 % | F.VERON | 25/138/1952/150 |
-| 3 | MY SECRET LIGHT | 28 | 42,32 | -33,8 % | J.GUILLOCHON | 61/42/59/3509 |
-| 11 | RHIPPER | 70 | 115,53 | -39,4 % | T.BREBION | 84/335/540/780 |
-| 8 | KEEN APPROACH | 140 | 203,35 | -31,2 % | M.JUSTUM | 87/145/1246/972 |
-| 1 | SHALOHA | – | – |  | R.JUTEAU | 144/285/462/1443 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 2 | KINGORI | 6,5 | 4,5 | 6,24 | **+4,2 %** | C.PACAUT | 44/333/571/463 |
+| 10 | RIGEL | 6,6 | 15 | 7,78 | -15,2 % | L.ROUSSEL | 18/31/120/2693 |
+| 5 | MY EDEN JAMES | 6,8 | 15 | 8,06 | -15,6 % | L.BAILS | 85/147/576/2072 |
+| 4 | LOLLIPOP DES PINS | 9 | 14 | 9,85 | -8,6 % | C.GROSBOIS | 26/102/673/897 |
+| 9 | AMIRAL D'AUMONT | 10 | 23 | 11,59 | -13,7 % | F.VERON | 25/138/1952/150 |
+| 7 | BLANCHE EPINE | 12 | 2,4 | 16,81 | -28,6 % | A.MOLINS | 28/41/1164/1751 |
+| 3 | MY SECRET LIGHT | 13 | 28 | 17,24 | -24,6 % | J.GUILLOCHON | 61/42/59/3509 |
+| 6 | OVER THE CLOUDS | 14 | 14 | 18,81 | -25,6 % | A.BARON | 38/98/45/811 |
+| 12 | BYGOUDINE | 14 | 12 | 20,17 | -30,6 % | H.LEBOUC | 22/202/1462/307 |
+| 8 | KEEN APPROACH | 16 | 140 | 19,26 | -16,9 % | M.JUSTUM | 87/145/1246/972 |
+| 13 | ELAUNEIL | 22 | 17 | 29,90 | -26,4 % | M.FLEURY | 126/398/180/838 |
+| 11 | RHIPPER | 24 | 70 | 35,23 | -31,9 % | T.BREBION | 84/335/540/780 |
+| 1 | SHALOHA | 29 | – | 38,14 | -24,0 % | R.JUTEAU | 144/285/462/1443 |
 
 ### 5. PRIX JOBIC SEVERE
 
