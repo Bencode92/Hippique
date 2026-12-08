@@ -1,8 +1,8 @@
 # VINCENNES — 08/12/2026
 
-8 courses.
+8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,44 +12,43 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | GISARO | – | P.PH. PLOQUIN |
-| 2 | HORACE D'ARTHENAY | – | E. RAFFIN |
-| 3 | HELLO DE LIGNY | – | J. TRAVERS |
-| 4 | GENERAL DE CONNEE | – | B. ROCHARD |
-| 5 | HIRIUS DE GUEZ | – | D. THOMAIN |
-| 6 | HURLEVENT | – | A. LAMY |
-| 7 | GITANO JACK | – | F. NIVARD |
-| 8 | HERDUNO | – | P.A. DELACOUR |
-| 9 | GUILI GUILI | – | CEDRIC TERRY |
-| 10 | GRANTCHESTER | – | F. LAGADEUC |
-| 11 | GALOPIN DE CONDE | – | L. GUILLEMIN |
-| 12 | HAPPY DE TOUCHYVON | – | CL. FRECELLE |
-| 13 | HAPPY ATOUT | – | M. ABRIVARD |
-| 14 | HEAVEN D'ECAJEUL | – | G. GELORMINI |
-| 15 | HELALI DE MONTCEAU | – | P.Y. VERVA |
+| 14 | HEAVEN D'ECAJEUL | 3,8 | G. GELORMINI |
+| 4 | GENERAL DE CONNEE | 6,4 | B. ROCHARD |
+| 2 | HORACE D'ARTHENAY | 6,9 | E. RAFFIN |
+| 15 | HELALI DE MONTCEAU | 10 | P.Y. VERVA |
+| 1 | GISARO | 11 | P.PH. PLOQUIN |
+| 7 | GITANO JACK | 14 | F. NIVARD |
+| 8 | HERDUNO | 14 | P.A. DELACOUR |
+| 13 | HAPPY ATOUT | 14 | M. ABRIVARD |
+| 10 | GRANTCHESTER | 18 | F. LAGADEUC |
+| 9 | GUILI GUILI | 36 | CEDRIC TERRY |
+| 3 | HELLO DE LIGNY | 50 | J. TRAVERS |
+| 5 | HIRIUS DE GUEZ | 62 | D. THOMAIN |
+| 12 | HAPPY DE TOUCHYVON | 94 | CL. FRECELLE |
+| 11 | GALOPIN DE CONDE | 131 | L. GUILLEMIN |
+| 6 | HURLEVENT | 263 | A. LAMY |
 
 ### 2. PRIX DE VALDAMPIERRE
 
-*14h30 · monté · 2200 m · 16 partants · cotes de l'extraction*
+*14h30 · monté · 2200 m · 15 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | OFFENSIVE LINE | – | A. COLLETTE |
-| 2 | OLLY ONE FLIGNY | – | A. LAMY |
-| 3 | OLYMPE NOIRE | – | Mlle ALEXIANE LEPAGE |
-| 4 | OMAHA DE SAFRAN | – | CL. FRECELLE |
-| 5 | ONLY ONE LADY | – | M. MOTTIER |
-| 6 | OPALE DE BERTRANGE | – | M. LELIEVRE |
-| 7 | OLGA MADRIK | – | A. ABRIVARD |
-| 8 | ORIGINE NAY | – | Mlle A. BARTHELEMY |
-| 9 | OSLO DE BEYLEV | – | M. CHAMPENOIS |
-| 10 | OPALE DE L'AVRE | – | V. SAUSSAYE |
-| 11 | OCALA | – | B. ROCHARD |
-| 12 | OMA BRISE TIME | – | F. DESMIGNEUX |
-| 13 | OPPIDA | – | P.PH. PLOQUIN |
-| 14 | ORNIKA DE MORGANE | – | W. DERSOIR-HABIB |
-| 15 | ONDINE FRANCE | – | E. RAFFIN |
-| 16 | OLYMPE KAYZ | – | GUILLAUME MARTIN |
+| 5 | ONLY ONE LADY | 5,1 | M. MOTTIER |
+| 12 | OMA BRISE TIME | 7,6 | F. DESMIGNEUX |
+| 7 | OLGA MADRIK | 8,2 | A. ABRIVARD |
+| 8 | ORIGINE NAY | 9,7 | Mlle A. BARTHELEMY |
+| 16 | OLYMPE KAYZ | 9,7 | GUILLAUME MARTIN |
+| 2 | OLLY ONE FLIGNY | 11 | A. LAMY |
+| 15 | ONDINE FRANCE | 11 | E. RAFFIN |
+| 4 | OMAHA DE SAFRAN | 13 | CL. FRECELLE |
+| 1 | OFFENSIVE LINE | 15 | A. COLLETTE |
+| 13 | OPPIDA | 15 | P.PH. PLOQUIN |
+| 14 | ORNIKA DE MORGANE | 17 | W. DERSOIR-HABIB |
+| 10 | OPALE DE L'AVRE | 35 | V. SAUSSAYE |
+| 3 | OLYMPE NOIRE | 107 | Mlle ALEXIANE LEPAGE |
+| 6 | OPALE DE BERTRANGE | 107 | M. LELIEVRE |
+| 9 | OSLO DE BEYLEV | 107 | M. CHAMPENOIS |
 
 ### 3. PRIX DE MERAL
 
@@ -57,21 +56,21 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NIKITA DUAL | – | P.PH. PLOQUIN |
-| 2 | NOVA ODESSA HAUFOR | – | D. BONNE |
-| 3 | NEREIDE SIBEY | – | F. NIVARD |
-| 4 | NIJNI NOVGOROD TEK | – | CH.J. BIGEON |
-| 5 | NOUR STARDUST | – | J.F. SENET |
-| 6 | NOSTALGIQUE JAYF | – | B. ROCHARD |
-| 7 | NINA DE POURPRIX | – | E. RAFFIN |
-| 8 | NIKA DU FERS | – | D. THOMAIN |
-| 9 | NIZZA PRESTANCE | – | F. LAGADEUC |
-| 10 | NUANCE DE STAR | – | M. MOTTIER |
-| 11 | NUANCE DU HOULET | – | M. VERVA |
-| 12 | NESSENCE | – | P.Y. VERVA |
-| 13 | NOUMEA DE LA PIECE | – | M. ABRIVARD |
-| 14 | NORALIE TENSAU | – | ARNAUD DESMOTTES |
-| 15 | NEIGE EMESS | – | P. PELLEROT |
+| 2 | NOVA ODESSA HAUFOR | 1,9 | D. BONNE |
+| 3 | NEREIDE SIBEY | 10 | F. NIVARD |
+| 14 | NORALIE TENSAU | 11 | ARNAUD DESMOTTES |
+| 6 | NOSTALGIQUE JAYF | 12 | B. ROCHARD |
+| 7 | NINA DE POURPRIX | 12 | E. RAFFIN |
+| 13 | NOUMEA DE LA PIECE | 14 | M. ABRIVARD |
+| 10 | NUANCE DE STAR | 16 | M. MOTTIER |
+| 9 | NIZZA PRESTANCE | 21 | F. LAGADEUC |
+| 8 | NIKA DU FERS | 30 | D. THOMAIN |
+| 1 | NIKITA DUAL | 43 | P.PH. PLOQUIN |
+| 12 | NESSENCE | 43 | P.Y. VERVA |
+| 5 | NOUR STARDUST | 72 | J.F. SENET |
+| 4 | NIJNI NOVGOROD TEK | 108 | CH.J. BIGEON |
+| 15 | NEIGE EMESS | 108 | P. PELLEROT |
+| 11 | NUANCE DU HOULET | 216 | M. VERVA |
 
 ### 4. PRIX DE LA CLAYETTE
 
@@ -79,16 +78,16 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 10 | LOUMA DE MALOU | 1,5 | B. ROCHARD |
+| 6 | LOU DE LANGE | 4,9 | A. LAMY |
+| 8 | LOVINA PERRINE | 9,5 | M. MOTTIER |
+| 9 | LADY DE GREZ | 9,5 | GUILLAUME MARTIN |
+| 3 | LASCA PRIOR | 34 | AURELIEN DESMARRES |
+| 7 | LOLITA DE MIELOUI | 57 | J. MAILLARD |
+| 4 | LUNE DE L'EMION | 85 | P.PH. PLOQUIN |
+| 2 | LISA MI FOR CLARA | 171 | Mlle E. CALLIER |
 | 1 | LUXELLA | – | Mlle M. MENDIBOURE |
-| 2 | LISA MI FOR CLARA | – | Mlle E. CALLIER |
-| 3 | LASCA PRIOR | – | AURELIEN DESMARRES |
-| 4 | LUNE DE L'EMION | – | P.PH. PLOQUIN |
 | 5 | LIBERTY CASH | – | Mme T. MATHIAS-MAISONNETTE |
-| 6 | LOU DE LANGE | – | A. LAMY |
-| 7 | LOLITA DE MIELOUI | – | J. MAILLARD |
-| 8 | LOVINA PERRINE | – | M. MOTTIER |
-| 9 | LADY DE GREZ | – | GUILLAUME MARTIN |
-| 10 | LOUMA DE MALOU | – | B. ROCHARD |
 
 ### 5. PRIX DE COGOLIN
 
@@ -96,16 +95,16 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NOVATO BELLO | – | A. ABRIVARD |
+| 7 | NELSON JENILOU | 2 | F. NIVARD |
+| 1 | NOVATO BELLO | 4,5 | A. ABRIVARD |
+| 9 | NIKO DE TIMBOEUF | 7,5 | M. ABRIVARD |
+| 6 | NEW ATOUT | 10 | E. RAFFIN |
+| 4 | NABAD DU ROCHER | 16 | A. COLLETTE |
+| 8 | NIEHKU | 18 | F. LAGADEUC |
+| 10 | NINO DE LARRE | 25 | P.PH. PLOQUIN |
+| 5 | NOVO SUPREME | 37 | A. GENDROT |
+| 3 | NATURALE MAG | 75 | G. GELORMINI |
 | 2 | N'OUBLIE JAMAIS | – | ETIENNE DUBOIS |
-| 3 | NATURALE MAG | – | G. GELORMINI |
-| 4 | NABAD DU ROCHER | – | A. COLLETTE |
-| 5 | NOVO SUPREME | – | A. GENDROT |
-| 6 | NEW ATOUT | – | E. RAFFIN |
-| 7 | NELSON JENILOU | – | F. NIVARD |
-| 8 | NIEHKU | – | F. LAGADEUC |
-| 9 | NIKO DE TIMBOEUF | – | M. ABRIVARD |
-| 10 | NINO DE LARRE | – | P.PH. PLOQUIN |
 
 ### 6. PRIX DU GRAND FOUGERAY
 
@@ -113,18 +112,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | KALYPSO DU CAUX | – | M. DURVILLE |
-| 2 | KINGALO DU CHENE | – | P.PH. PLOQUIN |
-| 3 | KAMES MERITE | – | W. DERSOIR-HABIB |
-| 4 | KELMONDO BOY | – | L. CHEVROLLIER |
-| 5 | KAVALE D'ERQUY | – | GUILLAUME MARTIN |
-| 6 | KALEDA DE LA COUR | – | A. ANDRE |
-| 7 | KERSIGAN | – | Mlle M. COLLET |
-| 8 | KIRIKOU DU DROPT | – | P. GERAY |
-| 9 | KENENISA SKILL | – | A. LAMY |
-| 10 | KALICO JACK | – | A. COLLETTE |
-| 11 | KOME ON ERCA | – | CL. FRECELLE |
-| 12 | KRISTO STAR | – | E. RAFFIN |
+| 5 | KAVALE D'ERQUY | 4,9 | GUILLAUME MARTIN |
+| 10 | KALICO JACK | 5,8 | A. COLLETTE |
+| 12 | KRISTO STAR | 7,1 | E. RAFFIN |
+| 8 | KIRIKOU DU DROPT | 8,3 | P. GERAY |
+| 2 | KINGALO DU CHENE | 9 | P.PH. PLOQUIN |
+| 6 | KALEDA DE LA COUR | 9 | A. ANDRE |
+| 4 | KELMONDO BOY | 14 | L. CHEVROLLIER |
+| 11 | KOME ON ERCA | 14 | CL. FRECELLE |
+| 7 | KERSIGAN | 16 | Mlle M. COLLET |
+| 1 | KALYPSO DU CAUX | 33 | M. DURVILLE |
+| 9 | KENENISA SKILL | 33 | A. LAMY |
+| 3 | KAMES MERITE | 49 | W. DERSOIR-HABIB |
 
 ### 7. PRIX DE BLANGY
 
@@ -132,24 +131,24 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | JOELYNN | – | CH. MARTENS |
-| 2 | LOUBIANA DU BOURG | – | A. THOMAS |
+| 17 | LEGENDE DE NILREM | 3,1 | P.Y. VERVA |
+| 6 | LA VISTA HAUFOR | 5,8 | D. BONNE |
+| 15 | LOLITA STEED | 5,8 | R. DERIEUX |
+| 12 | LA MISS ROYALE | 12 | PH. DAUGEARD |
+| 9 | HAVANA HEAVEN | 14 | E. RAFFIN |
+| 11 | LUBIE DE CELINIERE | 14 | B. ROCHARD |
+| 10 | LASSIE | 15 | M. MOTTIER |
+| 7 | LAST QUEEN | 23 | A. COLLETTE |
+| 2 | LOUBIANA DU BOURG | 31 | A. THOMAS |
+| 14 | LADY DU CHATELET | 31 | D. THOMAIN |
+| 4 | LILI DES ORMES | 46 | F. NIVARD |
+| 5 | FOTOFINISH GIOVI | 46 | F. LAGADEUC |
+| 8 | LOLA DE CHENU | 46 | P. PELLEROT |
+| 16 | LUNE LUMALO | 93 | P.PH. PLOQUIN |
+| 1 | JOELYNN | 186 | CH. MARTENS |
+| 18 | FUNNY GIRL | 186 | A. ABRIVARD |
 | 3 | LARA MAKS | – | M. HERRAULT |
-| 4 | LILI DES ORMES | – | F. NIVARD |
-| 5 | FOTOFINISH GIOVI | – | F. LAGADEUC |
-| 6 | LA VISTA HAUFOR | – | D. BONNE |
-| 7 | LAST QUEEN | – | A. COLLETTE |
-| 8 | LOLA DE CHENU | – | P. PELLEROT |
-| 9 | HAVANA HEAVEN | – | E. RAFFIN |
-| 10 | LASSIE | – | M. MOTTIER |
-| 11 | LUBIE DE CELINIERE | – | B. ROCHARD |
-| 12 | LA MISS ROYALE | – | PH. DAUGEARD |
 | 13 | LUCIOLE DU VERTAIN | – | G. D'HAENENS |
-| 14 | LADY DU CHATELET | – | D. THOMAIN |
-| 15 | LOLITA STEED | – | R. DERIEUX |
-| 16 | LUNE LUMALO | – | P.PH. PLOQUIN |
-| 17 | LEGENDE DE NILREM | – | P.Y. VERVA |
-| 18 | FUNNY GIRL | – | A. ABRIVARD |
 
 ### 8. PRIX D'ECOUCHE
 
@@ -157,20 +156,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MISS DE LA FERME | – | M. ABRIVARD |
-| 2 | MALICE DE FRECA | – | E. RAFFIN |
-| 3 | METALLICA SMART | – | A. BARRIER |
-| 4 | MULANE DU BOCAGE | – | CEDRIC TERRY |
-| 5 | MENTHE FRAICHE | – | M. VERVA |
-| 6 | MANGUE | – | J. KOUBICHE |
+| 9 | MY HAPPY STORY | 4 | D. BONNE |
+| 16 | MELISSA MATCH | 4,4 | P.PH. PLOQUIN |
+| 3 | METALLICA SMART | 7,7 | A. BARRIER |
+| 2 | MALICE DE FRECA | 9,9 | E. RAFFIN |
+| 14 | MY LOVELY LADY | 11 | M. BEZIER |
+| 1 | MISS DE LA FERME | 12 | M. ABRIVARD |
+| 11 | MA BELLE ATTAQUE | 12 | B. ROCHARD |
+| 8 | MANHATTAN FRANCE | 25 | A. COLLETTE |
+| 17 | METSUYANE ERA | 29 | A. ABRIVARD |
+| 15 | MARVELOUS PIYA | 35 | F. NIVARD |
+| 5 | MENTHE FRAICHE | 44 | M. VERVA |
+| 4 | MULANE DU BOCAGE | 59 | CEDRIC TERRY |
+| 6 | MANGUE | 59 | J. KOUBICHE |
+| 12 | MADISON MATIDY | 59 | GUILLAUME MARTIN |
+| 13 | MERYTATON | 59 | A. MENAGER |
 | 7 | MELODY MUSIC | – | M. VARIN |
-| 8 | MANHATTAN FRANCE | – | A. COLLETTE |
-| 9 | MY HAPPY STORY | – | D. BONNE |
 | 10 | MAITIKA DE PEBRISY | – | J. BLAVETTE |
-| 11 | MA BELLE ATTAQUE | – | B. ROCHARD |
-| 12 | MADISON MATIDY | – | GUILLAUME MARTIN |
-| 13 | MERYTATON | – | A. MENAGER |
-| 14 | MY LOVELY LADY | – | M. BEZIER |
-| 15 | MARVELOUS PIYA | – | F. NIVARD |
-| 16 | MELISSA MATCH | – | P.PH. PLOQUIN |
-| 17 | METSUYANE ERA | – | A. ABRIVARD |
