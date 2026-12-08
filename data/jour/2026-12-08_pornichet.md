@@ -68,19 +68,19 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 10 | RIGEL | 3,3 | 3,4 | 3,60 | -8,4 % | L.ROUSSEL | 18/31/120/2693 |
-| 2 | KINGORI | 7,4 | 7,2 | 8,18 | -9,5 % | C.PACAUT | 44/333/571/463 |
-| 4 | LOLLIPOP DES PINS | 7,8 | 8,3 | 8,36 | -6,7 % | C.GROSBOIS | 26/102/673/897 |
-| 5 | MY EDEN JAMES | 8,2 | 7,7 | 10,03 | -18,3 % | L.BAILS | 85/147/576/2072 |
+| 10 | RIGEL | 3,3 | 3,7 | 3,60 | -8,4 % | L.ROUSSEL | 18/31/120/2693 |
+| 2 | KINGORI | 7,4 | 8,6 | 8,18 | -9,5 % | C.PACAUT | 44/333/571/463 |
+| 4 | LOLLIPOP DES PINS | 7,8 | 5 | 8,36 | -6,7 % | C.GROSBOIS | 26/102/673/897 |
+| 5 | MY EDEN JAMES | 8,2 | 7,6 | 10,03 | -18,3 % | L.BAILS | 85/147/576/2072 |
 | 3 | MY SECRET LIGHT | 11 | 13 | 14,18 | -22,4 % | J.GUILLOCHON | 61/42/59/3509 |
-| 7 | BLANCHE EPINE | 15 | 15 | 20,93 | -28,3 % | A.MOLINS | 28/41/1164/1751 |
-| 9 | AMIRAL D'AUMONT | 17 | 16 | 21,58 | -21,2 % | F.VERON | 25/138/1952/150 |
-| 12 | BYGOUDINE | 17 | 16 | 25,39 | -33,0 % | H.LEBOUC | 22/202/1462/307 |
-| 6 | OVER THE CLOUDS | 18 | 18 | 25,28 | -28,8 % | A.BARON | 38/98/45/811 |
-| 8 | KEEN APPROACH | 28 | 25 | 35,02 | -20,1 % | M.JUSTUM | 87/145/1246/972 |
-| 13 | ELAUNEIL | 29 | 28 | 39,16 | -25,9 % | M.FLEURY | 126/398/180/838 |
-| 11 | RHIPPER | 30 | 26 | 43,39 | -30,9 % | T.BREBION | 84/335/540/780 |
-| 1 | SHALOHA | 34 | 34 | 45,67 | -25,5 % | R.JUTEAU | 144/285/462/1443 |
+| 7 | BLANCHE EPINE | 15 | 17 | 20,93 | -28,3 % | A.MOLINS | 28/41/1164/1751 |
+| 9 | AMIRAL D'AUMONT | 17 | 18 | 21,58 | -21,2 % | F.VERON | 25/138/1952/150 |
+| 12 | BYGOUDINE | 17 | 18 | 25,39 | -33,0 % | H.LEBOUC | 22/202/1462/307 |
+| 6 | OVER THE CLOUDS | 18 | 24 | 25,28 | -28,8 % | A.BARON | 38/98/45/811 |
+| 8 | KEEN APPROACH | 28 | 30 | 35,02 | -20,1 % | M.JUSTUM | 87/145/1246/972 |
+| 13 | ELAUNEIL | 29 | 43 | 39,16 | -25,9 % | M.FLEURY | 126/398/180/838 |
+| 11 | RHIPPER | 30 | 15 | 43,39 | -30,9 % | T.BREBION | 84/335/540/780 |
+| 1 | SHALOHA | 34 | 48 | 45,67 | -25,5 % | R.JUTEAU | 144/285/462/1443 |
 
 ### 5. PRIX JOBIC SEVERE
 
@@ -88,19 +88,19 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 12 | SUPERCLASS | 5,9 | 7,14 | -17,4 % | M.JUSTUM | 87/359/1069/762 |
-| 5 | COCO LIGHT | 7,6 | 8,60 | -11,6 % | A.MOLINS | 28/328/559/760 |
-| 2 | SPRINGBOKS | 9,2 | 9,85 | -6,6 % | A.SUBIAS | 102/145/354/4383 |
-| 9 | ALREADY QUEEN | 9,9 | 11,23 | -11,9 % | G.MEURY | 73/307/1259/3180 |
-| 1 | BAKHCHISARAY | 10 | 12,36 | -19,1 % | C.POIRIER | 154/326/301/538 |
-| 3 | RUE DAGUERRE | 10 | 10,88 | -8,1 % | H.LEBOUC | 22/203/186/1485 |
-| 8 | LELLA DESJY | 10 | 11,15 | -10,3 % | S.JUST | 153/116/884/124 |
-| 13 | PLUIE D'ARAIZE | 12 | 16,41 | -26,9 % | T.BREBION | 84/116/2430/1117 |
-| 6 | MAVILLA TROIS | 14 | 18,35 | -23,7 % | L.ROUSSEL | 18/31/1800/1700 |
-| 7 | DIONYSOS FORLONGE | 14 | 19,21 | -27,1 % | D.SANTIAGO | 19/202/1615/2088 |
-| 10 | AMKAR | 14 | 17,56 | -20,3 % | O.ANDIGNE | 77/145/1460/972 |
-| 4 | JOLIEPIERRE | 29 | 44,61 | -35,0 % | A.BARON | 38/98/1113/1464 |
-| 11 | PANAY | 35 | 47,06 | -25,6 % | R.JUTEAU | 144/579/145/2188 |
+| 5 | COCO LIGHT | 3,4 | 3,48 | -2,3 % | A.MOLINS | 28/328/559/760 |
+| 12 | SUPERCLASS | 3,8 | 3,93 | -3,4 % | M.JUSTUM | 87/359/1069/762 |
+| 9 | ALREADY QUEEN | 8,1 | 8,77 | -7,6 % | G.MEURY | 73/307/1259/3180 |
+| 3 | RUE DAGUERRE | 11 | 12,51 | -12,1 % | H.LEBOUC | 22/203/186/1485 |
+| 7 | DIONYSOS FORLONGE | 13 | 17,34 | -25,0 % | D.SANTIAGO | 19/202/1615/2088 |
+| 8 | LELLA DESJY | 15 | 19,27 | -22,1 % | S.JUST | 153/116/884/124 |
+| 1 | BAKHCHISARAY | 18 | 24,24 | -25,7 % | C.POIRIER | 154/326/301/538 |
+| 2 | SPRINGBOKS | 20 | 24,98 | -19,9 % | A.SUBIAS | 102/145/354/4383 |
+| 6 | MAVILLA TROIS | 26 | 37,04 | -29,8 % | L.ROUSSEL | 18/31/1800/1700 |
+| 4 | JOLIEPIERRE | 26 | 38,82 | -33,0 % | A.BARON | 38/98/1113/1464 |
+| 10 | AMKAR | 40 | 60,10 | -33,4 % | O.ANDIGNE | 77/145/1460/972 |
+| 13 | PLUIE D'ARAIZE | 44 | 71,78 | -38,7 % | T.BREBION | 84/116/2430/1117 |
+| 11 | PANAY | 93 | 138,26 | -32,7 % | R.JUTEAU | 144/579/145/2188 |
 
 ### 6. PRIX CLAUDE ROUGET
 
@@ -108,16 +108,16 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 7 | DAWIYA | 3,8 | 4,18 | -9,2 % | H.LEBOUC | 22/47/64/745 |
-| 8 | ROMANTIQUE | 4,6 | 5,00 | -8,0 % | H.JOURNIAC | 41/9/1/2 |
-| 9 | SISMIQUE | 5,9 | 6,60 | -10,6 % | L.ROUSSEL | 18/31/1/2 |
-| 5 | ASTRAWAY | 8,9 | 10,87 | -18,2 % | T.BREBION | 84/45/2549/– |
-| 1 | YES OR NO | 12 | 15,46 | -22,4 % | J.GUILLOCHON | 61/42/675/1730 |
-| 11 | VISTA ALEGRE | 12 | 16,90 | -29,0 % | T.BACHELOT | 16/59/330/4269 |
-| 6 | FLORENCIA | 13 | 15,85 | -18,0 % | F.VERON | 25/51/1306/126 |
-| 4 | TALIA FAL | 18 | 25,38 | -29,1 % | T.BLANCHOUIN | 89/47/3/35 |
-| 3 | VILAMOURA | 21 | 27,69 | -24,2 % | P.REMOUE | 35/41/26/1003 |
-| 10 | KEN LIFE | 22 | 29,21 | -24,7 % | Y.ROUSSET | 56/241/62/122 |
+| 5 | ASTRAWAY | 4,1 | 4,94 | -17,0 % | T.BREBION | 84/45/2549/– |
+| 8 | ROMANTIQUE | 4,9 | 5,55 | -11,7 % | H.JOURNIAC | 41/9/1/2 |
+| 1 | YES OR NO | 5,5 | 6,21 | -11,4 % | J.GUILLOCHON | 61/42/675/1730 |
+| 7 | DAWIYA | 6,9 | 7,86 | -12,2 % | H.LEBOUC | 22/47/64/745 |
+| 11 | VISTA ALEGRE | 8,7 | 10,54 | -17,5 % | T.BACHELOT | 16/59/330/4269 |
+| 6 | FLORENCIA | 13 | 16,49 | -21,2 % | F.VERON | 25/51/1306/126 |
+| 9 | SISMIQUE | 13 | 16,49 | -21,2 % | L.ROUSSEL | 18/31/1/2 |
+| 3 | VILAMOURA | 18 | 25,27 | -28,8 % | P.REMOUE | 35/41/26/1003 |
+| 4 | TALIA FAL | 32 | 46,65 | -31,4 % | T.BLANCHOUIN | 89/47/3/35 |
+| 10 | KEN LIFE | 50 | 76,41 | -34,6 % | Y.ROUSSET | 56/241/62/122 |
 
 ### 7. PRIX JACQUES FRINOT
 
@@ -125,33 +125,33 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 11 | LENDAS | 3,6 | 3,86 | -6,7 % | H.LEBOUC | 22/47/14/2601 |
-| 5 | MELEKS | 7,7 | 9,02 | -14,7 % | M.PROTTI | 29/6/–/5266 |
-| 8 | KUTAY | 8,6 | 10,52 | -18,2 % | P.BAZIRE | 57/191/681/4076 |
-| 7 | MAXIMUS | 11 | 13,12 | -16,1 % | C.PACAUT | 44/333/4/463 |
-| 6 | ZACHARI | 13 | 15,24 | -14,7 % | H.JOURNIAC | 41/41/2373/4059 |
-| 12 | PERSIAN MIRAGE | 13 | 15,95 | -18,5 % | L.ROUSSEL | 18/31/8/212 |
-| 2 | PINS AND NEEDLE | 14 | 16,61 | -15,7 % | J.GUILLOCHON | 61/42/–/– |
-| 13 | O'LYMPIC GAMES | 14 | 19,04 | -26,5 % | T.BLANCHOUIN | 89/47/489/1292 |
-| 3 | HEILIGENSTEIN | 15 | 20,64 | -27,3 % | F.LEFEBVRE | 46/211/70/– |
-| 4 | JISIR | 17 | 24,50 | -30,6 % | A.BARON | 38/28/3816/505 |
-| 10 | SACRED SONG | 20 | 28,88 | -30,7 % | A.SUBIAS | 102/116/298/745 |
-| 1 | LE TRIOMPHANT | 23 | 30,92 | -25,6 % | C.GROSBOIS | 26/158/833/2440 |
-| 14 | VICTRO | 36 | 57,83 | -37,7 % | Y.BARILLE | 81/31/2595/5220 |
-| 9 | FRENCH STEWBALL | 221 | 362,65 | -39,1 % | P.REMOUE | 35/534/4283/3750 |
+| 11 | LENDAS | 3,6 | 4,12 | -12,7 % | H.LEBOUC | 22/47/14/2601 |
+| 6 | ZACHARI | 4,7 | 4,57 | **+2,7 %** | H.JOURNIAC | 41/41/2373/4059 |
+| 8 | KUTAY | 6,2 | 7,77 | -20,2 % | P.BAZIRE | 57/191/681/4076 |
+| 12 | PERSIAN MIRAGE | 11 | 13,05 | -15,7 % | L.ROUSSEL | 18/31/8/212 |
+| 5 | MELEKS | 11 | 14,25 | -22,8 % | M.PROTTI | 29/6/–/5266 |
+| 3 | HEILIGENSTEIN | 13 | 16,58 | -21,6 % | F.LEFEBVRE | 46/211/70/– |
+| 4 | JISIR | 18 | 27,28 | -34,0 % | A.BARON | 38/28/3816/505 |
+| 13 | O'LYMPIC GAMES | 19 | 27,06 | -29,8 % | T.BLANCHOUIN | 89/47/489/1292 |
+| 2 | PINS AND NEEDLE | 26 | 33,76 | -23,0 % | J.GUILLOCHON | 61/42/–/– |
+| 7 | MAXIMUS | 28 | 40,33 | -30,6 % | C.PACAUT | 44/333/4/463 |
+| 1 | LE TRIOMPHANT | 43 | 59,26 | -27,4 % | C.GROSBOIS | 26/158/833/2440 |
+| 14 | VICTRO | 45 | 77,21 | -41,7 % | Y.BARILLE | 81/31/2595/5220 |
+| 10 | SACRED SONG | 98 | 155,83 | -37,1 % | A.SUBIAS | 102/116/298/745 |
+| 9 | FRENCH STEWBALL | 115 | 183,12 | -37,2 % | P.REMOUE | 35/534/4283/3750 |
 
 ### 8. PRIX FINALE DU CHALLENGE APGO
 
-*21h01 · plat · 2400 m · 9 partants · cotes de l'extraction*
+*21h03 · plat · 2400 m · 9 partants · cotes de l'extraction*
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 2 | NEPALAIS | 3,2 | 4,14 | -22,7 % | F.GUY | –/50/98/110 |
-| 3 | DEVIL IN THE SKY | 4,6 | 4,33 | **+6,2 %** | GA.ANCENYS | –/24/8/1413 |
-| 6 | ALWAYS WELCOME | 6,4 | 7,58 | -15,5 % | JD.MANCEAU | –/89/142/39 |
-| 4 | BLACK SAXON | 8,7 | 9,55 | -8,9 % | A.FERLAND | –/94/67/322 |
-| 1 | LE SAGE | 9,3 | 10,57 | -12,0 % | P.LOTOUT | –/117/25/757 |
-| 5 | I GOT RHYTHM | 10 | 11,70 | -14,5 % | N.GUARNIERI | –/221/88/192 |
-| 7 | SERGENT DU PIN | 14 | 20,36 | -31,2 % | A.LEMAIRE | –/553/2463/2300 |
-| 9 | LORCAN | 17 | 19,92 | -14,7 % | MAX .DENUAULT | –/47/87/2601 |
-| 8 | IRISH MAXIMUS | 52 | 84,26 | -38,3 % | TH.LIMAYRAC | –/713/698/3527 |
+| 6 | ALWAYS WELCOME | 3,3 | 4,05 | -18,5 % | JD.MANCEAU | –/89/142/39 |
+| 2 | NEPALAIS | 4,6 | 5,54 | -16,9 % | F.GUY | –/50/98/110 |
+| 4 | BLACK SAXON | 6,1 | 6,37 | -4,2 % | A.FERLAND | –/94/67/322 |
+| 1 | LE SAGE | 10 | 12,02 | -16,8 % | P.LOTOUT | –/117/25/757 |
+| 5 | I GOT RHYTHM | 10 | 12,77 | -21,7 % | N.GUARNIERI | –/221/88/192 |
+| 7 | SERGENT DU PIN | 11 | 14,01 | -21,5 % | A.LEMAIRE | –/553/2463/2300 |
+| 3 | DEVIL IN THE SKY | 12 | 13,29 | -9,7 % | GA.ANCENYS | –/24/8/1413 |
+| 9 | LORCAN | 16 | 19,44 | -17,7 % | MAX .DENUAULT | –/47/87/2601 |
+| 8 | IRISH MAXIMUS | 27 | 40,67 | -33,6 % | TH.LIMAYRAC | –/713/698/3527 |
