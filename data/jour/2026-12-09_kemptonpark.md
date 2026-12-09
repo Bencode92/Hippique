@@ -1,6 +1,6 @@
 # KEMPTON PARK — 09/12/2026
 
-9 courses (3 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+9 courses (7 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -12,12 +12,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 3 | CHAMPION LAWMAN | 1,7 | HARRY VIGORS | –/101/–/107 |
+| 6 | THISONESFORYOU | 1,7 | H. J. HORGAN | –/–/–/– |
 | 1 | HARLINGTON | – | JAKE DICKSON | –/561/–/– |
 | 2 | TORTURED SOUL | – | DARRAGH O'SULLIVAN | –/–/–/– |
-| 3 | CHAMPION LAWMAN | – | HARRY VIGORS | –/101/–/107 |
 | 4 | THREE SOCKS ON | – | OWEN LEWIS | –/204/–/– |
 | 5 | MASTEROFPERFECTION | – | LLOYD APPLEGATE | –/672/–/– |
-| 6 | THISONESFORYOU | – | H. J. HORGAN | –/–/–/– |
 | 7 | LETMEBETHEBOSS | – | MYLA COPPINS | –/–/–/– |
 | 8 | BOOGIE INTHEJUNGLE | – | ALFIE REDMAN | –/–/–/– |
 | 9 | MAYWEDANCE | – | DONAGH MURPHY | –/–/–/– |
@@ -28,14 +28,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | HENRIK IBSEN | 1,1 | JAMES DOYLE | 166/16/–/50 |
-| 1 | CARTER | – | ROWAN SCOTT | 509/384/–/79 |
+| 1 | CARTER | 2,6 | ROWAN SCOTT | 509/384/–/79 |
+| 4 | HENRIK IBSEN | 2,6 | JAMES DOYLE | 166/16/–/50 |
+| 8 | MANITOBA | 2,6 | ROBERT HAVLIN | 493/16/–/50 |
 | 2 | FUTURE ROLE | – | BILLY LOUGHNANE | 223/104/–/50 |
 | 3 | GOODISON | – | ROB HORNBY | 441/72/–/– |
 | 5 | IVERSON | – | JOHN EGAN | –/–/–/– |
 | 6 | KILLHOPE LAW | – | DAVID EGAN | 330/–/–/– |
 | 7 | KRONENHOF | – | JASON WATSON | 369/72/–/– |
-| 8 | MANITOBA | – | ROBERT HAVLIN | 493/16/–/50 |
 | 9 | POLITICAL RESIDENT | – | OISIN MURPHY | 124/72/–/125 |
 | 10 | REGGIE BARNES | – | CALLUM RODRIGUEZ | 214/289/–/– |
 
@@ -45,10 +45,10 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 4 | DOUBLE TIME | 1,1 | SEAN KIRRANE | 224/–/–/– |
 | 1 | SUPERSTORM | – | MARCO GHIANI | 333/–/–/– |
 | 2 | LAUNCESTON | – | DARRAGH O'SULLIVAN | –/–/–/– |
 | 3 | NUTCRACKER | – | WILLIAM CARSON | –/–/–/– |
-| 4 | DOUBLE TIME | – | SEAN KIRRANE | 224/–/–/– |
 | 5 | WHITELEY WAY | – | OISIN MURPHY | 124/–/–/– |
 | 6 | AMBER HONEY | – | RHYS CLUTTERBUCK | 407/–/–/– |
 | 7 | MISS CHESTER | – | ROB HORNBY | 441/–/–/– |
@@ -66,10 +66,10 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | BUNDLE OF FUN | 1,1 | BILLY LOUGHNANE | 223/16/–/50 |
+| 2 | BUNDLE OF FUN | 1,7 | BILLY LOUGHNANE | 223/16/–/50 |
+| 4 | DEFENCEOFTHEREALM | 1,7 | CALLUM RODRIGUEZ | 214/289/–/– |
 | 1 | ALBION BEAUTY | – | SEAN LEVEY | 277/164/–/– |
 | 3 | DANCING GOLD | – | JOE LEAVY | –/204/–/174 |
-| 4 | DEFENCEOFTHEREALM | – | CALLUM RODRIGUEZ | 214/289/–/– |
 | 5 | JEFFS ON A MISSION | – | FINLEY MARSH | –/658/–/– |
 | 6 | KOMNENOS | – | KAIYA FRASER | 434/880/–/– |
 | 7 | NOBLE ARCHER | – | OISIN MURPHY | 124/72/–/– |
@@ -83,6 +83,7 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 8 | SEA FORTRESS | 1,1 | ROBERT HAVLIN | 493/16/–/50 |
 | 1 | CHAMPAGNE POETRY | – | MEGAN SMITH | –/450/–/– |
 | 2 | CHANGING TIMES | – | ROB HORNBY | 441/–/–/– |
 | 3 | GREENHURST | – | GINA MANGAN | –/672/–/– |
@@ -90,7 +91,6 @@
 | 5 | NATURAL STORM | – | BILLY LOUGHNANE | 223/104/–/50 |
 | 6 | ROUGH GUESS | – | OISIN MURPHY | 124/72/–/– |
 | 7 | SATURN STAR | – | HECTOR CROUCH | 231/171/–/418 |
-| 8 | SEA FORTRESS | – | ROBERT HAVLIN | 493/16/–/50 |
 | 9 | TYMBER | – | DANIEL MUSCUTT | 450/289/–/– |
 | 10 | GOLDEN SHAMRA | – | EDWARD GREATREX | 436/–/–/– |
 
@@ -100,12 +100,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 6 | TYRRHENIAN SEA | 1,1 | SEAN DYLAN BOWEN | –/449/–/– |
 | 1 | EBT'S GUARD | – | LEWIS EDMUNDS | 430/–/–/– |
 | 2 | PALMAR BAY | – | RHYS CLUTTERBUCK | 407/171/–/22 |
 | 3 | ROOM SERVICE | – | WILLIAM CARVER | –/–/–/– |
 | 4 | SEACRUISER | – | HECTOR CROUCH | 231/171/–/418 |
 | 5 | THE LOST KING | – | OISIN MURPHY | 124/72/–/– |
-| 6 | TYRRHENIAN SEA | – | SEAN DYLAN BOWEN | –/449/–/– |
 | 7 | BEAUJON | – | DAVID EGAN | 330/148/–/– |
 | 8 | TIME TO TURN | – | BILLY LOUGHNANE | 223/104/–/50 |
 

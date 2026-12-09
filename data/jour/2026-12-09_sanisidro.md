@@ -1,6 +1,6 @@
 # SAN ISIDRO — 09/12/2026
 
-5 courses (1 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+5 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -12,12 +12,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | PARIS AVENUE | 1,1 | FRANCISCO LEANDRO FERNANDES GONC |
 | 1 | TWIN SISTER | – | WILSON ROSARIO MOREYRA |
 | 2 | CRUSH VICTORY | – | JORGE LUIS PERALTA |
 | 3 | DONA ISABEL | – | JOSE MAXIMILIANO SANCHEZ |
 | 4 | MARBELLE | – | JUAN PABLO PAOLONI |
 | 5 | LA GRAN VEDETTE | – | WILLIAM PEREYRA |
-| 6 | PARIS AVENUE | – | FRANCISCO LEANDRO FERNANDES GONC |
 | 7 | HUMANITAS | – | LEO NICOLAS ACUNA |
 | 8 | SUCUSANA | – | KEVIN BANEGAS |
 
@@ -27,8 +27,8 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 2 | ASPRA | 1,1 | JORGE LUIS PERALTA |
 | 1 | REINA CASADA | – | GUSTAVO EMILIANO CALVENTE |
-| 2 | ASPRA | – | JORGE LUIS PERALTA |
 | 3 | CHARAMBITA | – | LUCAS JESUS NORIEGA COBIAN |
 | 4 | HOLY VALLEY | – | FACUNDO MARCELO CORIA |
 | 5 | GARBINE | – | WILLIAM PEREYRA |
@@ -39,12 +39,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | MARJAN | 1,1 | RAMIRO RODOLFO BARRUECO |
 | 1 | UNA COMADRE | – | LUIS FERNANDO VAI |
 | 2 | DASHA MASHA | – | LEO NICOLAS ACUNA |
 | 3 | EN LAS VEGAS | – | WILSON ROSARIO MOREYRA |
 | 4 | LA LICENCIADA | – | ROLANDO IVAN FRIAS |
 | 5 | ISTMINA | – | OSVALDO ADRIAN ALDERETE |
-| 6 | MARJAN | – | RAMIRO RODOLFO BARRUECO |
 | 7 | FURIA NEGRA | – | THOMAS EMANUEL MIRANDA |
 | 8 | MISS WORD | – | LUCIANO EMANUEL CABRERA |
 | 9 | MISS ISADORA | – | ENRIQUE JOSE MIGUEZ |
@@ -55,11 +55,11 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 6 | NINA REGI | 1,1 | RAMIRO RODOLFO BARRUECO |
+| 4 | LEUCOTEA | 1,7 | LUCIANO MATIAS RECUERO |
+| 6 | NINA REGI | 1,7 | RAMIRO RODOLFO BARRUECO |
 | 1 | SALA DE ARMAS | – | MARTIN JAVIER VALLE |
 | 2 | COUNTING STARS | – | RAMON ARIEL AGUIRRE |
 | 3 | DULCE DEMANDA | – | NON COMMUNIQUE |
-| 4 | LEUCOTEA | – | LUCIANO MATIAS RECUERO |
 | 5 | LA DORMILONA | – | ADRIAN MAXIMILIANO GIANNETTI |
 | 7 | EXPRESS BEACH | – | THOMAS EMANUEL MIRANDA |
 | 8 | PLANCINA | – | JORGE LUIS CORDOBA |
@@ -70,9 +70,9 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | SHANIDAR | 1,1 | GONZALO DAMIAN BORDA |
 | 1 | ZUMA BOY | – | LUCAS FERNANDO MARTINEZ |
 | 2 | AYAMONTE | – | LUCRECIA MARIANA CARABAJAL |
 | 3 | FILIPPO | – | EDUARDO ORTEGA PAVON |
 | 4 | NILFGAARD | – | RAFAEL FACUNDO TONANEZ |
 | 5 | LUCERITO | – | JOAQUIN ALEJANDRO ESCUDERO |
-| 6 | SHANIDAR | – | GONZALO DAMIAN BORDA |
