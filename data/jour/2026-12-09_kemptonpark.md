@@ -119,8 +119,8 @@
 | 7 | BELIEVITANDUCAN | 10 | DAVID EGAN | 330/456/–/– |
 | 4 | HOT FUSS | 10 | PIERRE-LOUIS JAMIN | 204/817/–/– |
 | 2 | ALIGN THE STARS | 26 | DANIEL MUSCUTT | 450/101/–/– |
-| 6 | REAL DREAM | 37 | CHARLES BISHOP | –/620/–/– |
 | 13 | MUST BELIEVE | 37 | JOSEPHINE GORDON | –/480/–/– |
+| 6 | REAL DREAM | 37 | CHARLES BISHOP | –/620/–/– |
 | 10 | SENOR CORTEZ | 47 | ROB HORNBY | 441/–/–/– |
 | 9 | SHERADANN | 48 | EDWARD GREATREX | 436/620/–/– |
 | 1 | ROARING LEGEND | 56 | SEAN LEVEY | 277/–/–/– |
@@ -151,14 +151,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | MIDNIGHT'S DREAM | 3,5 | DANIEL MUSCUTT | 450/–/–/– |
-| 10 | UP THE ANTI | 8,1 | WILLIAM CARSON | –/–/–/4009 |
-| 5 | MY BOY HARRY | 8,5 | MARCO GHIANI | 333/–/–/– |
-| 3 | HELLO HUMPHREY | 11 | JOEY HAYNES | –/–/–/– |
-| 6 | HINT OF THE JUNGLE | 11 | LUKE CATTON | –/–/–/– |
-| 7 | MASS FOR KATHLEEN | 11 | JONNY PEATE | –/–/–/– |
-| 8 | ENOUGH ALREADY | 11 | JOSEPHINE GORDON | –/–/–/– |
-| 13 | ARARAT | 12 | JOE LEAVY | –/–/–/– |
-| 4 | TACTICAL PLAN | 13 | HECTOR CROUCH | 231/–/–/– |
-| 9 | MIDDLETON VIEW | 15 | SEAN LEVEY | 277/–/–/– |
-| 11 | ZOULETTE | 18 | STEVIE DONOHOE | –/307/–/– |
+| 9 | MIDDLETON VIEW | 2,9 | SEAN LEVEY | 277/–/–/– |
+| 4 | TACTICAL PLAN | 4,1 | HECTOR CROUCH | 231/–/–/– |
+| 5 | MY BOY HARRY | 6,6 | MARCO GHIANI | 333/–/–/– |
+| 6 | HINT OF THE JUNGLE | 8,7 | LUKE CATTON | –/–/–/– |
+| 2 | MIDNIGHT'S DREAM | 8,7 | DANIEL MUSCUTT | 450/–/–/– |
+| 10 | UP THE ANTI | 20 | WILLIAM CARSON | –/–/–/4009 |
+| 3 | HELLO HUMPHREY | 23 | JOEY HAYNES | –/–/–/– |
+| 7 | MASS FOR KATHLEEN | 38 | JONNY PEATE | –/–/–/– |
+| 13 | ARARAT | 50 | JOE LEAVY | –/–/–/– |
+| 8 | ENOUGH ALREADY | 58 | JOSEPHINE GORDON | –/–/–/– |
+| 11 | ZOULETTE | 67 | STEVIE DONOHOE | –/307/–/– |
