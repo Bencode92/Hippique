@@ -1,8 +1,8 @@
 # HAPPY VALLEY — 09/12/2026
 
-9 courses.
+9 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,18 +12,18 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | CASA PRIMO | – | AVDULLA B. | –/–/–/– |
-| 2 | I AM BACK | – | MOREIRA J. | –/–/–/– |
-| 3 | LEGEND STAR | – | MCDONALD J. | –/–/–/– |
-| 4 | SUPER DRAGON | – | BADEL A. | –/–/–/– |
-| 5 | FOREVER FANCY | – | HO C.Y. | –/–/–/– |
-| 6 | TACTICAL COMMAND | – | MCMONAGLE D.B. | –/–/–/– |
-| 7 | SEA DIAMOND | – | RYAN R. | –/–/–/– |
-| 8 | MARVEL AND GOLD | – | CHAU C.L. | –/–/–/– |
-| 9 | BEAUTY GEMINI | – | ATZENI A. | –/–/–/– |
-| 10 | CONCORDE STAR | – | ORMAN J. | –/–/–/– |
-| 11 | ALWAYS FLUKE | – | BARZALONA M. | –/–/–/– |
-| 12 | MY FLYING ANGEL | – | POON M.F. | –/–/–/– |
+| 2 | I AM BACK | 3,9 | MOREIRA J. | –/–/–/– |
+| 1 | CASA PRIMO | 5,7 | AVDULLA B. | –/–/–/– |
+| 11 | ALWAYS FLUKE | 6,4 | BARZALONA M. | –/–/–/– |
+| 4 | SUPER DRAGON | 7,3 | BADEL A. | –/–/–/– |
+| 3 | LEGEND STAR | 7,7 | MCDONALD J. | –/–/–/– |
+| 5 | FOREVER FANCY | 10 | HO C.Y. | –/–/–/– |
+| 7 | SEA DIAMOND | 16 | RYAN R. | –/–/–/– |
+| 10 | CONCORDE STAR | 22 | ORMAN J. | –/–/–/– |
+| 6 | TACTICAL COMMAND | 23 | MCMONAGLE D.B. | –/–/–/– |
+| 8 | MARVEL AND GOLD | 24 | CHAU C.L. | –/–/–/– |
+| 9 | BEAUTY GEMINI | 25 | ATZENI A. | –/–/–/– |
+| 12 | MY FLYING ANGEL | 26 | POON M.F. | –/–/–/– |
 
 ### 2. MORRISON HILL HANDICAP
 
@@ -31,18 +31,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | A AMERIC TE SPECSO | – | ATZENI A. |
-| 2 | GRIT SPIRIT | – | CHAU C.L. |
-| 3 | DARYL FLASH | – | GUYON M. |
-| 4 | BUCEPHALAS | – | FERRARIS L. |
-| 5 | MASTER TRILLION | – | ORMAN J. |
-| 6 | YOU ARE MINE | – | HEWITSON L. |
-| 7 | DECISION LINK | – | MOREIRA J. |
-| 8 | KWAI CHUNG TALENTS | – | YEUNG M.L. |
-| 9 | ROAD TO GLORY | – | BARZALONA M. |
-| 10 | LEAPING STAR | – | BENTLEY H. |
-| 11 | STORM RUNNER | – | YUEN H.Y. |
-| 12 | SILVERY KNIGHT | – | DOYLE H. |
+| 7 | DECISION LINK | 2,4 | MOREIRA J. |
+| 2 | GRIT SPIRIT | 6 | CHAU C.L. |
+| 9 | ROAD TO GLORY | 8,7 | BARZALONA M. |
+| 8 | KWAI CHUNG TALENTS | 9,3 | YEUNG M.L. |
+| 1 | A AMERIC TE SPECSO | 11 | ATZENI A. |
+| 4 | BUCEPHALAS | 11 | FERRARIS L. |
+| 3 | DARYL FLASH | 13 | GUYON M. |
+| 11 | STORM RUNNER | 15 | YUEN H.Y. |
+| 5 | MASTER TRILLION | 19 | ORMAN J. |
+| 10 | LEAPING STAR | 47 | BENTLEY H. |
+| 6 | YOU ARE MINE | 48 | HEWITSON L. |
+| 12 | SILVERY KNIGHT | 90 | DOYLE H. |
 
 ### 3. SPORTS HANDICAP - SECTION 1
 
@@ -50,18 +50,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | KING LOTUS | – | PURTON Z. |
-| 2 | ENDURANCE EXPRESS | – | RYAN R. |
-| 3 | WORLD HERO | – | MCMONAGLE D.B. |
-| 4 | FIND MY LOVE | – | GUYON M. |
-| 5 | GRAND NOVA | – | AVDULLA B. |
-| 6 | WINNING MACHINE | – | MOREIRA J. |
-| 7 | BEAUTY THUNDER | – | YUEN H.Y. |
-| 8 | BOSSANOVA | – | LEUNG K.C. |
-| 9 | GALLANT DESIGN | – | J MCDONALD |
-| 10 | GENIUS BABY | – | TEETAN K. |
-| 11 | CLASSIC TRIPLE | – | YEUNG M.L. |
-| 12 | ENJOY GOLF | – | BENTLEY H. |
+| 9 | GALLANT DESIGN | 2,5 | J MCDONALD |
+| 6 | WINNING MACHINE | 3,2 | MOREIRA J. |
+| 1 | KING LOTUS | 6,4 | PURTON Z. |
+| 10 | GENIUS BABY | 13 | TEETAN K. |
+| 2 | ENDURANCE EXPRESS | 15 | RYAN R. |
+| 4 | FIND MY LOVE | 16 | GUYON M. |
+| 3 | WORLD HERO | 18 | MCMONAGLE D.B. |
+| 7 | BEAUTY THUNDER | 27 | YUEN H.Y. |
+| 11 | CLASSIC TRIPLE | 47 | YEUNG M.L. |
+| 5 | GRAND NOVA | 74 | AVDULLA B. |
+| 8 | BOSSANOVA | 81 | LEUNG K.C. |
+| 12 | ENJOY GOLF | 88 | BENTLEY H. |
 
 ### 4. LONGINES INTERNATIONAL JOCKEYS' CHAMPIONSHIP (HANDICAP) - 1ST LEG
 
@@ -69,18 +69,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | JEDI SPURS | – | HO C.Y. |
-| 2 | SUPERB KING | – | MCMONAGLE D.B. |
-| 3 | INCREDIBLE MOMENT | – | MOORE R. |
-| 4 | RUBY THRIVE | – | LEMAIRE C. |
-| 5 | SUPER SIXTY | – | PURTON Z. |
-| 6 | MASTER CHAMPION | – | BUICK W. |
-| 7 | COUNTRY PRIDE | – | MOREIRA J. |
-| 8 | LOOKING BRIGHT | – | MCDONALD J. |
-| 9 | SUPREME VOYAGER | – | BARZALONA M. |
-| 10 | HARMONY FIRE | – | CHAU C.L. |
-| 11 | COMET RADIANCE | – | OSBORNE S. |
-| 12 | GOLDEN FRIENDSHIP | – | KING R. |
+| 1 | JEDI SPURS | 3,1 | HO C.Y. |
+| 7 | COUNTRY PRIDE | 4,3 | MOREIRA J. |
+| 2 | SUPERB KING | 6,2 | MCMONAGLE D.B. |
+| 4 | RUBY THRIVE | 6,4 | LEMAIRE C. |
+| 8 | LOOKING BRIGHT | 10 | MCDONALD J. |
+| 11 | COMET RADIANCE | 23 | OSBORNE S. |
+| 12 | GOLDEN FRIENDSHIP | 25 | KING R. |
+| 10 | HARMONY FIRE | 29 | CHAU C.L. |
+| 9 | SUPREME VOYAGER | 30 | BARZALONA M. |
+| 6 | MASTER CHAMPION | 31 | BUICK W. |
+| 3 | INCREDIBLE MOMENT | 32 | MOORE R. |
+| 5 | SUPER SIXTY | 33 | PURTON Z. |
 
 ### 5. LONGINES INTERNATIONAL JOCKEYS' CHAMPIONSHIP (HANDICAP) - 2ND LEG
 
@@ -88,18 +88,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | WIN METHOD | – | HO C.Y. |
-| 2 | SKY DEEP | – | CHAU C.L. |
-| 3 | ABSOLUTE HONOUR | – | MCDONALD J. |
-| 4 | VERMILION TEMPEST | – | LEMAIRE C. |
-| 5 | ABSOLUTE AWAKENED | – | MOREIRA J. |
-| 6 | AMAZING GAZE | – | MOORE R. |
-| 7 | CHEERFUL WONGCHOY | – | BUICK W. |
-| 8 | FLYING BOOM | – | MCMONAGLE D.B. |
-| 9 | LUCK IS BACK | – | BARZALONA M. |
-| 10 | VIVA FIRECRACKER | – | PURTON Z. |
-| 11 | FLYING AMANI | – | OSBORNE S. |
-| 12 | RED BRICK WARRIOR | – | KING R. |
+| 12 | RED BRICK WARRIOR | 4,9 | KING R. |
+| 8 | FLYING BOOM | 5,1 | MCMONAGLE D.B. |
+| 9 | LUCK IS BACK | 5,5 | BARZALONA M. |
+| 4 | VERMILION TEMPEST | 9,6 | LEMAIRE C. |
+| 1 | WIN METHOD | 9,7 | HO C.Y. |
+| 2 | SKY DEEP | 10 | CHAU C.L. |
+| 6 | AMAZING GAZE | 10 | MOORE R. |
+| 5 | ABSOLUTE AWAKENED | 16 | MOREIRA J. |
+| 3 | ABSOLUTE HONOUR | 19 | MCDONALD J. |
+| 7 | CHEERFUL WONGCHOY | 20 | BUICK W. |
+| 10 | VIVA FIRECRACKER | 22 | PURTON Z. |
+| 11 | FLYING AMANI | 39 | OSBORNE S. |
 
 ### 6. SPORTS HANDICAP - SECTION 2
 
@@ -107,18 +107,18 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | DRAGON FOUR SEAS | – | YUEN H.Y. | –/–/–/– |
-| 2 | CLOUD NINE | – | PURTON Z. | –/–/–/– |
-| 3 | CROSSBORDERDUDE | – | TEETAN K. | –/–/–/– |
-| 4 | THE PERFECT MATCH | – | CHAU C.L. | –/–/–/– |
-| 5 | BEAUTY SHOW | – | ATZENI A. | –/–/–/– |
-| 6 | KINGDOM | – | MOREIRA J. | –/–/–/– |
-| 7 | MASTER PHOENIX | – | FERRARIS L. | –/–/–/– |
-| 8 | NAVAS G | – | ORMAN J. | –/–/–/– |
-| 9 | BULLISH NOVA | – | DOYLE H. | –/–/–/– |
-| 10 | FORZA LEADER | – | BADEL A. | –/–/–/– |
-| 11 | SYNERGY IN ACTION | – | HO C.Y. | –/–/–/– |
-| 12 | HAPPY BRETHREN | – | HEWITSON L. | –/–/–/– |
+| 6 | KINGDOM | 3,3 | MOREIRA J. | –/–/–/– |
+| 2 | CLOUD NINE | 5,6 | PURTON Z. | –/–/–/– |
+| 10 | FORZA LEADER | 6,2 | BADEL A. | –/–/–/– |
+| 8 | NAVAS G | 11 | ORMAN J. | –/–/–/– |
+| 12 | HAPPY BRETHREN | 12 | HEWITSON L. | –/–/–/– |
+| 4 | THE PERFECT MATCH | 12 | CHAU C.L. | –/–/–/– |
+| 1 | DRAGON FOUR SEAS | 12 | YUEN H.Y. | –/–/–/– |
+| 3 | CROSSBORDERDUDE | 15 | TEETAN K. | –/–/–/– |
+| 5 | BEAUTY SHOW | 19 | ATZENI A. | –/–/–/– |
+| 7 | MASTER PHOENIX | 22 | FERRARIS L. | –/–/–/– |
+| 9 | BULLISH NOVA | 23 | DOYLE H. | –/–/–/– |
+| 11 | SYNERGY IN ACTION | 26 | HO C.Y. | –/–/–/– |
 
 ### 7. LONGINES INTERNATIONAL JOCKEYS' CHAMPIONSHIP - SECTION 3
 
@@ -126,18 +126,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | SOLID WIN | – | PURTON Z. |
-| 2 | LOCH TAY | – | MOORE R. |
-| 3 | THRIVING BROTHERS | – | HO C.Y. |
-| 4 | WINDLORD | – | BUICK W. |
-| 5 | DO YOUR PART | – | CHAU C.L. |
-| 6 | POWER OF VITAM | – | MCDONALD J. |
-| 7 | AUDACIOUS PURSUIT | – | MCMONAGLE D.B. |
-| 8 | FLOW WATER FLOW | – | MOREIRA J. |
-| 9 | VIOLET STAR | – | BARZALONA M. |
-| 10 | ALL ROUND WINNER | – | LEMAIRE C. |
-| 11 | EMBRACES | – | OSBORNE S. |
-| 12 | TURIN CHAMPIONS | – | KING R. |
+| 6 | POWER OF VITAM | 3,7 | MCDONALD J. |
+| 4 | WINDLORD | 6,4 | BUICK W. |
+| 8 | FLOW WATER FLOW | 6,5 | MOREIRA J. |
+| 7 | AUDACIOUS PURSUIT | 6,7 | MCMONAGLE D.B. |
+| 9 | VIOLET STAR | 9,4 | BARZALONA M. |
+| 12 | TURIN CHAMPIONS | 10 | KING R. |
+| 1 | SOLID WIN | 13 | PURTON Z. |
+| 5 | DO YOUR PART | 15 | CHAU C.L. |
+| 10 | ALL ROUND WINNER | 20 | LEMAIRE C. |
+| 11 | EMBRACES | 30 | OSBORNE S. |
+| 3 | THRIVING BROTHERS | 35 | HO C.Y. |
+| 2 | LOCH TAY | 37 | MOORE R. |
 
 ### 8. LONGINES INTERNATIONAL JOCKEYS' CHAMPIONSHIP (HANDICAP) - 4TH LEG
 
@@ -145,18 +145,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | ON THE WAY | – | BUICK W. |
-| 2 | PERFECT GENERAL | – | MCMONAGLE D.B. |
-| 3 | GIANT BALLON | – | MCDONALD J. |
-| 4 | LEADING AGILITY | – | MOORE R. |
-| 5 | TYCOON RESOURCES | – | PURTON Z. |
-| 6 | THE HEIR | – | MOREIRA J. |
-| 7 | DANICA'S CHOICE | – | OSBORNE S. |
-| 8 | AMAZING KID | – | HO C.Y. |
-| 9 | SAVVY BRILLIANT | – | LEMAIRE C. |
-| 10 | STORMING DRAGON | – | CHAU C.L. |
-| 11 | BROWNNEEDSFURTHER | – | BARZALONA M. |
-| 12 | NEW POWER | – | KING R. |
+| 5 | TYCOON RESOURCES | 2,8 | PURTON Z. |
+| 7 | DANICA'S CHOICE | 5,7 | OSBORNE S. |
+| 4 | LEADING AGILITY | 8,7 | MOORE R. |
+| 9 | SAVVY BRILLIANT | 9,1 | LEMAIRE C. |
+| 1 | ON THE WAY | 9,5 | BUICK W. |
+| 11 | BROWNNEEDSFURTHER | 10 | BARZALONA M. |
+| 6 | THE HEIR | 13 | MOREIRA J. |
+| 3 | GIANT BALLON | 18 | MCDONALD J. |
+| 2 | PERFECT GENERAL | 24 | MCMONAGLE D.B. |
+| 12 | NEW POWER | 29 | KING R. |
+| 10 | STORMING DRAGON | 34 | CHAU C.L. |
+| 8 | AMAZING KID | 42 | HO C.Y. |
 
 ### 9. WONG NAI CHUNG HANDICAP
 
@@ -164,15 +164,15 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | SOLEIL FIGHTER | – | MOORE R. | –/–/–/– |
-| 2 | LE ZONDA | – | HO C.Y. | –/–/–/– |
-| 3 | LUCKY SAM GOR | – | CHAU C.L. | –/–/–/– |
-| 4 | POPE CODY | – | BADEL A. | –/–/–/– |
-| 5 | PROVIDENCE | – | LEUNG K.C. | –/–/–/– |
-| 6 | AWESOME FLUKE | – | ATZENI A. | –/–/–/– |
-| 7 | CALIFORNIATOTALITY | – | DOYLE H. | –/–/–/– |
-| 8 | NAUTICAL FORCE | – | YEUNG M.L. | –/–/–/– |
-| 9 | DAZZLING FIT | – | TEETAN K. | –/–/–/– |
-| 10 | KINGSFIELD | – | POON M.F. | –/–/–/– |
-| 11 | FORTUNATE SON | – | BENTLEY H. | –/–/–/– |
-| 12 | INSPIRED LEGEND | – | CHADWICK M. | –/–/–/– |
+| 9 | DAZZLING FIT | 4,7 | TEETAN K. | –/–/–/– |
+| 4 | POPE CODY | 5,2 | BADEL A. | –/–/–/– |
+| 5 | PROVIDENCE | 5,4 | LEUNG K.C. | –/–/–/– |
+| 2 | LE ZONDA | 5,9 | HO C.Y. | –/–/–/– |
+| 7 | CALIFORNIATOTALITY | 8,9 | DOYLE H. | –/–/–/– |
+| 3 | LUCKY SAM GOR | 10 | CHAU C.L. | –/–/–/– |
+| 10 | KINGSFIELD | 12 | POON M.F. | –/–/–/– |
+| 1 | SOLEIL FIGHTER | 16 | MOORE R. | –/–/–/– |
+| 11 | FORTUNATE SON | 30 | BENTLEY H. | –/–/–/– |
+| 6 | AWESOME FLUKE | 35 | ATZENI A. | –/–/–/– |
+| 8 | NAUTICAL FORCE | 46 | YEUNG M.L. | –/–/–/– |
+| 12 | INSPIRED LEGEND | 53 | CHADWICK M. | –/–/–/– |

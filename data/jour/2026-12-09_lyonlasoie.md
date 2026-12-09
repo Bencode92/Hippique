@@ -8,151 +8,151 @@
 
 ### 1. PRIX DE CHAMPAGNE-ARDENNE
 
-*16h32 · attelé · 2050 m · 14 partants · cotes de l'extraction*
+*16h35 · attelé · 2050 m · 14 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 5 | MESANGE DE DAIDOU | 1,8 | B. CHAUVE-LAFFAY |
-| 9 | MADAME DELO | 3 | D. BEKAERT |
-| 2 | MAMZELLE CARLESS | 16 | Q. CHAUVE-LAFFAY |
-| 6 | MACUMBA DESBOIS | 16 | N. MORTAGNE |
-| 14 | MOONDANCE OKINA | 27 | M. LEGROS |
-| 4 | MELIA DE MONGOCHY | 40 | G. TOURON |
-| 10 | MADISON DE MAHEY | 40 | F. GUERINEAU |
-| 7 | MAMBA DES DURIEZ | 81 | E. GOUT |
-| 8 | MILADY D'ALEX | 81 | B. RUET |
-| 11 | MISS D'HERMES | 81 | S. STEFANO |
-| 12 | MIMI WILLIAMS | 81 | TH. BUSSET |
-| 13 | MISS GABRIELLE | 81 | L. VERRIERE |
-| 1 | MISS MARGOT | – | F. TUGEND |
-| 3 | MOOREA | – | R. BOUVIER |
+| 9 | MADAME DELO | 2 | D. BEKAERT |
+| 10 | MADISON DE MAHEY | 9 | F. GUERINEAU |
+| 5 | MESANGE DE DAIDOU | 10 | B. CHAUVE-LAFFAY |
+| 14 | MOONDANCE OKINA | 11 | M. LEGROS |
+| 6 | MACUMBA DESBOIS | 13 | N. MORTAGNE |
+| 2 | MAMZELLE CARLESS | 15 | Q. CHAUVE-LAFFAY |
+| 3 | MOOREA | 17 | R. BOUVIER |
+| 1 | MISS MARGOT | 18 | F. TUGEND |
+| 11 | MISS D'HERMES | 21 | S. STEFANO |
+| 13 | MISS GABRIELLE | 66 | L. VERRIERE |
+| 7 | MAMBA DES DURIEZ | 82 | E. GOUT |
+| 8 | MILADY D'ALEX | 86 | B. RUET |
+| 4 | MELIA DE MONGOCHY | 101 | G. TOURON |
+| 12 | MIMI WILLIAMS | 265 | TH. BUSSET |
 
 ### 2. PRIX DE LA CREUSE
 
-*17h07 · attelé · 2050 m · 13 partants · cotes de l'extraction*
+*17h08 · attelé · 2050 m · 13 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 4 | MADGIC STRYCK | 2,3 | S. STEFANO |
-| 3 | MONSEIGNEUR | 4,6 | A. TINTILLIER |
-| 6 | MALCKO DE MARSAC | 6,5 | F. OUVRIE |
-| 8 | MINOS DES CHARRONS | 10 | P. REPICHET |
-| 1 | MUST PLEIN CHENE | 16 | M. LEGROS |
-| 5 | MUCHO CASH | 32 | TH. BRIAND |
-| 7 | MUSTANG VENESI | 32 | TH. BUSSET |
-| 9 | MIDNIGHT OIL | 32 | B. RUET |
-| 11 | MILAZZO | 32 | L. LAMAZIERE |
-| 13 | MINI LULU | 32 | L. VERRIERE |
-| 14 | MOCKINGJAY | 32 | P. CALLIER |
-| 2 | MAUZIN DE CROUAY | – | Q. CHAUVE-LAFFAY |
-| 12 | MARLAU DU FOREZ | – | N. MORTAGNE |
+| 6 | MALCKO DE MARSAC | 1,8 | F. OUVRIE |
+| 1 | MUST PLEIN CHENE | 9,4 | M. LEGROS |
+| 3 | MONSEIGNEUR | 9,4 | A. TINTILLIER |
+| 7 | MUSTANG VENESI | 12 | TH. BUSSET |
+| 11 | MILAZZO | 12 | L. LAMAZIERE |
+| 4 | MADGIC STRYCK | 16 | S. STEFANO |
+| 5 | MUCHO CASH | 16 | TH. BRIAND |
+| 8 | MINOS DES CHARRONS | 37 | P. REPICHET |
+| 2 | MAUZIN DE CROUAY | 48 | Q. CHAUVE-LAFFAY |
+| 14 | MOCKINGJAY | 54 | P. CALLIER |
+| 9 | MIDNIGHT OIL | 95 | B. RUET |
+| 13 | MINI LULU | 109 | L. VERRIERE |
+| 12 | MARLAU DU FOREZ | 170 | N. MORTAGNE |
 
 ### 3. PRIX DES FLANDRES
 
-*17h42 · attelé · 2050 m · 14 partants · cotes de l'extraction*
+*17h43 · attelé · 2050 m · 14 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 3 | JAMSHIR | 4,1 | V. TESTARD |
-| 2 | JOYAU DARLING | 4,9 | F. GUERINEAU |
-| 1 | JACARTO DE HOUELLE | 6,1 | M.J. BARCELO BISQUERRA |
-| 7 | JACO LE GRAND | 6,1 | D. BEKAERT |
+| 7 | JACO LE GRAND | 2,8 | D. BEKAERT |
+| 3 | JAMSHIR | 5,3 | V. TESTARD |
+| 2 | JOYAU DARLING | 6,3 | F. GUERINEAU |
+| 1 | JACARTO DE HOUELLE | 7,4 | M.J. BARCELO BISQUERRA |
 | 4 | JULY DU GUESNE | 12 | K. ACHARD |
-| 5 | JACKPOT DE VIETTE | 24 | PH. MASSCHAELE |
-| 6 | JALISCO DE NEUVY | 24 | L. GOETZ |
-| 9 | JEWELKIM | 24 | S. STEFANO |
-| 10 | JANGA DU BELLAY | 24 | TH. BRIAND |
-| 11 | JOKER DU CHOQUEL | 24 | F. OUVRIE |
-| 13 | JOMIZIO | 24 | B. CHAUVE-LAFFAY |
-| 14 | JONAS | 24 | K. BUSNEL |
-| 8 | JINGLE KOP | – | B. RUET |
-| 12 | JAGUAR ATOUT | – | R. BOUVIER |
+| 5 | JACKPOT DE VIETTE | 15 | PH. MASSCHAELE |
+| 6 | JALISCO DE NEUVY | 21 | L. GOETZ |
+| 10 | JANGA DU BELLAY | 35 | TH. BRIAND |
+| 9 | JEWELKIM | 55 | S. STEFANO |
+| 11 | JOKER DU CHOQUEL | 67 | F. OUVRIE |
+| 14 | JONAS | 67 | K. BUSNEL |
+| 8 | JINGLE KOP | 76 | B. RUET |
+| 12 | JAGUAR ATOUT | 78 | R. BOUVIER |
+| 13 | JOMIZIO | 161 | B. CHAUVE-LAFFAY |
 
 ### 4. PRIX DE L'OISE
 
-*18h15 · attelé · 2700 m · 16 partants · cotes de l'extraction*
+*18h17 · attelé · 2700 m · 16 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 16 | IGLIANO DES IRIS | 2,9 | ALEXIS LERENARD |
-| 3 | JE REVE DE TOI | 5,8 | D. BEKAERT |
-| 10 | JERICHO DU BELLAY | 7,2 | Q. CHAUVE-LAFFAY |
-| 14 | JAMES DE LA VALLEE | 7,2 | A. TINTILLIER |
-| 5 | IN THE SUMMERTIME | 9,7 | F. OUVRIE |
-| 6 | JUSTICIER DAIRPET | 14 | A. POPOT |
-| 7 | INDY PIQUENARD | 14 | TH. BRIAND |
-| 9 | INVICTUS ELLIS | 14 | TH. BUSSET |
-| 12 | IBIZA DE BOURGOGNE | 29 | P. CALLIER |
-| 1 | JACOTTE DE TIZE | – | M. LEGROS |
-| 2 | JIMIR DE GUEZ | – | K. BUSNEL |
-| 4 | JESSY D'ARCY | – | B. ROUER |
-| 8 | JAYA SAINT CLAIR | – | Mlle E. DESSARTRE |
-| 11 | HELLO BOY DU PIC | – | J. CUOQ |
-| 13 | GOLDEN VIKING | – | A. GAUDIN |
-| 15 | JANDICE STAR | – | B. RUET |
+| 7 | INDY PIQUENARD | 3,6 | TH. BRIAND |
+| 16 | IGLIANO DES IRIS | 3,9 | ALEXIS LERENARD |
+| 3 | JE REVE DE TOI | 5,9 | D. BEKAERT |
+| 5 | IN THE SUMMERTIME | 7,3 | F. OUVRIE |
+| 6 | JUSTICIER DAIRPET | 10 | A. POPOT |
+| 8 | JAYA SAINT CLAIR | 14 | Mlle E. DESSARTRE |
+| 14 | JAMES DE LA VALLEE | 29 | A. TINTILLIER |
+| 10 | JERICHO DU BELLAY | 41 | Q. CHAUVE-LAFFAY |
+| 1 | JACOTTE DE TIZE | 60 | M. LEGROS |
+| 15 | JANDICE STAR | 69 | B. RUET |
+| 4 | JESSY D'ARCY | 70 | B. ROUER |
+| 11 | HELLO BOY DU PIC | 83 | J. CUOQ |
+| 12 | IBIZA DE BOURGOGNE | 94 | P. CALLIER |
+| 2 | JIMIR DE GUEZ | 114 | K. BUSNEL |
+| 9 | INVICTUS ELLIS | 130 | TH. BUSSET |
+| 13 | GOLDEN VIKING | 465 | A. GAUDIN |
 
 ### 5. PRIX DE L'ESTUAIRE
 
-*18h45 · attelé · 2700 m · 11 partants · cotes de l'extraction*
+*18h47 · attelé · 2700 m · 11 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 4 | KID SMILE | 3,3 | Q. CHAUVE-LAFFAY |
-| 6 | KUZCO | 5,9 | PH. MASSCHAELE |
-| 10 | KOBE EIGHT | 7,4 | D. BEKAERT |
-| 2 | KENJY DE LA VALLEE | 9,9 | MICKAEL CORMY |
-| 7 | KIWI DU LOISIR | 9,9 | A. GAUDIN |
-| 8 | KING DE LARRE | 9,9 | F. OUVRIE |
-| 9 | KER MIEL | 9,9 | ET. DELAUNAY |
-| 1 | KARLTON DE JOUX | 29 | J.PH. DUCHER |
-| 3 | KIEFFER D'OURVILLE | 29 | F. TUGEND |
-| 5 | KAPTA JELOCA | 29 | L. GOETZ |
-| 11 | KARTER LEWIS | 29 | TH. BRIAND |
+| 10 | KOBE EIGHT | 3,4 | D. BEKAERT |
+| 4 | KID SMILE | 6,1 | Q. CHAUVE-LAFFAY |
+| 5 | KAPTA JELOCA | 7,2 | L. GOETZ |
+| 11 | KARTER LEWIS | 9,2 | TH. BRIAND |
+| 9 | KER MIEL | 10 | ET. DELAUNAY |
+| 1 | KARLTON DE JOUX | 12 | J.PH. DUCHER |
+| 6 | KUZCO | 13 | PH. MASSCHAELE |
+| 8 | KING DE LARRE | 18 | F. OUVRIE |
+| 3 | KIEFFER D'OURVILLE | 18 | F. TUGEND |
+| 7 | KIWI DU LOISIR | 24 | A. GAUDIN |
+| 2 | KENJY DE LA VALLEE | 26 | MICKAEL CORMY |
 
 ### 6. PRIX DE DEVOLUY
 
-*19h15 · attelé · 2700 m · 15 partants · cotes de l'extraction*
+*19h17 · attelé · 2700 m · 15 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 12 | L'ESPOIR DES BAUX | 2,9 | D. BEKAERT |
-| 2 | LEXO JELOCA | 8,8 | L. GOETZ |
-| 3 | LATINO | 8,8 | Q. CHAUVE-LAFFAY |
-| 4 | LOVELY GIRL ELGE | 8,8 | R. BOUVIER |
-| 7 | LEYLI DE LA VALLEE | 8,8 | A. TINTILLIER |
-| 8 | LOULOU DU SABLIER | 8,8 | B. THOMAS |
-| 13 | LE MAGNIFIQUE DJOC | 8,8 | B. RUET |
-| 15 | LE POULIGUEN | 8,8 | E. BRIAND |
-| 1 | LAIOS JULRY | – | J.P. GAUVIN |
-| 5 | LINEA DE CRENNES | – | P. REPICHET |
-| 6 | LOUNA CHIC | – | G. LAURENT |
-| 9 | LUDO DES LUCAS | – | R. LE CREPS |
-| 10 | LOVAT | – | TH. BRIAND |
-| 11 | LA RAMEE | – | P. CALLIER |
-| 14 | LOLLIPOP THE BEST | – | B. CHAUVE-LAFFAY |
+| 15 | LE POULIGUEN | 3,1 | E. BRIAND |
+| 12 | L'ESPOIR DES BAUX | 5,5 | D. BEKAERT |
+| 10 | LOVAT | 6,4 | TH. BRIAND |
+| 3 | LATINO | 9,1 | Q. CHAUVE-LAFFAY |
+| 9 | LUDO DES LUCAS | 14 | R. LE CREPS |
+| 11 | LA RAMEE | 17 | P. CALLIER |
+| 8 | LOULOU DU SABLIER | 18 | B. THOMAS |
+| 4 | LOVELY GIRL ELGE | 19 | R. BOUVIER |
+| 2 | LEXO JELOCA | 24 | L. GOETZ |
+| 5 | LINEA DE CRENNES | 50 | P. REPICHET |
+| 13 | LE MAGNIFIQUE DJOC | 54 | B. RUET |
+| 14 | LOLLIPOP THE BEST | 57 | B. CHAUVE-LAFFAY |
+| 1 | LAIOS JULRY | 57 | J.P. GAUVIN |
+| 7 | LEYLI DE LA VALLEE | 68 | A. TINTILLIER |
+| 6 | LOUNA CHIC | 74 | G. LAURENT |
 
 ### 7. PRIX DE LA BRESSE
 
-*19h45 · attelé · 2700 m · 16 partants · cotes de l'extraction*
+*19h47 · attelé · 2700 m · 16 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 13 | NETWORK | 3 | M.J. BARCELO BISQUERRA |
-| 8 | NEPTUNE BLEU | 4,2 | N. CORMY |
-| 15 | NOBLE COEUR | 5,2 | A. TINTILLIER |
-| 10 | NEMROD KYDE | 7 | TH. BUSSET |
-| 2 | NEMO DU LEARD | 21 | P. REPICHET |
-| 3 | NICE FLEUR | 21 | S. STEFANO |
-| 4 | NEE A DOMPIERRE | 21 | TH. BRIAND |
-| 7 | NINA D'ALRE | 21 | J. CUOQ |
-| 14 | NAY MADRIK | 21 | D. BEKAERT |
-| 1 | NO COMMENT ONE | – | L. VERRIERE |
-| 5 | NAIADE JULRY | – | J.P. GAUVIN |
-| 6 | NAIADE SAUTONNE | – | ET. DELAUNAY |
-| 9 | NOISETTE D'HAGUE | – | G. NOYON |
-| 11 | NOBODY ELSE CRUZ | – | L. LAMAZIERE |
-| 12 | NO MORE | – | X. BOVAY |
-| 16 | NOBLE WINNER | – | MARTIAL GAUVIN |
+| 8 | NEPTUNE BLEU | 3,3 | N. CORMY |
+| 12 | NO MORE | 7,9 | X. BOVAY |
+| 4 | NEE A DOMPIERRE | 8,7 | TH. BRIAND |
+| 15 | NOBLE COEUR | 9,9 | A. TINTILLIER |
+| 6 | NAIADE SAUTONNE | 11 | ET. DELAUNAY |
+| 16 | NOBLE WINNER | 12 | MARTIAL GAUVIN |
+| 13 | NETWORK | 14 | M.J. BARCELO BISQUERRA |
+| 14 | NAY MADRIK | 17 | D. BEKAERT |
+| 10 | NEMROD KYDE | 22 | TH. BUSSET |
+| 11 | NOBODY ELSE CRUZ | 24 | L. LAMAZIERE |
+| 5 | NAIADE JULRY | 25 | J.P. GAUVIN |
+| 1 | NO COMMENT ONE | 38 | L. VERRIERE |
+| 7 | NINA D'ALRE | 74 | J. CUOQ |
+| 2 | NEMO DU LEARD | 82 | P. REPICHET |
+| 9 | NOISETTE D'HAGUE | 87 | G. NOYON |
+| 3 | NICE FLEUR | 111 | B. RUET |
 
 ### 8. PRIX DE LA PLAINE DES MAURES
 
@@ -160,12 +160,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 4 | LE DIABLE BLANC | 1,7 | F. DESMIGNEUX |
-| 6 | LADY IMPERIALE | 4,1 | A. CHAPEY |
-| 8 | LOLITA DES CHAMPS | 6,1 | Mlle E. CALLIER |
-| 3 | LETTY D'ARGENVIERE | 12 | D.A. HAON |
-| 9 | LAPON DE BERTRANGE | 12 | B. CHAUVE-LAFFAY |
-| 1 | LISE DE LA MARFEE | – | Mlle M. HEYMANS |
-| 2 | LUTHIER | – | Mlle A. TOURON HERRY |
-| 5 | LEIKA HIGHLAND | – | T. AGUIAR |
-| 7 | LITTLE WING BLUES | – | Mme T. MATHIAS-MAISONNETTE |
+| 4 | LE DIABLE BLANC | 1,5 | F. DESMIGNEUX |
+| 7 | LITTLE WING BLUES | 8,4 | Mme T. MATHIAS-MAISONNETTE |
+| 6 | LADY IMPERIALE | 8,9 | A. CHAPEY |
+| 8 | LOLITA DES CHAMPS | 9,7 | Mlle E. CALLIER |
+| 9 | LAPON DE BERTRANGE | 17 | B. CHAUVE-LAFFAY |
+| 5 | LEIKA HIGHLAND | 21 | T. AGUIAR |
+| 2 | LUTHIER | 31 | Mlle A. TOURON HERRY |
+| 1 | LISE DE LA MARFEE | 54 | Mlle M. HEYMANS |
+| 3 | LETTY D'ARGENVIERE | 82 | D.A. HAON |

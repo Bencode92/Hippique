@@ -1,7 +1,7 @@
 {
   "hippodrome": "VALPARAISO",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-09T06:34:25.470268",
+  "date_extraction": "2026-12-09T21:14:23.884016",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/09122026/R8",
   "courses": [
     {
@@ -30,7 +30,9 @@
           "equipement(s)": "",
           "nb_courses": 122,
           "nb_victoires": 13,
-          "nb_places": 48
+          "nb_places": 48,
+          "cote": 9.5,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -50,7 +52,10 @@
           "equipement(s)": "",
           "nb_courses": 54,
           "nb_victoires": 2,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 6.6,
+          "cote_tendance": "",
+          "cote_reference": 2.1
         },
         {
           "n°": "3",
@@ -70,7 +75,9 @@
           "equipement(s)": "",
           "nb_courses": 97,
           "nb_victoires": 11,
-          "nb_places": 29
+          "nb_places": 29,
+          "cote": 16.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -90,7 +97,9 @@
           "equipement(s)": "",
           "nb_courses": 48,
           "nb_victoires": 2,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 22.0,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -110,7 +119,10 @@
           "equipement(s)": "",
           "nb_courses": 27,
           "nb_victoires": 2,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 9.1
         },
         {
           "n°": "6",
@@ -130,7 +142,9 @@
           "equipement(s)": "",
           "nb_courses": 101,
           "nb_victoires": 6,
-          "nb_places": 25
+          "nb_places": 25,
+          "cote": 7.6,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -150,7 +164,9 @@
           "equipement(s)": "",
           "nb_courses": 89,
           "nb_victoires": 5,
-          "nb_places": 28
+          "nb_places": 28,
+          "cote": 6.0,
+          "cote_tendance": ""
         },
         {
           "n°": "8",
@@ -170,7 +186,9 @@
           "equipement(s)": "",
           "nb_courses": 42,
           "nb_victoires": 4,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 11.0,
+          "cote_tendance": ""
         },
         {
           "n°": "9",
@@ -190,7 +208,9 @@
           "equipement(s)": "",
           "nb_courses": 112,
           "nb_victoires": 8,
-          "nb_places": 44
+          "nb_places": 44,
+          "cote": 8.8,
+          "cote_tendance": ""
         },
         {
           "n°": "10",
@@ -210,27 +230,9 @@
           "equipement(s)": "",
           "nb_courses": 144,
           "nb_victoires": 9,
-          "nb_places": 46
-        },
-        {
-          "n°": "11",
-          "cheval": "EL ARTE DE CANTAR M.PU. 9 a.",
-          "cheval_url": "",
-          "père_mère": "Par: GEMOLOGIST et LA PRIMAVERA LLEGA (GSTAAD II)",
-          "corde": "(Corde:11)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261209/VPR/9/20261209-VPR-9-11.png",
-          "propriétaire": "VALOR Y FE",
-          "entraineur": "VICTOR HUGO MORIS",
-          "éleveurs": "",
-          "jockey": "ALBERTO JESUS VASQUEZ VASQUEZ",
-          "poids": "57 kg",
-          "gains": "3324960000",
-          "musique": "5p5p5p6p4p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 117,
-          "nb_victoires": 15,
-          "nb_places": 36
+          "nb_places": 46,
+          "cote": 114.0,
+          "cote_tendance": ""
         },
         {
           "n°": "12",
@@ -250,7 +252,10 @@
           "equipement(s)": "",
           "nb_courses": 85,
           "nb_victoires": 7,
-          "nb_places": 15
+          "nb_places": 15,
+          "cote": 22.0,
+          "cote_tendance": "",
+          "cote_reference": 4.5
         },
         {
           "n°": "13",
@@ -270,9 +275,14 @@
           "equipement(s)": "",
           "nb_courses": 112,
           "nb_victoires": 19,
-          "nb_places": 34
+          "nb_places": 34,
+          "cote": 6.9,
+          "cote_tendance": "",
+          "cote_reference": 3.0
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -301,7 +311,9 @@
           "equipement(s)": "",
           "nb_courses": 16,
           "nb_victoires": 1,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 2.8,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -321,7 +333,10 @@
           "equipement(s)": "",
           "nb_courses": 22,
           "nb_victoires": 4,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 1.1
         },
         {
           "n°": "3",
@@ -341,27 +356,9 @@
           "equipement(s)": "",
           "nb_courses": 10,
           "nb_victoires": 1,
-          "nb_places": 2
-        },
-        {
-          "n°": "4",
-          "cheval": "SALUS M.PU. 8 a.",
-          "cheval_url": "",
-          "père_mère": "Par: EMPIRE MAKER et SHANDORA (SPEIGHTSTOWN)",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261209/VPR/10/20261209-VPR-10-4.png",
-          "propriétaire": "GUERRERO DE LA VIDA",
-          "entraineur": "LUIS ALEJANDRO DROGUETT",
-          "éleveurs": "",
-          "jockey": "ISRAEL ROBINSON VILLAGRAN CASTIL",
-          "poids": "57 kg",
-          "gains": "2744640000",
-          "musique": "2p5p7p0p4p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 85,
-          "nb_victoires": 9,
-          "nb_places": 17
+          "nb_places": 2,
+          "cote": 10.0,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -381,7 +378,10 @@
           "equipement(s)": "",
           "nb_courses": 30,
           "nb_victoires": 3,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 24.0,
+          "cote_tendance": "",
+          "cote_reference": 4.6
         },
         {
           "n°": "6",
@@ -401,7 +401,9 @@
           "equipement(s)": "",
           "nb_courses": 30,
           "nb_victoires": 1,
-          "nb_places": 10
+          "nb_places": 10,
+          "cote": 7.7,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -421,7 +423,9 @@
           "equipement(s)": "",
           "nb_courses": 103,
           "nb_victoires": 15,
-          "nb_places": 25
+          "nb_places": 25,
+          "cote": 7.7,
+          "cote_tendance": ""
         },
         {
           "n°": "8",
@@ -441,7 +445,9 @@
           "equipement(s)": "",
           "nb_courses": 41,
           "nb_victoires": 3,
-          "nb_places": 18
+          "nb_places": 18,
+          "cote": 7.7,
+          "cote_tendance": ""
         },
         {
           "n°": "9",
@@ -461,7 +467,9 @@
           "equipement(s)": "",
           "nb_courses": 30,
           "nb_victoires": 4,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 20.0,
+          "cote_tendance": ""
         },
         {
           "n°": "10",
@@ -481,7 +489,9 @@
           "equipement(s)": "",
           "nb_courses": 121,
           "nb_victoires": 8,
-          "nb_places": 26
+          "nb_places": 26,
+          "cote": 62.0,
+          "cote_tendance": ""
         },
         {
           "n°": "11",
@@ -501,9 +511,13 @@
           "equipement(s)": "",
           "nb_courses": 108,
           "nb_victoires": 16,
-          "nb_places": 30
+          "nb_places": 30,
+          "cote": 8.9,
+          "cote_tendance": ""
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -552,7 +566,10 @@
           "equipement(s)": "",
           "nb_courses": 35,
           "nb_victoires": 8,
-          "nb_places": 11
+          "nb_places": 11,
+          "cote": 11.0,
+          "cote_tendance": "",
+          "cote_reference": 3.1
         },
         {
           "n°": "3",
@@ -572,7 +589,9 @@
           "equipement(s)": "",
           "nb_courses": 158,
           "nb_victoires": 17,
-          "nb_places": 70
+          "nb_places": 70,
+          "cote": 12.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -592,7 +611,9 @@
           "equipement(s)": "",
           "nb_courses": 99,
           "nb_victoires": 3,
-          "nb_places": 26
+          "nb_places": 26,
+          "cote": 6.0,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -612,7 +633,10 @@
           "equipement(s)": "",
           "nb_courses": 49,
           "nb_victoires": 4,
-          "nb_places": 21
+          "nb_places": 21,
+          "cote": 48.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0
         },
         {
           "n°": "6",
@@ -632,7 +656,9 @@
           "equipement(s)": "",
           "nb_courses": 135,
           "nb_victoires": 21,
-          "nb_places": 22
+          "nb_places": 22,
+          "cote": 6.0,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -652,7 +678,10 @@
           "equipement(s)": "",
           "nb_courses": 26,
           "nb_victoires": 3,
-          "nb_places": 9
+          "nb_places": 9,
+          "cote": 3.4,
+          "cote_tendance": "",
+          "cote_reference": 1.3
         },
         {
           "n°": "8",
@@ -672,7 +701,9 @@
           "equipement(s)": "",
           "nb_courses": 64,
           "nb_victoires": 8,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 4.8,
+          "cote_tendance": ""
         },
         {
           "n°": "9",
@@ -692,7 +723,9 @@
           "equipement(s)": "",
           "nb_courses": 114,
           "nb_victoires": 18,
-          "nb_places": 33
+          "nb_places": 33,
+          "cote": 24.0,
+          "cote_tendance": ""
         },
         {
           "n°": "10",
@@ -712,7 +745,9 @@
           "equipement(s)": "",
           "nb_courses": 18,
           "nb_victoires": 4,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 24.0,
+          "cote_tendance": ""
         },
         {
           "n°": "11",
@@ -732,9 +767,13 @@
           "equipement(s)": "",
           "nb_courses": 81,
           "nb_victoires": 8,
-          "nb_places": 17
+          "nb_places": 17,
+          "cote": 24.0,
+          "cote_tendance": ""
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -763,27 +802,10 @@
           "equipement(s)": "",
           "nb_courses": 30,
           "nb_victoires": 9,
-          "nb_places": 11
-        },
-        {
-          "n°": "2",
-          "cheval": "OCHO DE ABRIL M.PU. 8 a.",
-          "cheval_url": "",
-          "père_mère": "Par: CONSTITUTION et MARQUETTE (SEEKING THE DIA)",
-          "corde": "(Corde:02)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261209/VPR/12/20261209-VPR-12-2.png",
-          "propriétaire": "HIJOS DEL RAYO",
-          "entraineur": "MAXIMO TOMAS SILVA",
-          "éleveurs": "",
-          "jockey": "SEBASTIAN EDUARDO GONZALEZ",
-          "poids": "60 kg",
-          "gains": "6428880000",
-          "musique": "1p2p5p4p4p",
-          "valeur": "60.0",
-          "equipement(s)": "",
-          "nb_courses": 74,
-          "nb_victoires": 11,
-          "nb_places": 39
+          "nb_places": 11,
+          "cote": 6.0,
+          "cote_tendance": "",
+          "cote_reference": 10.0
         },
         {
           "n°": "3",
@@ -803,7 +825,9 @@
           "equipement(s)": "",
           "nb_courses": 88,
           "nb_victoires": 15,
-          "nb_places": 43
+          "nb_places": 43,
+          "cote": 19.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -823,7 +847,9 @@
           "equipement(s)": "",
           "nb_courses": 33,
           "nb_victoires": 6,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 7.1,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -844,8 +870,9 @@
           "nb_courses": 63,
           "nb_victoires": 8,
           "nb_places": 31,
-          "cote": 1.3,
-          "cote_tendance": ""
+          "cote": 16.0,
+          "cote_tendance": "",
+          "cote_reference": 2.1
         },
         {
           "n°": "6",
@@ -865,7 +892,9 @@
           "equipement(s)": "",
           "nb_courses": 49,
           "nb_victoires": 6,
-          "nb_places": 23
+          "nb_places": 23,
+          "cote": 9.5,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -885,7 +914,9 @@
           "equipement(s)": "",
           "nb_courses": 25,
           "nb_victoires": 11,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 8.1,
+          "cote_tendance": ""
         },
         {
           "n°": "8",
@@ -906,8 +937,9 @@
           "nb_courses": 39,
           "nb_victoires": 9,
           "nb_places": 12,
-          "cote": 2.6,
-          "cote_tendance": ""
+          "cote": 9.5,
+          "cote_tendance": "",
+          "cote_reference": 5.2
         },
         {
           "n°": "9",
@@ -927,7 +959,9 @@
           "equipement(s)": "",
           "nb_courses": 44,
           "nb_victoires": 9,
-          "nb_places": 24
+          "nb_places": 24,
+          "cote": 28.0,
+          "cote_tendance": ""
         },
         {
           "n°": "10",
@@ -947,7 +981,10 @@
           "equipement(s)": "",
           "nb_courses": 22,
           "nb_victoires": 6,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 19.0,
+          "cote_tendance": "",
+          "cote_reference": 2.6
         },
         {
           "n°": "11",
@@ -967,7 +1004,9 @@
           "equipement(s)": "",
           "nb_courses": 107,
           "nb_victoires": 15,
-          "nb_places": 36
+          "nb_places": 36,
+          "cote": 28.0,
+          "cote_tendance": ""
         },
         {
           "n°": "12",
@@ -987,9 +1026,13 @@
           "equipement(s)": "",
           "nb_courses": 36,
           "nb_victoires": 9,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 3.8,
+          "cote_tendance": ""
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     }
   ]

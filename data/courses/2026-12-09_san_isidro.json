@@ -1,7 +1,7 @@
 {
   "hippodrome": "SAN ISIDRO",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-09T06:34:20.179538",
+  "date_extraction": "2026-12-09T21:14:19.720255",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/09122026/R7",
   "courses": [
     {
@@ -30,7 +30,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 9.6,
+          "cote_tendance": "",
+          "cote_reference": 5.9
         },
         {
           "n°": "2",
@@ -50,7 +53,10 @@
           "equipement(s)": "A",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 10.0
         },
         {
           "n°": "3",
@@ -70,7 +76,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 22.0,
+          "cote_tendance": "",
+          "cote_reference": 4.5
         },
         {
           "n°": "4",
@@ -90,7 +99,10 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 5.1,
+          "cote_tendance": "",
+          "cote_reference": 5.1
         },
         {
           "n°": "5",
@@ -110,7 +122,10 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 2.1,
+          "cote_tendance": "",
+          "cote_reference": 5.5
         },
         {
           "n°": "6",
@@ -131,8 +146,9 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 1.1,
-          "cote_tendance": ""
+          "cote": 29.0,
+          "cote_tendance": "",
+          "cote_reference": 12.0
         },
         {
           "n°": "7",
@@ -152,7 +168,10 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 14.0,
+          "cote_tendance": "",
+          "cote_reference": 9.5
         },
         {
           "n°": "8",
@@ -172,9 +191,14 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 7.1,
+          "cote_tendance": "",
+          "cote_reference": 11.0
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -203,7 +227,9 @@
           "equipement(s)": "A",
           "nb_courses": 46,
           "nb_victoires": 7,
-          "nb_places": 37
+          "nb_places": 37,
+          "cote": 8.2,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -224,8 +250,9 @@
           "nb_courses": 20,
           "nb_victoires": 2,
           "nb_places": 17,
-          "cote": 1.1,
-          "cote_tendance": ""
+          "cote": 5.9,
+          "cote_tendance": "",
+          "cote_reference": 1.4
         },
         {
           "n°": "3",
@@ -245,7 +272,9 @@
           "equipement(s)": "",
           "nb_courses": 15,
           "nb_victoires": 2,
-          "nb_places": 12
+          "nb_places": 12,
+          "cote": 11.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -265,7 +294,9 @@
           "equipement(s)": "",
           "nb_courses": 22,
           "nb_victoires": 6,
-          "nb_places": 16
+          "nb_places": 16,
+          "cote": 1.7,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -285,9 +316,14 @@
           "equipement(s)": "",
           "nb_courses": 9,
           "nb_victoires": 3,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 5.2,
+          "cote_tendance": "",
+          "cote_reference": 2.3
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -316,7 +352,9 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 14.0,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -336,7 +374,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 7.1,
+          "cote_tendance": "",
+          "cote_reference": 1.4
         },
         {
           "n°": "3",
@@ -356,7 +397,9 @@
           "equipement(s)": "",
           "nb_courses": 1,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 29.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -376,7 +419,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 2.9,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -396,7 +441,10 @@
           "equipement(s)": "",
           "nb_courses": 6,
           "nb_victoires": 0,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 8.4,
+          "cote_tendance": "",
+          "cote_reference": 6.4
         },
         {
           "n°": "6",
@@ -417,8 +465,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 1.1,
-          "cote_tendance": ""
+          "cote": 7.4,
+          "cote_tendance": "",
+          "cote_reference": 3.2
         },
         {
           "n°": "7",
@@ -438,7 +487,9 @@
           "equipement(s)": "",
           "nb_courses": 3,
           "nb_victoires": 0,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 9.8,
+          "cote_tendance": ""
         },
         {
           "n°": "8",
@@ -450,7 +501,7 @@
           "propriétaire": "STUD SAN FRANCISCO CHICO",
           "entraineur": "NESTOR GUSTAVO ABALOS",
           "éleveurs": "",
-          "jockey": "LUCIANO EMANUEL CABRERA",
+          "jockey": "GONZALO LAUTARO MANSILLA",
           "poids": "56 kg",
           "gains": "25060000",
           "musique": "0p",
@@ -458,7 +509,9 @@
           "equipement(s)": "",
           "nb_courses": 1,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 5.9,
+          "cote_tendance": ""
         },
         {
           "n°": "9",
@@ -470,7 +523,7 @@
           "propriétaire": "CRIADOR DON MEMO",
           "entraineur": "JOAQUIN ALEJANDRO PAOLUCCI",
           "éleveurs": "",
-          "jockey": "ENRIQUE JOSE MIGUEZ",
+          "jockey": "FRANCISCO LEANDRO FERNANDES GONC",
           "poids": "56 kg",
           "gains": "33880000",
           "musique": "5p",
@@ -478,9 +531,13 @@
           "equipement(s)": "",
           "nb_courses": 1,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 29.0,
+          "cote_tendance": ""
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -509,7 +566,10 @@
           "equipement(s)": "",
           "nb_courses": 8,
           "nb_victoires": 1,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 2.0,
+          "cote_tendance": "",
+          "cote_reference": 2.9
         },
         {
           "n°": "2",
@@ -529,27 +589,10 @@
           "equipement(s)": "",
           "nb_courses": 9,
           "nb_victoires": 1,
-          "nb_places": 6
-        },
-        {
-          "n°": "3",
-          "cheval": "DULCE DEMANDA F.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: IL MERCATO et SWEETY BANKER (CITY BANKER)",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261209/SIO/10/20261209-SIO-10-3.png",
-          "propriétaire": "EL RANQUEL (LPT)",
-          "entraineur": "JOAQUIN ALBERTO CANO",
-          "éleveurs": "",
-          "jockey": "NON COMMUNIQUE",
-          "poids": "57 kg",
-          "gains": "581840000",
-          "musique": "2p4p3p5p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 10,
-          "nb_victoires": 1,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 16.0,
+          "cote_tendance": "",
+          "cote_reference": 2.7
         },
         {
           "n°": "4",
@@ -570,8 +613,9 @@
           "nb_courses": 10,
           "nb_victoires": 1,
           "nb_places": 8,
-          "cote": 1.7,
-          "cote_tendance": ""
+          "cote": 5.8,
+          "cote_tendance": "",
+          "cote_reference": 5.8
         },
         {
           "n°": "5",
@@ -591,29 +635,10 @@
           "equipement(s)": "",
           "nb_courses": 4,
           "nb_victoires": 1,
-          "nb_places": 3
-        },
-        {
-          "n°": "6",
-          "cheval": "NINA REGI F.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: SOUTHERN CAT et PIUKE (SEBI HALO)",
-          "corde": "(Corde:06)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261209/SIO/10/20261209-SIO-10-6.png",
-          "propriétaire": "XALLAS",
-          "entraineur": "JOSE ANTONIO LOFIEGO",
-          "éleveurs": "",
-          "jockey": "RAMIRO RODOLFO BARRUECO",
-          "poids": "57 kg",
-          "gains": "742280000",
-          "musique": "0p0p1p4p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 5,
-          "nb_victoires": 1,
-          "nb_places": 4,
-          "cote": 1.7,
-          "cote_tendance": ""
+          "nb_places": 3,
+          "cote": 6.3,
+          "cote_tendance": "",
+          "cote_reference": 11.0
         },
         {
           "n°": "7",
@@ -633,7 +658,9 @@
           "equipement(s)": "A",
           "nb_courses": 14,
           "nb_victoires": 1,
-          "nb_places": 12
+          "nb_places": 12,
+          "cote": 5.8,
+          "cote_tendance": ""
         },
         {
           "n°": "8",
@@ -653,9 +680,14 @@
           "equipement(s)": "",
           "nb_courses": 18,
           "nb_victoires": 2,
-          "nb_places": 15
+          "nb_places": 15,
+          "cote": 11.0,
+          "cote_tendance": "",
+          "cote_reference": 5.8
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -684,7 +716,9 @@
           "equipement(s)": "",
           "nb_courses": 10,
           "nb_victoires": 1,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 6.3,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -704,7 +738,10 @@
           "equipement(s)": "",
           "nb_courses": 12,
           "nb_victoires": 1,
-          "nb_places": 9
+          "nb_places": 9,
+          "cote": 6.0,
+          "cote_tendance": "",
+          "cote_reference": 1.4
         },
         {
           "n°": "3",
@@ -724,7 +761,9 @@
           "equipement(s)": "",
           "nb_courses": 5,
           "nb_victoires": 1,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 9.5,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -744,7 +783,9 @@
           "equipement(s)": "",
           "nb_courses": 9,
           "nb_victoires": 1,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 6.3,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -764,7 +805,10 @@
           "equipement(s)": "",
           "nb_courses": 8,
           "nb_victoires": 1,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 5.4,
+          "cote_tendance": "",
+          "cote_reference": 6.4
         },
         {
           "n°": "6",
@@ -785,10 +829,13 @@
           "nb_courses": 7,
           "nb_victoires": 1,
           "nb_places": 5,
-          "cote": 1.1,
-          "cote_tendance": ""
+          "cote": 2.7,
+          "cote_tendance": "",
+          "cote_reference": 3.2
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     }
   ]
