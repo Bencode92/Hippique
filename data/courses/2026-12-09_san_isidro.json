@@ -1,7 +1,7 @@
 {
   "hippodrome": "SAN ISIDRO",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-09T05:39:04.584626",
+  "date_extraction": "2026-12-09T06:34:20.179538",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/09122026/R7",
   "courses": [
     {
@@ -130,7 +130,9 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 1.1,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -221,7 +223,9 @@
           "equipement(s)": "",
           "nb_courses": 20,
           "nb_victoires": 2,
-          "nb_places": 17
+          "nb_places": 17,
+          "cote": 1.1,
+          "cote_tendance": ""
         },
         {
           "n°": "3",
@@ -412,7 +416,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 1.1,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -563,7 +569,9 @@
           "equipement(s)": "A",
           "nb_courses": 10,
           "nb_victoires": 1,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 1.7,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -604,7 +612,7 @@
           "nb_courses": 5,
           "nb_victoires": 1,
           "nb_places": 4,
-          "cote": 1.1,
+          "cote": 1.7,
           "cote_tendance": ""
         },
         {
@@ -776,7 +784,9 @@
           "equipement(s)": "",
           "nb_courses": 7,
           "nb_victoires": 1,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 1.1,
+          "cote_tendance": ""
         }
       ],
       "cordeCourse": "CORDE_GAUCHE"
