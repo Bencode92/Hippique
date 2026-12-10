@@ -1,28 +1,25 @@
 # GULFSTREAM PARK — 10/12/2026
 
-8 courses.
+8 courses (6 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
 ### 1. MAIDEN CLAIMING 1500
 
-*18h23 · plat · 1500 m · 11 partants · cotes de l'extraction*
+*18h23 · plat · 1500 m · 8 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | MABIE'S TAVERN | – | M MENESES | –/–/–/– |
-| 2 | LAKE WIMICO | – | P LOPEZ | –/–/–/– |
-| 3 | INFLAME | – | G HUAYAS | –/–/–/– |
-| 4 | RUBI CUBE | – | C CEDENO | –/–/–/– |
-| 5 | ROSE BY A NOSE | – | T GAFFALIONE | –/–/–/– |
-| 6 | GUSTAVIA | – | D A HERRERA | –/–/–/– |
-| 7 | CYBER BELLE | – | E GONZALEZ | –/–/–/2925 |
-| 8 | PENNY CHEAPER | – | J M RIOS | –/–/–/– |
-| 9 | JUKEBOX JENNY | – | J TORREALBA | –/–/–/– |
-| 10 | EXPECTATIONS | – | J SANTOS | 245/–/–/– |
-| 11 | GRAND HEIRESS | – | RESERVISTE | –/–/–/– |
+| 7 | CYBER BELLE | 3,2 | E GONZALEZ | –/–/–/2925 |
+| 6 | GUSTAVIA | 3,7 | D A HERRERA | –/–/–/– |
+| 5 | ROSE BY A NOSE | 4,1 | T GAFFALIONE | –/–/–/– |
+| 2 | LAKE WIMICO | 6,4 | P LOPEZ | –/–/–/– |
+| 9 | JUKEBOX JENNY | 14 | J TORREALBA | –/–/–/– |
+| 1 | MABIE'S TAVERN | 23 | M MENESES | –/–/–/– |
+| 8 | PENNY CHEAPER | 30 | J M RIOS | –/–/–/– |
+| 3 | INFLAME | 45 | G HUAYAS | –/–/–/– |
 
 ### 2. CLAIMING 1200
 
@@ -40,31 +37,28 @@
 
 ### 3. CLAIMING 1000
 
-*19h23 · plat · 1000 m · 8 partants · cotes de l'extraction*
+*19h23 · plat · 1000 m · 6 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NEONATE | – | D A HERRERA |
-| 2 | FLUID SITUATION | – | T GAFFALIONE |
-| 3 | RASHID | – | E GONZALEZ |
-| 4 | EAMONN | – | P LOPEZ |
-| 5 | HOTTAKEJAKE | – | C GIL |
-| 6 | XY SPEED | – | M GUTIERREZ |
-| 7 | BIG LOUIE | – | J E FELIX |
-| 8 | GABALDON | – | Y TORRES |
+| 8 | GABALDON | 1,6 | Y TORRES |
+| 5 | HOTTAKEJAKE | 7,5 | C GIL |
+| 1 | NEONATE | 7,6 | D A HERRERA |
+| 2 | FLUID SITUATION | 8,9 | T GAFFALIONE |
+| 4 | EAMONN | 13 | P LOPEZ |
+| 3 | RASHID | 15 | E GONZALEZ |
 
 ### 4. MAIDEN CLAIMING 1200
 
-*19h53 · plat · 1200 m · 6 partants · cotes de l'extraction*
+*19h53 · plat · 1200 m · 5 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | EVERYMOMENTMATTERS | – | M A VASQUEZ | –/–/–/– |
-| 2 | CRYPTIC THUNDER | – | J E MORELOS | –/–/–/– |
-| 3 | KIM WIN WIN | – | L REYES | –/–/–/– |
-| 4 | SOLITARY PASSION | – | J SANTOS | 245/–/–/– |
-| 5 | HIGHER SELF | – | M MENESES | –/–/–/– |
-| 6 | MEMORY OF MY LIFE | – | G HUAYAS | –/–/–/– |
+| 2 | CRYPTIC THUNDER | 2,1 | J E MORELOS | –/–/–/– |
+| 3 | KIM WIN WIN | 3,3 | L REYES | –/–/–/– |
+| 1 | EVERYMOMENTMATTERS | 3,9 | M A VASQUEZ | –/–/–/– |
+| 4 | SOLITARY PASSION | 15 | J SANTOS | 245/–/–/– |
+| 5 | HIGHER SELF | 17 | M MENESES | –/–/–/– |
 
 ### 5. MAIDEN CLAIMING 1500
 
@@ -84,42 +78,38 @@
 
 ### 6. CLAIMING 1200
 
-*20h53 · plat · 1200 m · 6 partants · cotes de l'extraction*
+*20h53 · plat · 1200 m · 5 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | HE BE HOPPIN | – | J E MORELOS |
-| 2 | WISTUCKY | – | P LOPEZ |
-| 3 | FORTY LOVE | – | D A HERRERA |
-| 4 | EZ ORB NOT | – | M A VASQUEZ |
-| 5 | CONSUL DORADO | – | M MENESES |
-| 6 | GUNS LOADED | – | T GAFFALIONE |
+| 2 | WISTUCKY | 2,2 | P LOPEZ |
+| 6 | GUNS LOADED | 2,5 | T GAFFALIONE |
+| 3 | FORTY LOVE | 4,8 | D A HERRERA |
+| 5 | CONSUL DORADO | 26 | M MENESES |
+| 1 | HE BE HOPPIN | 27 | J E MORELOS |
 
 ### 7. CLAIMING 1200
 
-*21h23 · plat · 1200 m · 7 partants · cotes de l'extraction*
+*21h23 · plat · 1200 m · 6 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | BODACIOUS QUEEN | – | D A HERRERA |
-| 2 | BRENNA | – | M A VASQUEZ |
-| 3 | MISS MAGICAL | – | J OCASIO |
-| 4 | NOON TIME TIDE | – | E PEREZ |
-| 5 | UBIQUE | – | P LOPEZ |
-| 6 | WARM UP THE BUS | – | J E MORELOS |
-| 7 | FULLY ENTITLED | – | L REYES |
+| 5 | UBIQUE | 1,7 | P LOPEZ |
+| 1 | BODACIOUS QUEEN | 4,9 | D A HERRERA |
+| 3 | MISS MAGICAL | 5,4 | J OCASIO |
+| 6 | WARM UP THE BUS | 9,9 | J E MORELOS |
+| 2 | BRENNA | 15 | M A VASQUEZ |
+| 4 | NOON TIME TIDE | 68 | E PEREZ |
 
 ### 8. MAIDEN CLAIMING 1600
 
-*21h53 · plat · 1600 m · 8 partants · cotes de l'extraction*
+*21h53 · plat · 1600 m · 6 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MARY'S MEMPHIS | – | M A VASQUEZ |
-| 2 | PARNASSUS | – | L REYES |
-| 3 | CHARCOAL BLUE | – | J M RIOS |
-| 4 | EL DE TOCHO | – | S CAMACHO, JR. |
-| 5 | LEX GO HONEY | – | R HUGHES |
-| 6 | SOUPER POWER TAPIT | – | D A HERRERA |
-| 7 | ROCKON ROCKALL | – | T GAFFALIONE |
-| 8 | THUNDER ZEUS | – | C MARAGH |
+| 2 | PARNASSUS | 1,6 | L REYES |
+| 7 | ROCKON ROCKALL | 3,2 | T GAFFALIONE |
+| 8 | THUNDER ZEUS | 10 | C MARAGH |
+| 1 | MARY'S MEMPHIS | 15 | M A VASQUEZ |
+| 5 | LEX GO HONEY | 18 | R HUGHES |
+| 4 | EL DE TOCHO | 43 | S CAMACHO, JR. |
