@@ -1,7 +1,7 @@
 {
   "hippodrome": "CONCEPCION",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-10T09:46:51.297682",
+  "date_extraction": "2026-12-10T10:16:13.629820",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/10122026/R5",
   "courses": [
     {
@@ -279,6 +279,7 @@
           "cote_reference": 1.7
         }
       ],
+      "typePiste": "GAZON",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -327,7 +328,10 @@
           "equipement(s)": "",
           "nb_courses": 78,
           "nb_victoires": 8,
-          "nb_places": 27
+          "nb_places": 27,
+          "cote": 1.1,
+          "cote_tendance": "",
+          "cote_reference": 1.1
         },
         {
           "n°": "3",
@@ -530,6 +534,7 @@
           "nb_places": 15
         }
       ],
+      "typePiste": "GAZON",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -700,7 +705,8 @@
           "nb_victoires": 2,
           "nb_places": 5,
           "cote": 4.4,
-          "cote_tendance": ""
+          "cote_tendance": "",
+          "cote_reference": 4.4
         },
         {
           "n°": "9",
@@ -762,9 +768,11 @@
           "nb_victoires": 1,
           "nb_places": 3,
           "cote": 1.1,
-          "cote_tendance": ""
+          "cote_tendance": "",
+          "cote_reference": 1.1
         }
       ],
+      "typePiste": "GAZON",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -873,7 +881,10 @@
           "equipement(s)": "",
           "nb_courses": 104,
           "nb_victoires": 6,
-          "nb_places": 29
+          "nb_places": 29,
+          "cote": 1.1,
+          "cote_tendance": "",
+          "cote_reference": 1.1
         },
         {
           "n°": "6",
@@ -1016,6 +1027,7 @@
           "nb_places": 11
         }
       ],
+      "typePiste": "GAZON",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -1230,6 +1242,7 @@
           "nb_places": 29
         }
       ],
+      "typePiste": "GAZON",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -1278,7 +1291,10 @@
           "equipement(s)": "",
           "nb_courses": 7,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 2.0,
+          "cote_tendance": "",
+          "cote_reference": 3.5
         },
         {
           "n°": "3",
@@ -1299,9 +1315,9 @@
           "nb_courses": 10,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 1.7,
+          "cote": 9.3,
           "cote_tendance": "",
-          "cote_reference": 1.7
+          "cote_reference": 7.0
         },
         {
           "n°": "4",
@@ -1321,7 +1337,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 4.6,
+          "cote_tendance": "",
+          "cote_reference": 3.5
         },
         {
           "n°": "5",
@@ -1362,9 +1381,9 @@
           "nb_courses": 15,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 1.7,
+          "cote": 9.3,
           "cote_tendance": "",
-          "cote_reference": 1.7
+          "cote_reference": 7.0
         },
         {
           "n°": "7",
@@ -1384,7 +1403,10 @@
           "equipement(s)": "",
           "nb_courses": 3,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 4.6,
+          "cote_tendance": "",
+          "cote_reference": 3.5
         },
         {
           "n°": "8",
@@ -1407,6 +1429,7 @@
           "nb_places": 5
         }
       ],
+      "typePiste": "GAZON",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -1455,7 +1478,9 @@
           "equipement(s)": "",
           "nb_courses": 3,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 1.4,
+          "cote_tendance": ""
         },
         {
           "n°": "3",
@@ -1536,7 +1561,7 @@
           "nb_courses": 5,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 1.1,
+          "cote": 3.2,
           "cote_tendance": "",
           "cote_reference": 1.1
         },
@@ -1578,7 +1603,9 @@
           "equipement(s)": "",
           "nb_courses": 11,
           "nb_victoires": 0,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 6.4,
+          "cote_tendance": ""
         },
         {
           "n°": "9",
@@ -1601,6 +1628,7 @@
           "nb_places": 5
         }
       ],
+      "typePiste": "GAZON",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -1649,7 +1677,9 @@
           "equipement(s)": "",
           "nb_courses": 55,
           "nb_victoires": 7,
-          "nb_places": 21
+          "nb_places": 21,
+          "cote": 1.4,
+          "cote_tendance": ""
         },
         {
           "n°": "3",
@@ -1669,7 +1699,9 @@
           "equipement(s)": "",
           "nb_courses": 84,
           "nb_victoires": 15,
-          "nb_places": 34
+          "nb_places": 34,
+          "cote": 6.4,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -1730,7 +1762,7 @@
           "nb_courses": 87,
           "nb_victoires": 19,
           "nb_places": 42,
-          "cote": 1.1,
+          "cote": 3.2,
           "cote_tendance": "",
           "cote_reference": 1.1
         },
@@ -1835,6 +1867,7 @@
           "nb_places": 8
         }
       ],
+      "typePiste": "GAZON",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -1864,7 +1897,7 @@
           "nb_courses": 60,
           "nb_victoires": 9,
           "nb_places": 27,
-          "cote": 1.7,
+          "cote": 4.1,
           "cote_tendance": "",
           "cote_reference": 1.7
         },
@@ -1886,7 +1919,9 @@
           "equipement(s)": "",
           "nb_courses": 43,
           "nb_victoires": 10,
-          "nb_places": 11
+          "nb_places": 11,
+          "cote": 1.9,
+          "cote_tendance": ""
         },
         {
           "n°": "3",
@@ -1907,7 +1942,7 @@
           "nb_courses": 64,
           "nb_victoires": 10,
           "nb_places": 11,
-          "cote": 1.7,
+          "cote": 4.1,
           "cote_tendance": "",
           "cote_reference": 1.7
         },
@@ -2029,7 +2064,9 @@
           "equipement(s)": "",
           "nb_courses": 121,
           "nb_victoires": 12,
-          "nb_places": 31
+          "nb_places": 31,
+          "cote": 8.2,
+          "cote_tendance": ""
         },
         {
           "n°": "10",
@@ -2052,6 +2089,7 @@
           "nb_places": 18
         }
       ],
+      "typePiste": "GAZON",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -2080,7 +2118,9 @@
           "equipement(s)": "",
           "nb_courses": 76,
           "nb_victoires": 9,
-          "nb_places": 24
+          "nb_places": 24,
+          "cote": 17.0,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -2101,7 +2141,7 @@
           "nb_courses": 183,
           "nb_victoires": 17,
           "nb_places": 57,
-          "cote": 6.1,
+          "cote": 2.8,
           "cote_tendance": "",
           "cote_reference": 6.1
         },
@@ -2144,7 +2184,7 @@
           "nb_courses": 208,
           "nb_victoires": 14,
           "nb_places": 61,
-          "cote": 6.1,
+          "cote": 8.9,
           "cote_tendance": "",
           "cote_reference": 6.1
         },
@@ -2207,7 +2247,7 @@
           "nb_courses": 35,
           "nb_victoires": 3,
           "nb_places": 9,
-          "cote": 2.0,
+          "cote": 2.9,
           "cote_tendance": "",
           "cote_reference": 2.0
         },
@@ -2230,7 +2270,7 @@
           "nb_courses": 60,
           "nb_victoires": 6,
           "nb_places": 12,
-          "cote": 6.1,
+          "cote": 8.9,
           "cote_tendance": "",
           "cote_reference": 6.1
         },
@@ -2252,7 +2292,9 @@
           "equipement(s)": "",
           "nb_courses": 14,
           "nb_victoires": 2,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 17.0,
+          "cote_tendance": ""
         },
         {
           "n°": "10",
@@ -2293,11 +2335,12 @@
           "nb_courses": 110,
           "nb_victoires": 13,
           "nb_places": 35,
-          "cote": 6.1,
+          "cote": 8.9,
           "cote_tendance": "",
           "cote_reference": 6.1
         }
       ],
+      "typePiste": "GAZON",
       "cordeCourse": "CORDE_DROITE"
     }
   ]
