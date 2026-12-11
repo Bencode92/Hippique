@@ -12,14 +12,14 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 3 | CARITAS | 2,2 | C MARTINEZ |
-| 6 | SUPER SECRET | 2,2 | J TORREALBA |
-| 1 | CEPHAS | 4,4 | M A VASQUEZ |
-| 2 | STONEY DADDY | – | J M RIOS |
+| 8 | CONFIDENCEFROM MOM | 2,8 | R HUGHES |
+| 1 | CEPHAS | 3,4 | M A VASQUEZ |
+| 2 | STONEY DADDY | 3,9 | J M RIOS |
+| 3 | CARITAS | 8,5 | C MARTINEZ |
+| 6 | SUPER SECRET | 8,5 | J TORREALBA |
 | 4 | DHARMAK | – | C CEDENO |
 | 5 | SWEET TRIP TO EDEN | – | N JUAREZ |
 | 7 | SUBTLE SIR | – | P LOPEZ |
-| 8 | CONFIDENCEFROM MOM | – | R HUGHES |
 
 ### 2. STARTER OPTIONAL CLAIMING (3 YO & UP - FILLIES & MARES -DIRT)
 
@@ -27,12 +27,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 5 | HIDDEN RECIPE | 1,8 | D A HERRERA |
-| 1 | GEAUX AMY | 2 | E GONZALEZ |
-| 6 | GULLFAXI | 8,3 | J E MORELOS |
-| 2 | GOLDEN VALLEY | – | N JUAREZ |
+| 5 | HIDDEN RECIPE | 2,6 | D A HERRERA |
+| 1 | GEAUX AMY | 3 | E GONZALEZ |
+| 2 | GOLDEN VALLEY | 5,6 | N JUAREZ |
+| 4 | COQUETA BLUE | 6 | P LOPEZ |
+| 6 | GULLFAXI | 12 | J E MORELOS |
 | 3 | GIRVIN STAR | – | Y TORRES |
-| 4 | COQUETA BLUE | – | P LOPEZ |
 
 ### 3. MAIDEN CLAIMING (2 YO - DIRT)
 
@@ -40,12 +40,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 6 | POWER ROYAL | 1,3 | C CEDENO |
-| 2 | SCREENSHOT SWIFT | 2,6 | L SAEZ |
+| 2 | SCREENSHOT SWIFT | 1,8 | L SAEZ |
+| 5 | EL WOODSIE | 2,4 | P LOPEZ |
+| 6 | POWER ROYAL | 4,9 | C CEDENO |
 | 1 | SULTAN JAK | – | F PRAT |
 | 3 | ALL LIGHT LONG | – | J M RIOS |
 | 4 | BRETHREN LOVE | – | H FIGUEROA |
-| 5 | EL WOODSIE | – | P LOPEZ |
 | 7 | COL LEGNO | – | J A TORRES |
 
 ### 4. CLAIMING (3 YO & UP - TURF)
@@ -54,11 +54,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 3 | JAVA BUZZ | 2,2 | P LOPEZ | –/–/–/– |
-| 6 | ETON | 2,2 | R HUGHES | –/–/–/– |
-| 7 | NEVER SAY NEVER | 4,4 | L REYES | –/–/–/– |
+| 3 | JAVA BUZZ | 1,9 | P LOPEZ | –/–/–/– |
+| 2 | NOBLE SKY | 2,7 | J BRAVO | –/–/–/– |
+| 6 | ETON | 5,8 | R HUGHES | –/–/–/– |
+| 7 | NEVER SAY NEVER | 11 | L REYES | –/–/–/– |
 | 1 | LIGHTS OF BROADWAY | – | J E MORELOS | –/–/–/– |
-| 2 | NOBLE SKY | – | J BRAVO | –/–/–/– |
 | 4 | WILL OF A WARRIOR | – | Y TORRES | –/–/–/– |
 | 5 | STERLING HARMONY | – | J SANTOS | 245/–/–/– |
 
@@ -68,14 +68,14 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 6 | JACKPOT SLOTS | 1,3 | P LOPEZ |
-| 5 | MEVIA | 2,6 | M A VASQUEZ |
+| 6 | JACKPOT SLOTS | 2,5 | P LOPEZ |
+| 8 | MY MISS SHERRY | 2,5 | L REYES |
+| 2 | BROOKLYN CAROL K | 3,5 | J E MORELOS |
+| 5 | MEVIA | 15 | M A VASQUEZ |
 | 1 | ROCKSIE GIRL | – | L SAEZ |
-| 2 | BROOKLYN CAROL K | – | J E MORELOS |
 | 3 | LEAP FOR JOY | – | J OCASIO |
 | 4 | WILD ROAR | – | J M RIOS |
 | 7 | HIGH POTENTIAL | – | T GAFFALIONE |
-| 8 | MY MISS SHERRY | – | L REYES |
 | 9 | VELOCISTA | – | D A HERRERA |
 
 ### 6. CLAIMING (3 YO & UP - AWT)
@@ -84,10 +84,10 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 6 | STRATEGIC RESERVE | 1,1 | E GONZALEZ |
-| 7 | JUST COMPLY | 4,4 | L SAEZ |
+| 7 | JUST COMPLY | 2,3 | L SAEZ |
+| 2 | SOFOCLES | 2,7 | J E MORELOS |
+| 6 | STRATEGIC RESERVE | 2,9 | E GONZALEZ |
 | 1 | SANTAL | – | J OCASIO |
-| 2 | SOFOCLES | – | J E MORELOS |
 | 3 | NOAHS PRIDE | – | P LOPEZ |
 | 4 | ARAUCANO | – | Y TORRES |
 | 5 | SELF LOADER | – | R HUGHES |
@@ -98,8 +98,8 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 2 | TOMMY'S MIRACLE | 1,3 | L SAEZ |
-| 4 | FREEDOM RULES | 2,6 | D A HERRERA |
+| 2 | TOMMY'S MIRACLE | 1,1 | L SAEZ |
+| 4 | FREEDOM RULES | 9,9 | D A HERRERA |
 | 1 | DEPUTY CHIEF | – | F PRAT |
 | 3 | HE'S OVERWHELMING | – | A THOMAS |
 | 5 | BIG DUDE | – | M GUTIERREZ |
@@ -112,10 +112,10 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 6 | RULEROFTHEUNIVERSE | 2,2 | T GAFFALIONE | –/–/–/1124 |
-| 7 | HENRY'S BUDDY | 2,2 | C MARTINEZ | –/–/–/– |
-| 1 | SPONGE TIME | 4,4 | L SAEZ | –/–/–/– |
-| 2 | FIRST CLASS WINK | – | P LOPEZ | –/–/–/– |
+| 1 | SPONGE TIME | 2,3 | L SAEZ | –/–/–/– |
+| 2 | FIRST CLASS WINK | 2,7 | P LOPEZ | –/–/–/– |
+| 6 | RULEROFTHEUNIVERSE | 5,8 | T GAFFALIONE | –/–/–/1124 |
+| 7 | HENRY'S BUDDY | 5,8 | C MARTINEZ | –/–/–/– |
 | 3 | LETHAL SPEED | – | M MENESES | –/–/–/– |
 | 4 | WESTERN SHAFT | – | J SANTOS | 245/–/–/– |
 | 5 | HIGH GREATNESS | – | Y TORRES | –/–/–/– |
@@ -126,9 +126,9 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 6 | STARSHIP SPECTACLE | 2 | L REYES | –/–/–/– |
-| 2 | OUR PERFECT AMANDA | 3 | J OCASIO | –/–/–/– |
-| 4 | SISTER SLEW | 3 | C CEDENO | –/–/–/– |
+| 6 | STARSHIP SPECTACLE | 1,9 | L REYES | –/–/–/– |
+| 2 | OUR PERFECT AMANDA | 2,1 | J OCASIO | –/–/–/– |
+| 4 | SISTER SLEW | 6,7 | C CEDENO | –/–/–/– |
 | 1 | SISTA SOL | – | N JUAREZ | –/–/–/– |
 | 3 | THAT POLICE | – | J SANTOS | 245/–/–/– |
 | 5 | NOFFIES LATE NITE | – | J E MORELOS | –/–/–/– |
