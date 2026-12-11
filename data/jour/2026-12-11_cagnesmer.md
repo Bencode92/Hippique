@@ -1,6 +1,6 @@
 # CAGNES/MER — 11/12/2026
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -8,17 +8,17 @@
 
 ### 1. PRIX DE L'UNION
 
-*11h32 · steeple · 3700 m · 7 partants · cotes de l'extraction*
+*11h32 · steeple · 3700 m · 7 partants · cotes à T−29:59*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 1 | KING MARCEAU | 1,1 | C.LEFEBVRE | 262/373/4/4338 |
-| 4 | QUEEN DE COEUR | 20 | J.HONDIER | 438/383/–/1731 |
-| 3 | LA SAGRA | 26 | F.MULA | –/405/–/– |
-| 2 | SPRINGSTEEL | 160 | JF.RAMBUR | 396/26/3730/1558 |
-| 5 | NEXT DAY | 160 | G.SANCHEZ | 139/438/2703/4052 |
-| 6 | SAY HAY | – | L.BEAUBOIS | –/642/1112/– |
-| 7 | TACTICIEN | – | B.MARCHAND | 315/75/53/2507 |
+| n° | cheval | cote | matin | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|:--|--:|
+| 1 | KING MARCEAU | 1,6 | 1,1 | C.LEFEBVRE | 262/373/4/4338 |
+| 3 | LA SAGRA | 5,2 | 26 | F.MULA | –/405/–/– |
+| 4 | QUEEN DE COEUR | 9,1 | 20 | J.HONDIER | 438/383/–/1731 |
+| 7 | TACTICIEN | 10 | – | B.MARCHAND | 315/75/53/2507 |
+| 2 | SPRINGSTEEL | 18 | 160 | JF.RAMBUR | 396/26/3730/1558 |
+| 6 | SAY HAY | 19 | – | L.BEAUBOIS | –/642/1112/– |
+| 5 | NEXT DAY | 43 | 160 | G.SANCHEZ | 139/438/2703/4052 |
 
 ### 2. PRIX  DU COL DU PUYMORENS
 

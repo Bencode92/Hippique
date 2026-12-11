@@ -1,0 +1,90 @@
+{
+  "course": "PRIX DE L'UNION",
+  "numero": 1,
+  "reunion": 2,
+  "heure_depart": 1796985120000,
+  "distance": 3700,
+  "scraped_at": "2026-12-11T11:02:01.296248+01:00",
+  "minutes_avant_depart": 30,
+  "participants": [
+    {
+      "numPmu": 1,
+      "nom": "KING MARCEAU",
+      "cote_live": 1.6,
+      "cote_reference": 1.7,
+      "tendance": "",
+      "favoris": true,
+      "timestamp_cote": 1796983219000
+    },
+    {
+      "numPmu": 2,
+      "nom": "SPRINGSTEEL",
+      "cote_live": 18.0,
+      "cote_reference": 16.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796983219000
+    },
+    {
+      "numPmu": 3,
+      "nom": "LA SAGRA",
+      "cote_live": 5.2,
+      "cote_reference": 4.6,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796983219000
+    },
+    {
+      "numPmu": 4,
+      "nom": "QUEEN DE COEUR",
+      "cote_live": 9.1,
+      "cote_reference": 9.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796983219000
+    },
+    {
+      "numPmu": 5,
+      "nom": "NEXT DAY",
+      "cote_live": 43.0,
+      "cote_reference": 35.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796983219000
+    },
+    {
+      "numPmu": 6,
+      "nom": "SAY HAY",
+      "cote_live": 19.0,
+      "cote_reference": 20.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796983219000
+    },
+    {
+      "numPmu": 7,
+      "nom": "TACTICIEN",
+      "cote_live": 10.0,
+      "cote_reference": 9.4,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1796983219000
+    }
+  ],
+  "hippodrome": "CAGNES/MER",
+  "releves": [
+    {
+      "scraped_at": "2026-12-11T11:02:01.296248+01:00",
+      "minutes_avant_depart": 29.982701116666664,
+      "cotes": {
+        "1": 1.6,
+        "2": 18.0,
+        "3": 5.2,
+        "4": 9.1,
+        "5": 43.0,
+        "6": 19.0,
+        "7": 10.0
+      }
+    }
+  ]
+}
