@@ -1,8 +1,8 @@
 # GULFSTREAM PARK — 11/12/2026
 
-9 courses.
+9 courses (1 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -126,10 +126,10 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 4 | SISTER SLEW | 1,7 | C CEDENO | –/–/–/– |
+| 6 | STARSHIP SPECTACLE | 1,7 | L REYES | –/–/–/– |
 | 1 | SISTA SOL | – | N JUAREZ | –/–/–/– |
 | 2 | OUR PERFECT AMANDA | – | J OCASIO | –/–/–/– |
 | 3 | THAT POLICE | – | J SANTOS | 245/–/–/– |
-| 4 | SISTER SLEW | – | C CEDENO | –/–/–/– |
 | 5 | NOFFIES LATE NITE | – | J E MORELOS | –/–/–/– |
-| 6 | STARSHIP SPECTACLE | – | L REYES | –/–/–/– |
 | 7 | LOYALIST | – | I VILLALOBOS | –/–/–/– |

@@ -1,8 +1,8 @@
 # MEYDAN (E.A.U) — 11/12/2026
 
-10 courses.
+10 courses (2 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,15 +12,15 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 8 | RAAMMEE | 2,6 | OISIN MURPHY | 124/44/–/510 |
+| 2 | ASMEN WARRIOR | 5,2 | CHRISTOPHE SOUMILLON | 8/288/–/– |
+| 5 | LOCAL HERO | 5,2 | PATRICK DOBBS | –/–/–/2666 |
+| 7 | PERFECT LIFE | 5,2 | SAMUEL LEGRIX | 216/–/–/– |
+| 9 | RULING DYNASTY | 5,2 | HAMED AL BUSAIDI | 419/–/–/– |
 | 1 | ALPINE TRAIL | – | CONNOR BEASLEY | –/–/–/428 |
-| 2 | ASMEN WARRIOR | – | CHRISTOPHE SOUMILLON | 8/288/–/– |
 | 3 | BLUE TRAIL | – | GIOVANNI SIAS | 100/–/–/– |
 | 4 | KING'S GAMBIT | – | JAMES DOYLE | 166/192/–/8 |
-| 5 | LOCAL HERO | – | PATRICK DOBBS | –/–/–/2666 |
 | 6 | NEW CENTURY | – | BERNARDO PINHEIRO | –/–/–/– |
-| 7 | PERFECT LIFE | – | SAMUEL LEGRIX | 216/–/–/– |
-| 8 | RAAMMEE | – | OISIN MURPHY | 124/44/–/510 |
-| 9 | RULING DYNASTY | – | HAMED AL BUSAIDI | 419/–/–/– |
 | 10 | SEA SCOUT | – | JACK MITCHELL | 295/44/–/1296 |
 | 11 | WIKI | – | BILLY LOUGHNANE | 223/8/–/134 |
 
@@ -79,8 +79,8 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | QUEQUEN | – | SILVESTRE DE SOUSA | 181/–/–/– |
-| 2 | AL LEITH TORNADO | – | JAMIE POWELL | –/–/–/428 |
+| 1 | QUEQUEN | 1,7 | SILVESTRE DE SOUSA | 181/–/–/– |
+| 2 | AL LEITH TORNADO | 1,7 | JAMIE POWELL | –/–/–/428 |
 | 3 | AL SHAM | – | JACK MITCHELL | 295/875/–/50 |
 | 4 | FULL LIFE TARIF | – | TADHG O'SHEA | –/185/–/152 |
 | 5 | GOLDEN PERFORMANCE | – | ANDREW SLATTERY | 457/–/–/– |
