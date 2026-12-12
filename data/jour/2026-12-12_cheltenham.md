@@ -1,6 +1,6 @@
 # CHELTENHAM — 12/12/2026
 
-7 courses (1 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+7 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -12,11 +12,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | TELEVISION | 1,1 | HARRY SKELTON | –/–/–/5438 |
-| 2 | PANTILE'S GIFT | 9,7 | PAUL O'BRIEN | –/–/–/– |
-| 1 | DON DANDY | – | SEAN BOWEN | –/–/–/– |
-| 3 | ROYAL BONES | – | HARRY COBDEN | –/–/–/– |
-| 5 | TOKYO TOWER | – | JACK TUDOR | –/–/–/– |
+| 4 | TELEVISION | 2,4 | HARRY SKELTON | –/–/–/5438 |
+| 1 | DON DANDY | 3,4 | SEAN BOWEN | –/–/–/– |
+| 3 | ROYAL BONES | 5,9 | HARRY COBDEN | –/–/–/– |
+| 5 | TOKYO TOWER | 6,5 | JACK TUDOR | –/–/–/– |
+| 2 | PANTILE'S GIFT | 8,2 | PAUL O'BRIEN | –/–/–/– |
 
 ### 2. MICHAEL EAKINS SENIOR NOVICES' LIMITED HANDICAP CHASE
 
@@ -24,34 +24,33 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | QUEBECOIS | – | SAM TWISTON-DAVIES |
-| 2 | TORMUND GIANTSBANE | – | HARRY SKELTON |
+| 2 | TORMUND GIANTSBANE | 1,6 | HARRY SKELTON |
+| 6 | ETNA BIANCO | 3,4 | HARRY COBDEN |
+| 1 | QUEBECOIS | 8,5 | SAM TWISTON-DAVIES |
+| 4 | GO TO WAR | 8,5 | PAUL O'BRIEN |
 | 3 | BILL JOYCE | – | JONJO O'NEILL JR. |
-| 4 | GO TO WAR | – | PAUL O'BRIEN |
 | 5 | CHAMPAGNE CHIC | – | BEN JONES |
-| 6 | ETNA BIANCO | – | HARRY COBDEN |
 | 7 | CALL ME LEGEND | – | JACK STENHOUSE |
 
 ### 3. QUINTESSENTIALLY MARES' HANDICAP CHASE (CLASS 3)
 
-*14h15 · steeple · 4050 m · 14 partants · cotes de l'extraction*
+*14h15 · steeple · 4050 m · 13 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | ONEFOURNINE | – | JONJO O'NEILL JR. |
-| 2 | PARTY VIBES | – | SAM TWISTON-DAVIES |
+| 7 | WHERMYROSEMARYGOES | 1,5 | HARRY COBDEN |
+| 4 | SHAKEYATAILFEATHER | 4,8 | HARRY SKELTON |
+| 2 | PARTY VIBES | 8,4 | SAM TWISTON-DAVIES |
+| 5 | LADY TADITA | 16 | GAVIN SHEEHAN |
+| 11 | MY KIWI GIRL | 16 | KEVIN BROGAN |
+| 14 | BALLYHIHO | 16 | JACK TUDOR |
 | 3 | MIGHTY FLEUR | – | SEAN BOWEN |
-| 4 | SHAKEYATAILFEATHER | – | HARRY SKELTON |
-| 5 | LADY TADITA | – | GAVIN SHEEHAN |
 | 6 | JUST HER TYPE | – | TOM BROUGHTON |
-| 7 | WHERMYROSEMARYGOES | – | HARRY COBDEN |
 | 8 | KALISTA LOVE | – | CAOILIN QUINN |
 | 9 | KOSASIEMPRE | – | HARRY REED |
 | 10 | BOBBI'S BEAUTY | – | FREDDIE KEIGHLEY |
-| 11 | MY KIWI GIRL | – | KEVIN BROGAN |
 | 12 | EPINEPHRINE | – | NED FOX |
 | 13 | BELLE MONTROSE | – | BEN JONES |
-| 14 | BALLYHIHO | – | JACK TUDOR |
 
 ### 4. CERES ESTATES DECEMBER GOLD CUP HANDICAP CHASE (CLASS 1) PREMIER HAND
 
@@ -59,30 +58,29 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MEETMEBYTHESEA | – | HARRY COBDEN |
-| 2 | TWINJETS | – | JAY TIDBALL |
-| 3 | MATATA | – | SAM TWISTON-DAVIES |
-| 4 | MADARA | – | HARRY SKELTON |
-| 5 | MARTATOR | – | NED FOX |
-| 6 | VINCENZO | – | DYLAN JOHNSTON |
+| 6 | VINCENZO | 3,9 | DYLAN JOHNSTON |
+| 2 | TWINJETS | 4,1 | JAY TIDBALL |
+| 3 | MATATA | 4,1 | SAM TWISTON-DAVIES |
+| 5 | MARTATOR | 4,1 | NED FOX |
+| 1 | MEETMEBYTHESEA | 11 | HARRY COBDEN |
+| 4 | MADARA | 30 | HARRY SKELTON |
+| 10 | U CANT BE SERIOUS | 82 | BEN JONES |
+| 9 | TORNEO | 123 | GAVIN SHEEHAN |
+| 8 | THECOMPANYSERGEANT | 246 | SHANE FENELON |
+| 11 | SONY BILL | 246 | SEAN BOWEN |
 | 7 | ISSAM | – | CAOILIN QUINN |
-| 8 | THECOMPANYSERGEANT | – | SHANE FENELON |
-| 9 | TORNEO | – | GAVIN SHEEHAN |
-| 10 | U CANT BE SERIOUS | – | BEN JONES |
-| 11 | SONY BILL | – | SEAN BOWEN |
 
 ### 5. HANDICAP CHASE (CLASS 2)
 
-*15h25 · steeple · 3200 m · 6 partants · cotes de l'extraction*
+*15h25 · steeple · 3200 m · 5 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | CALICO | – | HARRY SKELTON | –/–/–/– |
-| 2 | MATTERHORN | – | MISS HEIDI PALIN | –/–/–/5438 |
-| 3 | SANS BRUIT | – | JAY TIDBALL | –/–/–/4690 |
-| 4 | WE'RE RED AND BLUE | – | JONJO O'NEILL JR. | –/–/–/– |
-| 5 | AUTHOCELTIC | – | CIARAN GETHINGS | –/–/–/2017 |
-| 6 | JET OF DREAMS | – | SEAN BOWEN | –/–/–/– |
+| 4 | WE'RE RED AND BLUE | 2 | JONJO O'NEILL JR. | –/–/–/– |
+| 2 | MATTERHORN | 2,7 | MISS HEIDI PALIN | –/–/–/5438 |
+| 3 | SANS BRUIT | 6,8 | JAY TIDBALL | –/–/–/4690 |
+| 1 | CALICO | 11 | HARRY SKELTON | –/–/–/– |
+| 6 | JET OF DREAMS | 27 | SEAN BOWEN | –/–/–/– |
 
 ### 6. ALBERT BARTLETT NOVICES' HURDLE (BRISTOL NOVICE HURDLE)
 
@@ -90,12 +88,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | LOCK STOCK | – | SEAN BOWEN | –/–/–/– |
+| 1 | LOCK STOCK | 1,1 | SEAN BOWEN | –/–/–/– |
+| 5 | HITINTHEHEADLINES | 5 | HARRY SKELTON | –/–/–/– |
+| 6 | LORD BYRON | 12 | HARRY COBDEN | –/–/–/– |
 | 2 | WOODSTOCK OCTO | – | BEN JONES | –/–/–/– |
 | 3 | FINISK PRIDE | – | DEREK FOX | –/–/–/– |
 | 4 | GENTLE OCEAN | – | SAM TWISTON-DAVIES | –/–/–/2886 |
-| 5 | HITINTHEHEADLINES | – | HARRY SKELTON | –/–/–/– |
-| 6 | LORD BYRON | – | HARRY COBDEN | –/–/–/– |
 | 7 | THEYBOUNCEWELL | – | MR HARRY O'DWYER | –/–/–/– |
 
 ### 7. MARES' HANDICAP HURDLE (CLASS 2)
@@ -104,14 +102,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | TAKE NO CHANCES | – | HARRY SKELTON | –/–/–/– |
-| 2 | HIGHLAND CRYSTAL | – | SEAN BOWEN | –/–/–/– |
+| 5 | SIOG GEAL | 3,7 | FERN O'BRIEN | –/–/–/– |
+| 7 | RAILWAY BELL | 3,7 | TOM BROUGHTON | –/–/–/– |
+| 8 | RIALANNAH | 3,7 | GAVIN SHEEHAN | –/–/–/– |
+| 11 | SPRINGS A GIRL | 3,7 | FREDDIE KEIGHLEY | –/–/–/– |
+| 2 | HIGHLAND CRYSTAL | 28 | SEAN BOWEN | –/–/–/– |
+| 1 | TAKE NO CHANCES | 45 | HARRY SKELTON | –/–/–/– |
+| 10 | HORNICA | 56 | BEN JONES | –/–/–/– |
 | 3 | CHARISMA CAT | – | HARRY COBDEN | –/456/–/– |
 | 4 | MANGANESE | – | DAVID BASS | –/–/–/– |
-| 5 | SIOG GEAL | – | FERN O'BRIEN | –/–/–/– |
 | 6 | QUEENIE ST CLAIR | – | HARRY REED | –/–/–/– |
-| 7 | RAILWAY BELL | – | TOM BROUGHTON | –/–/–/– |
-| 8 | RIALANNAH | – | GAVIN SHEEHAN | –/–/–/– |
 | 9 | ANALIESE | – | TOBY WYNNE | –/–/–/– |
-| 10 | HORNICA | – | BEN JONES | –/–/–/– |
-| 11 | SPRINGS A GIRL | – | FREDDIE KEIGHLEY | –/–/–/– |
