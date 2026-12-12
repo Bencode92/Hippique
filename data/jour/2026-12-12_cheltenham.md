@@ -1,8 +1,8 @@
 # CHELTENHAM — 12/12/2026
 
-7 courses.
+7 courses (1 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,10 +12,10 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 4 | TELEVISION | 1,1 | HARRY SKELTON | –/–/–/5438 |
+| 2 | PANTILE'S GIFT | 9,7 | PAUL O'BRIEN | –/–/–/– |
 | 1 | DON DANDY | – | SEAN BOWEN | –/–/–/– |
-| 2 | PANTILE'S GIFT | – | PAUL O'BRIEN | –/–/–/– |
 | 3 | ROYAL BONES | – | HARRY COBDEN | –/–/–/– |
-| 4 | TELEVISION | – | HARRY SKELTON | –/–/–/5438 |
 | 5 | TOKYO TOWER | – | JACK TUDOR | –/–/–/– |
 
 ### 2. MICHAEL EAKINS SENIOR NOVICES' LIMITED HANDICAP CHASE

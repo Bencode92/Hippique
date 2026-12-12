@@ -1,8 +1,8 @@
 # SAN ISIDRO — 12/12/2026
 
-7 courses.
+7 courses (2 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,12 +12,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | START JOY | 1,1 | LEO NICOLAS ACUNA |
 | 1 | A BAILAR | – | JUAN PABLO PAOLONI |
 | 2 | ME VAS A EXTRANAR | – | NON COMMUNIQUÉ |
 | 3 | DOBRAVA | – | LUCAS JESUS NORIEGA COBIAN |
 | 4 | ONDA HIPPIE | – | EDUARDO ORTEGA PAVON |
 | 5 | ART NOU | – | GUSTAVO EMILIANO CALVENTE |
-| 6 | START JOY | – | LEO NICOLAS ACUNA |
 | 7 | TAMIKO | – | JUAN CRUZ VILLAGRA |
 | 8 | AMIGABLE | – | LEOPOLDO MATEO ARMOHA |
 | 9 | GUANALERA | – | BRIAN RODRIGO ENRIQUE |
@@ -148,23 +148,23 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 4 | CHARM | 2,3 | MARTIN JAVIER VALLE |
+| 10 | OLYMPIC OLYMPIC | 2,3 | HECTOR FABIAN LAZO |
+| 17 | PUPPI'S HUSBAND | 3,6 | IVAN MONASTEROLO |
 | 1 | CAHUEL WIN | – | GONZALO DAMIAN BORDA |
 | 2 | STAY TUNE | – | FRANCISCO LEANDRO FERNANDES GONC |
 | 3 | NEAT COLT | – | JUAN CRUZ VILLAGRA |
-| 4 | CHARM | – | MARTIN JAVIER VALLE |
 | 5 | HONEST BOY | – | ADRIAN MAXIMILIANO GIANNETTI |
 | 6 | CAZADOR DE ARECO | – | BRIAN RODRIGO ENRIQUE |
 | 7 | PHANTON | – | KEVIN BANEGAS |
 | 8 | ORPEN AGAIN | – | PABLO DAMIAN CARRIZO |
 | 9 | VOTA BIEN | – | GUSTAVO EMILIANO CALVENTE |
-| 10 | OLYMPIC OLYMPIC | – | HECTOR FABIAN LAZO |
 | 11 | GORDIANUS | – | CRISTIAN ERNESTO VELAZQUEZ |
 | 12 | CAMADIGATO | – | ACEDENIR GULART |
 | 13 | AKI | – | JUAN PABLO PAOLONI |
 | 14 | THE GLADIATOR'S HAT | – | EDUARDO ORTEGA PAVON |
 | 15 | DEL REAL | – | CARLOS GUSTAVO TRUJILLO CRISOSTO |
 | 16 | RIO CLARO | – | RODRIGO DANIEL BASCUNAN |
-| 17 | PUPPI'S HUSBAND | – | IVAN MONASTEROLO |
 | 18 | EQUAL MOSTAZA | – | JUAN CARLOS NORIEGA |
 | 19 | GIANNINO | – | LUCAS FRANCISCO GONZALEZ |
 | 20 | MOZO DE BAR | – | WILLIAM PEREYRA |
