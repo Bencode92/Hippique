@@ -13,11 +13,11 @@
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
 | 2 | ACTIVITY | 1,1 | P LOPEZ | –/–/–/– |
-| 6 | LEO'S ROCKET | 20 | D A HERRERA | –/–/–/– |
+| 6 | LEO'S ROCKET | 21 | D A HERRERA | –/–/–/– |
+| 5 | MEGA DON | 31 | E PEREZ | –/–/–/– |
 | 1 | VALUE INTHE CLOUDS | – | J SANTOS | 245/–/–/– |
 | 3 | MESSAGEFROMTHEKING | – | J M RIOS | –/–/–/– |
 | 4 | LODATO | – | M A VASQUEZ | –/–/–/– |
-| 5 | MEGA DON | – | E PEREZ | –/–/–/– |
 | 7 | FREEDOM STREET | – | J E MORELOS | –/–/–/– |
 | 8 | CHALKY WHITE | – | Y TORRES | –/–/–/– |
 | 9 | BERNARDO'S LEGACY | – | M GUTIERREZ | –/–/–/– |
@@ -29,12 +29,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 2 | SU WIN | 2,9 | R ROJAS |
-| 5 | DUBOFF | 2,9 | P LOPEZ |
-| 6 | COME ON TEESHA | 2,9 | M A VASQUEZ |
-| 4 | LUCY'S COOKIE | 14 | F PRAT |
-| 3 | GREENFIELD COUGAR | 29 | D A HERRERA |
-| 1 | BAD GAL PARTY | – | T GAFFALIONE |
+| 2 | SU WIN | 3 | R ROJAS |
+| 5 | DUBOFF | 3 | P LOPEZ |
+| 6 | COME ON TEESHA | 3 | M A VASQUEZ |
+| 1 | BAD GAL PARTY | 15 | T GAFFALIONE |
+| 4 | LUCY'S COOKIE | 15 | F PRAT |
+| 3 | GREENFIELD COUGAR | 30 | D A HERRERA |
 
 ### 3. MAIDEN CLAIMING 1700
 
@@ -56,11 +56,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | ZOZAN | 1,2 | F VASQUEZ, JR. | –/–/–/– |
-| 6 | SPY NOVEL | 7,4 | M A VASQUEZ | –/–/–/– |
-| 8 | KHOPESH | 7,4 | M MENESES | –/–/–/– |
-| 4 | RICHEZTOO | 14 | L REYES | –/–/–/– |
-| 1 | ROGER THAT DANA | – | P LOPEZ | –/–/–/– |
+| 2 | ZOZAN | 1,5 | F VASQUEZ, JR. | –/–/–/– |
+| 1 | ROGER THAT DANA | 4,3 | P LOPEZ | –/–/–/– |
+| 6 | SPY NOVEL | 9,3 | M A VASQUEZ | –/–/–/– |
+| 8 | KHOPESH | 9,3 | M MENESES | –/–/–/– |
+| 4 | RICHEZTOO | 18 | L REYES | –/–/–/– |
 | 3 | EXCUSES | – | J M RIOS | –/–/–/– |
 | 5 | OTHER LEVEL | – | J SANTOS | 245/–/–/– |
 | 7 | SWASHBUCKLE | – | J OCASIO | –/–/–/– |
@@ -100,8 +100,8 @@
 |--:|:--|--:|:--|
 | 1 | NO PRESSURE | 1,1 | J CASTELLANO |
 | 6 | TURF STAR | 11 | C GIL |
-| 7 | CONDUCTED | 16 | L SAEZ |
-| 2 | BEHOLD THE KING | 66 | D A HERRERA |
+| 7 | CONDUCTED | 11 | L SAEZ |
+| 2 | BEHOLD THE KING | 68 | D A HERRERA |
 | 3 | EPIC HORSEPOWER | – | J R VELAZQUEZ |
 | 4 | REDLAND REBELS | – | T GAFFALIONE |
 | 5 | TRELAWNY | – | J E MORELOS |
@@ -129,7 +129,7 @@
 |--:|:--|--:|:--|
 | 3 | BLACK MOUNTAIN | 1,1 | L SAEZ |
 | 6 | DAKOTAH BLUE | 11 | T GAFFALIONE |
-| 7 | BAYOU BRIGID | 66 | D A HERRERA |
+| 7 | BAYOU BRIGID | 68 | D A HERRERA |
 | 1 | HAUTE DIVA | – | M GUTIERREZ |
 | 2 | SUPER SIENNA | – | J R VELAZQUEZ |
 | 4 | MIA FAMILIA | – | L REYES |
