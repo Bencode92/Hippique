@@ -12,38 +12,38 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 12 | OLYMPIA AMERICA | 2,6 | N. ENSCH |
-| 5 | ON MY OWN | 6,7 | T. LE BELLER |
-| 10 | O'HARA DU BOCAGE | 8,4 | ALEXANDRE BODIN |
-| 8 | OSCAR DU BOIS | 10 | D. BEKAERT |
-| 6 | OSHIMO | 11 | B. MARIE |
-| 1 | ODILLIA DU CAMPUS | 12 | CH. MARTENS |
-| 9 | OPTIMISTE MAJ | 16 | M. GRASSET |
-| 2 | OFFWEGO | 26 | G. TUGEND |
-| 3 | ONLY BUY FLAC | 26 | D. BROUWER |
-| 7 | OKANAGAN | 26 | F. TUGEND |
-| 11 | OPTIMUS | 26 | H. CHAUVE-LAFFAY |
-| 4 | OVNI DE LA COTE | 44 | L. GOETZ |
+| 12 | OLYMPIA AMERICA | 3,8 | N. ENSCH |
+| 6 | OSHIMO | 4,3 | B. MARIE |
+| 5 | ON MY OWN | 4,4 | T. LE BELLER |
+| 1 | ODILLIA DU CAMPUS | 5 | CH. MARTENS |
+| 10 | O'HARA DU BOCAGE | 17 | ALEXANDRE BODIN |
+| 3 | ONLY BUY FLAC | 19 | D. BROUWER |
+| 8 | OSCAR DU BOIS | 35 | D. BEKAERT |
+| 4 | OVNI DE LA COTE | 45 | L. GOETZ |
+| 2 | OFFWEGO | 49 | G. TUGEND |
+| 7 | OKANAGAN | 56 | F. TUGEND |
+| 9 | OPTIMISTE MAJ | 71 | M. GRASSET |
+| 11 | OPTIMUS | 81 | H. CHAUVE-LAFFAY |
 
 ### 2. PRIX HAMSTER DORE
 
-*17h45 · attelé · 2925 m · 13 partants · cotes de l'extraction*
+*17h47 · attelé · 2925 m · 13 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 2 | JOYAU DU VIVIER | 2,3 | Mme B. GUENET |
-| 7 | KRUNCH BOCNEUF | 3,1 | Mlle G. AMBROGIO |
-| 13 | KOOL CRISTAL | 7,6 | Mlle S. BLANCHETIERE |
-| 4 | KISS ME JIVE | 19 | Mlle K. FRESNEAU |
-| 6 | KOBALT APPLE | 19 | Mlle B. GRIFT |
-| 8 | IBERNATUS | 38 | Mlle S. OYER |
-| 14 | HARMONICA | 38 | H. LAKHRISSI |
-| 3 | JERELDA | 47 | D. THOMAS |
-| 15 | IDOCTRO DE HOUELLE | 47 | L. DE NEVE |
-| 5 | JEU DE PARME | 63 | Mlle V. BRAUN |
-| 9 | JIRENZO | 63 | L. DE GROOTE |
-| 16 | IL PRESIDENTE | 63 | D. RAFFINI |
-| 12 | JONQUILLETE CREPIN | 95 | TH. CLAIRET |
+| 7 | KRUNCH BOCNEUF | 2,7 | Mlle G. AMBROGIO |
+| 2 | JOYAU DU VIVIER | 4,1 | Mme B. GUENET |
+| 13 | KOOL CRISTAL | 4,8 | Mlle S. BLANCHETIERE |
+| 6 | KOBALT APPLE | 13 | Mlle B. GRIFT |
+| 4 | KISS ME JIVE | 14 | Mlle K. FRESNEAU |
+| 14 | HARMONICA | 16 | H. LAKHRISSI |
+| 9 | JIRENZO | 29 | L. DE GROOTE |
+| 8 | IBERNATUS | 35 | Mlle S. OYER |
+| 5 | JEU DE PARME | 96 | Mlle V. BRAUN |
+| 3 | JERELDA | 98 | D. THOMAS |
+| 15 | IDOCTRO DE HOUELLE | 112 | L. DE NEVE |
+| 16 | IL PRESIDENTE | 118 | S. HOSTE |
+| 12 | JONQUILLETE CREPIN | 131 | TH. CLAIRET |
 
 ### 3. PRIX DES RENNES
 
@@ -51,126 +51,126 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 7 | NENESSE PECE | 3,9 | ALEXANDRE BODIN |
-| 6 | NAZZARENO | 5,3 | D. BROUWER |
-| 3 | NIMITZ D'HERIPRE | 6,9 | PIERRICK LE MOEL |
-| 12 | NOUMIA D'EM | 9,3 | T. LE BELLER |
-| 4 | NOT A BAD DEAL | 9,9 | D. BEKAERT |
-| 13 | NEUVILLOISE | 19 | B. MARIE |
-| 5 | NIKI DU GOUTIER | 22 | N. ENSCH |
-| 8 | NICKEL CHROME | 22 | S. CINGLAND |
-| 9 | NOLANN DES AGETS | 26 | CL. MATHE |
-| 10 | NIRVANA D'HERMES | 26 | S. STEFANO |
-| 1 | NEPTUNE DES ARRIS | 31 | N. CORMY |
-| 2 | NOUMEA D'AMOUR | 31 | L. GOETZ |
-| 15 | NINA ERA | 31 | M. CINIER |
-| 16 | NAPOLEON DE GOUYE | 31 | D. DESBORDES |
-| 14 | NEBRASKA TORNADO | 159 | R. BOUVIER |
+| 7 | NENESSE PECE | 2,9 | ALEXANDRE BODIN |
+| 6 | NAZZARENO | 3,7 | D. BROUWER |
+| 12 | NOUMIA D'EM | 5,1 | T. LE BELLER |
+| 2 | NOUMEA D'AMOUR | 13 | L. GOETZ |
+| 4 | NOT A BAD DEAL | 14 | D. BEKAERT |
+| 5 | NIKI DU GOUTIER | 21 | N. ENSCH |
+| 10 | NIRVANA D'HERMES | 28 | S. STEFANO |
+| 1 | NEPTUNE DES ARRIS | 36 | N. CORMY |
+| 3 | NIMITZ D'HERIPRE | 41 | PIERRICK LE MOEL |
+| 13 | NEUVILLOISE | 45 | B. MARIE |
+| 8 | NICKEL CHROME | 54 | S. CINGLAND |
+| 14 | NEBRASKA TORNADO | 123 | R. BOUVIER |
+| 16 | NAPOLEON DE GOUYE | 158 | D. DESBORDES |
+| 15 | NINA ERA | 211 | M. CINIER |
+| 9 | NOLANN DES AGETS | 402 | CL. MATHE |
 
 ### 4. PRIX VISA INFINITE CLUB (PRIX VARENNE)
 
-*18h44 · attelé · 2150 m · 16 partants · cotes de l'extraction*
+*18h56 · attelé · 2150 m · 16 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 6 | JOJOBA DE QUERAY | 3,1 | F. CORBINEAU |
-| 5 | JASON | 4,8 | N. ENSCH |
-| 1 | COOL KRONOS | 7,1 | CH. MARTENS |
-| 7 | JOLIVERT DU GERS | 8,7 | D. BEKAERT |
-| 10 | IPALIO | 12 | P. VERCRUYSSE |
-| 2 | GREAT DANCER | 15 | N. PACHA |
-| 12 | IRIS FROM | 30 | J.CH. FERON |
-| 16 | JINGLE LOVER | 30 | S. STEFANO |
-| 15 | HONEY KING | 33 | M. IZZO |
-| 3 | HEYDAY | 39 | R. BOUVIER |
-| 4 | IQUEM D'AMER | 39 | E. BRIAND |
-| 14 | HAJIME | 42 | PIERRICK LE MOEL |
-| 8 | HORS BORD | 71 | F. NEIRINCK |
-| 9 | NEO TURBO | 71 | D. BROUWER |
-| 11 | IMPERATRICE VITELA | 143 | C. TOUSSAINT |
-| 13 | JOOST D'OLERON | 429 | J. CORBANIE |
+| 5 | JASON | 2,6 | N. ENSCH |
+| 6 | JOJOBA DE QUERAY | 4,2 | F. CORBINEAU |
+| 1 | COOL KRONOS | 7,9 | CH. MARTENS |
+| 7 | JOLIVERT DU GERS | 10 | D. BEKAERT |
+| 3 | HEYDAY | 10 | R. BOUVIER |
+| 16 | JINGLE LOVER | 19 | S. STEFANO |
+| 2 | GREAT DANCER | 21 | N. PACHA |
+| 8 | HORS BORD | 44 | F. NEIRINCK |
+| 9 | NEO TURBO | 53 | D. BROUWER |
+| 10 | IPALIO | 70 | P. VERCRUYSSE |
+| 14 | HAJIME | 71 | PIERRICK LE MOEL |
+| 15 | HONEY KING | 130 | M. IZZO |
+| 4 | IQUEM D'AMER | 139 | E. BRIAND |
+| 12 | IRIS FROM | 177 | J.CH. FERON |
+| 11 | IMPERATRICE VITELA | 194 | C. TOUSSAINT |
+| 13 | JOOST D'OLERON | 374 | J. CORBANIE |
 
 ### 5. PRIX FLORESTAN
 
-*19h18 · attelé · 2925 m · 13 partants · cotes de l'extraction*
+*19h30 · attelé · 2925 m · 13 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 8 | ILLICO DU BISET | 3,7 | M. CINIER |
-| 4 | HARLEM DE L'ITON | 3,8 | J.CH. SOREL |
-| 6 | IDEFIX DHELPA | 8,6 | D. BEKAERT |
-| 7 | IL MAGNIFICO | 9,3 | L. GOETZ |
-| 10 | ITONO DE MILLAC | 10 | TH. BRIAND |
-| 3 | INSTINCT D'AUTHISE | 11 | N. PACHA |
-| 11 | HAPPY LYL | 20 | S. CINGLAND |
-| 9 | I LOVE IGNY | 28 | TH. GOUT |
-| 13 | HALTESS GRIFF | 32 | ALEXANDRE BODIN |
-| 12 | HARING OKINA | 37 | CH. MARTENS |
-| 2 | GO CHICAGO | 44 | J.CH. FERON |
-| 5 | I AM EAGLE | 44 | N. ENSCH |
-| 1 | INES DE MAJEAN | 74 | D. BROUWER |
+| 6 | IDEFIX DHELPA | 3,5 | D. BEKAERT |
+| 7 | IL MAGNIFICO | 5,2 | L. GOETZ |
+| 10 | ITONO DE MILLAC | 7,1 | TH. BRIAND |
+| 4 | HARLEM DE L'ITON | 7,1 | J.CH. SOREL |
+| 12 | HARING OKINA | 7,8 | CH. MARTENS |
+| 8 | ILLICO DU BISET | 10 | M. CINIER |
+| 3 | INSTINCT D'AUTHISE | 15 | N. PACHA |
+| 11 | HAPPY LYL | 34 | S. CINGLAND |
+| 5 | I AM EAGLE | 60 | N. ENSCH |
+| 1 | INES DE MAJEAN | 64 | D. BROUWER |
+| 9 | I LOVE IGNY | 66 | TH. GOUT |
+| 2 | GO CHICAGO | 97 | J.CH. FERON |
+| 13 | HALTESS GRIFF | 145 | ALEXANDRE BODIN |
 
 ### 6. PRIX BOLD EAGLE
 
-*19h50 · attelé · 2150 m · 14 partants · cotes de l'extraction*
+*20h00 · attelé · 2150 m · 14 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 10 | KYSKO DE FAEL | 4,7 | TH. BRIAND |
-| 5 | KLEMS DE JAVIE | 4,9 | D. BEKAERT |
-| 13 | KALAGA DU CADRAN | 6,2 | M. GRASSET |
-| 9 | KING HEUVELLAND | 7,6 | D. BROUWER |
-| 1 | KAZAR | 9,9 | N. PACHA |
-| 12 | KALGARY | 15 | N. ENSCH |
-| 7 | KATIM DU GOUTIER | 16 | J.CH. FERON |
-| 3 | KEPI DU HOME | 18 | M. CINIER |
-| 4 | KING CRIMSON | 18 | L. GOETZ |
-| 11 | KING CASH CEKE | 21 | CH. MARTENS |
-| 2 | KELYO DU SOLNAN | 56 | J.J. BELLEVEAUX |
-| 6 | KOOL GEORGES | 56 | N. MORTAGNE |
-| 8 | KATSUMOTO | 84 | PIERRICK LE MOEL |
-| 14 | KATMAI | 169 | TH. GOUT |
+| 5 | KLEMS DE JAVIE | 2,8 | D. BEKAERT |
+| 9 | KING HEUVELLAND | 6 | D. BROUWER |
+| 10 | KYSKO DE FAEL | 6,9 | TH. BRIAND |
+| 4 | KING CRIMSON | 8 | L. GOETZ |
+| 13 | KALAGA DU CADRAN | 9 | M. GRASSET |
+| 6 | KOOL GEORGES | 19 | N. MORTAGNE |
+| 1 | KAZAR | 21 | N. PACHA |
+| 7 | KATIM DU GOUTIER | 30 | J.CH. FERON |
+| 3 | KEPI DU HOME | 36 | M. CINIER |
+| 12 | KALGARY | 38 | N. ENSCH |
+| 8 | KATSUMOTO | 54 | PIERRICK LE MOEL |
+| 11 | KING CASH CEKE | 57 | CH. MARTENS |
+| 14 | KATMAI | 106 | TH. GOUT |
+| 2 | KELYO DU SOLNAN | 256 | J.J. BELLEVEAUX |
 
 ### 7. PRIX CADENCE (PRIX JARIOLAIN)
 
-*20h20 · attelé · 2925 m · 14 partants · cotes de l'extraction*
+*20h34 · attelé · 2925 m · 14 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 13 | LOVER MAUZUN | 2,4 | H. CHAUVE-LAFFAY |
-| 14 | LARA CROFT | 6,4 | TH. BRIAND |
-| 10 | MIDNIGHT EXPRESS | 7,4 | N. ENSCH |
-| 9 | LOGAN JIEL | 10 | G. TUGEND |
-| 7 | LOOK D'HERMES | 12 | S. STEFANO |
-| 8 | LAKARA | 14 | J.CH. FERON |
-| 4 | LA VIE EST BELLE | 21 | P. VERCRUYSSE |
-| 11 | LORKY RED | 21 | L. GOETZ |
-| 6 | LASKO DES FORGES | 29 | N. MORTAGNE |
-| 12 | LUTECIA ELLIS | 37 | R. BOUVIER |
-| 2 | LOOKING SIXTY ONE | 74 | D. BEKAERT |
-| 3 | MISTRAL LOMIG | 74 | TH. GOUT |
-| 5 | LOTHBROCK | 74 | PIERRICK LE MOEL |
-| 1 | MEMORY STAR ELGE | – | B. GOETZ |
+| 11 | LORKY RED | 3,6 | L. GOETZ |
+| 10 | MIDNIGHT EXPRESS | 3,8 | N. ENSCH |
+| 14 | LARA CROFT | 4 | TH. BRIAND |
+| 13 | LOVER MAUZUN | 13 | H. CHAUVE-LAFFAY |
+| 4 | LA VIE EST BELLE | 15 | P. VERCRUYSSE |
+| 7 | LOOK D'HERMES | 17 | S. STEFANO |
+| 3 | MISTRAL LOMIG | 21 | TH. GOUT |
+| 8 | LAKARA | 29 | J.CH. FERON |
+| 9 | LOGAN JIEL | 41 | G. TUGEND |
+| 12 | LUTECIA ELLIS | 55 | R. BOUVIER |
+| 2 | LOOKING SIXTY ONE | 93 | D. BEKAERT |
+| 6 | LASKO DES FORGES | 125 | N. MORTAGNE |
+| 1 | MEMORY STAR ELGE | 130 | B. GOETZ |
+| 5 | LOTHBROCK | 191 | PIERRICK LE MOEL |
 
 ### 8. PRIX FORTUNATO II
 
-*20h45 · attelé · 2150 m · 16 partants · cotes de l'extraction*
+*21h02 · attelé · 2150 m · 16 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 16 | MOJITO DE BANVILLE | 2,7 | N. ENSCH |
-| 4 | MINK BOKO | 3,6 | D. BROUWER |
+| 4 | MINK BOKO | 2,1 | D. BROUWER |
+| 2 | MYSTERE DE L'AVRE | 5,4 | F. TUGEND |
+| 8 | MA LIBERTE | 9,8 | ALEXANDRE BODIN |
+| 11 | MARC AURELE | 10 | T. LE BELLER |
 | 6 | MERIDA DU GRANIT | 12 | TH. BRIAND |
-| 8 | MA LIBERTE | 13 | ALEXANDRE BODIN |
-| 13 | MISS DE LA COTE | 16 | L. GOETZ |
-| 7 | MYRTILLE MARBOULA | 21 | B. MARIE |
-| 11 | MARC AURELE | 21 | T. LE BELLER |
-| 3 | MISS LOULOU | 23 | H. CHAUVE-LAFFAY |
-| 2 | MYSTERE DE L'AVRE | 30 | F. TUGEND |
-| 15 | MEYOU DU CAMPUS | 30 | CH. MARTENS |
-| 1 | MANZANA ERA | 39 | PIERRICK LE MOEL |
-| 5 | MAESTRIA GALAA | 55 | F. NEIRINCK |
-| 10 | MANHATTAN ROUSSAC | 55 | N. PACHA |
+| 3 | MISS LOULOU | 19 | H. CHAUVE-LAFFAY |
+| 13 | MISS DE LA COTE | 23 | L. GOETZ |
+| 7 | MYRTILLE MARBOULA | 30 | B. MARIE |
+| 16 | MOJITO DE BANVILLE | 38 | N. ENSCH |
+| 15 | MEYOU DU CAMPUS | 59 | CH. MARTENS |
+| 1 | MANZANA ERA | 63 | PIERRICK LE MOEL |
+| 14 | MIGUEL DU CHERISAY | 115 | G. TUGEND |
 | 9 | MADE IN CARLESS | 139 | N. MORTAGNE |
-| 14 | MIGUEL DU CHERISAY | 139 | G. TUGEND |
-| 12 | MONEY AIMEF | 278 | R. BOUVIER |
+| 5 | MAESTRIA GALAA | 142 | F. NEIRINCK |
+| 10 | MANHATTAN ROUSSAC | 148 | N. PACHA |
+| 12 | MONEY AIMEF | 199 | R. BOUVIER |
