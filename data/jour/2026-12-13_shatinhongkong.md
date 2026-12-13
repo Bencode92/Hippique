@@ -108,20 +108,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 14 | PACKING SMART | 3 | PURTON Z. |
-| 6 | KA YING LIGHTNING | 5 | ATZENI A. |
-| 5 | GALACTIC VOYAGE | 7,5 | MCMONAGLE D.B. |
-| 11 | PAPAYA BROSE | 8,2 | MOREIRA J. |
-| 3 | PAKISTAN LEGACY | 11 | BARZALONA M. |
-| 1 | SWIFT ASCEND | 12 | MCDONALD J. |
-| 2 | CIRCUIT GRAND SLAM | 16 | WONG P.N. |
-| 4 | BURMA STAR | 20 | ORMAN J. |
-| 13 | INVINCIBLE STEED | 22 | HO C.Y. |
-| 10 | GLORYSPEED | 35 | TEETAN K. |
-| 7 | FULL METAL | 42 | CHAU C.L. |
-| 8 | STRAIGHT TO GLORY | 64 | LEUNG K.C. |
-| 9 | LUCKY PLANET | 67 | YEUNG M.L. |
-| 12 | HIRO LEGEND | 80 | GUYON M. |
+| 14 | PACKING SMART | 2,5 | PURTON Z. |
+| 6 | KA YING LIGHTNING | 3,8 | ATZENI A. |
+| 11 | PAPAYA BROSE | 7,6 | MOREIRA J. |
+| 3 | PAKISTAN LEGACY | 10 | BARZALONA M. |
+| 5 | GALACTIC VOYAGE | 12 | MCMONAGLE D.B. |
+| 1 | SWIFT ASCEND | 16 | MCDONALD J. |
+| 4 | BURMA STAR | 21 | ORMAN J. |
+| 2 | CIRCUIT GRAND SLAM | 28 | WONG P.N. |
+| 13 | INVINCIBLE STEED | 33 | HO C.Y. |
+| 10 | GLORYSPEED | 48 | TEETAN K. |
+| 7 | FULL METAL | 55 | CHAU C.L. |
+| 9 | LUCKY PLANET | 107 | YEUNG M.L. |
+| 8 | STRAIGHT TO GLORY | 114 | LEUNG K.C. |
+| 12 | HIRO LEGEND | 124 | GUYON M. |
 
 ### 10. HIGHLAND REEL HANDICAP
 
@@ -129,17 +129,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | HOT DELIGHT | 3,4 | PURTON Z. | –/–/–/– |
-| 4 | BEAUTY BOLT | 5,8 | ATZENI A. | –/–/–/– |
-| 11 | CIRCUIT CHAMPION | 8,3 | WONG E.C.W. | –/–/–/– |
-| 14 | SOLID STATE | 10 | BADEL A. | –/–/–/– |
-| 9 | AEROINVINCIBLE | 11 | OSBORNE S. | –/–/–/– |
-| 8 | SALON S | 12 | POON M.F. | –/–/–/– |
-| 13 | GRAND EAGLE | 13 | WILLIAMS C. | –/–/–/– |
-| 1 | KA YING ATTACK | 18 | CHAU C.L. | –/–/–/– |
-| 6 | AERIS NOVA | 18 | LEUNG K.C. | –/–/–/– |
-| 7 | DANDY LION | 23 | DOYLE H. | –/–/–/– |
-| 2 | TOMODACHI KOKOROE | 28 | MCMONAGLE D.B. | –/–/–/– |
-| 3 | STORM RIDER | 28 | RYAN R. | –/–/–/– |
-| 10 | BEAUTY ALLIANCE | 39 | YEUNG M.L. | –/–/–/– |
-| 12 | VICTORY SKY | 39 | TEETAN K. | –/–/–/– |
+| 5 | HOT DELIGHT | 3,3 | PURTON Z. | –/–/–/– |
+| 11 | CIRCUIT CHAMPION | 5,1 | WONG E.C.W. | –/–/–/– |
+| 14 | SOLID STATE | 5,2 | BADEL A. | –/–/–/– |
+| 8 | SALON S | 7,5 | POON M.F. | –/–/–/– |
+| 4 | BEAUTY BOLT | 7,6 | ATZENI A. | –/–/–/– |
+| 9 | AEROINVINCIBLE | 16 | OSBORNE S. | –/–/–/– |
+| 6 | AERIS NOVA | 19 | LEUNG K.C. | –/–/–/– |
+| 1 | KA YING ATTACK | 24 | CHAU C.L. | –/–/–/– |
+| 13 | GRAND EAGLE | 26 | WILLIAMS C. | –/–/–/– |
+| 3 | STORM RIDER | 48 | RYAN R. | –/–/–/– |
+| 7 | DANDY LION | 72 | DOYLE H. | –/–/–/– |
+| 2 | TOMODACHI KOKOROE | 76 | MCMONAGLE D.B. | –/–/–/– |
+| 12 | VICTORY SKY | 82 | TEETAN K. | –/–/–/– |
+| 10 | BEAUTY ALLIANCE | 103 | YEUNG M.L. | –/–/–/– |
