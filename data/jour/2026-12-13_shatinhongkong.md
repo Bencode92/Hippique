@@ -57,8 +57,8 @@
 | 14 | COME FAST FAY FAY | 39 | DOYLE H. |
 | 2 | BEAUTY CRESCENT | 54 | ATZENI A. |
 | 1 | SOVEREIGN FUND | 57 | TEETAN K. |
-| 8 | ROMANTIC GLADIATOR | 71 | MCDONALD J. |
 | 10 | THE AUSPICIOUS | 71 | OSBORNE S. |
+| 8 | ROMANTIC GLADIATOR | 71 | MCDONALD J. |
 | 13 | WROTE A NEW PAGE | 134 | MO H.T. |
 
 ### 7. THE LONGINES HONG KONG MILE
@@ -88,19 +88,19 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | ZAYDANN | 5,1 | BARZALONA M. | –/–/–/1 |
-| 4 | SIR DELIUS | 5,7 | WILLIAMS C. | –/–/–/– |
-| 13 | MINNIE HAUK | 6,1 | MOORE R. | –/–/–/435 |
-| 2 | MAP OF STARS | 6,2 | DOYLE J. | –/–/–/8 |
-| 1 | ALMAQAM | 10 | SHOEMARK K. | –/–/–/510 |
-| 9 | STORMY GROVE | 10 | MCMONAGLE D.B. | –/–/–/– |
-| 11 | MASSIVE SOVEREIGN | 10 | PURTON Z. | –/–/–/– |
-| 10 | SILVERY BREEZE | 19 | FERRARIS L. | –/–/–/– |
-| 6 | DUREZZA | 21 | MOREIRA J. | –/–/–/5078 |
-| 3 | VOYAGE BUBBLE | 22 | GUYON M. | –/–/–/– |
-| 7 | GIOVANNI | 26 | MCDONALD J. | –/–/–/– |
-| 8 | DOCKLANDS | 32 | MURPHY O. | 124/–/–/422 |
-| 12 | ASK EDINBURGH | 48 | IWATA Y. | –/–/–/– |
+| 2 | MAP OF STARS | 5,2 | DOYLE J. | –/–/–/8 |
+| 13 | MINNIE HAUK | 6 | MOORE R. | –/–/–/435 |
+| 1 | ALMAQAM | 6,9 | SHOEMARK K. | –/–/–/510 |
+| 5 | ZAYDANN | 7,4 | BARZALONA M. | –/–/–/1 |
+| 4 | SIR DELIUS | 8 | WILLIAMS C. | –/–/–/– |
+| 9 | STORMY GROVE | 12 | MCMONAGLE D.B. | –/–/–/– |
+| 7 | GIOVANNI | 12 | MCDONALD J. | –/–/–/– |
+| 8 | DOCKLANDS | 13 | MURPHY O. | 124/–/–/422 |
+| 6 | DUREZZA | 15 | MOREIRA J. | –/–/–/5078 |
+| 11 | MASSIVE SOVEREIGN | 19 | PURTON Z. | –/–/–/– |
+| 10 | SILVERY BREEZE | 26 | FERRARIS L. | –/–/–/– |
+| 3 | VOYAGE BUBBLE | 27 | GUYON M. | –/–/–/– |
+| 12 | ASK EDINBURGH | 62 | IWATA Y. | –/–/–/– |
 
 ### 9. SNOW FAIRY HANDICAP
 
@@ -108,20 +108,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 14 | PACKING SMART | 2,7 | PURTON Z. |
-| 6 | KA YING LIGHTNING | 5,5 | ATZENI A. |
-| 5 | GALACTIC VOYAGE | 7,8 | MCMONAGLE D.B. |
-| 11 | PAPAYA BROSE | 9,5 | MOREIRA J. |
-| 1 | SWIFT ASCEND | 13 | MCDONALD J. |
-| 3 | PAKISTAN LEGACY | 13 | BARZALONA M. |
+| 14 | PACKING SMART | 3 | PURTON Z. |
+| 6 | KA YING LIGHTNING | 5 | ATZENI A. |
+| 5 | GALACTIC VOYAGE | 7,5 | MCMONAGLE D.B. |
+| 11 | PAPAYA BROSE | 8,2 | MOREIRA J. |
+| 3 | PAKISTAN LEGACY | 11 | BARZALONA M. |
+| 1 | SWIFT ASCEND | 12 | MCDONALD J. |
 | 2 | CIRCUIT GRAND SLAM | 16 | WONG P.N. |
-| 4 | BURMA STAR | 16 | ORMAN J. |
-| 13 | INVINCIBLE STEED | 21 | HO C.Y. |
-| 10 | GLORYSPEED | 32 | TEETAN K. |
-| 7 | FULL METAL | 36 | CHAU C.L. |
-| 9 | LUCKY PLANET | 49 | YEUNG M.L. |
-| 8 | STRAIGHT TO GLORY | 51 | LEUNG K.C. |
-| 12 | HIRO LEGEND | 66 | GUYON M. |
+| 4 | BURMA STAR | 20 | ORMAN J. |
+| 13 | INVINCIBLE STEED | 22 | HO C.Y. |
+| 10 | GLORYSPEED | 35 | TEETAN K. |
+| 7 | FULL METAL | 42 | CHAU C.L. |
+| 8 | STRAIGHT TO GLORY | 64 | LEUNG K.C. |
+| 9 | LUCKY PLANET | 67 | YEUNG M.L. |
+| 12 | HIRO LEGEND | 80 | GUYON M. |
 
 ### 10. HIGHLAND REEL HANDICAP
 
@@ -129,17 +129,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | HOT DELIGHT | 3,3 | PURTON Z. | –/–/–/– |
-| 4 | BEAUTY BOLT | 6,9 | ATZENI A. | –/–/–/– |
-| 11 | CIRCUIT CHAMPION | 7,8 | WONG E.C.W. | –/–/–/– |
+| 5 | HOT DELIGHT | 3,4 | PURTON Z. | –/–/–/– |
+| 4 | BEAUTY BOLT | 5,8 | ATZENI A. | –/–/–/– |
+| 11 | CIRCUIT CHAMPION | 8,3 | WONG E.C.W. | –/–/–/– |
 | 14 | SOLID STATE | 10 | BADEL A. | –/–/–/– |
 | 9 | AEROINVINCIBLE | 11 | OSBORNE S. | –/–/–/– |
 | 8 | SALON S | 12 | POON M.F. | –/–/–/– |
-| 13 | GRAND EAGLE | 12 | WILLIAMS C. | –/–/–/– |
+| 13 | GRAND EAGLE | 13 | WILLIAMS C. | –/–/–/– |
 | 1 | KA YING ATTACK | 18 | CHAU C.L. | –/–/–/– |
 | 6 | AERIS NOVA | 18 | LEUNG K.C. | –/–/–/– |
-| 7 | DANDY LION | 22 | DOYLE H. | –/–/–/– |
+| 7 | DANDY LION | 23 | DOYLE H. | –/–/–/– |
+| 2 | TOMODACHI KOKOROE | 28 | MCMONAGLE D.B. | –/–/–/– |
 | 3 | STORM RIDER | 28 | RYAN R. | –/–/–/– |
-| 2 | TOMODACHI KOKOROE | 30 | MCMONAGLE D.B. | –/–/–/– |
-| 12 | VICTORY SKY | 36 | TEETAN K. | –/–/–/– |
-| 10 | BEAUTY ALLIANCE | 37 | YEUNG M.L. | –/–/–/– |
+| 10 | BEAUTY ALLIANCE | 39 | YEUNG M.L. | –/–/–/– |
+| 12 | VICTORY SKY | 39 | TEETAN K. | –/–/–/– |
