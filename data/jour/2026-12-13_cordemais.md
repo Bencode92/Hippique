@@ -1,8 +1,8 @@
 # CORDEMAIS — 13/12/2026
 
-9 courses.
+9 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,20 +12,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NAYATIKI | – | A.A. CHAVATTE |
-| 2 | NOTRECOEUR DE DYPP | – | S. TRIBOURDEAU |
-| 3 | NETFLIX DU LOISIR | – | N. PICARD |
-| 4 | NILADO BELLO | – | H. MARIE |
-| 5 | NEVADA DE VIETTE | – | J. GROIZEAU |
-| 6 | NGOLO | – | G. BEAUFILS |
+| 13 | NO LIMIT HAUFOR | 3,1 | P. SORAIS |
+| 10 | NIRVANA BAM | 5,9 | MARTIAL VIEL |
+| 12 | NOUVEAU MAYENNAIS | 9,3 | A. ANGOT |
+| 14 | NOPORTO DE HOUELLE | 9,3 | P. TIJOU |
+| 11 | NEGRESCO | 10 | M. HERRAULT |
+| 1 | NAYATIKI | 13 | A.A. CHAVATTE |
+| 4 | NILADO BELLO | 16 | H. MARIE |
+| 6 | NGOLO | 16 | G. BEAUFILS |
+| 8 | NEXT VENESI | 16 | CL. FRECELLE |
+| 2 | NOTRECOEUR DE DYPP | 32 | S. TRIBOURDEAU |
+| 3 | NETFLIX DU LOISIR | 65 | N. PICARD |
+| 5 | NEVADA DE VIETTE | 65 | J. GROIZEAU |
+| 9 | NEWMAN DE REVE | 65 | A. POPOT |
 | 7 | NELSON DES VES | – | J. BESCHER |
-| 8 | NEXT VENESI | – | CL. FRECELLE |
-| 9 | NEWMAN DE REVE | – | A. POPOT |
-| 10 | NIRVANA BAM | – | MARTIAL VIEL |
-| 11 | NEGRESCO | – | M. HERRAULT |
-| 12 | NOUVEAU MAYENNAIS | – | A. ANGOT |
-| 13 | NO LIMIT HAUFOR | – | P. SORAIS |
-| 14 | NOPORTO DE HOUELLE | – | P. TIJOU |
 
 ### 2. PRIX STE SACMI 44 (GR.A)
 
@@ -33,19 +33,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NATTY PERRINE | – | P.EDOUARD MARY |
-| 2 | NOISETTE D'ISSE | – | A. ANGOT |
+| 4 | NEW SHINING STAR | 3,4 | LEO ABRIVARD |
+| 7 | NIGHT BLUE SOLO | 3,9 | Y. DOUSSET |
+| 9 | NEPTUNE DU BUISSON | 4,5 | M. BARRE |
+| 8 | NIGHT OPAJELO | 6,8 | CH. CHALON |
+| 12 | NIKITA BOUM | 13 | P. SORAIS |
+| 1 | NATTY PERRINE | 27 | P.EDOUARD MARY |
+| 2 | NOISETTE D'ISSE | 27 | A. ANGOT |
+| 6 | NOORA DE CHENU | 27 | H. MARIE |
+| 13 | NYMPHE PHIL | 27 | JEROME DAVID |
 | 3 | NOUCHKA DU HIDOUX | – | L. BAUDOUIN |
-| 4 | NEW SHINING STAR | – | LEO ABRIVARD |
 | 5 | NEORINE DE GUEZ | – | TH. RADOUX |
-| 6 | NOORA DE CHENU | – | H. MARIE |
-| 7 | NIGHT BLUE SOLO | – | Y. DOUSSET |
-| 8 | NIGHT OPAJELO | – | CH. CHALON |
-| 9 | NEPTUNE DU BUISSON | – | M. BARRE |
 | 10 | NIGHTINGALE SEVEN | – | P. FERCHAUD |
 | 11 | NAOMI SAUTREUIL | – | S. GAUDARD |
-| 12 | NIKITA BOUM | – | P. SORAIS |
-| 13 | NYMPHE PHIL | – | JEROME DAVID |
 
 ### 3. PRIX TROPHY TOUR (GR.B)
 
@@ -53,17 +53,17 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NIRVANA STAR | – | H. SIONNEAU |
-| 2 | NONZA CASTELETS | – | CL. FRECELLE |
-| 3 | NAPOLI HAUFOR | – | A. GILLES |
-| 4 | NOBLESSE DE MADKER | – | A. MALLET |
-| 5 | NEVOILA DE HOUELLE | – | P. TIJOU |
-| 6 | NOBLESSE DES BAUX | – | CH. BOISNARD |
-| 7 | NONCHALANCE | – | M. LENDERS |
-| 8 | NAIS DE BELFONDS | – | JEROME DAVID |
-| 9 | NOVERA BELLA | – | T. OUVRIE |
-| 10 | NINA DU CHATELET | – | B. GROULT |
-| 11 | NORA DU RIED | – | L.G. RICHARD |
+| 9 | NOVERA BELLA | 2,4 | T. OUVRIE |
+| 11 | NORA DU RIED | 3,2 | L.G. RICHARD |
+| 2 | NONZA CASTELETS | 9,2 | CL. FRECELLE |
+| 5 | NEVOILA DE HOUELLE | 9,2 | P. TIJOU |
+| 10 | NINA DU CHATELET | 13 | B. GROULT |
+| 4 | NOBLESSE DE MADKER | 27 | A. MALLET |
+| 1 | NIRVANA STAR | 55 | H. SIONNEAU |
+| 3 | NAPOLI HAUFOR | 55 | A. GILLES |
+| 6 | NOBLESSE DES BAUX | 55 | CH. BOISNARD |
+| 7 | NONCHALANCE | 55 | M. LENDERS |
+| 8 | NAIS DE BELFONDS | 55 | JEROME DAVID |
 | 12 | NAYA LIGHT | – | G. BEAUFILS |
 | 13 | NOW LOVE BRESTOISE | – | J.M. BREHARD |
 
@@ -73,20 +73,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | LOULOU CHAFS | – | CL. FRECELLE |
+| 1 | LOULOU CHAFS | 5,9 | CL. FRECELLE |
+| 4 | LE FRENCH DU SCION | 5,9 | A. POPOT |
+| 5 | LEADER DE HOUELLE | 5,9 | N. PICARD |
+| 7 | LIZETTE DE VAU | 7,4 | A. ANGOT |
+| 10 | LAZZARO THE BEST | 9,9 | T. OUVRIE |
+| 14 | LADY SLAVE TEK | 9,9 | F. DESMIGNEUX |
+| 11 | LYNX DE BOMO | 14 | L. BAUDOUIN |
+| 12 | LINDFORD | 14 | G. LEMAITRE |
+| 13 | LUTIN DU LAYON | 14 | Mlle MATHILDE LEPAGE |
+| 3 | LUCKY BLUE | 29 | M. HERRAULT |
+| 6 | LEELOO MATCH | 29 | M. BARRE |
+| 9 | LORD EOLE | 29 | A. NAVEAU |
 | 2 | LYCOS D'OSMOZ | – | G. CHAVATTE |
-| 3 | LUCKY BLUE | – | M. HERRAULT |
-| 4 | LE FRENCH DU SCION | – | A. POPOT |
-| 5 | LEADER DE HOUELLE | – | N. PICARD |
-| 6 | LEELOO MATCH | – | M. BARRE |
-| 7 | LIZETTE DE VAU | – | A. ANGOT |
 | 8 | LEON SEVEN | – | J. LEBOUTEILLER |
-| 9 | LORD EOLE | – | A. NAVEAU |
-| 10 | LAZZARO THE BEST | – | T. OUVRIE |
-| 11 | LYNX DE BOMO | – | L. BAUDOUIN |
-| 12 | LINDFORD | – | G. LEMAITRE |
-| 13 | LUTIN DU LAYON | – | Mlle MATHILDE LEPAGE |
-| 14 | LADY SLAVE TEK | – | F. DESMIGNEUX |
 
 ### 5. PRIX ASSO DE LA GUERCHE DE BRETAGNE
 
@@ -94,20 +94,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MIA SAINT BAR | – | A. ANGOT |
-| 2 | MELODIE DES ARCS | – | CL. FRECELLE |
-| 3 | MAYA HERBLINAIE | – | M. BARRE |
+| 5 | MAMZELLE BLANCHE | 3,7 | L. KOUBICHE |
+| 10 | MAYBE YOURS | 4,6 | F. DESMIGNEUX |
+| 12 | MALTA TEGE | 9,2 | LEO ABRIVARD |
+| 13 | MYRTILLE DU LUPIN | 9,2 | T. OUVRIE |
+| 14 | MAMAMIA EL | 9,2 | CH. PETREMENT |
+| 1 | MIA SAINT BAR | 12 | A. ANGOT |
+| 2 | MELODIE DES ARCS | 12 | CL. FRECELLE |
+| 3 | MAYA HERBLINAIE | 12 | M. BARRE |
+| 8 | MAJORA BELLA | 37 | H. MARIE |
+| 9 | MISS COQUINE | 37 | G. LENAIN |
+| 11 | MANA TEJY | 37 | CH. CHALON |
 | 4 | MAYA DE VAU | – | A. MALLET |
-| 5 | MAMZELLE BLANCHE | – | L. KOUBICHE |
 | 6 | MIDINETTE DU YUCCA | – | H. SIONNEAU |
 | 7 | MONIA SEVEN | – | H. MOREL |
-| 8 | MAJORA BELLA | – | H. MARIE |
-| 9 | MISS COQUINE | – | G. LENAIN |
-| 10 | MAYBE YOURS | – | F. DESMIGNEUX |
-| 11 | MANA TEJY | – | CH. CHALON |
-| 12 | MALTA TEGE | – | LEO ABRIVARD |
-| 13 | MYRTILLE DU LUPIN | – | T. OUVRIE |
-| 14 | MAMAMIA EL | – | CH. PETREMENT |
 
 ### 6. PRIX CREDIT MUTUEL ST ETIENNE DE MONTLUC
 
@@ -115,19 +115,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | IKAKOU | – | J.CH. BEAUFILS |
-| 2 | JAVLAR | – | T. OUVRIE |
-| 3 | JOYAU DE MORTREE | – | V. FOUCAULT |
-| 4 | HE STAR DU CALICE | – | G. BEAUFILS |
-| 5 | ISCHIA | – | A. ANGOT |
-| 6 | JASON DU PERRON | – | G. LENAIN |
-| 7 | JINGLE PASS | – | L. BAUDOUIN |
-| 8 | IBRAHISCO | – | Y.R. LE MEE |
-| 9 | JOKER D'OLAINE | – | S. MARMION |
-| 10 | HELLO DE LOIRON | – | CL. FRECELLE |
-| 11 | INSTINCTIF | – | M. HERRAULT |
-| 12 | JOEY DU NOYER | – | M. BARRE |
-| 13 | JUSTICIA SMART | – | J. DUBREIL |
+| 13 | JUSTICIA SMART | 2 | J. DUBREIL |
+| 5 | ISCHIA | 6,6 | A. ANGOT |
+| 12 | JOEY DU NOYER | 8,2 | M. BARRE |
+| 9 | JOKER D'OLAINE | 11 | S. MARMION |
+| 10 | HELLO DE LOIRON | 13 | CL. FRECELLE |
+| 2 | JAVLAR | 22 | T. OUVRIE |
+| 7 | JINGLE PASS | 22 | L. BAUDOUIN |
+| 4 | HE STAR DU CALICE | 33 | G. BEAUFILS |
+| 6 | JASON DU PERRON | 33 | G. LENAIN |
+| 1 | IKAKOU | 66 | J.CH. BEAUFILS |
+| 3 | JOYAU DE MORTREE | 66 | V. FOUCAULT |
+| 8 | IBRAHISCO | 66 | Y.R. LE MEE |
+| 11 | INSTINCTIF | 66 | M. HERRAULT |
 
 ### 7. PRIX ASSO DES COURSES HIPPIQUES DE BLAIN
 
@@ -135,19 +135,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MICHELANGELO ZEN | – | A.A. CHAVATTE |
-| 2 | MAY BLUE | – | F. DESMIGNEUX |
-| 3 | MOTLEY CRUE | – | E. LAMY |
-| 4 | MYSTERE DE MAGNY | – | O. POTIER |
+| 9 | MAJOR DE LA CROU | 2,2 | A. MILLET |
+| 1 | MICHELANGELO ZEN | 3,7 | A.A. CHAVATTE |
+| 13 | MUST DE LOU | 8,3 | D. DELAROCHE |
+| 2 | MAY BLUE | 11 | F. DESMIGNEUX |
+| 11 | MAGIC DE VILLODON | 16 | J. DUBREIL |
+| 3 | MOTLEY CRUE | 33 | E. LAMY |
+| 4 | MYSTERE DE MAGNY | 33 | O. POTIER |
+| 8 | MIRACLE DE SAMCOF | 33 | CL. FRECELLE |
+| 10 | MIRAGE RENARDIER | 33 | R. JOLY |
+| 12 | MAGIC DE BELAISE | 33 | S. PILLON |
 | 5 | MISTER DE HOUELLE | – | A. ACEF |
 | 6 | MOJITO D'AXEL | – | H. MOREL |
 | 7 | MARVINO BELLO | – | L. BAUDOUIN |
-| 8 | MIRACLE DE SAMCOF | – | CL. FRECELLE |
-| 9 | MAJOR DE LA CROU | – | A. MILLET |
-| 10 | MIRAGE RENARDIER | – | R. JOLY |
-| 11 | MAGIC DE VILLODON | – | J. DUBREIL |
-| 12 | MAGIC DE BELAISE | – | S. PILLON |
-| 13 | MUST DE LOU | – | D. DELAROCHE |
 | 14 | MADE IN ALDO | – | CH. BOISNARD |
 
 ### 8. PRIX ASSO COURSES HIPPIQUES DE LANDIVISIAU
@@ -156,21 +156,21 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | ITOU COCO | – | D. CHARRUAU |
+| 11 | HYAK DES FONTAINES | 1,8 | S. ROCHER |
+| 3 | KIARA DE ZIETTE | 4,6 | D. DUPRE |
+| 12 | JULIO DES LANDES | 9,2 | A. RAFFIN |
+| 13 | HOBBY DE L'EVRE | 9,2 | C. CHESNE |
+| 1 | ITOU COCO | 18 | D. CHARRUAU |
+| 6 | KAIROS ECUS | 18 | H. LEVEAU |
+| 16 | INGLORIOUS | 18 | D. GRIMAULT |
 | 2 | KANTONIN DU GUIVON | – | R. PELLIER |
-| 3 | KIARA DE ZIETTE | – | D. DUPRE |
 | 4 | INTUITION MAGIC | – | A. CANCOUET |
 | 5 | KAID BOURGEOIS | – | G.Y. POIRIER |
-| 6 | KAIROS ECUS | – | H. LEVEAU |
 | 7 | KANSAS LUDOIS | – | A. SLIMANE |
 | 8 | IGOR THEPOL | – | D. RABILLER |
 | 9 | INAO SAINT CLAIR | – | H. JOUAULT |
 | 10 | HEROINE DE TALA | – | M. PRAT |
-| 11 | HYAK DES FONTAINES | – | S. ROCHER |
-| 12 | JULIO DES LANDES | – | A. RAFFIN |
-| 13 | HOBBY DE L'EVRE | – | C. CHESNE |
 | 14 | JOHNNY QUICK | – | A. MOURAUD |
-| 16 | INGLORIOUS | – | D. GRIMAULT |
 
 ### 9. PRIX ASSO COURSES HIPPIQUES DE FOUGERES
 
@@ -178,16 +178,16 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 9 | LUCKY DESIR | 2,6 | A. MILLET |
+| 13 | LUCKY DU MINON | 4,4 | ADRIEN RAFFEGEAU |
+| 8 | LEON DE SOURCE | 6,6 | F. DESMIGNEUX |
+| 4 | LARRY DU DOUBS | 8,8 | TH. BORDERIE |
+| 2 | LUCKY CHARM | 13 | P. VENTURA |
+| 11 | LE TENOR DE MAUVES | 13 | T. OUVRIE |
+| 3 | LAUREL | 26 | R. JOLY |
+| 6 | LITTLEBIG STARDUST | 26 | CL. FRECELLE |
+| 10 | LUCKY SOTHO | 26 | A. ANGOT |
 | 1 | LADY DE GUEHAM | – | Y.R. LE MEE |
-| 2 | LUCKY CHARM | – | P. VENTURA |
-| 3 | LAUREL | – | R. JOLY |
-| 4 | LARRY DU DOUBS | – | TH. BORDERIE |
 | 5 | L'AVENTURE D'ANSY | – | J. SEVIN |
-| 6 | LITTLEBIG STARDUST | – | CL. FRECELLE |
 | 7 | LEFORT FLIGNY | – | H. MARIE |
-| 8 | LEON DE SOURCE | – | F. DESMIGNEUX |
-| 9 | LUCKY DESIR | – | A. MILLET |
-| 10 | LUCKY SOTHO | – | A. ANGOT |
-| 11 | LE TENOR DE MAUVES | – | T. OUVRIE |
 | 12 | LORENZACCIO | – | J. GROIZEAU |
-| 13 | LUCKY DU MINON | – | ADRIEN RAFFEGEAU |
