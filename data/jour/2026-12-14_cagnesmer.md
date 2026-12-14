@@ -1,8 +1,8 @@
 # CAGNES/MER — 14/12/2026
 
-8 courses.
+8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,16 +12,16 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | KIROMAN | – | D. BEKAERT |
-| 2 | KRIS MARTIN | – | D. BROUWER |
-| 3 | KRAK D'AZUR | – | J.CH. FERON |
-| 4 | JEEK D'ACADIE | – | G. TUGEND |
-| 5 | KARMA | – | N. ENSCH |
-| 6 | KONRAD DE CORDAY | – | N. PACHA |
-| 7 | JASMIN BLEU | – | L. GOETZ |
-| 8 | KOOL AND THE GANG | – | CH. MARTENS |
-| 9 | KRISTAL DREAM | – | TH. BRIAND |
-| 10 | KING DRY | – | S. LALOUM |
+| 9 | KRISTAL DREAM | 2,2 | TH. BRIAND |
+| 5 | KARMA | 6,1 | N. ENSCH |
+| 6 | KONRAD DE CORDAY | 7,3 | N. PACHA |
+| 8 | KOOL AND THE GANG | 10 | CH. MARTENS |
+| 10 | KING DRY | 11 | S. LALOUM |
+| 7 | JASMIN BLEU | 15 | L. GOETZ |
+| 4 | JEEK D'ACADIE | 19 | G. TUGEND |
+| 1 | KIROMAN | 22 | D. BEKAERT |
+| 2 | KRIS MARTIN | 25 | D. BROUWER |
+| 3 | KRAK D'AZUR | 154 | J.CH. FERON |
 
 ### 2. PRIX ICO KIKI
 
@@ -29,21 +29,21 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | JO DE CAZOULENE | – | L. GOETZ |
-| 2 | JOLIE SMART | – | B. MARIE |
-| 3 | HERMES SCOTT | – | D. BROUWER |
-| 4 | HUGO THE BOSS | – | CH. MARTENS |
-| 5 | JOLISSIME ELDE | – | TH. BRIAND |
-| 6 | JUST FOR YOU | – | J.CH. FERON |
-| 7 | JET DES PRES | – | D. BEKAERT |
-| 8 | JUPITER FRANCE | – | Y.A. BRIAND |
-| 9 | JUNIOR DU VIVIER | – | TH. GOUT |
-| 10 | JAZZY JOSSELYN | – | N. ENSCH |
-| 11 | IDEFIX DES LANDES | – | X. THIELENS |
-| 12 | JOJO LAPIN | – | N. PACHA |
-| 13 | JASMINE WINNER | – | D. DESBORDES |
-| 14 | ISLA | – | T. LE BELLER |
-| 15 | JOY FOR EVER | – | P. VERCRUYSSE |
+| 5 | JOLISSIME ELDE | 4,6 | TH. BRIAND |
+| 15 | JOY FOR EVER | 4,7 | P. VERCRUYSSE |
+| 2 | JOLIE SMART | 7,4 | B. MARIE |
+| 4 | HUGO THE BOSS | 10 | CH. MARTENS |
+| 12 | JOJO LAPIN | 10 | N. PACHA |
+| 7 | JET DES PRES | 11 | D. BEKAERT |
+| 1 | JO DE CAZOULENE | 19 | L. GOETZ |
+| 6 | JUST FOR YOU | 19 | J.CH. FERON |
+| 8 | JUPITER FRANCE | 19 | Y.A. BRIAND |
+| 3 | HERMES SCOTT | 23 | D. BROUWER |
+| 11 | IDEFIX DES LANDES | 29 | X. THIELENS |
+| 14 | ISLA | 29 | T. LE BELLER |
+| 13 | JASMINE WINNER | 39 | D. DESBORDES |
+| 9 | JUNIOR DU VIVIER | 59 | TH. GOUT |
+| 10 | JAZZY JOSSELYN | 119 | N. ENSCH |
 
 ### 3. PRIX MAGE DE LA MERITE
 
@@ -51,18 +51,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | JERICHO | – | P. VERCRUYSSE |
-| 2 | KAPORAL VISAIS | – | M. CINIER |
-| 3 | KALENCIO FLAC | – | D. BROUWER |
-| 4 | KENO PETTEVINIERE | – | D. BEKAERT |
-| 5 | HERMES D'ECROVILLE | – | B. MARIE |
-| 6 | KOMPANY VINCENT | – | CH. MARTENS |
-| 7 | KROONER D'HERIPRE | – | R. DERIEUX |
-| 8 | ICARE DE PHYT'S | – | S. LALOUM |
-| 9 | INVISIBLE SAM | – | N. PACHA |
-| 10 | KINGSLAND DE SIMM | – | L. GARCIA |
-| 11 | JOIE DE LA COTE | – | L. GOETZ |
-| 12 | JITANE VALLEE | – | TH. BRIAND |
+| 7 | KROONER D'HERIPRE | 3 | R. DERIEUX |
+| 6 | KOMPANY VINCENT | 4,6 | CH. MARTENS |
+| 10 | KINGSLAND DE SIMM | 6,3 | L. GARCIA |
+| 12 | JITANE VALLEE | 6,3 | TH. BRIAND |
+| 8 | ICARE DE PHYT'S | 21 | S. LALOUM |
+| 9 | INVISIBLE SAM | 21 | N. PACHA |
+| 11 | JOIE DE LA COTE | 21 | L. GOETZ |
+| 1 | JERICHO | 31 | P. VERCRUYSSE |
+| 4 | KENO PETTEVINIERE | 31 | D. BEKAERT |
+| 5 | HERMES D'ECROVILLE | 31 | B. MARIE |
+| 2 | KAPORAL VISAIS | 42 | M. CINIER |
+| 3 | KALENCIO FLAC | 126 | D. BROUWER |
 
 ### 4. PRIX DES EGLANTINES
 
@@ -70,21 +70,21 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 14 | LOUMIODO | 2 | J. GUELPA |
+| 2 | LUCKY LUKE SMILE | 3,9 | M. GRASSET |
+| 7 | LE GRAND FLAC | 7,3 | CH. MARTENS |
+| 12 | LEPTON | 12 | R. DERIEUX |
+| 3 | LOOKING FOREXPRESS | 34 | LEO ABRIVARD |
+| 8 | LE CLASSIC | 34 | N. PACHA |
+| 9 | LACSAP DREAM | 34 | TH. BRIAND |
+| 13 | LOEK DE REUX | 34 | P. VERCRUYSSE |
+| 4 | LABEL DU MONT | 51 | D. BEKAERT |
+| 6 | LEADER DU MOUCHEL | 51 | V. ROYER |
+| 15 | LEXO JELOCA | 102 | TH. GOUT |
 | 1 | L'ECU DALAMEDA | – | G. TUGEND |
-| 2 | LUCKY LUKE SMILE | – | M. GRASSET |
-| 3 | LOOKING FOREXPRESS | – | LEO ABRIVARD |
-| 4 | LABEL DU MONT | – | D. BEKAERT |
 | 5 | LARRE | – | CH. BOUTEILLER |
-| 6 | LEADER DU MOUCHEL | – | V. ROYER |
-| 7 | LE GRAND FLAC | – | CH. MARTENS |
-| 8 | LE CLASSIC | – | N. PACHA |
-| 9 | LACSAP DREAM | – | TH. BRIAND |
 | 10 | L'AS ATOUT | – | D. BROUWER |
 | 11 | LIVE ON | – | L. GOETZ |
-| 12 | LEPTON | – | R. DERIEUX |
-| 13 | LOEK DE REUX | – | P. VERCRUYSSE |
-| 14 | LOUMIODO | – | J. GUELPA |
-| 15 | LEXO JELOCA | – | TH. GOUT |
 | 16 | LANDEVY | – | N. ENSCH |
 
 ### 5. PRIX BERETTONI ELECTRICITE (PX MACRINE)
@@ -93,16 +93,16 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | LOVELY GIRL ELGE | – | L. GOETZ |
-| 2 | LHOCIEMA | – | R. DERIEUX |
-| 3 | LADY STRYCK | – | V. ROYER |
-| 4 | LESLIE JUTH | – | CH. MARTENS |
-| 5 | L'HISTOIRE SECRETE | – | D. BEKAERT |
-| 6 | LOTTA SUEDOISE | – | M. CINIER |
+| 2 | LHOCIEMA | 2 | R. DERIEUX |
+| 4 | LESLIE JUTH | 5,3 | CH. MARTENS |
+| 5 | L'HISTOIRE SECRETE | 8,9 | D. BEKAERT |
+| 10 | LIBERTY BOND | 10 | M. GRASSET |
+| 1 | LOVELY GIRL ELGE | 13 | L. GOETZ |
+| 6 | LOTTA SUEDOISE | 13 | M. CINIER |
+| 8 | LEZIRA SPORT | 13 | N. PACHA |
+| 3 | LADY STRYCK | 26 | V. ROYER |
 | 7 | LUNE SMILE | – | J.J. BELLEVEAUX |
-| 8 | LEZIRA SPORT | – | N. PACHA |
 | 9 | LAST BIRTH JERSOP | – | B. MARIE |
-| 10 | LIBERTY BOND | – | M. GRASSET |
 
 ### 6. PRIX KESACO PHEDO
 
@@ -110,24 +110,24 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 11 | MACAO MIP | 3,7 | N. ENSCH |
+| 14 | MOONLIGHT DJOC | 7,8 | J.CH. FERON |
+| 6 | MISTER JOHNS | 8,8 | M. GRASSET |
+| 8 | MALKER D'ALOUETTE | 10 | N. PACHA |
+| 17 | MISTER DES LOYAUX | 10 | D. BEKAERT |
+| 18 | MONEYTIME DUCAMPUS | 10 | D. BROUWER |
+| 4 | MISTER DE L'ETOILE | 14 | L. GOETZ |
+| 5 | MAGIC SYSTEM | 17 | TH. BRIAND |
+| 9 | MUSTANG DE REUX | 23 | J. CORBANIE |
+| 10 | MAESTRO CASTELETS | 23 | CH. MARTENS |
+| 12 | MAESTRO | 23 | M. CINIER |
+| 7 | MAB | 35 | Y.A. BRIAND |
+| 16 | MAFIOSO DREAM | 35 | R. DERIEUX |
+| 3 | MISSISSIPI EMGE | 70 | J.CH. SOREL |
 | 1 | MIDWAY D'OYSE | – | LEO ABRIVARD |
 | 2 | MONTJEU DES FORGES | – | D. DESBORDES |
-| 3 | MISSISSIPI EMGE | – | J.CH. SOREL |
-| 4 | MISTER DE L'ETOILE | – | L. GOETZ |
-| 5 | MAGIC SYSTEM | – | TH. BRIAND |
-| 6 | MISTER JOHNS | – | M. GRASSET |
-| 7 | MAB | – | Y.A. BRIAND |
-| 8 | MALKER D'ALOUETTE | – | N. PACHA |
-| 9 | MUSTANG DE REUX | – | J. CORBANIE |
-| 10 | MAESTRO CASTELETS | – | CH. MARTENS |
-| 11 | MACAO MIP | – | N. ENSCH |
-| 12 | MAESTRO | – | M. CINIER |
 | 13 | MILKSHAKE | – | B. MARIE |
-| 14 | MOONLIGHT DJOC | – | J.CH. FERON |
 | 15 | MAGIC DOLLAR | – | G. TUGEND |
-| 16 | MAFIOSO DREAM | – | R. DERIEUX |
-| 17 | MISTER DES LOYAUX | – | D. BEKAERT |
-| 18 | MONEYTIME DUCAMPUS | – | D. BROUWER |
 
 ### 7. PRIX MEAULNES DU CORTA
 
@@ -135,16 +135,16 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | JULIA DOCTOR | – | M. CINIER |
-| 2 | KOTKITA | – | M. DEMISSY |
-| 3 | KANCAENNAISE | – | V. VESCHEMBES |
-| 4 | KISS ME DU RUEL | – | G. TUGEND |
-| 5 | KELLY DU RIL | – | A.A. BOULARD |
-| 6 | KANEA DE L'ABBAYE | – | N. CORMY |
-| 7 | JADA MOKO | – | C. TOUSSAINT |
-| 8 | KATSOUKA | – | J.J. BELLEVEAUX |
-| 9 | JABELLINA | – | C. TRIBOLET |
-| 10 | JEZABEL DE LORGERE | – | Q. BOUYNE |
+| 1 | JULIA DOCTOR | 3,9 | M. CINIER |
+| 7 | JADA MOKO | 5,2 | C. TOUSSAINT |
+| 9 | JABELLINA | 7,9 | C. TRIBOLET |
+| 4 | KISS ME DU RUEL | 9,5 | G. TUGEND |
+| 10 | JEZABEL DE LORGERE | 9,5 | Q. BOUYNE |
+| 2 | KOTKITA | 11 | M. DEMISSY |
+| 3 | KANCAENNAISE | 11 | V. VESCHEMBES |
+| 5 | KELLY DU RIL | 11 | A.A. BOULARD |
+| 6 | KANEA DE L'ABBAYE | 15 | N. CORMY |
+| 8 | KATSOUKA | 23 | J.J. BELLEVEAUX |
 
 ### 8. PRIX KING BLACK
 
@@ -152,13 +152,13 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NAVIGO GARENNES | – | N. CORMY |
+| 4 | NALENCIO FLAC | 3,1 | CH. MARTENS |
+| 8 | NARCISSE BUROIS | 3,6 | M. GRASSET |
+| 5 | NIDILLERO | 5,1 | D. BROUWER |
+| 9 | NOTHING GEKA | 6,3 | E. GOUT |
+| 1 | NAVIGO GARENNES | 12 | N. CORMY |
+| 6 | NOTRE DOMPIERRE | 12 | D. BEKAERT |
+| 10 | NARUTO WILLIAMS | 25 | F. TUGEND |
 | 2 | NUMBER ONE BOND | – | N. ENSCH |
 | 3 | NEW JACK AMERICA | – | P. VERCRUYSSE |
-| 4 | NALENCIO FLAC | – | CH. MARTENS |
-| 5 | NIDILLERO | – | D. BROUWER |
-| 6 | NOTRE DOMPIERRE | – | D. BEKAERT |
 | 7 | NET DU MOUCHEL | – | V. ROYER |
-| 8 | NARCISSE BUROIS | – | M. GRASSET |
-| 9 | NOTHING GEKA | – | E. GOUT |
-| 10 | NARUTO WILLIAMS | – | F. TUGEND |
