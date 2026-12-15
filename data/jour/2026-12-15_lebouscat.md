@@ -121,25 +121,25 @@
 
 ### 6. PRIX JEAN-JACQUES DUFFA
 
-*13h59 · attelé · 2650 m · 15 partants · cotes à T−29:54*
+*13h59 · attelé · 2650 m · 15 partants · cotes à T−25:14*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 6 | NEW BASQUE | 2,8 | 6,7 | Mme LANA HENRY |
-| 15 | NOJIRA TENSAU | 3,3 | 7,6 | ARNAUD DESMOTTES |
+| 6 | NEW BASQUE | 3,1 | 6,7 | Mme LANA HENRY |
+| 15 | NOJIRA TENSAU | 3,2 | 7,6 | ARNAUD DESMOTTES |
 | 13 | NORMANDY JOSSELYN | 8,1 | 12 | A. ANDRE |
-| 8 | NINETTE AIMEF | 11 | 3,8 | F. MARTY |
-| 9 | NAHAR MARCEAUX | 14 | 8,6 | D. BEKAERT |
-| 12 | NAPOLI DE GODREL | 14 | 10 | M. GRASSET |
-| 14 | NATIF DU MEU | 32 | – | N. PACHA |
-| 2 | NUAGE DES TORONS | 34 | 4,3 | N.R. BROSSARD |
-| 10 | NOMADE DE BELFONDS | 61 | – | Mlle M. DE MEYER |
-| 4 | NEW FOR ME VITRAY | 62 | – | Mlle M. LIBERGE |
-| 5 | NAMA MAHA | 78 | 20 | B. RUET |
-| 11 | NUANCE CHOISIE | 91 | – | D. LAISIS |
-| 7 | NEBRASKO | 137 | – | V. CABOS |
-| 1 | NEMO DE CAHOT | 183 | 60 | F. CLOZIER |
-| 3 | NEREIDE PAN | 183 | – | M. AUVRAY |
+| 9 | NAHAR MARCEAUX | 10 | 8,6 | D. BEKAERT |
+| 8 | NINETTE AIMEF | 12 | 3,8 | F. MARTY |
+| 12 | NAPOLI DE GODREL | 17 | 10 | M. GRASSET |
+| 14 | NATIF DU MEU | 34 | – | N. PACHA |
+| 2 | NUAGE DES TORONS | 40 | 4,3 | N.R. BROSSARD |
+| 11 | NUANCE CHOISIE | 43 | – | D. LAISIS |
+| 10 | NOMADE DE BELFONDS | 46 | – | Mlle M. DE MEYER |
+| 1 | NEMO DE CAHOT | 72 | 60 | F. CLOZIER |
+| 4 | NEW FOR ME VITRAY | 73 | – | Mlle M. LIBERGE |
+| 5 | NAMA MAHA | 92 | 20 | B. RUET |
+| 3 | NEREIDE PAN | 108 | – | M. AUVRAY |
+| 7 | NEBRASKO | 162 | – | V. CABOS |
 
 ### 7. PRIX FRANCK ANNE
 
