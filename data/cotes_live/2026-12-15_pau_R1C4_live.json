@@ -4,98 +4,98 @@
   "reunion": 1,
   "heure_depart": 1797341400000,
   "distance": 3500,
-  "scraped_at": "2026-12-15T14:04:25.885560+01:00",
-  "minutes_avant_depart": 26,
+  "scraped_at": "2026-12-15T14:08:25.694074+01:00",
+  "minutes_avant_depart": 22,
   "participants": [
     {
       "numPmu": 1,
       "nom": "KORKISS",
-      "cote_live": 25.0,
+      "cote_live": 24.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339843000
+      "timestamp_cote": 1797340085000
     },
     {
       "numPmu": 2,
       "nom": "MELCHIOR D ATHON",
-      "cote_live": 1.2,
+      "cote_live": 1.4,
       "cote_reference": 1.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797339843000
+      "timestamp_cote": 1797340085000
     },
     {
       "numPmu": 3,
       "nom": "MORPHO",
-      "cote_live": 17.0,
+      "cote_live": 16.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339843000
+      "timestamp_cote": 1797340085000
     },
     {
       "numPmu": 4,
       "nom": "MARVEL D'AUBRELLE",
-      "cote_live": 18.0,
+      "cote_live": 15.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339843000
+      "timestamp_cote": 1797340085000
     },
     {
       "numPmu": 5,
       "nom": "BRYVIDO",
-      "cote_live": 102.0,
+      "cote_live": 65.0,
       "cote_reference": 101.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339843000
+      "timestamp_cote": 1797340085000
     },
     {
       "numPmu": 6,
       "nom": "TSAR DE MAINE",
-      "cote_live": 44.0,
+      "cote_live": 39.0,
       "cote_reference": 43.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339843000
+      "timestamp_cote": 1797340085000
     },
     {
       "numPmu": 7,
       "nom": "DHIGALI",
-      "cote_live": 39.0,
+      "cote_live": 35.0,
       "cote_reference": 38.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339843000
+      "timestamp_cote": 1797340085000
     },
     {
       "numPmu": 8,
       "nom": "MON ACCORD",
-      "cote_live": 24.0,
+      "cote_live": 12.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339843000
+      "timestamp_cote": 1797340085000
     },
     {
       "numPmu": 9,
       "nom": "DAREIOS",
-      "cote_live": 17.0,
+      "cote_live": 10.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339843000
+      "timestamp_cote": 1797340085000
     },
     {
       "numPmu": 10,
       "nom": "MOMENT OPPORTUN",
-      "cote_live": 21.0,
+      "cote_live": 22.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339843000
+      "timestamp_cote": 1797340085000
     }
   ],
   "hippodrome": "PAU",
@@ -130,6 +130,22 @@
         "8": 24.0,
         "9": 17.0,
         "10": 21.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T14:08:25.694074+01:00",
+      "minutes_avant_depart": 21.577295216666666,
+      "cotes": {
+        "1": 24.0,
+        "2": 1.4,
+        "3": 16.0,
+        "4": 15.0,
+        "5": 65.0,
+        "6": 39.0,
+        "7": 35.0,
+        "8": 12.0,
+        "9": 10.0,
+        "10": 22.0
       }
     }
   ]
