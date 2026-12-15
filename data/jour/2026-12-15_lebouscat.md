@@ -77,28 +77,28 @@
 
 ### 4. PRIX ROBERT BOUISSON
 
-*12h51 · attelé · 2650 m · 18 partants · cotes à T−17:14*
+*12h51 · attelé · 2650 m · 18 partants · cotes à T−12:34*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 16 | JOKER GES | 6 | 15 | S. MARMION |
-| 10 | JASMINE DE GREZ | 6,6 | 7,9 | ARNAUD DESMOTTES |
-| 17 | JEUNE ORANGE COTON | 6,9 | 7,1 | A. ANDRE |
-| 18 | I AM PHYT'S | 7,4 | 6,4 | P. GESRET |
-| 12 | IDEAL DE NGANDA | 9,6 | 10 | D. BEKAERT |
+| 16 | JOKER GES | 5,5 | 15 | S. MARMION |
+| 10 | JASMINE DE GREZ | 6,3 | 7,9 | ARNAUD DESMOTTES |
+| 17 | JEUNE ORANGE COTON | 6,6 | 7,1 | A. ANDRE |
+| 18 | I AM PHYT'S | 7,8 | 6,4 | P. GESRET |
 | 7 | JOLICOEUR DU MIREL | 10 | 20 | F. CLOZIER |
-| 15 | JOSEPHA CHOUP | 21 | 6,8 | F. MARTY |
-| 13 | JARDYLAND | 22 | 71 | V. CABOS |
-| 14 | JULIE DU CLOS | 25 | 47 | M. CRIADO |
-| 11 | JORPHEA D'ESPOIR | 26 | 8,4 | Mme LANA HENRY |
+| 12 | IDEAL DE NGANDA | 10 | 10 | D. BEKAERT |
+| 13 | JARDYLAND | 23 | 71 | V. CABOS |
+| 15 | JOSEPHA CHOUP | 23 | 6,8 | F. MARTY |
+| 14 | JULIE DU CLOS | 24 | 47 | M. CRIADO |
+| 11 | JORPHEA D'ESPOIR | 25 | 8,4 | Mme LANA HENRY |
 | 9 | JUSTIN DE MARCAY | 30 | 17 | M. GRASSET |
 | 4 | JASMINE DU MELEUC | 31 | – | N. PACHA |
-| 6 | JUSTIFY MY LOVE | 38 | 9,5 | B. RUET |
-| 2 | ICARE PASSION | 41 | 142 | M. GERGOUIL |
-| 8 | IDYLLE MIKA | 51 | 142 | Mlle M. DE MEYER |
-| 5 | JUST RAPID | 57 | 35 | CH. BOISNARD |
-| 1 | JOSS D'ATTAQUE | 90 | – | O. PICARD |
-| 3 | INSTINCT DU RENARD | 119 | – | D. LAISIS |
+| 2 | ICARE PASSION | 40 | 142 | M. GERGOUIL |
+| 6 | JUSTIFY MY LOVE | 41 | 9,5 | B. RUET |
+| 8 | IDYLLE MIKA | 58 | 142 | Mlle M. DE MEYER |
+| 5 | JUST RAPID | 63 | 35 | CH. BOISNARD |
+| 1 | JOSS D'ATTAQUE | 76 | – | O. PICARD |
+| 3 | INSTINCT DU RENARD | 134 | – | D. LAISIS |
 
 ### 5. GRAND PRIX DE NOEL
 
