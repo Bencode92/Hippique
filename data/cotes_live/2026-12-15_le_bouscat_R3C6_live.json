@@ -4,71 +4,71 @@
   "reunion": 3,
   "heure_depart": 1797339540000,
   "distance": 2650,
-  "scraped_at": "2026-12-15T13:33:45.896001+01:00",
-  "minutes_avant_depart": 25,
+  "scraped_at": "2026-12-15T13:37:45.877542+01:00",
+  "minutes_avant_depart": 21,
   "participants": [
     {
       "numPmu": 1,
       "nom": "NEMO DE CAHOT",
-      "cote_live": 72.0,
+      "cote_live": 77.0,
       "cote_reference": 66.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797338008000
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 2,
       "nom": "NUAGE DES TORONS",
-      "cote_live": 40.0,
+      "cote_live": 48.0,
       "cote_reference": 37.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797338008000
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 3,
       "nom": "NEREIDE PAN",
-      "cote_live": 108.0,
+      "cote_live": 85.0,
       "cote_reference": 199.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797338008000
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 4,
       "nom": "NEW FOR ME VITRAY",
-      "cote_live": 73.0,
+      "cote_live": 87.0,
       "cote_reference": 68.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797338008000
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 5,
       "nom": "NAMA MAHA",
-      "cote_live": 92.0,
+      "cote_live": 110.0,
       "cote_reference": 85.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797338008000
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 6,
       "nom": "NEW BASQUE",
-      "cote_live": 3.1,
+      "cote_live": 3.3,
       "cote_reference": 2.9,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1797338008000
+      "favoris": false,
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 7,
       "nom": "NEBRASKO",
-      "cote_live": 162.0,
+      "cote_live": 154.0,
       "cote_reference": 149.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797338008000
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 8,
@@ -77,7 +77,7 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797338008000
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 9,
@@ -86,25 +86,25 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797338008000
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 10,
       "nom": "NOMADE DE BELFONDS",
-      "cote_live": 46.0,
+      "cote_live": 48.0,
       "cote_reference": 66.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797338008000
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 11,
       "nom": "NUANCE CHOISIE",
-      "cote_live": 43.0,
+      "cote_live": 42.0,
       "cote_reference": 39.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797338008000
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 12,
@@ -113,34 +113,34 @@
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797338008000
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 13,
       "nom": "NORMANDY JOSSELYN",
-      "cote_live": 8.1,
+      "cote_live": 8.6,
       "cote_reference": 7.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797338008000
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 14,
       "nom": "NATIF DU MEU",
-      "cote_live": 34.0,
+      "cote_live": 41.0,
       "cote_reference": 31.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797338008000
+      "timestamp_cote": 1797338250000
     },
     {
       "numPmu": 15,
       "nom": "NOJIRA TENSAU",
-      "cote_live": 3.2,
+      "cote_live": 2.8,
       "cote_reference": 3.4,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797338008000
+      "favoris": true,
+      "timestamp_cote": 1797338250000
     }
   ],
   "hippodrome": "LE BOUSCAT",
@@ -185,6 +185,27 @@
         "13": 8.1,
         "14": 34.0,
         "15": 3.2
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T13:37:45.877542+01:00",
+      "minutes_avant_depart": 21.244050899999998,
+      "cotes": {
+        "1": 77.0,
+        "2": 48.0,
+        "3": 85.0,
+        "4": 87.0,
+        "5": 110.0,
+        "6": 3.3,
+        "7": 154.0,
+        "8": 12.0,
+        "9": 10.0,
+        "10": 48.0,
+        "11": 42.0,
+        "12": 17.0,
+        "13": 8.6,
+        "14": 41.0,
+        "15": 2.8
       }
     }
   ]

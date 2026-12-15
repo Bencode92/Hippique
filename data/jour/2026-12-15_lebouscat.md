@@ -121,25 +121,25 @@
 
 ### 6. PRIX JEAN-JACQUES DUFFA
 
-*13h59 · attelé · 2650 m · 15 partants · cotes à T−25:14*
+*13h59 · attelé · 2650 m · 15 partants · cotes à T−21:14*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 6 | NEW BASQUE | 3,1 | 6,7 | Mme LANA HENRY |
-| 15 | NOJIRA TENSAU | 3,2 | 7,6 | ARNAUD DESMOTTES |
-| 13 | NORMANDY JOSSELYN | 8,1 | 12 | A. ANDRE |
+| 15 | NOJIRA TENSAU | 2,8 | 7,6 | ARNAUD DESMOTTES |
+| 6 | NEW BASQUE | 3,3 | 6,7 | Mme LANA HENRY |
+| 13 | NORMANDY JOSSELYN | 8,6 | 12 | A. ANDRE |
 | 9 | NAHAR MARCEAUX | 10 | 8,6 | D. BEKAERT |
 | 8 | NINETTE AIMEF | 12 | 3,8 | F. MARTY |
 | 12 | NAPOLI DE GODREL | 17 | 10 | M. GRASSET |
-| 14 | NATIF DU MEU | 34 | – | N. PACHA |
-| 2 | NUAGE DES TORONS | 40 | 4,3 | N.R. BROSSARD |
-| 11 | NUANCE CHOISIE | 43 | – | D. LAISIS |
-| 10 | NOMADE DE BELFONDS | 46 | – | Mlle M. DE MEYER |
-| 1 | NEMO DE CAHOT | 72 | 60 | F. CLOZIER |
-| 4 | NEW FOR ME VITRAY | 73 | – | Mlle M. LIBERGE |
-| 5 | NAMA MAHA | 92 | 20 | B. RUET |
-| 3 | NEREIDE PAN | 108 | – | M. AUVRAY |
-| 7 | NEBRASKO | 162 | – | V. CABOS |
+| 14 | NATIF DU MEU | 41 | – | N. PACHA |
+| 11 | NUANCE CHOISIE | 42 | – | D. LAISIS |
+| 2 | NUAGE DES TORONS | 48 | 4,3 | N.R. BROSSARD |
+| 10 | NOMADE DE BELFONDS | 48 | – | Mlle M. DE MEYER |
+| 1 | NEMO DE CAHOT | 77 | 60 | F. CLOZIER |
+| 3 | NEREIDE PAN | 85 | – | M. AUVRAY |
+| 4 | NEW FOR ME VITRAY | 87 | – | Mlle M. LIBERGE |
+| 5 | NAMA MAHA | 110 | 20 | B. RUET |
+| 7 | NEBRASKO | 154 | – | V. CABOS |
 
 ### 7. PRIX FRANCK ANNE
 
