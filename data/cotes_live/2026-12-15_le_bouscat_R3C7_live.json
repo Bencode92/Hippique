@@ -4,98 +4,98 @@
   "reunion": 3,
   "heure_depart": 1797341460000,
   "distance": 2550,
-  "scraped_at": "2026-12-15T14:22:25.997838+01:00",
-  "minutes_avant_depart": 9,
+  "scraped_at": "2026-12-15T14:25:46.148846+01:00",
+  "minutes_avant_depart": 5,
   "participants": [
     {
       "numPmu": 1,
       "nom": "KASTEL LOVE",
-      "cote_live": 4.3,
+      "cote_live": 5.0,
       "cote_reference": 4.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797340929000
+      "timestamp_cote": 1797341083000
     },
     {
       "numPmu": 2,
       "nom": "KRYPTON D'EPONA",
-      "cote_live": 14.0,
+      "cote_live": 19.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797340929000
+      "timestamp_cote": 1797341083000
     },
     {
       "numPmu": 3,
       "nom": "KISS ME DU RABUTIN",
-      "cote_live": 4.9,
+      "cote_live": 2.5,
       "cote_reference": 5.3,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797340929000
+      "favoris": true,
+      "timestamp_cote": 1797341083000
     },
     {
       "numPmu": 4,
       "nom": "KINCI DE BERCE",
-      "cote_live": 7.8,
+      "cote_live": 9.0,
       "cote_reference": 9.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797340929000
+      "timestamp_cote": 1797341083000
     },
     {
       "numPmu": 5,
       "nom": "KELROC",
-      "cote_live": 3.7,
+      "cote_live": 5.0,
       "cote_reference": 2.8,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1797340929000
+      "favoris": false,
+      "timestamp_cote": 1797341083000
     },
     {
       "numPmu": 6,
       "nom": "KANTARO DU TRESOR",
-      "cote_live": 16.0,
+      "cote_live": 20.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797340929000
+      "timestamp_cote": 1797341083000
     },
     {
       "numPmu": 7,
       "nom": "KATAVIA PRESS",
-      "cote_live": 12.0,
+      "cote_live": 16.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797340929000
+      "timestamp_cote": 1797341083000
     },
     {
       "numPmu": 8,
       "nom": "KIRKENESSE",
-      "cote_live": 19.0,
+      "cote_live": 26.0,
       "cote_reference": 30.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797340929000
+      "timestamp_cote": 1797341083000
     },
     {
       "numPmu": 9,
       "nom": "KENZO DE LA CRIERE",
-      "cote_live": 80.0,
+      "cote_live": 111.0,
       "cote_reference": 108.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797340929000
+      "timestamp_cote": 1797341083000
     },
     {
       "numPmu": 11,
       "nom": "KINOS DE CRENNES",
-      "cote_live": 28.0,
+      "cote_live": 38.0,
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797340929000
+      "timestamp_cote": 1797341083000
     }
   ],
   "hippodrome": "LE BOUSCAT",
@@ -194,6 +194,38 @@
         "8": 19.0,
         "9": 80.0,
         "11": 28.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T14:25:05.944191+01:00",
+      "minutes_avant_depart": 5.910576933333333,
+      "cotes": {
+        "1": 5.0,
+        "2": 19.0,
+        "3": 2.5,
+        "4": 9.0,
+        "5": 5.0,
+        "6": 20.0,
+        "7": 16.0,
+        "8": 26.0,
+        "9": 111.0,
+        "11": 38.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T14:25:46.148846+01:00",
+      "minutes_avant_depart": 5.23760885,
+      "cotes": {
+        "1": 5.0,
+        "2": 19.0,
+        "3": 2.5,
+        "4": 9.0,
+        "5": 5.0,
+        "6": 20.0,
+        "7": 16.0,
+        "8": 26.0,
+        "9": 111.0,
+        "11": 38.0
       }
     }
   ]
