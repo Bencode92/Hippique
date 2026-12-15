@@ -4,62 +4,62 @@
   "reunion": 1,
   "heure_depart": 1797336660000,
   "distance": 5600,
-  "scraped_at": "2026-12-15T13:05:45.975588+01:00",
-  "minutes_avant_depart": 5,
+  "scraped_at": "2026-12-15T13:08:25.508427+01:00",
+  "minutes_avant_depart": 3,
   "participants": [
     {
       "numPmu": 1,
       "nom": "KOUROUKOUKOU",
-      "cote_live": 1.9,
+      "cote_live": 2.1,
       "cote_reference": 3.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797336341000
+      "timestamp_cote": 1797336495000
     },
     {
       "numPmu": 2,
       "nom": "LISETTE D'ESTRUVAL",
-      "cote_live": 12.0,
+      "cote_live": 8.4,
       "cote_reference": 7.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336341000
+      "timestamp_cote": 1797336495000
     },
     {
       "numPmu": 3,
       "nom": "SAINT GODEFROY",
-      "cote_live": 9.8,
+      "cote_live": 9.7,
       "cote_reference": 5.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336341000
+      "timestamp_cote": 1797336495000
     },
     {
       "numPmu": 4,
       "nom": "KAHID DE FREGANDE",
-      "cote_live": 34.0,
+      "cote_live": 35.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336341000
+      "timestamp_cote": 1797336495000
     },
     {
       "numPmu": 5,
       "nom": "HIP HOP CONTI",
-      "cote_live": 3.7,
+      "cote_live": 3.6,
       "cote_reference": 4.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336341000
+      "timestamp_cote": 1797336495000
     },
     {
       "numPmu": 6,
       "nom": "ICI AVRILLY",
-      "cote_live": 9.9,
+      "cote_live": 9.1,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336341000
+      "timestamp_cote": 1797336495000
     },
     {
       "numPmu": 7,
@@ -68,7 +68,7 @@
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336341000
+      "timestamp_cote": 1797336495000
     }
   ],
   "hippodrome": "PAU",
@@ -187,6 +187,58 @@
         "4": 34.0,
         "5": 3.7,
         "6": 9.9,
+        "7": 31.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T13:06:25.403340+01:00",
+      "minutes_avant_depart": 4.5774722,
+      "cotes": {
+        "1": 1.9,
+        "2": 12.0,
+        "3": 9.8,
+        "4": 34.0,
+        "5": 3.7,
+        "6": 9.6,
+        "7": 31.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T13:07:05.538679+01:00",
+      "minutes_avant_depart": 3.9108036833333335,
+      "cotes": {
+        "1": 2.0,
+        "2": 10.0,
+        "3": 9.8,
+        "4": 33.0,
+        "5": 3.6,
+        "6": 9.5,
+        "7": 31.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T13:07:45.401858+01:00",
+      "minutes_avant_depart": 3.244135366666667,
+      "cotes": {
+        "1": 2.0,
+        "2": 10.0,
+        "3": 9.5,
+        "4": 33.0,
+        "5": 3.6,
+        "6": 9.1,
+        "7": 31.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T13:08:25.508427+01:00",
+      "minutes_avant_depart": 2.5774668999999997,
+      "cotes": {
+        "1": 2.1,
+        "2": 8.4,
+        "3": 9.7,
+        "4": 35.0,
+        "5": 3.6,
+        "6": 9.1,
         "7": 31.0
       }
     }
