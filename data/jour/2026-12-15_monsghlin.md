@@ -1,8 +1,8 @@
 # MONS (GHLIN) — 15/12/2026
 
-9 courses.
+9 courses (6 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,8 +12,8 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 2 | JUMBO STAR | 1,1 | GILLES WILLEMS |
 | 1 | KALOU DE LODEON | – | PHILIPPE MASSCHAELE |
-| 2 | JUMBO STAR | – | GILLES WILLEMS |
 | 3 | JOSIAS | – | FRANS VAN DEN PUTTE |
 | 4 | MARWIN | – | B J CREBAS |
 | 5 | HAPPY PONT ROYAL | – | BJORN VAN GHELEWE |
@@ -33,6 +33,7 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 16 | MAYOTTE | 1,1 | GREGORY CELIS |
 | 1 | KOLINE DES PLAINES | – | FRANCIS NEIRINCK |
 | 2 | KREOLE LADY | – | GUNTHER LOIX |
 | 3 | LILI DU SOLEIL | – | KRISTOF DEPUYDT |
@@ -48,7 +49,6 @@
 | 13 | LADY'S SECRET | – | BJORN VAN GHELEWE |
 | 14 | MERRY STAR | – | PHILIPPE MASSCHAELE |
 | 15 | KEEN ON SMART | – | DRIES DEVOLDER |
-| 16 | MAYOTTE | – | GREGORY CELIS |
 
 ### 3. PRIX LETROT.COM                         BELGIQUE
 
@@ -56,9 +56,9 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 3 | LOOPING DE BONNE | 1,1 | KRISTOF DEPUYDT |
 | 1 | LOVER DREAM | – | GILLES WILLEMS |
 | 2 | MAN POWER | – | NICO VERBOOMEN |
-| 3 | LOOPING DE BONNE | – | KRISTOF DEPUYDT |
 | 4 | KUIZZ D'AGENVILLE | – | BRANDON ROTTY |
 | 5 | LARS DE LUJO | – | LYNUS LANNOO |
 | 6 | LITTLEBOY D'HOLLOW | – | LIEVEN CANNAERT |
@@ -77,10 +77,10 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 4 | MAGIC RIVER | 1,1 | TOM DE RYKER |
 | 1 | LEADER DE VAUVILLE | – | JOS VERBEECK |
 | 2 | SUPREME DU JOUR | – | GILLES WILLEMS |
 | 3 | RELLINA BALDWIN | – | WIM BOGAERT |
-| 4 | MAGIC RIVER | – | TOM DE RYKER |
 | 5 | NOBLE NOVEMBER | – | QUENTIN VERCAMMEN |
 | 6 | LOTO DE BEZILLAT | – | PHILIPPE MASSCHAELE |
 | 7 | STORM DE NEJ | – | LYNUS LANNOO |
@@ -95,12 +95,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | HILLSBOROUGH | – | TOM DE RYKER |
-| 2 | ORIGETTI | – | FRANCIS NEIRINCK |
-| 3 | ETTORE ROSS | – | BJORN DE KONINCK |
+| 6 | AMAZING GRACE E.P. | 1,1 | NICO DHAENENS |
+| 1 | HILLSBOROUGH | 29 | TOM DE RYKER |
+| 2 | ORIGETTI | 29 | FRANCIS NEIRINCK |
+| 3 | ETTORE ROSS | 29 | BJORN DE KONINCK |
 | 4 | OASIS | – | BJORN VAN GHELEWE |
 | 5 | FIREWORKS AS | – | JOOST VAN RIET |
-| 6 | AMAZING GRACE E.P. | – | NICO DHAENENS |
 | 7 | RHEA DL | – | MARC HUYGENS |
 | 8 | HELLO CHARLY | – | LIEVEN CANNAERT |
 | 9 | POULIN D'OR SH | – | GUNTHER LOIX |
@@ -134,12 +134,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 2 | SHE'S A WINNER | 1,7 | PIET VAN POLLAERT |
+| 6 | LET'S GO LANDEMER | 1,7 | ADRIEN MERIEL |
 | 1 | IDLE SEABROOK | – | ROBERT BERGH |
-| 2 | SHE'S A WINNER | – | PIET VAN POLLAERT |
 | 3 | IPSOS MARANCOURT | – | NICOLAS RIZZO |
 | 4 | LEADER DE CERISY | – | GILLES WILLEMS |
 | 5 | LUNA LANE | – | GUNTHER LOIX |
-| 6 | LET'S GO LANDEMER | – | ADRIEN MERIEL |
 | 7 | OVIEDO BASE | – | JOS VERBEECK |
 
 ### 8. PRIX ZIMBABWE                           BELGIQUE
