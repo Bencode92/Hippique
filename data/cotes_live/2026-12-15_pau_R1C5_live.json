@@ -4,8 +4,8 @@
   "reunion": 1,
   "heure_depart": 1797343500000,
   "distance": 2000,
-  "scraped_at": "2026-12-15T14:40:41.572391+01:00",
-  "minutes_avant_depart": 24,
+  "scraped_at": "2026-12-15T14:44:41.908267+01:00",
+  "minutes_avant_depart": 20,
   "participants": [
     {
       "numPmu": 1,
@@ -14,115 +14,115 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342035000
+      "timestamp_cote": 1797342277000
     },
     {
       "numPmu": 2,
       "nom": "KALISTAR",
-      "cote_live": 16.0,
+      "cote_live": 19.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342035000
+      "timestamp_cote": 1797342277000
     },
     {
       "numPmu": 3,
       "nom": "SUENO DE ORO",
-      "cote_live": 39.0,
+      "cote_live": 48.0,
       "cote_reference": 36.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342035000
+      "timestamp_cote": 1797342277000
     },
     {
       "numPmu": 4,
       "nom": "WOLF",
-      "cote_live": 3.4,
+      "cote_live": 4.1,
       "cote_reference": 3.7,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797342035000
+      "timestamp_cote": 1797342277000
     },
     {
       "numPmu": 5,
       "nom": "RASTAFARI",
-      "cote_live": 15.0,
+      "cote_live": 20.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342035000
+      "timestamp_cote": 1797342277000
     },
     {
       "numPmu": 6,
       "nom": "ANODOWN PARIS",
-      "cote_live": 16.0,
+      "cote_live": 19.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342035000
+      "timestamp_cote": 1797342277000
     },
     {
       "numPmu": 7,
       "nom": "MYRINA DE BORN",
-      "cote_live": 9.9,
+      "cote_live": 12.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342035000
+      "timestamp_cote": 1797342277000
     },
     {
       "numPmu": 8,
       "nom": "SAPHIRE SKY",
-      "cote_live": 7.2,
-      "cote_reference": 8.0,
-      "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797342035000
-    },
-    {
-      "numPmu": 9,
-      "nom": "MAZIKANUIT",
-      "cote_live": 67.0,
-      "cote_reference": 58.0,
-      "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797342035000
-    },
-    {
-      "numPmu": 10,
-      "nom": "KENWUKAIR",
-      "cote_live": 16.0,
-      "cote_reference": 14.0,
-      "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797342035000
-    },
-    {
-      "numPmu": 11,
-      "nom": "OLIIMP IICK",
-      "cote_live": 15.0,
-      "cote_reference": 14.0,
-      "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797342035000
-    },
-    {
-      "numPmu": 12,
-      "nom": "TAGUERA",
       "cote_live": 8.0,
       "cote_reference": 8.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342035000
+      "timestamp_cote": 1797342277000
+    },
+    {
+      "numPmu": 9,
+      "nom": "MAZIKANUIT",
+      "cote_live": 57.0,
+      "cote_reference": 58.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797342277000
+    },
+    {
+      "numPmu": 10,
+      "nom": "KENWUKAIR",
+      "cote_live": 12.0,
+      "cote_reference": 14.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797342277000
+    },
+    {
+      "numPmu": 11,
+      "nom": "OLIIMP IICK",
+      "cote_live": 12.0,
+      "cote_reference": 14.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797342277000
+    },
+    {
+      "numPmu": 12,
+      "nom": "TAGUERA",
+      "cote_live": 4.6,
+      "cote_reference": 8.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797342277000
     },
     {
       "numPmu": 13,
       "nom": "GITANILLA",
-      "cote_live": 16.0,
+      "cote_live": 17.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342035000
+      "timestamp_cote": 1797342277000
     }
   ],
   "hippodrome": "PAU",
@@ -163,6 +163,25 @@
         "11": 15.0,
         "12": 8.0,
         "13": 16.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T14:44:41.908267+01:00",
+      "minutes_avant_depart": 20.3109093,
+      "cotes": {
+        "1": 14.0,
+        "2": 19.0,
+        "3": 48.0,
+        "4": 4.1,
+        "5": 20.0,
+        "6": 19.0,
+        "7": 12.0,
+        "8": 8.0,
+        "9": 57.0,
+        "10": 12.0,
+        "11": 12.0,
+        "12": 4.6,
+        "13": 17.0
       }
     }
   ]
