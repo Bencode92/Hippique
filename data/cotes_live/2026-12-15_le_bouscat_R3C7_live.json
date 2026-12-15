@@ -1,0 +1,120 @@
+{
+  "course": "PRIX FRANCK ANNE",
+  "numero": 7,
+  "reunion": 3,
+  "heure_depart": 1797341460000,
+  "distance": 2550,
+  "scraped_at": "2026-12-15T14:01:05.733543+01:00",
+  "minutes_avant_depart": 30,
+  "participants": [
+    {
+      "numPmu": 1,
+      "nom": "KASTEL LOVE",
+      "cote_live": 4.9,
+      "cote_reference": 3.6,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797338759000
+    },
+    {
+      "numPmu": 2,
+      "nom": "KRYPTON D'EPONA",
+      "cote_live": 20.0,
+      "cote_reference": 12.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797338759000
+    },
+    {
+      "numPmu": 3,
+      "nom": "KISS ME DU RABUTIN",
+      "cote_live": 5.8,
+      "cote_reference": 4.6,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797338759000
+    },
+    {
+      "numPmu": 4,
+      "nom": "KINCI DE BERCE",
+      "cote_live": 8.9,
+      "cote_reference": 10.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797338759000
+    },
+    {
+      "numPmu": 5,
+      "nom": "KELROC",
+      "cote_live": 2.6,
+      "cote_reference": 7.8,
+      "tendance": "",
+      "favoris": true,
+      "timestamp_cote": 1797338759000
+    },
+    {
+      "numPmu": 6,
+      "nom": "KANTARO DU TRESOR",
+      "cote_live": 12.0,
+      "cote_reference": 6.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797338759000
+    },
+    {
+      "numPmu": 7,
+      "nom": "KATAVIA PRESS",
+      "cote_live": 11.0,
+      "cote_reference": 8.7,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797338759000
+    },
+    {
+      "numPmu": 8,
+      "nom": "KIRKENESSE",
+      "cote_live": 50.0,
+      "cote_reference": 39.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797338759000
+    },
+    {
+      "numPmu": 9,
+      "nom": "KENZO DE LA CRIERE",
+      "cote_live": 454.0,
+      "cote_reference": 351.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797338759000
+    },
+    {
+      "numPmu": 11,
+      "nom": "KINOS DE CRENNES",
+      "cote_live": 32.0,
+      "cote_reference": 29.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797338759000
+    }
+  ],
+  "hippodrome": "LE BOUSCAT",
+  "releves": [
+    {
+      "scraped_at": "2026-12-15T14:01:05.733543+01:00",
+      "minutes_avant_depart": 29.910651083333335,
+      "cotes": {
+        "1": 4.9,
+        "2": 20.0,
+        "3": 5.8,
+        "4": 8.9,
+        "5": 2.6,
+        "6": 12.0,
+        "7": 11.0,
+        "8": 50.0,
+        "9": 454.0,
+        "11": 32.0
+      }
+    }
+  ]
+}

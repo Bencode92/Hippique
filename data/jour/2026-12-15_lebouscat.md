@@ -1,6 +1,6 @@
 # LE BOUSCAT — 15/12/2026
 
-7 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+7 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -143,17 +143,17 @@
 
 ### 7. PRIX FRANCK ANNE
 
-*14h31 · attelé · 2550 m · 10 partants · cotes de l'extraction*
+*14h31 · attelé · 2550 m · 10 partants · cotes à T−29:54*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 5 | KELROC | 3,2 | MAXENCE DUVEAU |
-| 3 | KISS ME DU RABUTIN | 5 | Mlle A. DUPUIS |
-| 1 | KASTEL LOVE | 5,8 | M. CATHERINE-PEZET |
-| 6 | KANTARO DU TRESOR | 7 | D. BARANGER |
-| 7 | KATAVIA PRESS | 8,8 | L. CHUPIN |
-| 4 | KINCI DE BERCE | 11 | PIERRE ABRIVARD |
-| 2 | KRYPTON D'EPONA | 17 | E. SALMON |
-| 8 | KIRKENESSE | 17 | G. TOQUE |
-| 9 | KENZO DE LA CRIERE | – | Mme S. DECAUDIN |
-| 11 | KINOS DE CRENNES | – | C. TRIBOLET |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 5 | KELROC | 2,6 | 3,2 | MAXENCE DUVEAU |
+| 1 | KASTEL LOVE | 4,9 | 5,8 | M. CATHERINE-PEZET |
+| 3 | KISS ME DU RABUTIN | 5,8 | 5 | Mlle A. DUPUIS |
+| 4 | KINCI DE BERCE | 8,9 | 11 | PIERRE ABRIVARD |
+| 7 | KATAVIA PRESS | 11 | 8,8 | L. CHUPIN |
+| 6 | KANTARO DU TRESOR | 12 | 7 | D. BARANGER |
+| 2 | KRYPTON D'EPONA | 20 | 17 | E. SALMON |
+| 11 | KINOS DE CRENNES | 32 | – | C. TRIBOLET |
+| 8 | KIRKENESSE | 50 | 17 | G. TOQUE |
+| 9 | KENZO DE LA CRIERE | 454 | – | Mme S. DECAUDIN |
