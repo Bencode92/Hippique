@@ -1,6 +1,6 @@
 # LE BOUSCAT — 15/12/2026
 
-7 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+7 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -77,28 +77,28 @@
 
 ### 4. PRIX ROBERT BOUISSON
 
-*12h51 · attelé · 2650 m · 18 partants · cotes de l'extraction*
+*12h51 · attelé · 2650 m · 18 partants · cotes à T−29:54*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 18 | I AM PHYT'S | 6,4 | P. GESRET |
-| 15 | JOSEPHA CHOUP | 6,8 | F. MARTY |
-| 17 | JEUNE ORANGE COTON | 7,1 | A. ANDRE |
-| 10 | JASMINE DE GREZ | 7,9 | ARNAUD DESMOTTES |
-| 11 | JORPHEA D'ESPOIR | 8,4 | Mme LANA HENRY |
-| 6 | JUSTIFY MY LOVE | 9,5 | B. RUET |
-| 12 | IDEAL DE NGANDA | 10 | D. BEKAERT |
-| 16 | JOKER GES | 15 | S. MARMION |
-| 9 | JUSTIN DE MARCAY | 17 | M. GRASSET |
-| 7 | JOLICOEUR DU MIREL | 20 | F. CLOZIER |
-| 5 | JUST RAPID | 35 | CH. BOISNARD |
-| 14 | JULIE DU CLOS | 47 | M. CRIADO |
-| 13 | JARDYLAND | 71 | V. CABOS |
-| 2 | ICARE PASSION | 142 | M. GERGOUIL |
-| 8 | IDYLLE MIKA | 142 | Mlle M. DE MEYER |
-| 1 | JOSS D'ATTAQUE | – | O. PICARD |
-| 3 | INSTINCT DU RENARD | – | D. LAISIS |
-| 4 | JASMINE DU MELEUC | – | N. PACHA |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 16 | JOKER GES | 5,4 | 15 | S. MARMION |
+| 17 | JEUNE ORANGE COTON | 6,6 | 7,1 | A. ANDRE |
+| 18 | I AM PHYT'S | 6,9 | 6,4 | P. GESRET |
+| 10 | JASMINE DE GREZ | 7,1 | 7,9 | ARNAUD DESMOTTES |
+| 12 | IDEAL DE NGANDA | 12 | 10 | D. BEKAERT |
+| 14 | JULIE DU CLOS | 14 | 47 | M. CRIADO |
+| 7 | JOLICOEUR DU MIREL | 15 | 20 | F. CLOZIER |
+| 15 | JOSEPHA CHOUP | 16 | 6,8 | F. MARTY |
+| 11 | JORPHEA D'ESPOIR | 23 | 8,4 | Mme LANA HENRY |
+| 8 | IDYLLE MIKA | 28 | 142 | Mlle M. DE MEYER |
+| 9 | JUSTIN DE MARCAY | 29 | 17 | M. GRASSET |
+| 6 | JUSTIFY MY LOVE | 30 | 9,5 | B. RUET |
+| 4 | JASMINE DU MELEUC | 51 | – | N. PACHA |
+| 2 | ICARE PASSION | 54 | 142 | M. GERGOUIL |
+| 5 | JUST RAPID | 57 | 35 | CH. BOISNARD |
+| 13 | JARDYLAND | 65 | 71 | V. CABOS |
+| 1 | JOSS D'ATTAQUE | 70 | – | O. PICARD |
+| 3 | INSTINCT DU RENARD | 108 | – | D. LAISIS |
 
 ### 5. GRAND PRIX DE NOEL
 
