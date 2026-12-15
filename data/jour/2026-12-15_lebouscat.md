@@ -102,22 +102,22 @@
 
 ### 5. GRAND PRIX DE NOEL
 
-*13h27 · attelé · 2550 m · 12 partants · cotes à T−29:54*
+*13h27 · attelé · 2550 m · 12 partants · cotes à T−25:54*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 3 | JEWEL TOUCH | 3 | 3,3 | D. BEKAERT |
-| 6 | JASMIN GEMA | 5,7 | 4,5 | ET. DELAUNAY |
-| 1 | JOCELYNE | 6,8 | 5,9 | A. POPOT |
-| 10 | JALTO DU TREMONT | 8,7 | 17 | M. GERGOUIL |
-| 2 | JAZZ DE PADD | 9,4 | 4,2 | J.ET. ABRIVARD |
+| 3 | JEWEL TOUCH | 2,7 | 3,3 | D. BEKAERT |
+| 6 | JASMIN GEMA | 6,5 | 4,5 | ET. DELAUNAY |
+| 1 | JOCELYNE | 6,7 | 5,9 | A. POPOT |
+| 2 | JAZZ DE PADD | 8,1 | 4,2 | J.ET. ABRIVARD |
+| 10 | JALTO DU TREMONT | 10 | 17 | M. GERGOUIL |
 | 4 | JOLIE DE L'AUMANCE | 14 | 21 | M. GRASSET |
-| 12 | JUDY MATIDY | 15 | 24 | A. ANDRE |
-| 7 | IKY JOY | 22 | 28 | F. RODES |
-| 5 | HAKIM DES CHAMPS | 24 | 49 | F. MARTY |
-| 9 | IPSON DU VERNAY | 33 | 98 | Mme LANA HENRY |
-| 8 | IGGY ROCK | 98 | 196 | P. GERAY |
-| 11 | HODE DE LA VRONDE | 196 | – | M. AUVRAY |
+| 12 | JUDY MATIDY | 16 | 24 | A. ANDRE |
+| 7 | IKY JOY | 24 | 28 | F. RODES |
+| 5 | HAKIM DES CHAMPS | 29 | 49 | F. MARTY |
+| 9 | IPSON DU VERNAY | 36 | 98 | Mme LANA HENRY |
+| 8 | IGGY ROCK | 79 | 196 | P. GERAY |
+| 11 | HODE DE LA VRONDE | 159 | – | M. AUVRAY |
 
 ### 6. PRIX JEAN-JACQUES DUFFA
 
