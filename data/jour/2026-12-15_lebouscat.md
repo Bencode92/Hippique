@@ -1,6 +1,6 @@
 # LE BOUSCAT — 15/12/2026
 
-7 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+7 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -102,22 +102,22 @@
 
 ### 5. GRAND PRIX DE NOEL
 
-*13h27 · attelé · 2550 m · 12 partants · cotes de l'extraction*
+*13h27 · attelé · 2550 m · 12 partants · cotes à T−29:54*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 3 | JEWEL TOUCH | 3,3 | D. BEKAERT |
-| 2 | JAZZ DE PADD | 4,2 | J.ET. ABRIVARD |
-| 6 | JASMIN GEMA | 4,5 | ET. DELAUNAY |
-| 1 | JOCELYNE | 5,9 | A. POPOT |
-| 10 | JALTO DU TREMONT | 17 | M. GERGOUIL |
-| 4 | JOLIE DE L'AUMANCE | 21 | M. GRASSET |
-| 12 | JUDY MATIDY | 24 | A. ANDRE |
-| 7 | IKY JOY | 28 | F. RODES |
-| 5 | HAKIM DES CHAMPS | 49 | F. MARTY |
-| 9 | IPSON DU VERNAY | 98 | Mme LANA HENRY |
-| 8 | IGGY ROCK | 196 | P. GERAY |
-| 11 | HODE DE LA VRONDE | – | M. AUVRAY |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 3 | JEWEL TOUCH | 3 | 3,3 | D. BEKAERT |
+| 6 | JASMIN GEMA | 5,7 | 4,5 | ET. DELAUNAY |
+| 1 | JOCELYNE | 6,8 | 5,9 | A. POPOT |
+| 10 | JALTO DU TREMONT | 8,7 | 17 | M. GERGOUIL |
+| 2 | JAZZ DE PADD | 9,4 | 4,2 | J.ET. ABRIVARD |
+| 4 | JOLIE DE L'AUMANCE | 14 | 21 | M. GRASSET |
+| 12 | JUDY MATIDY | 15 | 24 | A. ANDRE |
+| 7 | IKY JOY | 22 | 28 | F. RODES |
+| 5 | HAKIM DES CHAMPS | 24 | 49 | F. MARTY |
+| 9 | IPSON DU VERNAY | 33 | 98 | Mme LANA HENRY |
+| 8 | IGGY ROCK | 98 | 196 | P. GERAY |
+| 11 | HODE DE LA VRONDE | 196 | – | M. AUVRAY |
 
 ### 6. PRIX JEAN-JACQUES DUFFA
 
