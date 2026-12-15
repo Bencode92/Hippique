@@ -77,28 +77,28 @@
 
 ### 4. PRIX ROBERT BOUISSON
 
-*12h51 · attelé · 2650 m · 18 partants · cotes à T−29:54*
+*12h51 · attelé · 2650 m · 18 partants · cotes à T−25:54*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 16 | JOKER GES | 5,4 | 15 | S. MARMION |
-| 17 | JEUNE ORANGE COTON | 6,6 | 7,1 | A. ANDRE |
-| 18 | I AM PHYT'S | 6,9 | 6,4 | P. GESRET |
-| 10 | JASMINE DE GREZ | 7,1 | 7,9 | ARNAUD DESMOTTES |
-| 12 | IDEAL DE NGANDA | 12 | 10 | D. BEKAERT |
-| 14 | JULIE DU CLOS | 14 | 47 | M. CRIADO |
-| 7 | JOLICOEUR DU MIREL | 15 | 20 | F. CLOZIER |
-| 15 | JOSEPHA CHOUP | 16 | 6,8 | F. MARTY |
-| 11 | JORPHEA D'ESPOIR | 23 | 8,4 | Mme LANA HENRY |
-| 8 | IDYLLE MIKA | 28 | 142 | Mlle M. DE MEYER |
-| 9 | JUSTIN DE MARCAY | 29 | 17 | M. GRASSET |
-| 6 | JUSTIFY MY LOVE | 30 | 9,5 | B. RUET |
-| 4 | JASMINE DU MELEUC | 51 | – | N. PACHA |
-| 2 | ICARE PASSION | 54 | 142 | M. GERGOUIL |
-| 5 | JUST RAPID | 57 | 35 | CH. BOISNARD |
-| 13 | JARDYLAND | 65 | 71 | V. CABOS |
-| 1 | JOSS D'ATTAQUE | 70 | – | O. PICARD |
-| 3 | INSTINCT DU RENARD | 108 | – | D. LAISIS |
+| 18 | I AM PHYT'S | 5,8 | 6,4 | P. GESRET |
+| 16 | JOKER GES | 6,5 | 15 | S. MARMION |
+| 17 | JEUNE ORANGE COTON | 6,9 | 7,1 | A. ANDRE |
+| 10 | JASMINE DE GREZ | 8,7 | 7,9 | ARNAUD DESMOTTES |
+| 7 | JOLICOEUR DU MIREL | 9,6 | 20 | F. CLOZIER |
+| 12 | IDEAL DE NGANDA | 11 | 10 | D. BEKAERT |
+| 14 | JULIE DU CLOS | 19 | 47 | M. CRIADO |
+| 15 | JOSEPHA CHOUP | 19 | 6,8 | F. MARTY |
+| 13 | JARDYLAND | 21 | 71 | V. CABOS |
+| 9 | JUSTIN DE MARCAY | 28 | 17 | M. GRASSET |
+| 4 | JASMINE DU MELEUC | 29 | – | N. PACHA |
+| 11 | JORPHEA D'ESPOIR | 29 | 8,4 | Mme LANA HENRY |
+| 2 | ICARE PASSION | 39 | 142 | M. GERGOUIL |
+| 6 | JUSTIFY MY LOVE | 39 | 9,5 | B. RUET |
+| 8 | IDYLLE MIKA | 39 | 142 | Mlle M. DE MEYER |
+| 5 | JUST RAPID | 55 | 35 | CH. BOISNARD |
+| 1 | JOSS D'ATTAQUE | 89 | – | O. PICARD |
+| 3 | INSTINCT DU RENARD | 121 | – | D. LAISIS |
 
 ### 5. GRAND PRIX DE NOEL
 
