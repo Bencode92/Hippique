@@ -4,8 +4,8 @@
   "reunion": 1,
   "heure_depart": 1797343500000,
   "distance": 2000,
-  "scraped_at": "2026-12-15T14:48:41.570990+01:00",
-  "minutes_avant_depart": 16,
+  "scraped_at": "2026-12-15T14:52:42.119737+01:00",
+  "minutes_avant_depart": 12,
   "participants": [
     {
       "numPmu": 1,
@@ -14,88 +14,88 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342497000
+      "timestamp_cote": 1797342739000
     },
     {
       "numPmu": 2,
       "nom": "KALISTAR",
-      "cote_live": 19.0,
-      "cote_reference": 15.0,
-      "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797342497000
-    },
-    {
-      "numPmu": 3,
-      "nom": "SUENO DE ORO",
-      "cote_live": 40.0,
-      "cote_reference": 36.0,
-      "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797342497000
-    },
-    {
-      "numPmu": 4,
-      "nom": "WOLF",
-      "cote_live": 4.6,
-      "cote_reference": 3.7,
-      "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1797342497000
-    },
-    {
-      "numPmu": 5,
-      "nom": "RASTAFARI",
-      "cote_live": 16.0,
-      "cote_reference": 13.0,
-      "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797342497000
-    },
-    {
-      "numPmu": 6,
-      "nom": "ANODOWN PARIS",
       "cote_live": 21.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342497000
+      "timestamp_cote": 1797342739000
+    },
+    {
+      "numPmu": 3,
+      "nom": "SUENO DE ORO",
+      "cote_live": 43.0,
+      "cote_reference": 36.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797342739000
+    },
+    {
+      "numPmu": 4,
+      "nom": "WOLF",
+      "cote_live": 4.4,
+      "cote_reference": 3.7,
+      "tendance": "",
+      "favoris": true,
+      "timestamp_cote": 1797342739000
+    },
+    {
+      "numPmu": 5,
+      "nom": "RASTAFARI",
+      "cote_live": 17.0,
+      "cote_reference": 13.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797342739000
+    },
+    {
+      "numPmu": 6,
+      "nom": "ANODOWN PARIS",
+      "cote_live": 20.0,
+      "cote_reference": 15.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797342739000
     },
     {
       "numPmu": 7,
       "nom": "MYRINA DE BORN",
-      "cote_live": 13.0,
+      "cote_live": 12.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342497000
+      "timestamp_cote": 1797342739000
     },
     {
       "numPmu": 8,
       "nom": "SAPHIRE SKY",
-      "cote_live": 5.3,
+      "cote_live": 5.2,
       "cote_reference": 8.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342497000
+      "timestamp_cote": 1797342739000
     },
     {
       "numPmu": 9,
       "nom": "MAZIKANUIT",
-      "cote_live": 63.0,
+      "cote_live": 64.0,
       "cote_reference": 58.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342497000
+      "timestamp_cote": 1797342739000
     },
     {
       "numPmu": 10,
       "nom": "KENWUKAIR",
-      "cote_live": 12.0,
+      "cote_live": 13.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342497000
+      "timestamp_cote": 1797342739000
     },
     {
       "numPmu": 11,
@@ -104,16 +104,16 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342497000
+      "timestamp_cote": 1797342739000
     },
     {
       "numPmu": 12,
       "nom": "TAGUERA",
-      "cote_live": 5.2,
+      "cote_live": 5.4,
       "cote_reference": 8.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342497000
+      "timestamp_cote": 1797342739000
     },
     {
       "numPmu": 13,
@@ -122,7 +122,7 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342497000
+      "timestamp_cote": 1797342739000
     }
   ],
   "hippodrome": "PAU",
@@ -200,6 +200,25 @@
         "10": 12.0,
         "11": 15.0,
         "12": 5.2,
+        "13": 16.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T14:52:42.119737+01:00",
+      "minutes_avant_depart": 12.301926933333334,
+      "cotes": {
+        "1": 16.0,
+        "2": 21.0,
+        "3": 43.0,
+        "4": 4.4,
+        "5": 17.0,
+        "6": 20.0,
+        "7": 12.0,
+        "8": 5.2,
+        "9": 64.0,
+        "10": 13.0,
+        "11": 15.0,
+        "12": 5.4,
         "13": 16.0
       }
     }
