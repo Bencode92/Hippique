@@ -4,7 +4,7 @@
   "reunion": 1,
   "heure_depart": 1797339300000,
   "distance": 4000,
-  "scraped_at": "2026-12-15T13:53:45.574879+01:00",
+  "scraped_at": "2026-12-15T13:54:25.592863+01:00",
   "minutes_avant_depart": 1,
   "participants": [
     {
@@ -14,7 +14,7 @@
       "cote_reference": 8.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 2,
@@ -23,7 +23,7 @@
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 3,
@@ -32,7 +32,7 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 4,
@@ -41,7 +41,7 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 5,
@@ -50,25 +50,25 @@
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 6,
       "nom": "JUVAL",
-      "cote_live": 9.3,
+      "cote_live": 9.2,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 7,
       "nom": "CHARDASSO",
-      "cote_live": 90.0,
+      "cote_live": 91.0,
       "cote_reference": 72.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 8,
@@ -77,43 +77,43 @@
       "cote_reference": 4.8,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 9,
       "nom": "BELARIA",
-      "cote_live": 8.6,
+      "cote_live": 8.5,
       "cote_reference": 6.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 10,
       "nom": "ELIAN",
-      "cote_live": 52.0,
+      "cote_live": 53.0,
       "cote_reference": 45.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 11,
       "nom": "I AM A DOCTOR",
-      "cote_live": 42.0,
+      "cote_live": 41.0,
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 12,
       "nom": "LESTRU",
-      "cote_live": 27.0,
+      "cote_live": 28.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 13,
@@ -122,7 +122,7 @@
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 14,
@@ -131,7 +131,7 @@
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 15,
@@ -140,16 +140,16 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     },
     {
       "numPmu": 16,
       "nom": "HAPPY PEOPLE",
-      "cote_live": 28.0,
+      "cote_live": 29.0,
       "cote_reference": 34.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797339218000
+      "timestamp_cote": 1797339258000
     }
   ],
   "hippodrome": "PAU",
@@ -460,6 +460,28 @@
         "14": 30.0,
         "15": 13.0,
         "16": 28.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T13:54:25.592863+01:00",
+      "minutes_avant_depart": 0.5773374333333333,
+      "cotes": {
+        "1": 11.0,
+        "2": 25.0,
+        "3": 13.0,
+        "4": 14.0,
+        "5": 33.0,
+        "6": 9.2,
+        "7": 91.0,
+        "8": 3.3,
+        "9": 8.5,
+        "10": 53.0,
+        "11": 41.0,
+        "12": 28.0,
+        "13": 25.0,
+        "14": 30.0,
+        "15": 13.0,
+        "16": 29.0
       }
     }
   ]
