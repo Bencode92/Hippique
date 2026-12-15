@@ -4,17 +4,17 @@
   "reunion": 1,
   "heure_depart": 1797343500000,
   "distance": 2000,
-  "scraped_at": "2026-12-15T14:44:41.908267+01:00",
-  "minutes_avant_depart": 20,
+  "scraped_at": "2026-12-15T14:48:41.570990+01:00",
+  "minutes_avant_depart": 16,
   "participants": [
     {
       "numPmu": 1,
       "nom": "DUDAS",
-      "cote_live": 14.0,
+      "cote_live": 16.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342277000
+      "timestamp_cote": 1797342497000
     },
     {
       "numPmu": 2,
@@ -23,70 +23,70 @@
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342277000
+      "timestamp_cote": 1797342497000
     },
     {
       "numPmu": 3,
       "nom": "SUENO DE ORO",
-      "cote_live": 48.0,
+      "cote_live": 40.0,
       "cote_reference": 36.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342277000
+      "timestamp_cote": 1797342497000
     },
     {
       "numPmu": 4,
       "nom": "WOLF",
-      "cote_live": 4.1,
+      "cote_live": 4.6,
       "cote_reference": 3.7,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797342277000
+      "timestamp_cote": 1797342497000
     },
     {
       "numPmu": 5,
       "nom": "RASTAFARI",
-      "cote_live": 20.0,
+      "cote_live": 16.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342277000
+      "timestamp_cote": 1797342497000
     },
     {
       "numPmu": 6,
       "nom": "ANODOWN PARIS",
-      "cote_live": 19.0,
+      "cote_live": 21.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342277000
+      "timestamp_cote": 1797342497000
     },
     {
       "numPmu": 7,
       "nom": "MYRINA DE BORN",
-      "cote_live": 12.0,
+      "cote_live": 13.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342277000
+      "timestamp_cote": 1797342497000
     },
     {
       "numPmu": 8,
       "nom": "SAPHIRE SKY",
-      "cote_live": 8.0,
+      "cote_live": 5.3,
       "cote_reference": 8.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342277000
+      "timestamp_cote": 1797342497000
     },
     {
       "numPmu": 9,
       "nom": "MAZIKANUIT",
-      "cote_live": 57.0,
+      "cote_live": 63.0,
       "cote_reference": 58.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342277000
+      "timestamp_cote": 1797342497000
     },
     {
       "numPmu": 10,
@@ -95,34 +95,34 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342277000
+      "timestamp_cote": 1797342497000
     },
     {
       "numPmu": 11,
       "nom": "OLIIMP IICK",
-      "cote_live": 12.0,
+      "cote_live": 15.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342277000
+      "timestamp_cote": 1797342497000
     },
     {
       "numPmu": 12,
       "nom": "TAGUERA",
-      "cote_live": 4.6,
+      "cote_live": 5.2,
       "cote_reference": 8.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342277000
+      "timestamp_cote": 1797342497000
     },
     {
       "numPmu": 13,
       "nom": "GITANILLA",
-      "cote_live": 17.0,
+      "cote_live": 16.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797342277000
+      "timestamp_cote": 1797342497000
     }
   ],
   "hippodrome": "PAU",
@@ -182,6 +182,25 @@
         "11": 12.0,
         "12": 4.6,
         "13": 17.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T14:48:41.570990+01:00",
+      "minutes_avant_depart": 16.31089886666667,
+      "cotes": {
+        "1": 16.0,
+        "2": 19.0,
+        "3": 40.0,
+        "4": 4.6,
+        "5": 16.0,
+        "6": 21.0,
+        "7": 13.0,
+        "8": 5.3,
+        "9": 63.0,
+        "10": 12.0,
+        "11": 15.0,
+        "12": 5.2,
+        "13": 16.0
       }
     }
   ]
