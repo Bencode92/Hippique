@@ -4,35 +4,35 @@
   "reunion": 1,
   "heure_depart": 1797336660000,
   "distance": 5600,
-  "scraped_at": "2026-12-15T12:55:46.291565+01:00",
-  "minutes_avant_depart": 15,
+  "scraped_at": "2026-12-15T13:00:26.131171+01:00",
+  "minutes_avant_depart": 11,
   "participants": [
     {
       "numPmu": 1,
       "nom": "KOUROUKOUKOU",
-      "cote_live": 4.2,
+      "cote_live": 4.1,
       "cote_reference": 3.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797335726000
+      "timestamp_cote": 1797336011000
     },
     {
       "numPmu": 2,
       "nom": "LISETTE D'ESTRUVAL",
-      "cote_live": 8.8,
+      "cote_live": 9.1,
       "cote_reference": 7.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797335726000
+      "timestamp_cote": 1797336011000
     },
     {
       "numPmu": 3,
       "nom": "SAINT GODEFROY",
-      "cote_live": 8.6,
+      "cote_live": 9.9,
       "cote_reference": 5.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797335726000
+      "timestamp_cote": 1797336011000
     },
     {
       "numPmu": 4,
@@ -41,7 +41,7 @@
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797335726000
+      "timestamp_cote": 1797336011000
     },
     {
       "numPmu": 5,
@@ -50,25 +50,25 @@
       "cote_reference": 4.8,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797335726000
+      "timestamp_cote": 1797336011000
     },
     {
       "numPmu": 6,
       "nom": "ICI AVRILLY",
-      "cote_live": 7.1,
+      "cote_live": 6.8,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797335726000
+      "timestamp_cote": 1797336011000
     },
     {
       "numPmu": 7,
       "nom": "JALOGNY",
-      "cote_live": 20.0,
+      "cote_live": 23.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797335726000
+      "timestamp_cote": 1797336011000
     }
   ],
   "hippodrome": "PAU",
@@ -136,6 +136,19 @@
         "5": 2.2,
         "6": 7.1,
         "7": 20.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T13:00:26.131171+01:00",
+      "minutes_avant_depart": 10.577489983333333,
+      "cotes": {
+        "1": 4.1,
+        "2": 9.1,
+        "3": 9.9,
+        "4": 25.0,
+        "5": 2.2,
+        "6": 6.8,
+        "7": 23.0
       }
     }
   ]
