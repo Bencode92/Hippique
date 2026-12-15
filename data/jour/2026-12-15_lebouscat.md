@@ -77,28 +77,28 @@
 
 ### 4. PRIX ROBERT BOUISSON
 
-*12h51 · attelé · 2650 m · 18 partants · cotes à T−3:54*
+*12h51 · attelé · 2650 m · 18 partants · cotes à T−1:15*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 16 | JOKER GES | 4,1 | 15 | S. MARMION |
-| 17 | JEUNE ORANGE COTON | 5,9 | 7,1 | A. ANDRE |
-| 10 | JASMINE DE GREZ | 6 | 7,9 | ARNAUD DESMOTTES |
-| 12 | IDEAL DE NGANDA | 10 | 10 | D. BEKAERT |
-| 18 | I AM PHYT'S | 10 | 6,4 | P. GESRET |
-| 7 | JOLICOEUR DU MIREL | 11 | 20 | F. CLOZIER |
-| 11 | JORPHEA D'ESPOIR | 21 | 8,4 | Mme LANA HENRY |
+| 16 | JOKER GES | 4 | 15 | S. MARMION |
+| 10 | JASMINE DE GREZ | 6,3 | 7,9 | ARNAUD DESMOTTES |
+| 17 | JEUNE ORANGE COTON | 6,3 | 7,1 | A. ANDRE |
+| 12 | IDEAL DE NGANDA | 9,1 | 10 | D. BEKAERT |
+| 7 | JOLICOEUR DU MIREL | 9,6 | 20 | F. CLOZIER |
+| 18 | I AM PHYT'S | 12 | 6,4 | P. GESRET |
+| 11 | JORPHEA D'ESPOIR | 23 | 8,4 | Mme LANA HENRY |
 | 15 | JOSEPHA CHOUP | 24 | 6,8 | F. MARTY |
-| 4 | JASMINE DU MELEUC | 34 | – | N. PACHA |
-| 14 | JULIE DU CLOS | 37 | 47 | M. CRIADO |
-| 9 | JUSTIN DE MARCAY | 38 | 17 | M. GRASSET |
-| 13 | JARDYLAND | 38 | 71 | V. CABOS |
-| 2 | ICARE PASSION | 48 | 142 | M. GERGOUIL |
-| 6 | JUSTIFY MY LOVE | 48 | 9,5 | B. RUET |
-| 5 | JUST RAPID | 58 | 35 | CH. BOISNARD |
-| 8 | IDYLLE MIKA | 93 | 142 | Mlle M. DE MEYER |
-| 1 | JOSS D'ATTAQUE | 99 | – | O. PICARD |
-| 3 | INSTINCT DU RENARD | 127 | – | D. LAISIS |
+| 4 | JASMINE DU MELEUC | 31 | – | N. PACHA |
+| 2 | ICARE PASSION | 40 | 142 | M. GERGOUIL |
+| 5 | JUST RAPID | 42 | 35 | CH. BOISNARD |
+| 14 | JULIE DU CLOS | 44 | 47 | M. CRIADO |
+| 13 | JARDYLAND | 45 | 71 | V. CABOS |
+| 9 | JUSTIN DE MARCAY | 47 | 17 | M. GRASSET |
+| 6 | JUSTIFY MY LOVE | 64 | 9,5 | B. RUET |
+| 1 | JOSS D'ATTAQUE | 66 | – | O. PICARD |
+| 3 | INSTINCT DU RENARD | 118 | – | D. LAISIS |
+| 8 | IDYLLE MIKA | 126 | 142 | Mlle M. DE MEYER |
 
 ### 5. GRAND PRIX DE NOEL
 
