@@ -1,6 +1,6 @@
 # LE BOUSCAT — 15/12/2026
 
-7 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+7 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -102,44 +102,44 @@
 
 ### 5. GRAND PRIX DE NOEL
 
-*13h27 · attelé · 2550 m · 12 partants · cotes à T−1:54*
+*13h27 · attelé · 2550 m · 12 partants · cotes à T−0:34*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 3 | JEWEL TOUCH | 1,9 | 3,3 | D. BEKAERT |
-| 2 | JAZZ DE PADD | 6,9 | 4,2 | J.ET. ABRIVARD |
-| 6 | JASMIN GEMA | 8,1 | 4,5 | ET. DELAUNAY |
-| 1 | JOCELYNE | 12 | 5,9 | A. POPOT |
-| 4 | JOLIE DE L'AUMANCE | 15 | 21 | M. GRASSET |
-| 12 | JUDY MATIDY | 18 | 24 | A. ANDRE |
-| 10 | JALTO DU TREMONT | 19 | 17 | M. GERGOUIL |
-| 5 | HAKIM DES CHAMPS | 31 | 49 | F. MARTY |
-| 7 | IKY JOY | 33 | 28 | F. RODES |
-| 9 | IPSON DU VERNAY | 45 | 98 | Mme LANA HENRY |
-| 11 | HODE DE LA VRONDE | 88 | – | M. AUVRAY |
-| 8 | IGGY ROCK | 101 | 196 | P. GERAY |
+| 3 | JEWEL TOUCH | 2 | 3,3 | D. BEKAERT |
+| 6 | JASMIN GEMA | 6,1 | 4,5 | ET. DELAUNAY |
+| 2 | JAZZ DE PADD | 6,7 | 4,2 | J.ET. ABRIVARD |
+| 1 | JOCELYNE | 14 | 5,9 | A. POPOT |
+| 4 | JOLIE DE L'AUMANCE | 14 | 21 | M. GRASSET |
+| 12 | JUDY MATIDY | 17 | 24 | A. ANDRE |
+| 10 | JALTO DU TREMONT | 20 | 17 | M. GERGOUIL |
+| 5 | HAKIM DES CHAMPS | 30 | 49 | F. MARTY |
+| 7 | IKY JOY | 36 | 28 | F. RODES |
+| 9 | IPSON DU VERNAY | 49 | 98 | Mme LANA HENRY |
+| 11 | HODE DE LA VRONDE | 99 | – | M. AUVRAY |
+| 8 | IGGY ROCK | 111 | 196 | P. GERAY |
 
 ### 6. PRIX JEAN-JACQUES DUFFA
 
-*13h59 · attelé · 2650 m · 15 partants · cotes de l'extraction*
+*13h59 · attelé · 2650 m · 15 partants · cotes à T−29:54*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 8 | NINETTE AIMEF | 3,8 | F. MARTY |
-| 2 | NUAGE DES TORONS | 4,3 | N.R. BROSSARD |
-| 6 | NEW BASQUE | 6,7 | Mme LANA HENRY |
-| 15 | NOJIRA TENSAU | 7,6 | ARNAUD DESMOTTES |
-| 9 | NAHAR MARCEAUX | 8,6 | D. BEKAERT |
-| 12 | NAPOLI DE GODREL | 10 | M. GRASSET |
-| 13 | NORMANDY JOSSELYN | 12 | A. ANDRE |
-| 5 | NAMA MAHA | 20 | B. RUET |
-| 1 | NEMO DE CAHOT | 60 | F. CLOZIER |
-| 3 | NEREIDE PAN | – | M. AUVRAY |
-| 4 | NEW FOR ME VITRAY | – | Mlle M. LIBERGE |
-| 7 | NEBRASKO | – | V. CABOS |
-| 10 | NOMADE DE BELFONDS | – | Mlle M. DE MEYER |
-| 11 | NUANCE CHOISIE | – | D. LAISIS |
-| 14 | NATIF DU MEU | – | N. PACHA |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 6 | NEW BASQUE | 2,8 | 6,7 | Mme LANA HENRY |
+| 15 | NOJIRA TENSAU | 3,3 | 7,6 | ARNAUD DESMOTTES |
+| 13 | NORMANDY JOSSELYN | 8,1 | 12 | A. ANDRE |
+| 8 | NINETTE AIMEF | 11 | 3,8 | F. MARTY |
+| 9 | NAHAR MARCEAUX | 14 | 8,6 | D. BEKAERT |
+| 12 | NAPOLI DE GODREL | 14 | 10 | M. GRASSET |
+| 14 | NATIF DU MEU | 32 | – | N. PACHA |
+| 2 | NUAGE DES TORONS | 34 | 4,3 | N.R. BROSSARD |
+| 10 | NOMADE DE BELFONDS | 61 | – | Mlle M. DE MEYER |
+| 4 | NEW FOR ME VITRAY | 62 | – | Mlle M. LIBERGE |
+| 5 | NAMA MAHA | 78 | 20 | B. RUET |
+| 11 | NUANCE CHOISIE | 91 | – | D. LAISIS |
+| 7 | NEBRASKO | 137 | – | V. CABOS |
+| 1 | NEMO DE CAHOT | 183 | 60 | F. CLOZIER |
+| 3 | NEREIDE PAN | 183 | – | M. AUVRAY |
 
 ### 7. PRIX FRANCK ANNE
 

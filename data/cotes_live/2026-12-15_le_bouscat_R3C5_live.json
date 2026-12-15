@@ -4,116 +4,116 @@
   "reunion": 3,
   "heure_depart": 1797337740000,
   "distance": 2550,
-  "scraped_at": "2026-12-15T13:27:05.838764+01:00",
-  "minutes_avant_depart": 2,
+  "scraped_at": "2026-12-15T13:28:25.615878+01:00",
+  "minutes_avant_depart": 1,
   "participants": [
     {
       "numPmu": 1,
       "nom": "JOCELYNE",
-      "cote_live": 12.0,
+      "cote_live": 14.0,
       "cote_reference": 7.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797337619000
+      "timestamp_cote": 1797337689000
     },
     {
       "numPmu": 2,
       "nom": "JAZZ DE PADD",
-      "cote_live": 6.9,
+      "cote_live": 6.7,
       "cote_reference": 8.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797337619000
+      "timestamp_cote": 1797337689000
     },
     {
       "numPmu": 3,
       "nom": "JEWEL TOUCH",
-      "cote_live": 1.9,
+      "cote_live": 2.0,
       "cote_reference": 2.6,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797337619000
+      "timestamp_cote": 1797337689000
     },
     {
       "numPmu": 4,
       "nom": "JOLIE DE L'AUMANCE",
-      "cote_live": 15.0,
+      "cote_live": 14.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797337619000
+      "timestamp_cote": 1797337689000
     },
     {
       "numPmu": 5,
       "nom": "HAKIM DES CHAMPS",
-      "cote_live": 31.0,
+      "cote_live": 30.0,
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797337619000
+      "timestamp_cote": 1797337689000
     },
     {
       "numPmu": 6,
       "nom": "JASMIN GEMA",
-      "cote_live": 8.1,
+      "cote_live": 6.1,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797337619000
+      "timestamp_cote": 1797337689000
     },
     {
       "numPmu": 7,
       "nom": "IKY JOY",
-      "cote_live": 33.0,
+      "cote_live": 36.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797337619000
+      "timestamp_cote": 1797337689000
     },
     {
       "numPmu": 8,
       "nom": "IGGY ROCK",
-      "cote_live": 101.0,
+      "cote_live": 111.0,
       "cote_reference": 94.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797337619000
+      "timestamp_cote": 1797337689000
     },
     {
       "numPmu": 9,
       "nom": "IPSON DU VERNAY",
-      "cote_live": 45.0,
+      "cote_live": 49.0,
       "cote_reference": 39.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797337619000
+      "timestamp_cote": 1797337689000
     },
     {
       "numPmu": 10,
       "nom": "JALTO DU TREMONT",
-      "cote_live": 19.0,
+      "cote_live": 20.0,
       "cote_reference": 9.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797337619000
+      "timestamp_cote": 1797337689000
     },
     {
       "numPmu": 11,
       "nom": "HODE DE LA VRONDE",
-      "cote_live": 88.0,
+      "cote_live": 99.0,
       "cote_reference": 177.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797337619000
+      "timestamp_cote": 1797337689000
     },
     {
       "numPmu": 12,
       "nom": "JUDY MATIDY",
-      "cote_live": 18.0,
+      "cote_live": 17.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797337619000
+      "timestamp_cote": 1797337689000
     }
   ],
   "hippodrome": "LE BOUSCAT",
@@ -368,6 +368,42 @@
         "10": 19.0,
         "11": 88.0,
         "12": 18.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T13:27:45.748509+01:00",
+      "minutes_avant_depart": 1.2440802,
+      "cotes": {
+        "1": 12.0,
+        "2": 7.0,
+        "3": 2.0,
+        "4": 15.0,
+        "5": 29.0,
+        "6": 7.0,
+        "7": 33.0,
+        "8": 105.0,
+        "9": 44.0,
+        "10": 20.0,
+        "11": 90.0,
+        "12": 17.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T13:28:25.615878+01:00",
+      "minutes_avant_depart": 0.5774123,
+      "cotes": {
+        "1": 14.0,
+        "2": 6.7,
+        "3": 2.0,
+        "4": 14.0,
+        "5": 30.0,
+        "6": 6.1,
+        "7": 36.0,
+        "8": 111.0,
+        "9": 49.0,
+        "10": 20.0,
+        "11": 99.0,
+        "12": 17.0
       }
     }
   ]
