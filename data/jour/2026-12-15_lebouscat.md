@@ -102,22 +102,22 @@
 
 ### 5. GRAND PRIX DE NOEL
 
-*13h27 · attelé · 2550 m · 12 partants · cotes à T−4:34*
+*13h27 · attelé · 2550 m · 12 partants · cotes à T−1:54*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 3 | JEWEL TOUCH | 3,3 | 3,3 | D. BEKAERT |
-| 2 | JAZZ DE PADD | 5,5 | 4,2 | J.ET. ABRIVARD |
-| 6 | JASMIN GEMA | 6,5 | 4,5 | ET. DELAUNAY |
-| 1 | JOCELYNE | 8,1 | 5,9 | A. POPOT |
-| 4 | JOLIE DE L'AUMANCE | 10 | 21 | M. GRASSET |
-| 12 | JUDY MATIDY | 13 | 24 | A. ANDRE |
-| 10 | JALTO DU TREMONT | 14 | 17 | M. GERGOUIL |
-| 5 | HAKIM DES CHAMPS | 23 | 49 | F. MARTY |
-| 7 | IKY JOY | 30 | 28 | F. RODES |
-| 9 | IPSON DU VERNAY | 30 | 98 | Mme LANA HENRY |
-| 11 | HODE DE LA VRONDE | 61 | – | M. AUVRAY |
-| 8 | IGGY ROCK | 77 | 196 | P. GERAY |
+| 3 | JEWEL TOUCH | 1,9 | 3,3 | D. BEKAERT |
+| 2 | JAZZ DE PADD | 6,9 | 4,2 | J.ET. ABRIVARD |
+| 6 | JASMIN GEMA | 8,1 | 4,5 | ET. DELAUNAY |
+| 1 | JOCELYNE | 12 | 5,9 | A. POPOT |
+| 4 | JOLIE DE L'AUMANCE | 15 | 21 | M. GRASSET |
+| 12 | JUDY MATIDY | 18 | 24 | A. ANDRE |
+| 10 | JALTO DU TREMONT | 19 | 17 | M. GERGOUIL |
+| 5 | HAKIM DES CHAMPS | 31 | 49 | F. MARTY |
+| 7 | IKY JOY | 33 | 28 | F. RODES |
+| 9 | IPSON DU VERNAY | 45 | 98 | Mme LANA HENRY |
+| 11 | HODE DE LA VRONDE | 88 | – | M. AUVRAY |
+| 8 | IGGY ROCK | 101 | 196 | P. GERAY |
 
 ### 6. PRIX JEAN-JACQUES DUFFA
 
