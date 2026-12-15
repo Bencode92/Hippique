@@ -1,6 +1,6 @@
 # LE BOUSCAT — 15/12/2026
 
-7 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+7 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -8,28 +8,28 @@
 
 ### 1. PRIX RAYMOND SOUROSTE
 
-*11h12 · attelé · 2650 m · 18 partants · cotes de l'extraction*
+*11h12 · attelé · 2650 m · 18 partants · cotes à T−29:59*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 12 | MIYA DE JOUDES | 3,2 | Q. LUC |
-| 14 | MY NAME IS CHENU | 4,2 | P. PELLEROT |
-| 16 | MINOU D'ECHAL | 7,6 | CHRISTOPHER CORBINEAU |
-| 17 | MISTER JENILOU | 7,6 | P. GERAY |
-| 13 | MANGO PAULO | 16 | A. ANDRE |
-| 6 | MALVERN DE GUEZ | 17 | M. GRASSET |
-| 2 | MILORD MARANDAIS | 24 | C. GAZENGEL |
-| 11 | MARMOTTAN | 30 | M. CRIADO |
-| 1 | MIRA D'HAVAROCHE | 33 | D. CRESPEL |
-| 3 | MONBAZILLAC | 42 | V. CABOS |
-| 15 | MARAVILLA DU METZ | 48 | N. LANGLOIS |
-| 8 | MOISSON DE LA COTE | 56 | F. CLOZIER |
-| 18 | MARIEVA DE LOU | 56 | P.L. DESAUNETTE |
-| 4 | MANON DU LUPIN | 84 | J. CHAVATTE |
-| 5 | MA LEA DU GUESCLIN | 84 | D. LAISIS |
-| 9 | MUTINE DE FRECA | 168 | R. COTE |
-| 10 | MENTHE A L'EAU | 336 | ET. CLOZIER |
-| 7 | MASH POOK | – | N.R. BROSSARD |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 12 | MIYA DE JOUDES | 2,7 | 3,2 | Q. LUC |
+| 14 | MY NAME IS CHENU | 6,4 | 4,2 | P. PELLEROT |
+| 17 | MISTER JENILOU | 8 | 7,6 | P. GERAY |
+| 16 | MINOU D'ECHAL | 9,8 | 7,6 | CHRISTOPHER CORBINEAU |
+| 6 | MALVERN DE GUEZ | 12 | 17 | M. GRASSET |
+| 13 | MANGO PAULO | 12 | 16 | A. ANDRE |
+| 2 | MILORD MARANDAIS | 19 | 24 | C. GAZENGEL |
+| 4 | MANON DU LUPIN | 31 | 84 | J. CHAVATTE |
+| 3 | MONBAZILLAC | 33 | 42 | V. CABOS |
+| 11 | MARMOTTAN | 39 | 30 | M. CRIADO |
+| 18 | MARIEVA DE LOU | 47 | 56 | P.L. DESAUNETTE |
+| 1 | MIRA D'HAVAROCHE | 59 | 33 | D. CRESPEL |
+| 15 | MARAVILLA DU METZ | 71 | 48 | N. LANGLOIS |
+| 5 | MA LEA DU GUESCLIN | 75 | 84 | D. LAISIS |
+| 7 | MASH POOK | 94 | – | N.R. BROSSARD |
+| 8 | MOISSON DE LA COTE | 126 | 56 | F. CLOZIER |
+| 9 | MUTINE DE FRECA | 189 | 168 | R. COTE |
+| 10 | MENTHE A L'EAU | 379 | 336 | ET. CLOZIER |
 
 ### 2. PRIX JACQUES ET DOMINIK CORDEAU
 
