@@ -56,24 +56,24 @@
 
 ### 3. PRIX GERARD PAILLE
 
-*12h16 · attelé · 2550 m · 14 partants · cotes à T−0:54*
+*12h16 · attelé · 2550 m · 14 partants · cotes à T−0:14*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
 | 1 | LOLITA GIRL | 1,7 | 3,7 | D. BEKAERT |
 | 8 | LE PIREE | 4,4 | 4,4 | B. DE FOLLEVILLE |
-| 7 | LOROSYO | 5 | 7,8 | D. LAISIS |
-| 12 | LOST IN FRANCE | 8,1 | 5,4 | J. BALU |
-| 5 | LAZZARO DREAM | 17 | 11 | M. GRASSET |
-| 3 | LOULIE MANATHIS | 19 | 70 | V. CABOS |
-| 6 | LANA DE BEAUMEE | 19 | 23 | M. LEGROS |
-| 11 | LOUNA DE SUZON | 40 | 23 | F. CLOZIER |
-| 10 | LUMIERE DU LOOK | 69 | 10 | CH. BOISNARD |
-| 13 | LA PETITE MANON | 99 | 35 | Mlle M. DE MEYER |
-| 4 | LA KIFFANCE MIL | 116 | 70 | Mme G. HERITIER |
-| 9 | LEON JERSOP | 132 | – | M. CRIADO |
-| 14 | LILY DE TROUVILLE | 160 | – | P. GERAY |
-| 2 | L'OR DU MELEUC | 220 | – | D.G. CHAVATTE |
+| 7 | LOROSYO | 4,7 | 7,8 | D. LAISIS |
+| 12 | LOST IN FRANCE | 8,6 | 5,4 | J. BALU |
+| 5 | LAZZARO DREAM | 18 | 11 | M. GRASSET |
+| 3 | LOULIE MANATHIS | 20 | 70 | V. CABOS |
+| 6 | LANA DE BEAUMEE | 20 | 23 | M. LEGROS |
+| 11 | LOUNA DE SUZON | 35 | 23 | F. CLOZIER |
+| 10 | LUMIERE DU LOOK | 71 | 10 | CH. BOISNARD |
+| 13 | LA PETITE MANON | 107 | 35 | Mlle M. DE MEYER |
+| 4 | LA KIFFANCE MIL | 127 | 70 | Mme G. HERITIER |
+| 9 | LEON JERSOP | 142 | – | M. CRIADO |
+| 14 | LILY DE TROUVILLE | 176 | – | P. GERAY |
+| 2 | L'OR DU MELEUC | 235 | – | D.G. CHAVATTE |
 
 ### 4. PRIX ROBERT BOUISSON
 

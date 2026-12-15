@@ -4,107 +4,107 @@
   "reunion": 1,
   "heure_depart": 1797334440000,
   "distance": 3500,
-  "scraped_at": "2026-12-15T12:12:26.466035+01:00",
-  "minutes_avant_depart": 22,
+  "scraped_at": "2026-12-15T12:17:05.397451+01:00",
+  "minutes_avant_depart": 17,
   "participants": [
     {
       "numPmu": 1,
       "nom": "NOAH TAHOE",
-      "cote_live": 3.6,
+      "cote_live": 3.1,
       "cote_reference": 3.6,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797333125000
+      "timestamp_cote": 1797333411000
     },
     {
       "numPmu": 2,
       "nom": "EDGE OF PARADISE",
-      "cote_live": 6.9,
+      "cote_live": 7.3,
       "cote_reference": 7.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797333125000
+      "timestamp_cote": 1797333411000
     },
     {
       "numPmu": 3,
       "nom": "KING BROTHER",
-      "cote_live": 5.3,
+      "cote_live": 5.6,
       "cote_reference": 5.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797333125000
+      "timestamp_cote": 1797333411000
     },
     {
       "numPmu": 4,
       "nom": "LOCK HEART",
-      "cote_live": 79.0,
+      "cote_live": 75.0,
       "cote_reference": 93.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797333125000
+      "timestamp_cote": 1797333411000
     },
     {
       "numPmu": 5,
       "nom": "NUMEROBIS",
-      "cote_live": 8.4,
+      "cote_live": 9.3,
       "cote_reference": 7.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797333125000
+      "timestamp_cote": 1797333411000
     },
     {
       "numPmu": 6,
       "nom": "NEPHALION",
-      "cote_live": 21.0,
+      "cote_live": 20.0,
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797333125000
+      "timestamp_cote": 1797333411000
     },
     {
       "numPmu": 7,
       "nom": "TROIS DE COEUR",
-      "cote_live": 11.0,
+      "cote_live": 12.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797333125000
+      "timestamp_cote": 1797333411000
     },
     {
       "numPmu": 8,
       "nom": "NOELLETAIN",
-      "cote_live": 18.0,
+      "cote_live": 17.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797333125000
+      "timestamp_cote": 1797333411000
     },
     {
       "numPmu": 9,
       "nom": "LOVELY VANA",
-      "cote_live": 9.7,
+      "cote_live": 10.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797333125000
+      "timestamp_cote": 1797333411000
     },
     {
       "numPmu": 10,
       "nom": "CELESTE DE MAINE",
-      "cote_live": 119.0,
+      "cote_live": 137.0,
       "cote_reference": 101.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797333125000
+      "timestamp_cote": 1797333411000
     },
     {
       "numPmu": 11,
       "nom": "NEZ A NEZ",
-      "cote_live": 18.0,
+      "cote_live": 17.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797333125000
+      "timestamp_cote": 1797333411000
     },
     {
       "numPmu": 12,
@@ -113,7 +113,7 @@
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797333125000
+      "timestamp_cote": 1797333411000
     }
   ],
   "hippodrome": "PAU",
@@ -169,6 +169,24 @@
         "9": 9.7,
         "10": 119.0,
         "11": 18.0,
+        "12": 22.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T12:17:05.397451+01:00",
+      "minutes_avant_depart": 16.910957183333334,
+      "cotes": {
+        "1": 3.1,
+        "2": 7.3,
+        "3": 5.6,
+        "4": 75.0,
+        "5": 9.3,
+        "6": 20.0,
+        "7": 12.0,
+        "8": 17.0,
+        "9": 10.0,
+        "10": 137.0,
+        "11": 17.0,
         "12": 22.0
       }
     }
