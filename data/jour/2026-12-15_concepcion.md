@@ -1,8 +1,8 @@
 # CONCEPCION — 15/12/2026
 
-6 courses.
+6 courses (5 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,12 +12,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 3 | PUMARA | 1,3 | IVAN CARCAMO |
+| 6 | OLIMPIC BLUE | 2,6 | LUIS F. RIQUELME |
 | 1 | MAGO DE NAIPES | – | BENJAMIN  DIAZ |
 | 2 | EL TATUADO | – | JOHANN  OLATE |
-| 3 | PUMARA | – | IVAN CARCAMO |
 | 4 | GIORGIO DI CAPRI | – | CRISTIAN ALEJANDRO MUNOZ ROJAS |
 | 5 | MACKLIN | – | VICENTE ALEXANDER MARDONES GONZA |
-| 6 | OLIMPIC BLUE | – | LUIS F. RIQUELME |
 | 7 | REY IMPETUOSO | – | JOSE MANUEL MOYA SEPULVEDA |
 | 8 | WITTY GIRL | – | JELY BRAYAN BARRIL CURIN |
 
@@ -44,12 +44,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | EUROFIGHTER | 1,1 | JESUS  PIMENTEL |
 | 1 | REY MANUEL | – | NICOLAS IGNACIO VENEGAS OSSES |
 | 2 | CELTIC STORM | – | GABRIEL  URZUA |
 | 3 | TUMBAYO | – | BENJAMIN  DIAZ |
 | 4 | CLASUDO SPIRIT | – | JOSE MANUEL MOYA SEPULVEDA |
 | 5 | PEQUENO THOMAS | – | GUSTAVO VERA |
-| 6 | EUROFIGHTER | – | JESUS  PIMENTEL |
 | 7 | LIBRE PENSADOR | – | IVAN CARCAMO |
 | 8 | LEF KAWELL | – | NELSON ENRIQUE FIGUEROA |
 | 9 | PATRON GRINGO | – | VICENTE ALEXANDER MARDONES GONZA |
@@ -60,12 +60,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | COPAYAPU | 1,1 | JOHANN  OLATE |
 | 1 | ROJO JAMAS | – | GERSON  PEREDA |
 | 2 | WHITE SPIRIT | – | GABRIEL  URZUA |
 | 3 | SAKMO | – | VICENTE ALEXANDER MARDONES GONZA |
 | 4 | FLIGHT OF ICARUS | – | NELSON ENRIQUE FIGUEROA |
 | 5 | SCHNELLER | – | BENJAMIN  DIAZ |
-| 6 | COPAYAPU | – | JOHANN  OLATE |
 | 7 | QUIERO TODO | – | ANYELO GERMAN SOTO GARCES |
 | 8 | BIG RED | – | JOSE MANUEL MOYA SEPULVEDA |
 
@@ -75,10 +75,10 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 4 | HEY NINA | 1,1 | PIERO IGNACIO REYES PODESTA |
 | 1 | MALEFICO | – | ANANIAS  PEREDA |
 | 2 | CORAZON PURO | – | IVAN CARCAMO |
 | 3 | SAFAT | – | ANYELO GERMAN SOTO GARCES |
-| 4 | HEY NINA | – | PIERO IGNACIO REYES PODESTA |
 | 5 | DOBLE NEGRO | – | GUSTAVO VERA |
 | 6 | MAKINEN | – | GERSON  PEREDA |
 | 7 | COMO TE EXTRANO | – | ALEXIS EDUARDO CORDERO MESIAS |
@@ -94,11 +94,11 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 5 | CHARLY CHARLY | 1,1 | MARTIN  URZUA |
 | 1 | PRINCIPE DE ORO | – | NELSON ENRIQUE FIGUEROA |
 | 2 | MINONI | – | JUAN P. TORRES |
 | 3 | VICTORY DAVID | – | GABRIEL  URZUA |
 | 4 | ONKEL BRUNO | – | LUIS F. RIQUELME |
-| 5 | CHARLY CHARLY | – | MARTIN  URZUA |
 | 6 | SEPTIME | – | VICENTE ALEXANDER MARDONES GONZA |
 | 7 | WENA CASTILLO | – | IVAN CARCAMO |
 | 8 | SKY TROY | – | GERSON  PEREDA |

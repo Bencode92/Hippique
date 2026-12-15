@@ -1,6 +1,6 @@
 # MONS (GHLIN) — 15/12/2026
 
-9 courses (6 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+9 courses (8 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -12,10 +12,11 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 2 | JUMBO STAR | 1,1 | GILLES WILLEMS |
+| 2 | JUMBO STAR | 1,5 | GILLES WILLEMS |
+| 14 | JOVIAL DE ROCK | 3 | THOMAS JEAN VIEL |
+| 4 | MARWIN | 6,1 | B J CREBAS |
 | 1 | KALOU DE LODEON | – | PHILIPPE MASSCHAELE |
 | 3 | JOSIAS | – | FRANS VAN DEN PUTTE |
-| 4 | MARWIN | – | B J CREBAS |
 | 5 | HAPPY PONT ROYAL | – | BJORN VAN GHELEWE |
 | 6 | FUEGO VERDERIE | – | DRIES DEVOLDER |
 | 7 | KOSAK PIEMONT | – | GREGORY CELIS |
@@ -25,7 +26,6 @@
 | 11 | JASON DARK | – | GUNTHER LOIX |
 | 12 | KANON OXFORD | – | FRANCIS NEIRINCK |
 | 13 | HERVOR JENILOU | – | LIEVEN CANNAERT |
-| 14 | JOVIAL DE ROCK | – | THOMAS JEAN VIEL |
 
 ### 2. PRIX WWW.EUROTIERCE.BE                  BELGIQUE
 
@@ -33,22 +33,22 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 16 | MAYOTTE | 1,1 | GREGORY CELIS |
+| 10 | LARA DES CAILLONS | 3 | BJORN DE KONINCK |
+| 15 | KEEN ON SMART | 3 | DRIES DEVOLDER |
+| 2 | KREOLE LADY | 6,1 | GUNTHER LOIX |
+| 3 | LILI DU SOLEIL | 6,1 | KRISTOF DEPUYDT |
+| 16 | MAYOTTE | 6,1 | GREGORY CELIS |
 | 1 | KOLINE DES PLAINES | – | FRANCIS NEIRINCK |
-| 2 | KREOLE LADY | – | GUNTHER LOIX |
-| 3 | LILI DU SOLEIL | – | KRISTOF DEPUYDT |
 | 4 | KEZIRA DE LINE | – | LUCKA STAEL |
 | 5 | LIZA DE LA COUR | – | GUIDO LAUREYS |
 | 6 | LYLAS DES CAUX | – | Mme LINDSAY CELIS |
 | 7 | LOVELY DE GESTI | – | NICO DHAENENS |
 | 8 | KARIOKA DU CHOQUEL | – | TOM DE RYKER |
 | 9 | KANNARA DU VIVIER | – | Mme HANNA HUYGENS |
-| 10 | LARA DES CAILLONS | – | BJORN DE KONINCK |
 | 11 | MY LOVE STORY | – | LYNUS LANNOO |
 | 12 | LOLITA DE LANDEMER | – | LIEVEN CANNAERT |
 | 13 | LADY'S SECRET | – | BJORN VAN GHELEWE |
 | 14 | MERRY STAR | – | PHILIPPE MASSCHAELE |
-| 15 | KEEN ON SMART | – | DRIES DEVOLDER |
 
 ### 3. PRIX LETROT.COM                         BELGIQUE
 
@@ -56,19 +56,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 3 | LOOPING DE BONNE | 1,1 | KRISTOF DEPUYDT |
-| 1 | LOVER DREAM | – | GILLES WILLEMS |
+| 3 | LOOPING DE BONNE | 1,3 | KRISTOF DEPUYDT |
+| 9 | MAGICIEN D'OZ | 4,8 | JOS VERBEECK |
+| 1 | LOVER DREAM | 9,7 | GILLES WILLEMS |
+| 13 | KRACK JIHESSE | 9,7 | GUNTHER LOIX |
 | 2 | MAN POWER | – | NICO VERBOOMEN |
 | 4 | KUIZZ D'AGENVILLE | – | BRANDON ROTTY |
 | 5 | LARS DE LUJO | – | LYNUS LANNOO |
 | 6 | LITTLEBOY D'HOLLOW | – | LIEVEN CANNAERT |
 | 7 | KLOVIS LA BRECHE | – | PHILIPPE MASSCHAELE |
 | 8 | MARAL | – | B J CREBAS |
-| 9 | MAGICIEN D'OZ | – | JOS VERBEECK |
 | 10 | LE LIBERTY | – | FRANCIS NEIRINCK |
 | 11 | MISTER MEDLEY | – | Mme HANNA HUYGENS |
 | 12 | LET'S GO DES PLANS | – | GREGORY CELIS |
-| 13 | KRACK JIHESSE | – | GUNTHER LOIX |
 | 14 | LOCKDOWN POWER | – | BJORN VAN GHELEWE |
 
 ### 4. PRIX BOTSWANA                           BELGIQUE
@@ -77,17 +77,17 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 4 | MAGIC RIVER | 1,1 | TOM DE RYKER |
+| 8 | MASTERCLASS | 2,2 | JONAS VAN HELLEPUTTE |
+| 4 | MAGIC RIVER | 4,4 | TOM DE RYKER |
+| 7 | STORM DE NEJ | 4,4 | LYNUS LANNOO |
+| 11 | KISMIE JOKE | 4,4 | BJORN VAN GHELEWE |
 | 1 | LEADER DE VAUVILLE | – | JOS VERBEECK |
 | 2 | SUPREME DU JOUR | – | GILLES WILLEMS |
 | 3 | RELLINA BALDWIN | – | WIM BOGAERT |
 | 5 | NOBLE NOVEMBER | – | QUENTIN VERCAMMEN |
 | 6 | LOTO DE BEZILLAT | – | PHILIPPE MASSCHAELE |
-| 7 | STORM DE NEJ | – | LYNUS LANNOO |
-| 8 | MASTERCLASS | – | JONAS VAN HELLEPUTTE |
 | 9 | LADY LOUISA | – | FRANS VAN DEN PUTTE |
 | 10 | LA SAGA DARLING | – | GUNTHER LOIX |
-| 11 | KISMIE JOKE | – | BJORN VAN GHELEWE |
 
 ### 5. PRIX MOZAMBIQUE                         BELGIQUE
 
@@ -96,13 +96,13 @@
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
 | 6 | AMAZING GRACE E.P. | 1,1 | NICO DHAENENS |
-| 1 | HILLSBOROUGH | 29 | TOM DE RYKER |
-| 2 | ORIGETTI | 29 | FRANCIS NEIRINCK |
-| 3 | ETTORE ROSS | 29 | BJORN DE KONINCK |
-| 4 | OASIS | – | BJORN VAN GHELEWE |
+| 3 | ETTORE ROSS | 10 | BJORN DE KONINCK |
+| 1 | HILLSBOROUGH | 32 | TOM DE RYKER |
+| 2 | ORIGETTI | 32 | FRANCIS NEIRINCK |
+| 4 | OASIS | 32 | BJORN VAN GHELEWE |
+| 8 | HELLO CHARLY | 32 | LIEVEN CANNAERT |
 | 5 | FIREWORKS AS | – | JOOST VAN RIET |
 | 7 | RHEA DL | – | MARC HUYGENS |
-| 8 | HELLO CHARLY | – | LIEVEN CANNAERT |
 | 9 | POULIN D'OR SH | – | GUNTHER LOIX |
 
 ### 6. PRIX NAMIBIE                            BELGIQUE
@@ -111,7 +111,8 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MAGIC CABIRAT | – | KRISTOF DEPUYDT |
+| 1 | MAGIC CABIRAT | 1,7 | KRISTOF DEPUYDT |
+| 16 | UCARDO | 1,7 | GREGORY CELIS |
 | 2 | N'JOY MADRIK | – | GILLES WILLEMS |
 | 3 | MELTING POT | – | JOS VERBEECK |
 | 4 | TEENY CUTTER | – | ERIK VAN CAPELLEN |
@@ -126,7 +127,6 @@
 | 13 | ULLYSSE DE FOSSES | – | FREDERIC DEHUT |
 | 14 | NOEMIE D'ERPION | – | Mme HANNA HUYGENS |
 | 15 | TRES BELLE JP | – | MARC HUYGENS |
-| 16 | UCARDO | – | GREGORY CELIS |
 
 ### 7. PRIX ESWATINI                           BELGIQUE
 
@@ -134,12 +134,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 2 | SHE'S A WINNER | 1,7 | PIET VAN POLLAERT |
-| 6 | LET'S GO LANDEMER | 1,7 | ADRIEN MERIEL |
+| 5 | LUNA LANE | 1,7 | GUNTHER LOIX |
+| 2 | SHE'S A WINNER | 3,5 | PIET VAN POLLAERT |
+| 6 | LET'S GO LANDEMER | 3,5 | ADRIEN MERIEL |
 | 1 | IDLE SEABROOK | – | ROBERT BERGH |
 | 3 | IPSOS MARANCOURT | – | NICOLAS RIZZO |
 | 4 | LEADER DE CERISY | – | GILLES WILLEMS |
-| 5 | LUNA LANE | – | GUNTHER LOIX |
 | 7 | OVIEDO BASE | – | JOS VERBEECK |
 
 ### 8. PRIX ZIMBABWE                           BELGIQUE
@@ -165,12 +165,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 3 | MARCO DU VERGER | 2,6 | ETHAN ROGY |
+| 4 | LAUSANNEZ | 2,6 | Mme ROMY VERBOOMEN |
+| 6 | MARIOL DU GOUTIER | 2,6 | LUCA VAN TOOR |
 | 1 | NEW YEAR'S DAY | – | ARTHUR MAES |
 | 2 | MARTIN SOMOLLI | – | Mme MANON ROTSAERT |
-| 3 | MARCO DU VERGER | – | ETHAN ROGY |
-| 4 | LAUSANNEZ | – | Mme ROMY VERBOOMEN |
 | 5 | ROYAL CASH N PINK | – | Mme HANNA HUYGENS |
-| 6 | MARIOL DU GOUTIER | – | LUCA VAN TOOR |
 | 7 | ESPOIR MARY JANES | – | Mme LINDSAY CELIS |
 | 8 | SIMCO | – | YENTL HEIRBRANDT |
 | 9 | LOUVAIN | – | GILLES WILLEMS |
