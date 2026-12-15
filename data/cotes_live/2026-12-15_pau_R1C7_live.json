@@ -4,44 +4,44 @@
   "reunion": 1,
   "heure_depart": 1797347700000,
   "distance": 2000,
-  "scraped_at": "2026-12-15T15:45:21.601308+01:00",
-  "minutes_avant_depart": 30,
+  "scraped_at": "2026-12-15T15:49:22.049277+01:00",
+  "minutes_avant_depart": 26,
   "participants": [
     {
       "numPmu": 1,
       "nom": "NALON RIVER",
-      "cote_live": 5.9,
+      "cote_live": 6.4,
       "cote_reference": 6.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797345020000
+      "timestamp_cote": 1797346140000
     },
     {
       "numPmu": 2,
       "nom": "NEW RUN",
-      "cote_live": 24.0,
+      "cote_live": 13.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797345020000
+      "timestamp_cote": 1797346140000
     },
     {
       "numPmu": 3,
       "nom": "LE LEGIONNAIRE",
-      "cote_live": 4.4,
+      "cote_live": 4.9,
       "cote_reference": 4.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797345020000
+      "timestamp_cote": 1797346140000
     },
     {
       "numPmu": 4,
       "nom": "BLEU NUIT",
-      "cote_live": 3.7,
+      "cote_live": 3.9,
       "cote_reference": 3.9,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797345020000
+      "timestamp_cote": 1797346140000
     },
     {
       "numPmu": 5,
@@ -50,70 +50,70 @@
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797345020000
+      "timestamp_cote": 1797346140000
     },
     {
       "numPmu": 6,
       "nom": "MICOCOULIER",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797345020000
+      "timestamp_cote": 1797346140000
     },
     {
       "numPmu": 7,
       "nom": "LIGHTNING GIRL",
-      "cote_live": 8.8,
+      "cote_live": 8.9,
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797345020000
+      "timestamp_cote": 1797346140000
     },
     {
       "numPmu": 8,
       "nom": "SPIRIT GIRL",
-      "cote_live": 43.0,
+      "cote_live": 45.0,
       "cote_reference": 45.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797345020000
+      "timestamp_cote": 1797346140000
     },
     {
       "numPmu": 9,
       "nom": "ENBAKIRUN",
-      "cote_live": 50.0,
+      "cote_live": 46.0,
       "cote_reference": 50.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797345020000
+      "timestamp_cote": 1797346140000
     },
     {
       "numPmu": 10,
       "nom": "MERLE",
-      "cote_live": 11.0,
+      "cote_live": 9.9,
       "cote_reference": 9.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797345020000
+      "timestamp_cote": 1797346140000
     },
     {
       "numPmu": 11,
       "nom": "ESPRONCEDA",
-      "cote_live": 58.0,
+      "cote_live": 38.0,
       "cote_reference": 37.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797345020000
+      "timestamp_cote": 1797346140000
     },
     {
       "numPmu": 12,
       "nom": "MOONZIKNUIT",
-      "cote_live": 19.0,
+      "cote_live": 21.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797345020000
+      "timestamp_cote": 1797346140000
     }
   ],
   "hippodrome": "PAU",
@@ -134,6 +134,24 @@
         "10": 11.0,
         "11": 58.0,
         "12": 19.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T15:49:22.049277+01:00",
+      "minutes_avant_depart": 25.636424366666667,
+      "cotes": {
+        "1": 6.4,
+        "2": 13.0,
+        "3": 4.9,
+        "4": 3.9,
+        "5": 29.0,
+        "6": 11.0,
+        "7": 8.9,
+        "8": 45.0,
+        "9": 46.0,
+        "10": 9.9,
+        "11": 38.0,
+        "12": 21.0
       }
     }
   ]
