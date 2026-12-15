@@ -143,17 +143,17 @@
 
 ### 7. PRIX FRANCK ANNE
 
-*14h31 · attelé · 2550 m · 10 partants · cotes à T−5:14*
+*14h31 · attelé · 2550 m · 10 partants · cotes à T−2:34*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 3 | KISS ME DU RABUTIN | 2,5 | 5 | Mlle A. DUPUIS |
-| 1 | KASTEL LOVE | 5 | 5,8 | M. CATHERINE-PEZET |
-| 5 | KELROC | 5 | 3,2 | MAXENCE DUVEAU |
-| 4 | KINCI DE BERCE | 9 | 11 | PIERRE ABRIVARD |
-| 7 | KATAVIA PRESS | 16 | 8,8 | L. CHUPIN |
-| 2 | KRYPTON D'EPONA | 19 | 17 | E. SALMON |
+| 3 | KISS ME DU RABUTIN | 2,7 | 5 | Mlle A. DUPUIS |
+| 1 | KASTEL LOVE | 4,7 | 5,8 | M. CATHERINE-PEZET |
+| 5 | KELROC | 5,2 | 3,2 | MAXENCE DUVEAU |
+| 4 | KINCI DE BERCE | 9,2 | 11 | PIERRE ABRIVARD |
+| 7 | KATAVIA PRESS | 15 | 8,8 | L. CHUPIN |
+| 2 | KRYPTON D'EPONA | 16 | 17 | E. SALMON |
 | 6 | KANTARO DU TRESOR | 20 | 7 | D. BARANGER |
-| 8 | KIRKENESSE | 26 | 17 | G. TOQUE |
-| 11 | KINOS DE CRENNES | 38 | – | C. TRIBOLET |
-| 9 | KENZO DE LA CRIERE | 111 | – | Mme S. DECAUDIN |
+| 8 | KIRKENESSE | 21 | 17 | G. TOQUE |
+| 11 | KINOS DE CRENNES | 36 | – | C. TRIBOLET |
+| 9 | KENZO DE LA CRIERE | 87 | – | Mme S. DECAUDIN |
