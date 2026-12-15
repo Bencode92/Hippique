@@ -1,6 +1,6 @@
 # LE BOUSCAT — 15/12/2026
 
-7 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+7 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -56,24 +56,24 @@
 
 ### 3. PRIX GERARD PAILLE
 
-*12h16 · attelé · 2550 m · 14 partants · cotes de l'extraction*
+*12h16 · attelé · 2550 m · 14 partants · cotes à T−13:34*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 1 | LOLITA GIRL | 3,7 | D. BEKAERT |
-| 8 | LE PIREE | 4,4 | B. DE FOLLEVILLE |
-| 12 | LOST IN FRANCE | 5,4 | J. BALU |
-| 7 | LOROSYO | 7,8 | D. LAISIS |
-| 10 | LUMIERE DU LOOK | 10 | CH. BOISNARD |
-| 5 | LAZZARO DREAM | 11 | M. GRASSET |
-| 6 | LANA DE BEAUMEE | 23 | M. LEGROS |
-| 11 | LOUNA DE SUZON | 23 | F. CLOZIER |
-| 13 | LA PETITE MANON | 35 | Mlle M. DE MEYER |
-| 3 | LOULIE MANATHIS | 70 | V. CABOS |
-| 4 | LA KIFFANCE MIL | 70 | Mme G. HERITIER |
-| 2 | L'OR DU MELEUC | – | D.G. CHAVATTE |
-| 9 | LEON JERSOP | – | M. CRIADO |
-| 14 | LILY DE TROUVILLE | – | P. GERAY |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 1 | LOLITA GIRL | 2,3 | 3,7 | D. BEKAERT |
+| 8 | LE PIREE | 4,4 | 4,4 | B. DE FOLLEVILLE |
+| 7 | LOROSYO | 5,2 | 7,8 | D. LAISIS |
+| 3 | LOULIE MANATHIS | 8,4 | 70 | V. CABOS |
+| 5 | LAZZARO DREAM | 8,5 | 11 | M. GRASSET |
+| 12 | LOST IN FRANCE | 9,7 | 5,4 | J. BALU |
+| 6 | LANA DE BEAUMEE | 12 | 23 | M. LEGROS |
+| 11 | LOUNA DE SUZON | 42 | 23 | F. CLOZIER |
+| 10 | LUMIERE DU LOOK | 49 | 10 | CH. BOISNARD |
+| 13 | LA PETITE MANON | 69 | 35 | Mlle M. DE MEYER |
+| 14 | LILY DE TROUVILLE | 72 | – | P. GERAY |
+| 9 | LEON JERSOP | 79 | – | M. CRIADO |
+| 4 | LA KIFFANCE MIL | 119 | 70 | Mme G. HERITIER |
+| 2 | L'OR DU MELEUC | 130 | – | D.G. CHAVATTE |
 
 ### 4. PRIX ROBERT BOUISSON
 
