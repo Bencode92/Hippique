@@ -121,25 +121,25 @@
 
 ### 6. PRIX JEAN-JACQUES DUFFA
 
-*13h59 · attelé · 2650 m · 15 partants · cotes à T−11:55*
+*13h59 · attelé · 2650 m · 15 partants · cotes à T−7:54*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 15 | NOJIRA TENSAU | 2,3 | 7,6 | ARNAUD DESMOTTES |
-| 6 | NEW BASQUE | 4,4 | 6,7 | Mme LANA HENRY |
-| 9 | NAHAR MARCEAUX | 8,6 | 8,6 | D. BEKAERT |
-| 13 | NORMANDY JOSSELYN | 8,8 | 12 | A. ANDRE |
-| 8 | NINETTE AIMEF | 14 | 3,8 | F. MARTY |
-| 12 | NAPOLI DE GODREL | 21 | 10 | M. GRASSET |
-| 11 | NUANCE CHOISIE | 24 | – | D. LAISIS |
-| 14 | NATIF DU MEU | 45 | – | N. PACHA |
-| 2 | NUAGE DES TORONS | 59 | 4,3 | N.R. BROSSARD |
-| 10 | NOMADE DE BELFONDS | 65 | – | Mlle M. DE MEYER |
-| 1 | NEMO DE CAHOT | 72 | 60 | F. CLOZIER |
-| 5 | NAMA MAHA | 86 | 20 | B. RUET |
-| 7 | NEBRASKO | 108 | – | V. CABOS |
-| 3 | NEREIDE PAN | 118 | – | M. AUVRAY |
-| 4 | NEW FOR ME VITRAY | 132 | – | Mlle M. LIBERGE |
+| 15 | NOJIRA TENSAU | 2,4 | 7,6 | ARNAUD DESMOTTES |
+| 6 | NEW BASQUE | 4,5 | 6,7 | Mme LANA HENRY |
+| 9 | NAHAR MARCEAUX | 7,5 | 8,6 | D. BEKAERT |
+| 13 | NORMANDY JOSSELYN | 8,5 | 12 | A. ANDRE |
+| 8 | NINETTE AIMEF | 15 | 3,8 | F. MARTY |
+| 11 | NUANCE CHOISIE | 22 | – | D. LAISIS |
+| 12 | NAPOLI DE GODREL | 23 | 10 | M. GRASSET |
+| 14 | NATIF DU MEU | 40 | – | N. PACHA |
+| 10 | NOMADE DE BELFONDS | 62 | – | Mlle M. DE MEYER |
+| 2 | NUAGE DES TORONS | 65 | 4,3 | N.R. BROSSARD |
+| 1 | NEMO DE CAHOT | 76 | 60 | F. CLOZIER |
+| 5 | NAMA MAHA | 90 | 20 | B. RUET |
+| 7 | NEBRASKO | 103 | – | V. CABOS |
+| 3 | NEREIDE PAN | 111 | – | M. AUVRAY |
+| 4 | NEW FOR ME VITRAY | 133 | – | Mlle M. LIBERGE |
 
 ### 7. PRIX FRANCK ANNE
 
