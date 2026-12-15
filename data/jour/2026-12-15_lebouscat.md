@@ -143,17 +143,17 @@
 
 ### 7. PRIX FRANCK ANNE
 
-*14h31 · attelé · 2550 m · 10 partants · cotes à T−29:54*
+*14h31 · attelé · 2550 m · 10 partants · cotes à T−25:14*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 5 | KELROC | 2,6 | 3,2 | MAXENCE DUVEAU |
-| 1 | KASTEL LOVE | 4,9 | 5,8 | M. CATHERINE-PEZET |
-| 3 | KISS ME DU RABUTIN | 5,8 | 5 | Mlle A. DUPUIS |
-| 4 | KINCI DE BERCE | 8,9 | 11 | PIERRE ABRIVARD |
+| 5 | KELROC | 2,8 | 3,2 | MAXENCE DUVEAU |
+| 1 | KASTEL LOVE | 5,1 | 5,8 | M. CATHERINE-PEZET |
+| 3 | KISS ME DU RABUTIN | 5,3 | 5 | Mlle A. DUPUIS |
+| 4 | KINCI DE BERCE | 8,3 | 11 | PIERRE ABRIVARD |
 | 7 | KATAVIA PRESS | 11 | 8,8 | L. CHUPIN |
-| 6 | KANTARO DU TRESOR | 12 | 7 | D. BARANGER |
-| 2 | KRYPTON D'EPONA | 20 | 17 | E. SALMON |
-| 11 | KINOS DE CRENNES | 32 | – | C. TRIBOLET |
-| 8 | KIRKENESSE | 50 | 17 | G. TOQUE |
-| 9 | KENZO DE LA CRIERE | 454 | – | Mme S. DECAUDIN |
+| 6 | KANTARO DU TRESOR | 13 | 7 | D. BARANGER |
+| 2 | KRYPTON D'EPONA | 21 | 17 | E. SALMON |
+| 8 | KIRKENESSE | 29 | 17 | G. TOQUE |
+| 11 | KINOS DE CRENNES | 33 | – | C. TRIBOLET |
+| 9 | KENZO DE LA CRIERE | 92 | – | Mme S. DECAUDIN |
