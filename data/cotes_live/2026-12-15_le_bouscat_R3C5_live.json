@@ -2,64 +2,64 @@
   "course": "GRAND PRIX DE NOEL",
   "numero": 5,
   "reunion": 3,
-  "heure_depart": 1797337620000,
+  "heure_depart": 1797337740000,
   "distance": 2550,
-  "scraped_at": "2026-12-15T13:05:05.667675+01:00",
-  "minutes_avant_depart": 22,
+  "scraped_at": "2026-12-15T13:09:06.013759+01:00",
+  "minutes_avant_depart": 20,
   "participants": [
     {
       "numPmu": 1,
       "nom": "JOCELYNE",
-      "cote_live": 7.0,
+      "cote_live": 6.7,
       "cote_reference": 7.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336291000
+      "timestamp_cote": 1797336520000
     },
     {
       "numPmu": 2,
       "nom": "JAZZ DE PADD",
-      "cote_live": 8.0,
+      "cote_live": 7.8,
       "cote_reference": 8.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336291000
+      "timestamp_cote": 1797336520000
     },
     {
       "numPmu": 3,
       "nom": "JEWEL TOUCH",
-      "cote_live": 3.0,
+      "cote_live": 2.9,
       "cote_reference": 2.6,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797336291000
+      "timestamp_cote": 1797336520000
     },
     {
       "numPmu": 4,
       "nom": "JOLIE DE L'AUMANCE",
-      "cote_live": 11.0,
+      "cote_live": 12.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336291000
+      "timestamp_cote": 1797336520000
     },
     {
       "numPmu": 5,
       "nom": "HAKIM DES CHAMPS",
-      "cote_live": 30.0,
+      "cote_live": 29.0,
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336291000
+      "timestamp_cote": 1797336520000
     },
     {
       "numPmu": 6,
       "nom": "JASMIN GEMA",
-      "cote_live": 6.2,
+      "cote_live": 6.3,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336291000
+      "timestamp_cote": 1797336520000
     },
     {
       "numPmu": 7,
@@ -68,52 +68,52 @@
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336291000
+      "timestamp_cote": 1797336520000
     },
     {
       "numPmu": 8,
       "nom": "IGGY ROCK",
-      "cote_live": 52.0,
+      "cote_live": 60.0,
       "cote_reference": 94.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336291000
+      "timestamp_cote": 1797336520000
     },
     {
       "numPmu": 9,
       "nom": "IPSON DU VERNAY",
-      "cote_live": 28.0,
+      "cote_live": 26.0,
       "cote_reference": 39.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336291000
+      "timestamp_cote": 1797336520000
     },
     {
       "numPmu": 10,
       "nom": "JALTO DU TREMONT",
-      "cote_live": 11.0,
+      "cote_live": 12.0,
       "cote_reference": 9.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336291000
+      "timestamp_cote": 1797336520000
     },
     {
       "numPmu": 11,
       "nom": "HODE DE LA VRONDE",
-      "cote_live": 107.0,
+      "cote_live": 95.0,
       "cote_reference": 177.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336291000
+      "timestamp_cote": 1797336520000
     },
     {
       "numPmu": 12,
       "nom": "JUDY MATIDY",
-      "cote_live": 15.0,
+      "cote_live": 16.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797336291000
+      "timestamp_cote": 1797336520000
     }
   ],
   "hippodrome": "LE BOUSCAT",
@@ -170,6 +170,24 @@
         "10": 11.0,
         "11": 107.0,
         "12": 15.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-15T13:09:06.013759+01:00",
+      "minutes_avant_depart": 19.90237031666667,
+      "cotes": {
+        "1": 6.7,
+        "2": 7.8,
+        "3": 2.9,
+        "4": 12.0,
+        "5": 29.0,
+        "6": 6.3,
+        "7": 24.0,
+        "8": 60.0,
+        "9": 26.0,
+        "10": 12.0,
+        "11": 95.0,
+        "12": 16.0
       }
     }
   ]
