@@ -77,28 +77,28 @@
 
 ### 4. PRIX ROBERT BOUISSON
 
-*12h51 · attelé · 2650 m · 18 partants · cotes à T−12:34*
+*12h51 · attelé · 2650 m · 18 partants · cotes à T−8:34*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 16 | JOKER GES | 5,5 | 15 | S. MARMION |
-| 10 | JASMINE DE GREZ | 6,3 | 7,9 | ARNAUD DESMOTTES |
-| 17 | JEUNE ORANGE COTON | 6,6 | 7,1 | A. ANDRE |
-| 18 | I AM PHYT'S | 7,8 | 6,4 | P. GESRET |
-| 7 | JOLICOEUR DU MIREL | 10 | 20 | F. CLOZIER |
-| 12 | IDEAL DE NGANDA | 10 | 10 | D. BEKAERT |
-| 13 | JARDYLAND | 23 | 71 | V. CABOS |
-| 15 | JOSEPHA CHOUP | 23 | 6,8 | F. MARTY |
-| 14 | JULIE DU CLOS | 24 | 47 | M. CRIADO |
-| 11 | JORPHEA D'ESPOIR | 25 | 8,4 | Mme LANA HENRY |
-| 9 | JUSTIN DE MARCAY | 30 | 17 | M. GRASSET |
-| 4 | JASMINE DU MELEUC | 31 | – | N. PACHA |
-| 2 | ICARE PASSION | 40 | 142 | M. GERGOUIL |
+| 16 | JOKER GES | 4,9 | 15 | S. MARMION |
+| 17 | JEUNE ORANGE COTON | 5,6 | 7,1 | A. ANDRE |
+| 10 | JASMINE DE GREZ | 6,7 | 7,9 | ARNAUD DESMOTTES |
+| 18 | I AM PHYT'S | 8,8 | 6,4 | P. GESRET |
+| 12 | IDEAL DE NGANDA | 9,2 | 10 | D. BEKAERT |
+| 7 | JOLICOEUR DU MIREL | 11 | 20 | F. CLOZIER |
+| 15 | JOSEPHA CHOUP | 22 | 6,8 | F. MARTY |
+| 13 | JARDYLAND | 28 | 71 | V. CABOS |
+| 11 | JORPHEA D'ESPOIR | 29 | 8,4 | Mme LANA HENRY |
+| 14 | JULIE DU CLOS | 29 | 47 | M. CRIADO |
+| 4 | JASMINE DU MELEUC | 34 | – | N. PACHA |
+| 9 | JUSTIN DE MARCAY | 35 | 17 | M. GRASSET |
 | 6 | JUSTIFY MY LOVE | 41 | 9,5 | B. RUET |
-| 8 | IDYLLE MIKA | 58 | 142 | Mlle M. DE MEYER |
-| 5 | JUST RAPID | 63 | 35 | CH. BOISNARD |
-| 1 | JOSS D'ATTAQUE | 76 | – | O. PICARD |
-| 3 | INSTINCT DU RENARD | 134 | – | D. LAISIS |
+| 2 | ICARE PASSION | 44 | 142 | M. GERGOUIL |
+| 5 | JUST RAPID | 62 | 35 | CH. BOISNARD |
+| 8 | IDYLLE MIKA | 68 | 142 | Mlle M. DE MEYER |
+| 1 | JOSS D'ATTAQUE | 91 | – | O. PICARD |
+| 3 | INSTINCT DU RENARD | 152 | – | D. LAISIS |
 
 ### 5. GRAND PRIX DE NOEL
 
