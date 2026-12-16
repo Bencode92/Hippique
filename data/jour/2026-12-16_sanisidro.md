@@ -1,8 +1,8 @@
 # SAN ISIDRO — 16/12/2026
 
-5 courses.
+5 courses (1 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -73,7 +73,7 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | BISSET DE GRAMONT | – | FRANCISCO JESUS LAVIGNA |
+| 1 | BISSET DE GRAMONT | 1,1 | FRANCISCO JESUS LAVIGNA |
 | 2 | HECHIZADO NIK | – | RODRIGO DANIEL BASCUNAN |
 | 3 | DON ENCANTO | – | BRIAN RODRIGO ENRIQUE |
 | 4 | INTER MIAMI | – | TOMAS DANIEL BAEZ |

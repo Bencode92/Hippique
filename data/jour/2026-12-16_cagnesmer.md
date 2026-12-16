@@ -1,8 +1,8 @@
 # CAGNES/MER — 16/12/2026
 
-7 courses.
+7 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,14 +12,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | BEL ECLAT | – | L.BEAUBOIS | –/642/154/1485 |
-| 2 | CAMPO GRANDE | – | J.HONDIER | 438/438/–/– |
+| 1 | BEL ECLAT | 1,8 | L.BEAUBOIS | –/642/154/1485 |
+| 8 | GUAPA DE CERES | 3,3 | A.POLLIONI | –/–/1300/– |
+| 4 | MAGIC DANCER | 6 | T.BEAURAIN | 182/438/2390/4834 |
+| 5 | SANTORINI | 22 | J.MAJORCRYK | 415/390/1375/3561 |
+| 6 | MIGHTYWOOD | 22 | L.PHILIPPERON | 284/75/2613/779 |
+| 2 | CAMPO GRANDE | 33 | J.HONDIER | 438/438/–/– |
+| 7 | DECISIF | 66 | L.MACELI | –/–/43/– |
 | 3 | MELLOW DU LARGE | – | T.SERVIER | 305/443/2219/– |
-| 4 | MAGIC DANCER | – | T.BEAURAIN | 182/438/2390/4834 |
-| 5 | SANTORINI | – | J.MAJORCRYK | 415/390/1375/3561 |
-| 6 | MIGHTYWOOD | – | L.PHILIPPERON | 284/75/2613/779 |
-| 7 | DECISIF | – | L.MACELI | –/–/43/– |
-| 8 | GUAPA DE CERES | – | A.POLLIONI | –/–/1300/– |
 
 ### 2. PRIX DU COL DE FENESTRE
 
@@ -27,12 +27,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | MATA D'OR | – | G.SANCHEZ | 139/438/154/3944 |
-| 2 | MOURIR D'ENVIE | – | T.VENTADOUR | 252/443/2110/3432 |
-| 3 | MEURSAULT CHARME | – | L.GUERACAGUE | –/373/196/91 |
+| 6 | MISS OLIVATE | 2 | JF.RAMBUR | 396/26/–/826 |
+| 2 | MOURIR D'ENVIE | 3,3 | T.VENTADOUR | 252/443/2110/3432 |
+| 5 | STELLINA ROSE | 5,5 | G.FAIVRE-PICON | 300/–/4254/– |
+| 3 | MEURSAULT CHARME | 8,3 | L.GUERACAGUE | –/373/196/91 |
+| 1 | MATA D'OR | 16 | G.SANCHEZ | 139/438/154/3944 |
 | 4 | ALAZENA | – | A.POLLIONI | –/–/90/– |
-| 5 | STELLINA ROSE | – | G.FAIVRE-PICON | 300/–/4254/– |
-| 6 | MISS OLIVATE | – | JF.RAMBUR | 396/26/–/826 |
 
 ### 3. PRIX DU MONT FALOURDE
 
@@ -40,14 +40,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | SUMAVA | – | J.MAJORCRYK | 415/390/2397/3561 |
-| 2 | NEXTOBE HAS | – | J.CHARRON | –/438/1354/3743 |
-| 3 | NATUNA | – | J.HONDIER | 438/405/726/4690 |
-| 4 | BETTY ARGIAN | – | T.BEAURAIN | 182/438/2388/3952 |
-| 5 | NOCES DE KARWIN | – | A.GAUTRON | 360/438/1794/– |
-| 6 | NO MORE CHAMPAGNE | – | L.PHILIPPERON | 284/75/1241/1371 |
-| 7 | NEWS DES BRIERES | – | C.LEFEBVRE | 262/26/1292/866 |
-| 8 | NEATIKAT | – | E.PUILLET-RODA | 69/26/2897/3392 |
+| 7 | NEWS DES BRIERES | 1,8 | C.LEFEBVRE | 262/26/1292/866 |
+| 8 | NEATIKAT | 6,1 | E.PUILLET-RODA | 69/26/2897/3392 |
+| 1 | SUMAVA | 8,2 | J.MAJORCRYK | 415/390/2397/3561 |
+| 2 | NEXTOBE HAS | 12 | J.CHARRON | –/438/1354/3743 |
+| 3 | NATUNA | 12 | J.HONDIER | 438/405/726/4690 |
+| 6 | NO MORE CHAMPAGNE | 12 | L.PHILIPPERON | 284/75/1241/1371 |
+| 4 | BETTY ARGIAN | 24 | T.BEAURAIN | 182/438/2388/3952 |
+| 5 | NOCES DE KARWIN | 24 | A.GAUTRON | 360/438/1794/– |
 
 ### 4. PRIX LE BOUIF
 
@@ -55,16 +55,16 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | MONTSERRAT | – | T.VENTADOUR | 252/443/88/– |
-| 2 | DUNSTALL STAR | – | J.HONDIER | 438/405/–/– |
-| 3 | ROCK AND ROLL | – | L.PHILIPPERON | 284/75/209/2541 |
-| 4 | GALIWAY D'ANGE | – | K.OUVRIER | 429/251/2103/4000 |
+| 8 | LE PETIT NICE | 3,1 | C.LEFEBVRE | 262/–/2584/– |
+| 3 | ROCK AND ROLL | 5,2 | L.PHILIPPERON | 284/75/209/2541 |
+| 1 | MONTSERRAT | 7,9 | T.VENTADOUR | 252/443/88/– |
+| 9 | CHAMPAGNE BLUE | 7,9 | G.R .GHELARDI | –/–/–/– |
+| 10 | GOLDEN BEACH | 7,9 | B.MARCHAND | 315/213/3341/191 |
+| 2 | DUNSTALL STAR | 15 | J.HONDIER | 438/405/–/– |
+| 4 | GALIWAY D'ANGE | 15 | K.OUVRIER | 429/251/2103/4000 |
+| 6 | WORTH A TEAM | 15 | L.BEAUBOIS | –/642/77/4683 |
+| 7 | LUTTEUR BAIE | 15 | G.FAIVRE-PICON | 300/213/2547/5141 |
 | 5 | COW BOY | – | T.SERVIER | 305/443/1463/39 |
-| 6 | WORTH A TEAM | – | L.BEAUBOIS | –/642/77/4683 |
-| 7 | LUTTEUR BAIE | – | G.FAIVRE-PICON | 300/213/2547/5141 |
-| 8 | LE PETIT NICE | – | C.LEFEBVRE | 262/–/2584/– |
-| 9 | CHAMPAGNE BLUE | – | G.R .GHELARDI | –/–/–/– |
-| 10 | GOLDEN BEACH | – | B.MARCHAND | 315/213/3341/191 |
 
 ### 5. PRIX DE LA VESUBIE
 
@@ -72,12 +72,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | WOLVERINE | – | G.CHAMPIER | 351/26/312/185 |
-| 2 | KONNEREE | – | J.MAJORCRYK | 415/390/3923/2032 |
-| 3 | THE JUDGE'S MOON | – | F.GILES | –/405/3923/– |
-| 4 | THE GOOD GAME | – | J.CHARRON | –/438/–/2721 |
-| 5 | DEUX PONTS | – | L.BEAUBOIS | –/642/3268/5124 |
-| 6 | GREAT THANK | – | C.LEFEBVRE | 262/26/2060/282 |
+| 1 | WOLVERINE | 3,2 | G.CHAMPIER | 351/26/312/185 |
+| 2 | KONNEREE | 3,2 | J.MAJORCRYK | 415/390/3923/2032 |
+| 5 | DEUX PONTS | 4,8 | L.BEAUBOIS | –/642/3268/5124 |
+| 3 | THE JUDGE'S MOON | 9,7 | F.GILES | –/405/3923/– |
+| 4 | THE GOOD GAME | 9,7 | J.CHARRON | –/438/–/2721 |
+| 6 | GREAT THANK | 9,7 | C.LEFEBVRE | 262/26/2060/282 |
 | 7 | D'OR ET DE RIEN | – | B.CLAUDIC | –/438/99/3626 |
 | 8 | SIR PATRICK | – | N.FERREIRA | 489/383/1461/1731 |
 | 9 | SQUARE DU CROISIC | – | J.PHELIPPE | 345/75/127/4035 |
@@ -89,16 +89,16 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 6 | NITRO DES MOTTES | 1,2 | T.CHEVILLARD | 162/232/547/– |
+| 10 | DEAL DAILY | 4,7 | L.BEAUBOIS | –/642/354/4916 |
+| 7 | TEDERINO | 7 | T.VENTADOUR | 252/443/40/187 |
 | 1 | NEW RISK | – | L.PHILIPPERON | 284/75/767/617 |
 | 2 | PRINCESS DINO | – | J.PHELIPPE | 345/75/1113/1464 |
 | 3 | LA SAGRA | – | J.HONDIER | 438/405/–/– |
 | 4 | MINDANAO | – | J.CHARRON | –/438/35/– |
 | 5 | TELMORION | – | C.LEFEBVRE | 262/26/996/407 |
-| 6 | NITRO DES MOTTES | – | T.CHEVILLARD | 162/232/547/– |
-| 7 | TEDERINO | – | T.VENTADOUR | 252/443/40/187 |
 | 8 | ANOLANTE | – | T.BEAURAIN | 182/383/450/1731 |
 | 9 | TAJMALY | – | D.UBEDA | –/75/1362/403 |
-| 10 | DEAL DAILY | – | L.BEAUBOIS | –/642/354/4916 |
 | 11 | NEXT DAY | – | G.SANCHEZ | 139/438/2703/4052 |
 | 12 | TORINO DES ISLES | – | N.FERREIRA | 489/438/4325/1023 |
 
@@ -108,9 +108,9 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 3 | SOPRAN MISTERY | 1,1 | C.LEFEBVRE | 262/–/–/– |
 | 1 | ROOSTER CROWING | – | L.PHILIPPERON | 284/75/96/442 |
 | 2 | ILLAHO | – | J.HONDIER | 438/405/–/691 |
-| 3 | SOPRAN MISTERY | – | C.LEFEBVRE | 262/–/–/– |
 | 5 | KARAFON | – | N.FERREIRA | 489/390/978/74 |
 | 6 | BILLY JANGO | – | F.GILES | –/–/–/– |
 | 7 | KADOVER | – | T.BEAURAIN | 182/47/2918/1671 |

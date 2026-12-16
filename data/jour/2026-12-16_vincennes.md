@@ -1,8 +1,8 @@
 # VINCENNES — 16/12/2026
 
-8 courses.
+8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,20 +12,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | HELIOS D'ELA | – | P.PH. PLOQUIN |
-| 2 | HALL BLACK MESS | – | TH. CHALON |
-| 3 | JANKO HAUFOR | – | D. BONNE |
-| 4 | JUST DU CHATELET | – | A. ABRIVARD |
-| 5 | INTREPIDE DES BOIS | – | F. NIVARD |
-| 6 | IVRIG VIKING | – | B. ROCHARD |
-| 7 | IRISH NICE ELGE | – | M. ABRIVARD |
-| 8 | JONGLEUSE DE LUNE | – | A. COLLETTE |
-| 9 | JIZOU D'ETANG | – | D. THOMAIN |
-| 10 | JE REVE DU BOIS | – | A. BARRIER |
-| 11 | IRON DU GERS | – | N. BAZIRE |
-| 12 | HOMARD LAND | – | E. RAFFIN |
-| 13 | IBIZA BELLA | – | A. WIELS |
-| 14 | IDYLLE EXPRESS | – | J.M. BAZIRE |
+| 9 | JIZOU D'ETANG | 3,8 | D. THOMAIN |
+| 3 | JANKO HAUFOR | 4,4 | D. BONNE |
+| 4 | JUST DU CHATELET | 4,6 | A. ABRIVARD |
+| 5 | INTREPIDE DES BOIS | 10 | F. NIVARD |
+| 12 | HOMARD LAND | 10 | E. RAFFIN |
+| 14 | IDYLLE EXPRESS | 16 | J.M. BAZIRE |
+| 8 | JONGLEUSE DE LUNE | 22 | A. COLLETTE |
+| 10 | JE REVE DU BOIS | 36 | A. BARRIER |
+| 7 | IRISH NICE ELGE | 58 | M. ABRIVARD |
+| 1 | HELIOS D'ELA | 72 | P.PH. PLOQUIN |
+| 6 | IVRIG VIKING | 96 | B. ROCHARD |
+| 13 | IBIZA BELLA | 96 | A. WIELS |
+| 2 | HALL BLACK MESS | 290 | TH. CHALON |
+| 11 | IRON DU GERS | 290 | N. BAZIRE |
 
 ### 2. PRIX RAMSES
 
@@ -33,19 +33,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NESSY D'AR | – | ANDREA ROUSSEL |
-| 2 | NEW YORK CITY | – | J. MAILLARD |
+| 13 | NOTRE HISTOIRE | 2,8 | M. ABRIVARD |
+| 6 | NUSCH NOVA | 4,7 | A. BARRIER |
+| 2 | NEW YORK CITY | 9,4 | J. MAILLARD |
+| 7 | NICE GRIFF | 9,4 | F. NIVARD |
+| 8 | NATACHA CASTEL | 9,4 | M. MOTTIER |
+| 10 | NOBLESSE MIKA | 9,4 | P.PH. PLOQUIN |
+| 1 | NESSY D'AR | 28 | ANDREA ROUSSEL |
+| 4 | NOVELISTA | 28 | E. RAFFIN |
+| 5 | NIKITA DU POMMEAU | 28 | C. HERIVAUX |
+| 9 | NOBLESSE | 28 | A. COLLETTE |
 | 3 | NUIT MYSTIC | – | G. JUNOD |
-| 4 | NOVELISTA | – | E. RAFFIN |
-| 5 | NIKITA DU POMMEAU | – | C. HERIVAUX |
-| 6 | NUSCH NOVA | – | A. BARRIER |
-| 7 | NICE GRIFF | – | F. NIVARD |
-| 8 | NATACHA CASTEL | – | M. MOTTIER |
-| 9 | NOBLESSE | – | A. COLLETTE |
-| 10 | NOBLESSE MIKA | – | P.PH. PLOQUIN |
 | 11 | NOUMBA AS | – | A. ANDRE |
 | 12 | NO LIMIT DELO | – | TH. LAMARE |
-| 13 | NOTRE HISTOIRE | – | M. ABRIVARD |
 
 ### 3. PRIX DE DOMFRONT
 
@@ -53,22 +53,22 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | LADY DU VALLON | – | A. BARRIER |
-| 2 | LAGUNA SECA | – | A. ABRIVARD |
+| 5 | LOLA DE VILLARD | 3,5 | ARNAUD DESMOTTES |
+| 16 | LIBERTE HAUFOR | 4,2 | D. THOMAIN |
+| 15 | LOUISIANE LEMAN | 5,2 | B. ROCHARD |
+| 4 | LOUMIA CASTELETS | 7 | G. GELORMINI |
+| 13 | L'HAVANA D'ELMA | 10 | E. RAFFIN |
+| 1 | LADY DU VALLON | 21 | A. BARRIER |
+| 2 | LAGUNA SECA | 21 | A. ABRIVARD |
+| 12 | LOKA LOKA | 21 | A. COLLETTE |
+| 14 | LUNE DU DOUET | 21 | F. OUVRIE |
 | 3 | LAURENE DE BAILLY | – | M. ABRIVARD |
-| 4 | LOUMIA CASTELETS | – | G. GELORMINI |
-| 5 | LOLA DE VILLARD | – | ARNAUD DESMOTTES |
 | 6 | LUDIVINE DE BAILLY | – | N. BAZIRE |
 | 7 | LILYROSE WIND | – | M. MOTTIER |
 | 8 | LADY DE BOUERE | – | M. HEURTEBISE |
 | 9 | LADY DE JANEIRO | – | GUILLAUME MARTIN |
 | 10 | LADY DRY | – | A. ANDRE |
 | 11 | L'AUDACE | – | P.PH. PLOQUIN |
-| 12 | LOKA LOKA | – | A. COLLETTE |
-| 13 | L'HAVANA D'ELMA | – | E. RAFFIN |
-| 14 | LUNE DU DOUET | – | F. OUVRIE |
-| 15 | LOUISIANE LEMAN | – | B. ROCHARD |
-| 16 | LIBERTE HAUFOR | – | D. THOMAIN |
 | 17 | LADY AURELIA | – | J. DUBOIS |
 
 ### 4. PRIX D'ISSOUDUN
@@ -77,19 +77,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NUIT CLASSIC | – | A. ANGOT |
-| 2 | NINAMYS | – | P.PH. PLOQUIN |
-| 3 | NAIADE DE LA NADE | – | Mlle E. BOUCLET |
-| 4 | NEW GRASS | – | E. RAFFIN |
-| 5 | NOKITA DU RIB | – | J.L.CL. DERSOIR |
-| 6 | NEW EPATANTE | – | A. COLLETTE |
+| 6 | NEW EPATANTE | 3,3 | A. COLLETTE |
+| 11 | NINIA FOREVER | 3,5 | V. SAUSSAYE |
+| 13 | NEW HOLIDAY | 4,7 | M. MOTTIER |
+| 4 | NEW GRASS | 9,4 | E. RAFFIN |
+| 2 | NINAMYS | 11 | P.PH. PLOQUIN |
+| 1 | NUIT CLASSIC | 28 | A. ANGOT |
+| 12 | NAYAMA BERRY | 28 | Mme T. MATHIAS-MAISONNETTE |
+| 3 | NAIADE DE LA NADE | 56 | Mlle E. BOUCLET |
+| 5 | NOKITA DU RIB | 56 | J.L.CL. DERSOIR |
+| 8 | NIGHT LILOMA | 56 | M. CHAMPENOIS |
+| 10 | NOEMIE D'AVEL | 56 | E. ROGY |
 | 7 | NAGINATA | – | A. GENDROT |
-| 8 | NIGHT LILOMA | – | M. CHAMPENOIS |
 | 9 | NEMEKITEPAS FORGAN | – | B. ROCHARD |
-| 10 | NOEMIE D'AVEL | – | E. ROGY |
-| 11 | NINIA FOREVER | – | V. SAUSSAYE |
-| 12 | NAYAMA BERRY | – | Mme T. MATHIAS-MAISONNETTE |
-| 13 | NEW HOLIDAY | – | M. MOTTIER |
 | 14 | NOA BY STEED | – | A. VOISIN |
 
 ### 5. PRIX DE L'ANGOUMOIS
@@ -98,24 +98,24 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 16 | MA BRISE TIME | 2 | E. RAFFIN |
+| 14 | MY GIRL PIYA | 6,4 | D. THOMAIN |
+| 15 | MARINA JAMES | 8,9 | ARNAUD DESMOTTES |
+| 17 | MY SAVE QUICK | 11 | B. ROCHARD |
+| 8 | MARILYN MONROE | 14 | G. GELORMINI |
+| 4 | MOUNTAIN | 22 | J. DUBOIS |
+| 13 | MILADY DE LA PIECE | 22 | A. ABRIVARD |
+| 18 | MAMACITA | 22 | L.M. DAVID |
+| 3 | MISS DISCO | 44 | A. GENDROT |
+| 5 | MELODICA BELLA | 44 | T. OUVRIE |
+| 7 | MEGAFLECHE | 44 | C. MESNIL |
+| 12 | MASAI MARA | 44 | A. BARRIER |
 | 1 | MAMMA MIA DE LOU | – | A. LHERETE |
 | 2 | MOONLIGHT STAR | – | M. ABRIVARD |
-| 3 | MISS DISCO | – | A. GENDROT |
-| 4 | MOUNTAIN | – | J. DUBOIS |
-| 5 | MELODICA BELLA | – | T. OUVRIE |
 | 6 | MADNESS SAM | – | A. COLLETTE |
-| 7 | MEGAFLECHE | – | C. MESNIL |
-| 8 | MARILYN MONROE | – | G. GELORMINI |
 | 9 | MIA DE SIMM | – | M. MOTTIER |
 | 10 | MALICIA BELLA | – | A. WIELS |
 | 11 | MI FA SOL | – | F. NIVARD |
-| 12 | MASAI MARA | – | A. BARRIER |
-| 13 | MILADY DE LA PIECE | – | A. ABRIVARD |
-| 14 | MY GIRL PIYA | – | D. THOMAIN |
-| 15 | MARINA JAMES | – | ARNAUD DESMOTTES |
-| 16 | MA BRISE TIME | – | E. RAFFIN |
-| 17 | MY SAVE QUICK | – | B. ROCHARD |
-| 18 | MAMACITA | – | L.M. DAVID |
 
 ### 6. PRIX DE LANGEAC
 
@@ -123,18 +123,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | LISA MI FOR CLARA | – | Mlle E. CALLIER |
+| 4 | LADY DE GREZ | 2,6 | GUILLAUME MARTIN |
+| 11 | L'AMOUR | 4,4 | A. ABRIVARD |
+| 7 | LAVALLOISE GIRL | 8,8 | E. RAFFIN |
+| 9 | L'IDEALISTE | 8,8 | M. MOTTIER |
+| 5 | LE VENT DU HOULET | 13 | M. LELIEVRE |
+| 8 | LIOUBA JAMES | 13 | B. ROCHARD |
+| 12 | LOVELY JENILOU | 13 | P.Y. VERVA |
+| 1 | LISA MI FOR CLARA | 26 | Mlle E. CALLIER |
+| 3 | LOU DU DERBY | 26 | A. REBECHE |
 | 2 | LEDORIKA | – | A. ANDRE |
-| 3 | LOU DU DERBY | – | A. REBECHE |
-| 4 | LADY DE GREZ | – | GUILLAUME MARTIN |
-| 5 | LE VENT DU HOULET | – | M. LELIEVRE |
 | 6 | LUCIANO ROYAL | – | A. COLLETTE |
-| 7 | LAVALLOISE GIRL | – | E. RAFFIN |
-| 8 | LIOUBA JAMES | – | B. ROCHARD |
-| 9 | L'IDEALISTE | – | M. MOTTIER |
 | 10 | LOYAL FRIEND | – | Mme T. MATHIAS-MAISONNETTE |
-| 11 | L'AMOUR | – | A. ABRIVARD |
-| 12 | LOVELY JENILOU | – | P.Y. VERVA |
 
 ### 7. PRIX DE BLANQUEFORT
 
@@ -142,19 +142,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 5 | JALOUZ D'OLIVERIE | 3,2 | E. RAFFIN |
+| 7 | ISIS DE POULINE | 3,6 | P.PH. PLOQUIN |
+| 4 | DIVA DEL RONCO | 4,8 | M. ABRIVARD |
+| 6 | IDREAMIS | 9,7 | J.F. SENET |
+| 2 | HELMA DE BUSSET | 14 | A. COLLETTE |
+| 11 | JUNKIE | 14 | A. BARRIER |
+| 9 | IDOLE JALLERIE | 29 | D. HEON |
+| 10 | INFINITY JET | 29 | B. CHAUVE-LAFFAY |
+| 13 | MANSKENSTOSEN | 29 | F. OUVRIE |
 | 1 | GRAZIELA D'EL | – | D. THOMAIN |
-| 2 | HELMA DE BUSSET | – | A. COLLETTE |
 | 3 | IDOLE D'OURVILLE | – | J.Y. RICART |
-| 4 | DIVA DEL RONCO | – | M. ABRIVARD |
-| 5 | JALOUZ D'OLIVERIE | – | E. RAFFIN |
-| 6 | IDREAMIS | – | J.F. SENET |
-| 7 | ISIS DE POULINE | – | P.PH. PLOQUIN |
 | 8 | IN RACE LORRAINE | – | G.A. POU POU |
-| 9 | IDOLE JALLERIE | – | D. HEON |
-| 10 | INFINITY JET | – | B. CHAUVE-LAFFAY |
-| 11 | JUNKIE | – | A. BARRIER |
 | 12 | DILVA JET | – | B. ROCHARD |
-| 13 | MANSKENSTOSEN | – | F. OUVRIE |
 
 ### 8. PRIX AUGUSTE FRANCOIS
 
@@ -162,19 +162,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | KAYA DREAM | – | V. SAUSSAYE |
-| 2 | HANNAH | – | F. DESMIGNEUX |
+| 4 | IMAGINE D'ATOUT | 3,4 | B. ROCHARD |
+| 13 | KELLY DE BANVILLE | 3,4 | A. COLLETTE |
+| 15 | JEROBOAM D'ERABLE | 4,6 | D. BONNE |
+| 8 | INDIGO DE FONTAINE | 8,5 | A. ABRIVARD |
+| 2 | HANNAH | 17 | F. DESMIGNEUX |
+| 16 | HORCHESTRO | 17 | B. CHAUVE-LAFFAY |
+| 1 | KAYA DREAM | 25 | V. SAUSSAYE |
+| 12 | HYMNE DU GERS | 25 | P.Y. VERVA |
+| 10 | KEENGAME | 51 | A. BARRIER |
 | 3 | GO OR NOT | – | Mlle E. CALLIER |
-| 4 | IMAGINE D'ATOUT | – | B. ROCHARD |
 | 5 | INDIGO DU PORET | – | M. MOTTIER |
 | 6 | HEURISTIQUE | – | J.Y. RICART |
 | 7 | HEDEN CRUZ | – | Mme T. MATHIAS-MAISONNETTE |
-| 8 | INDIGO DE FONTAINE | – | A. ABRIVARD |
 | 9 | GOLD VOICE | – | CL. FRECELLE |
-| 10 | KEENGAME | – | A. BARRIER |
 | 11 | HIDALGO DES NOES | – | Mlle A. GERVAIS |
-| 12 | HYMNE DU GERS | – | P.Y. VERVA |
-| 13 | KELLY DE BANVILLE | – | A. COLLETTE |
 | 14 | HALFA | – | A. GENDROT |
-| 15 | JEROBOAM D'ERABLE | – | D. BONNE |
-| 16 | HORCHESTRO | – | B. CHAUVE-LAFFAY |

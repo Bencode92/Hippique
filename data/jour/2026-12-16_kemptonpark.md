@@ -1,8 +1,8 @@
 # KEMPTON PARK — 16/12/2026
 
-9 courses.
+9 courses (3 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,11 +12,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | TWO AND TWO | – | MARCO GHIANI | 333/–/–/– |
+| 1 | TWO AND TWO | 1,3 | MARCO GHIANI | 333/–/–/– |
+| 5 | LAZZAR | 2,6 | JOE LEAVY | –/–/–/– |
 | 2 | DASHING DONKEY | – | BILLY LOUGHNANE | 223/–/–/– |
 | 3 | THE COFFEE POD | – | LEWIS EDMUNDS | 430/–/–/– |
 | 4 | JACKABI | – | ALFIE REDMAN | –/–/–/– |
-| 5 | LAZZAR | – | JOE LEAVY | –/–/–/– |
 | 6 | BALON D'OR | – | PADDY BRADLEY | –/–/–/– |
 | 7 | VICTORY SOUND | – | BEN FFRENCH DAVIS | –/–/–/– |
 | 8 | ARARAT | – | ROBERT HAVLIN | 493/–/–/– |
@@ -31,7 +31,7 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | BINT SHAQWAR | – | BILLY LOUGHNANE | 223/267/–/107 |
+| 1 | BINT SHAQWAR | 1,1 | BILLY LOUGHNANE | 223/267/–/107 |
 | 2 | COCONUT STALL | – | JACK DOUGHTY | 485/672/–/– |
 | 3 | DEJA VU DIVA | – | MARCO GHIANI | 333/–/–/– |
 | 4 | DRINK FREE | – | JASON WATSON | 369/72/–/1171 |
@@ -74,7 +74,7 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | BY THE BOOK | – | BILLY LOUGHNANE | 223/104/–/50 |
+| 1 | BY THE BOOK | 1,1 | BILLY LOUGHNANE | 223/104/–/50 |
 | 2 | DEIRA MILE | – | JOE LEAVY | –/–/–/– |
 | 3 | LION'S PRIDE | – | ROBERT HAVLIN | 493/16/–/– |
 | 4 | ROYAL PLAYWRIGHT | – | JASON WATSON | 369/72/–/173 |
