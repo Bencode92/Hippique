@@ -1,6 +1,6 @@
 # PORNICHET — 16/12/2026
 
-8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -135,18 +135,18 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX DE LA LUDOTHEQUE
 
-*20h00 · plat · 2400 m · 11 partants · cotes de l'extraction*
+*20h00 · plat · 2400 m · 11 partants · cotes à T−23:56*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 2 | LILLY'S LIGHT | 3,4 | 4,12 | -17,5 % | Y.BARILLE | 81/41/239/1359 |
-| 4 | DESERONTO | 7,1 | 8,27 | -14,1 % | C.RAIMBAULT | 83/28/177/2409 |
-| 5 | EXTRAVAGANZA | 7,5 | 8,81 | -14,9 % | L.POGGIONOVO | 75/153/6/1262 |
-| 1 | IAKOVOS | 8,5 | 10,19 | -16,6 % | J.GUILLOCHON | 61/42/57/111 |
-| 6 | CIRCION CHOP | 8,6 | 10,33 | -16,8 % | B.FLANDRIN | 103/261/6/2132 |
-| 8 | OCTOBRE ROSE | 11 | 13,80 | -20,3 % | S.TISON | 108/159/970/164 |
-| 3 | BYMOON | 17 | 23,00 | -26,1 % | A.SUBIAS | 102/116/862/1094 |
-| 9 | WOODBRIDGE | 17 | 24,69 | -31,1 % | C.BELMONT | 146/390/279/3012 |
-| 10 | L'ESPELETTE | 17 | 24,69 | -31,1 % | L.DELEAU | 195/378/1122/995 |
-| 11 | VISIONNAIRE | 24 | 34,30 | -30,0 % | C.POIRIER | 154/463/496/1266 |
-| 7 | ERA CHO | 26 | 37,59 | -30,8 % | J.LACROIX | 97/144/1404/– |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 2 | LILLY'S LIGHT | 3,6 | 3,4 | 4,41 | -18,3 % | Y.BARILLE | 81/41/239/1359 |
+| 4 | DESERONTO | 7,2 | 7,1 | 8,45 | -14,8 % | C.RAIMBAULT | 83/28/177/2409 |
+| 5 | EXTRAVAGANZA | 7,5 | 7,5 | 8,86 | -15,4 % | L.POGGIONOVO | 75/153/6/1262 |
+| 6 | CIRCION CHOP | 8,4 | 8,6 | 10,12 | -17,0 % | B.FLANDRIN | 103/261/6/2132 |
+| 1 | IAKOVOS | 8,5 | 8,5 | 10,26 | -17,1 % | J.GUILLOCHON | 61/42/57/111 |
+| 8 | OCTOBRE ROSE | 10 | 11 | 12,41 | -19,4 % | S.TISON | 108/159/970/164 |
+| 3 | BYMOON | 16 | 17 | 21,57 | -25,8 % | A.SUBIAS | 102/116/862/1094 |
+| 9 | WOODBRIDGE | 16 | 17 | 23,14 | -30,9 % | C.BELMONT | 146/390/279/3012 |
+| 10 | L'ESPELETTE | 16 | 17 | 23,14 | -30,9 % | L.DELEAU | 195/378/1122/995 |
+| 11 | VISIONNAIRE | 24 | 24 | 34,51 | -30,4 % | C.POIRIER | 154/463/496/1266 |
+| 7 | ERA CHO | 25 | 26 | 36,16 | -30,9 % | J.LACROIX | 97/144/1404/– |
