@@ -4,35 +4,35 @@
   "reunion": 4,
   "heure_depart": 1797440100000,
   "distance": 3100,
-  "scraped_at": "2026-12-16T17:39:55.805871+01:00",
-  "minutes_avant_depart": 15,
+  "scraped_at": "2026-12-16T17:44:35.552539+01:00",
+  "minutes_avant_depart": 10,
   "participants": [
     {
       "numPmu": 1,
       "nom": "BUGATTI DESJY",
-      "cote_live": 15.0,
+      "cote_live": 14.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797439184000
+      "timestamp_cote": 1797439448000
     },
     {
       "numPmu": 2,
       "nom": "SPINNING MIST",
-      "cote_live": 3.9,
+      "cote_live": 3.8,
       "cote_reference": 3.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797439184000
+      "timestamp_cote": 1797439448000
     },
     {
       "numPmu": 3,
       "nom": "DREAM IN NORMANDY",
-      "cote_live": 4.8,
+      "cote_live": 5.3,
       "cote_reference": 6.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797439184000
+      "timestamp_cote": 1797439448000
     },
     {
       "numPmu": 4,
@@ -41,61 +41,61 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797439184000
+      "timestamp_cote": 1797439448000
     },
     {
       "numPmu": 5,
       "nom": "MONTE CINTO",
-      "cote_live": 7.7,
+      "cote_live": 9.0,
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797439184000
+      "timestamp_cote": 1797439448000
     },
     {
       "numPmu": 6,
       "nom": "JOLEK LISES",
-      "cote_live": 9.6,
+      "cote_live": 6.9,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797439184000
+      "timestamp_cote": 1797439448000
     },
     {
       "numPmu": 7,
       "nom": "FIVE BY FIVE",
-      "cote_live": 26.0,
+      "cote_live": 30.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797439184000
+      "timestamp_cote": 1797439448000
     },
     {
       "numPmu": 8,
       "nom": "ROCK OF SPIRIT",
-      "cote_live": 33.0,
+      "cote_live": 26.0,
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797439184000
+      "timestamp_cote": 1797439448000
     },
     {
       "numPmu": 9,
       "nom": "PENNYWELL",
-      "cote_live": 34.0,
+      "cote_live": 32.0,
       "cote_reference": 41.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797439184000
+      "timestamp_cote": 1797439448000
     },
     {
       "numPmu": 10,
       "nom": "DEPENDE",
-      "cote_live": 9.9,
+      "cote_live": 10.0,
       "cote_reference": 9.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797439184000
+      "timestamp_cote": 1797439448000
     },
     {
       "numPmu": 11,
@@ -104,25 +104,25 @@
       "cote_reference": 31.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797439184000
+      "timestamp_cote": 1797439448000
     },
     {
       "numPmu": 12,
       "nom": "LOUNA BEACH",
-      "cote_live": 67.0,
+      "cote_live": 65.0,
       "cote_reference": 79.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797439184000
+      "timestamp_cote": 1797439448000
     },
     {
       "numPmu": 13,
       "nom": "KUNGSLAND",
-      "cote_live": 14.0,
+      "cote_live": 16.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797439184000
+      "timestamp_cote": 1797439448000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -144,6 +144,25 @@
         "11": 33.0,
         "12": 67.0,
         "13": 14.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-16T17:44:35.552539+01:00",
+      "minutes_avant_depart": 10.414567250000001,
+      "cotes": {
+        "1": 14.0,
+        "2": 3.8,
+        "3": 5.3,
+        "4": 15.0,
+        "5": 9.0,
+        "6": 6.9,
+        "7": 30.0,
+        "8": 26.0,
+        "9": 32.0,
+        "10": 10.0,
+        "11": 33.0,
+        "12": 65.0,
+        "13": 16.0
       }
     }
   ]
