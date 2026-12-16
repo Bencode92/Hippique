@@ -12,12 +12,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | TWO AND TWO | 3 | MARCO GHIANI | 333/–/–/– |
-| 3 | THE COFFEE POD | 6,1 | LEWIS EDMUNDS | 430/–/–/– |
-| 5 | LAZZAR | 6,1 | JOE LEAVY | –/–/–/– |
-| 6 | BALON D'OR | 6,1 | PADDY BRADLEY | –/–/–/– |
-| 7 | VICTORY SOUND | 6,1 | BEN FFRENCH DAVIS | –/–/–/– |
-| 8 | ARARAT | 6,1 | ROBERT HAVLIN | 493/–/–/– |
+| 1 | TWO AND TWO | 3,9 | MARCO GHIANI | 333/–/–/– |
+| 6 | BALON D'OR | 3,9 | PADDY BRADLEY | –/–/–/– |
+| 7 | VICTORY SOUND | 3,9 | BEN FFRENCH DAVIS | –/–/–/– |
+| 3 | THE COFFEE POD | 7,9 | LEWIS EDMUNDS | 430/–/–/– |
+| 5 | LAZZAR | 7,9 | JOE LEAVY | –/–/–/– |
+| 8 | ARARAT | 7,9 | ROBERT HAVLIN | 493/–/–/– |
 | 2 | DASHING DONKEY | – | BILLY LOUGHNANE | 223/–/–/– |
 | 4 | JACKABI | – | ALFIE REDMAN | –/–/–/– |
 | 9 | FAITHFUL DREAM | – | CHARLES BISHOP | –/–/–/– |
