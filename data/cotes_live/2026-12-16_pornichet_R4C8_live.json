@@ -4,17 +4,17 @@
   "reunion": 4,
   "heure_depart": 1797447600000,
   "distance": 2400,
-  "scraped_at": "2026-12-16T19:54:03.847282+01:00",
-  "minutes_avant_depart": 6,
+  "scraped_at": "2026-12-16T19:56:43.974188+01:00",
+  "minutes_avant_depart": 3,
   "participants": [
     {
       "numPmu": 1,
       "nom": "IAKOVOS",
-      "cote_live": 6.4,
+      "cote_live": 6.8,
       "cote_reference": 8.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797447238000
+      "timestamp_cote": 1797447392000
     },
     {
       "numPmu": 2,
@@ -23,52 +23,52 @@
       "cote_reference": 3.4,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797447238000
+      "timestamp_cote": 1797447392000
     },
     {
       "numPmu": 3,
       "nom": "BYMOON",
-      "cote_live": 16.0,
+      "cote_live": 17.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797447238000
+      "timestamp_cote": 1797447392000
     },
     {
       "numPmu": 4,
       "nom": "DESERONTO",
-      "cote_live": 8.0,
+      "cote_live": 8.1,
       "cote_reference": 7.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797447238000
+      "timestamp_cote": 1797447392000
     },
     {
       "numPmu": 5,
       "nom": "EXTRAVAGANZA",
-      "cote_live": 7.5,
+      "cote_live": 7.7,
       "cote_reference": 7.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797447238000
+      "timestamp_cote": 1797447392000
     },
     {
       "numPmu": 6,
       "nom": "CIRCION CHOP",
-      "cote_live": 6.4,
+      "cote_live": 5.4,
       "cote_reference": 8.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797447238000
+      "timestamp_cote": 1797447392000
     },
     {
       "numPmu": 7,
       "nom": "ERA CHO",
-      "cote_live": 32.0,
+      "cote_live": 37.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797447238000
+      "timestamp_cote": 1797447392000
     },
     {
       "numPmu": 8,
@@ -77,7 +77,7 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797447238000
+      "timestamp_cote": 1797447392000
     },
     {
       "numPmu": 9,
@@ -86,16 +86,16 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797447238000
+      "timestamp_cote": 1797447392000
     },
     {
       "numPmu": 10,
       "nom": "L'ESPELETTE",
-      "cote_live": 23.0,
+      "cote_live": 24.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797447238000
+      "timestamp_cote": 1797447392000
     },
     {
       "numPmu": 11,
@@ -104,7 +104,7 @@
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797447238000
+      "timestamp_cote": 1797447392000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -208,6 +208,74 @@
         "8": 15.0,
         "9": 26.0,
         "10": 23.0,
+        "11": 33.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-16T19:54:43.804717+01:00",
+      "minutes_avant_depart": 5.27054615,
+      "cotes": {
+        "1": 6.5,
+        "2": 3.4,
+        "3": 17.0,
+        "4": 7.5,
+        "5": 7.2,
+        "6": 6.4,
+        "7": 33.0,
+        "8": 14.0,
+        "9": 27.0,
+        "10": 23.0,
+        "11": 35.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-16T19:55:23.962743+01:00",
+      "minutes_avant_depart": 4.60387695,
+      "cotes": {
+        "1": 6.9,
+        "2": 3.1,
+        "3": 18.0,
+        "4": 7.7,
+        "5": 7.5,
+        "6": 6.5,
+        "7": 35.0,
+        "8": 15.0,
+        "9": 27.0,
+        "10": 22.0,
+        "11": 34.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-16T19:56:04.199746+01:00",
+      "minutes_avant_depart": 3.9307052833333334,
+      "cotes": {
+        "1": 6.9,
+        "2": 3.3,
+        "3": 19.0,
+        "4": 7.6,
+        "5": 7.5,
+        "6": 6.1,
+        "7": 34.0,
+        "8": 14.0,
+        "9": 25.0,
+        "10": 22.0,
+        "11": 31.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-16T19:56:43.974188+01:00",
+      "minutes_avant_depart": 3.2705395999999998,
+      "cotes": {
+        "1": 6.8,
+        "2": 3.3,
+        "3": 17.0,
+        "4": 8.1,
+        "5": 7.7,
+        "6": 5.4,
+        "7": 37.0,
+        "8": 15.0,
+        "9": 26.0,
+        "10": 24.0,
         "11": 33.0
       }
     }
