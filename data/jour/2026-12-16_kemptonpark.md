@@ -1,6 +1,6 @@
 # KEMPTON PARK — 16/12/2026
 
-9 courses (3 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+9 courses (5 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -48,10 +48,10 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 4 | WOSTA | 1,1 | ROBERT HAVLIN | 493/16/–/– |
 | 1 | SISTER CECILIA | – | DAVID EGAN | 330/–/–/– |
 | 2 | DANSEUSE | – | BILLY LOUGHNANE | 223/44/–/1917 |
 | 3 | MALDIVES | – | ROWAN SCOTT | 509/384/–/79 |
-| 4 | WOSTA | – | ROBERT HAVLIN | 493/16/–/– |
 | 5 | ZUPA TRUPA | – | MARCO GHIANI | 333/–/–/– |
 
 ### 4. HANDICAP (CLASS 4)
@@ -121,10 +121,10 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 4 | DANDANA | 1,1 | CALLUM SHEPHERD | 189/44/–/– |
 | 1 | MITBAAHY | – | BILLY LOUGHNANE | 223/853/–/2666 |
 | 2 | ANNAF | – | DANIEL MUSCUTT | 450/–/–/– |
 | 3 | FERROUS | – | GEORGE BASS | 367/884/–/– |
-| 4 | DANDANA | – | CALLUM SHEPHERD | 189/44/–/– |
 | 5 | LAKERS | – | DAVID EGAN | 330/–/–/– |
 | 6 | BERKSHIRE WHISPER | – | SEAN DYLAN BOWEN | –/72/–/– |
 | 7 | VEBLEN GOOD | – | OLIVIA HAINES | –/–/–/– |
