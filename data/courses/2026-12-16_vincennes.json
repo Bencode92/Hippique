@@ -1,7 +1,7 @@
 {
   "hippodrome": "VINCENNES",
   "type_reunion": "ATTELE",
-  "date_extraction": "2026-12-16T05:38:22.536123",
+  "date_extraction": "2026-12-16T10:09:20.103573",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/16122026/R1",
   "courses": [
     {
@@ -31,8 +31,9 @@
           "nb_courses": 66,
           "nb_victoires": 11,
           "nb_places": 37,
-          "cote": 112.0,
+          "cote": 89.0,
           "cote_tendance": "",
+          "cote_reference": 105.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -54,8 +55,9 @@
           "nb_courses": 115,
           "nb_victoires": 12,
           "nb_places": 60,
-          "cote": 448.0,
+          "cote": 129.0,
           "cote_tendance": "",
+          "cote_reference": 140.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -77,8 +79,9 @@
           "nb_courses": 38,
           "nb_victoires": 10,
           "nb_places": 16,
-          "cote": 5.9,
+          "cote": 5.5,
           "cote_tendance": "",
+          "cote_reference": 5.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -100,8 +103,9 @@
           "nb_courses": 50,
           "nb_victoires": 10,
           "nb_places": 32,
-          "cote": 3.8,
+          "cote": 6.9,
           "cote_tendance": "",
+          "cote_reference": 6.5,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -123,8 +127,9 @@
           "nb_courses": 92,
           "nb_victoires": 10,
           "nb_places": 48,
-          "cote": 9.1,
+          "cote": 9.8,
           "cote_tendance": "",
+          "cote_reference": 8.6,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -146,8 +151,9 @@
           "nb_courses": 62,
           "nb_victoires": 7,
           "nb_places": 30,
-          "cote": 29.0,
+          "cote": 33.0,
           "cote_tendance": "",
+          "cote_reference": 33.0,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -169,8 +175,9 @@
           "nb_courses": 73,
           "nb_victoires": 9,
           "nb_places": 36,
-          "cote": 32.0,
+          "cote": 19.0,
           "cote_tendance": "",
+          "cote_reference": 21.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -192,8 +199,9 @@
           "nb_courses": 59,
           "nb_victoires": 8,
           "nb_places": 35,
-          "cote": 17.0,
+          "cote": 15.0,
           "cote_tendance": "",
+          "cote_reference": 36.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -215,8 +223,9 @@
           "nb_courses": 49,
           "nb_victoires": 18,
           "nb_places": 14,
-          "cote": 5.0,
+          "cote": 4.0,
           "cote_tendance": "",
+          "cote_reference": 4.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -238,8 +247,9 @@
           "nb_courses": 64,
           "nb_victoires": 10,
           "nb_places": 28,
-          "cote": 23.0,
+          "cote": 40.0,
           "cote_tendance": "",
+          "cote_reference": 35.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -261,8 +271,9 @@
           "nb_courses": 49,
           "nb_victoires": 15,
           "nb_places": 19,
-          "cote": 224.0,
+          "cote": 102.0,
           "cote_tendance": "",
+          "cote_reference": 129.0,
           "avis_entraineur": "NEGATIF"
         },
         {
@@ -284,8 +295,9 @@
           "nb_courses": 83,
           "nb_victoires": 18,
           "nb_places": 48,
-          "cote": 11.0,
+          "cote": 10.0,
           "cote_tendance": "",
+          "cote_reference": 11.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -307,8 +319,9 @@
           "nb_courses": 59,
           "nb_victoires": 14,
           "nb_places": 32,
-          "cote": 64.0,
+          "cote": 35.0,
           "cote_tendance": "",
+          "cote_reference": 38.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -330,8 +343,9 @@
           "nb_courses": 59,
           "nb_victoires": 13,
           "nb_places": 27,
-          "cote": 13.0,
+          "cote": 11.0,
           "cote_tendance": "",
+          "cote_reference": 9.6,
           "avis_entraineur": "NEUTRE"
         }
       ],
@@ -364,8 +378,9 @@
           "nb_courses": 13,
           "nb_victoires": 1,
           "nb_places": 8,
-          "cote": 44.0,
+          "cote": 240.0,
           "cote_tendance": "",
+          "cote_reference": 317.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -387,8 +402,9 @@
           "nb_courses": 15,
           "nb_victoires": 1,
           "nb_places": 7,
-          "cote": 14.0,
+          "cote": 68.0,
           "cote_tendance": "",
+          "cote_reference": 63.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -410,6 +426,9 @@
           "nb_courses": 14,
           "nb_victoires": 0,
           "nb_places": 9,
+          "cote": 96.0,
+          "cote_tendance": "",
+          "cote_reference": 158.0,
           "avis_entraineur": "NEGATIF"
         },
         {
@@ -431,8 +450,9 @@
           "nb_courses": 8,
           "nb_victoires": 1,
           "nb_places": 5,
-          "cote": 5.6,
+          "cote": 13.0,
           "cote_tendance": "",
+          "cote_reference": 13.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -454,8 +474,9 @@
           "nb_courses": 6,
           "nb_victoires": 2,
           "nb_places": 4,
-          "cote": 22.0,
+          "cote": 7.5,
           "cote_tendance": "",
+          "cote_reference": 8.5,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -477,8 +498,9 @@
           "nb_courses": 17,
           "nb_victoires": 0,
           "nb_places": 10,
-          "cote": 6.4,
+          "cote": 4.1,
           "cote_tendance": "",
+          "cote_reference": 5.4,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -500,8 +522,9 @@
           "nb_courses": 9,
           "nb_victoires": 2,
           "nb_places": 2,
-          "cote": 4.9,
+          "cote": 17.0,
           "cote_tendance": "",
+          "cote_reference": 18.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -523,8 +546,9 @@
           "nb_courses": 11,
           "nb_victoires": 2,
           "nb_places": 7,
-          "cote": 14.0,
+          "cote": 4.7,
           "cote_tendance": "",
+          "cote_reference": 3.9,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -546,8 +570,9 @@
           "nb_courses": 12,
           "nb_victoires": 2,
           "nb_places": 5,
-          "cote": 44.0,
+          "cote": 15.0,
           "cote_tendance": "",
+          "cote_reference": 13.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -569,8 +594,9 @@
           "nb_courses": 19,
           "nb_victoires": 1,
           "nb_places": 13,
-          "cote": 14.0,
+          "cote": 22.0,
           "cote_tendance": "",
+          "cote_reference": 26.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -592,6 +618,9 @@
           "nb_courses": 20,
           "nb_victoires": 2,
           "nb_places": 14,
+          "cote": 25.0,
+          "cote_tendance": "",
+          "cote_reference": 18.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -613,8 +642,9 @@
           "nb_courses": 13,
           "nb_victoires": 2,
           "nb_places": 5,
-          "cote": 22.0,
+          "cote": 10.0,
           "cote_tendance": "",
+          "cote_reference": 10.0,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -636,8 +666,9 @@
           "nb_courses": 13,
           "nb_victoires": 1,
           "nb_places": 11,
-          "cote": 3.7,
+          "cote": 6.7,
           "cote_tendance": "",
+          "cote_reference": 5.7,
           "avis_entraineur": "NEUTRE"
         }
       ],
@@ -670,8 +701,9 @@
           "nb_courses": 35,
           "nb_victoires": 5,
           "nb_places": 17,
-          "cote": 55.0,
+          "cote": 8.7,
           "cote_tendance": "",
+          "cote_reference": 10.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -693,8 +725,9 @@
           "nb_courses": 30,
           "nb_victoires": 3,
           "nb_places": 11,
-          "cote": 55.0,
+          "cote": 3.9,
           "cote_tendance": "",
+          "cote_reference": 3.1,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -716,6 +749,9 @@
           "nb_courses": 64,
           "nb_victoires": 0,
           "nb_places": 35,
+          "cote": 48.0,
+          "cote_tendance": "",
+          "cote_reference": 37.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -737,8 +773,9 @@
           "nb_courses": 31,
           "nb_victoires": 6,
           "nb_places": 11,
-          "cote": 18.0,
+          "cote": 36.0,
           "cote_tendance": "",
+          "cote_reference": 46.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -760,8 +797,9 @@
           "nb_courses": 21,
           "nb_victoires": 7,
           "nb_places": 9,
-          "cote": 6.9,
+          "cote": 10.0,
           "cote_tendance": "",
+          "cote_reference": 11.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -783,8 +821,9 @@
           "nb_courses": 42,
           "nb_victoires": 4,
           "nb_places": 12,
-          "cote": 13.0,
+          "cote": 48.0,
           "cote_tendance": "",
+          "cote_reference": 46.0,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -806,6 +845,9 @@
           "nb_courses": 39,
           "nb_victoires": 2,
           "nb_places": 18,
+          "cote": 21.0,
+          "cote_tendance": "",
+          "cote_reference": 46.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -827,8 +869,9 @@
           "nb_courses": 32,
           "nb_victoires": 3,
           "nb_places": 19,
-          "cote": 27.0,
+          "cote": 72.0,
           "cote_tendance": "",
+          "cote_reference": 59.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -850,6 +893,9 @@
           "nb_courses": 37,
           "nb_victoires": 4,
           "nb_places": 18,
+          "cote": 33.0,
+          "cote_tendance": "",
+          "cote_reference": 41.0,
           "avis_entraineur": "NEGATIF"
         },
         {
@@ -871,8 +917,9 @@
           "nb_courses": 40,
           "nb_victoires": 4,
           "nb_places": 13,
-          "cote": 5.5,
+          "cote": 32.0,
           "cote_tendance": "",
+          "cote_reference": 23.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -894,6 +941,9 @@
           "nb_courses": 35,
           "nb_victoires": 1,
           "nb_places": 25,
+          "cote": 57.0,
+          "cote_tendance": "",
+          "cote_reference": 103.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -915,8 +965,9 @@
           "nb_courses": 22,
           "nb_victoires": 5,
           "nb_places": 10,
-          "cote": 11.0,
+          "cote": 15.0,
           "cote_tendance": "",
+          "cote_reference": 20.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -938,8 +989,9 @@
           "nb_courses": 32,
           "nb_victoires": 2,
           "nb_places": 17,
-          "cote": 7.9,
+          "cote": 32.0,
           "cote_tendance": "",
+          "cote_reference": 29.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -961,8 +1013,9 @@
           "nb_courses": 44,
           "nb_victoires": 7,
           "nb_places": 15,
-          "cote": 55.0,
+          "cote": 82.0,
           "cote_tendance": "",
+          "cote_reference": 59.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -984,8 +1037,9 @@
           "nb_courses": 16,
           "nb_victoires": 3,
           "nb_places": 8,
-          "cote": 6.1,
+          "cote": 4.9,
           "cote_tendance": "",
+          "cote_reference": 4.8,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -1007,8 +1061,9 @@
           "nb_courses": 16,
           "nb_victoires": 5,
           "nb_places": 4,
-          "cote": 11.0,
+          "cote": 8.7,
           "cote_tendance": "",
+          "cote_reference": 9.8,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1030,11 +1085,13 @@
           "nb_courses": 37,
           "nb_victoires": 7,
           "nb_places": 13,
-          "cote": 7.9,
+          "cote": 26.0,
           "cote_tendance": "",
+          "cote_reference": 23.0,
           "avis_entraineur": "NEUTRE"
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_GAUCHE"
     },
     {
       "nom": "PRIX D'ISSOUDUN",
@@ -1063,8 +1120,9 @@
           "nb_courses": 8,
           "nb_victoires": 2,
           "nb_places": 3,
-          "cote": 18.0,
+          "cote": 6.4,
           "cote_tendance": "",
+          "cote_reference": 9.1,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1086,8 +1144,9 @@
           "nb_courses": 12,
           "nb_victoires": 1,
           "nb_places": 6,
-          "cote": 10.0,
+          "cote": 24.0,
           "cote_tendance": "",
+          "cote_reference": 20.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1109,8 +1168,9 @@
           "nb_courses": 15,
           "nb_victoires": 0,
           "nb_places": 11,
-          "cote": 75.0,
+          "cote": 84.0,
           "cote_tendance": "",
+          "cote_reference": 173.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1132,8 +1192,9 @@
           "nb_courses": 9,
           "nb_victoires": 2,
           "nb_places": 2,
-          "cote": 6.3,
+          "cote": 6.7,
           "cote_tendance": "",
+          "cote_reference": 7.0,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -1155,8 +1216,9 @@
           "nb_courses": 8,
           "nb_victoires": 0,
           "nb_places": 7,
-          "cote": 75.0,
+          "cote": 20.0,
           "cote_tendance": "",
+          "cote_reference": 21.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1178,8 +1240,9 @@
           "nb_courses": 10,
           "nb_victoires": 2,
           "nb_places": 5,
-          "cote": 4.4,
+          "cote": 14.0,
           "cote_tendance": "",
+          "cote_reference": 12.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1201,6 +1264,9 @@
           "nb_courses": 12,
           "nb_victoires": 1,
           "nb_places": 4,
+          "cote": 72.0,
+          "cote_tendance": "",
+          "cote_reference": 57.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1222,8 +1288,9 @@
           "nb_courses": 9,
           "nb_victoires": 1,
           "nb_places": 4,
-          "cote": 12.0,
+          "cote": 14.0,
           "cote_tendance": "",
+          "cote_reference": 10.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1245,8 +1312,9 @@
           "nb_courses": 6,
           "nb_victoires": 1,
           "nb_places": 5,
-          "cote": 12.0,
+          "cote": 7.2,
           "cote_tendance": "",
+          "cote_reference": 5.9,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -1268,8 +1336,9 @@
           "nb_courses": 8,
           "nb_victoires": 1,
           "nb_places": 6,
-          "cote": 75.0,
+          "cote": 11.0,
           "cote_tendance": "",
+          "cote_reference": 12.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1291,8 +1360,9 @@
           "nb_courses": 5,
           "nb_victoires": 1,
           "nb_places": 3,
-          "cote": 4.4,
+          "cote": 13.0,
           "cote_tendance": "",
+          "cote_reference": 11.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1314,8 +1384,9 @@
           "nb_courses": 9,
           "nb_victoires": 2,
           "nb_places": 2,
-          "cote": 37.0,
+          "cote": 50.0,
           "cote_tendance": "",
+          "cote_reference": 69.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1337,8 +1408,9 @@
           "nb_courses": 9,
           "nb_victoires": 1,
           "nb_places": 6,
-          "cote": 6.3,
+          "cote": 4.4,
           "cote_tendance": "",
+          "cote_reference": 4.5,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -1360,6 +1432,9 @@
           "nb_courses": 12,
           "nb_victoires": 1,
           "nb_places": 10,
+          "cote": 38.0,
+          "cote_tendance": "",
+          "cote_reference": 38.0,
           "avis_entraineur": "NEUTRE"
         }
       ],
@@ -1392,6 +1467,8 @@
           "nb_courses": 19,
           "nb_victoires": 4,
           "nb_places": 4,
+          "cote": 674.0,
+          "cote_tendance": "",
           "avis_entraineur": "NEGATIF"
         },
         {
@@ -1413,6 +1490,9 @@
           "nb_courses": 16,
           "nb_victoires": 3,
           "nb_places": 8,
+          "cote": 21.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1434,8 +1514,9 @@
           "nb_courses": 17,
           "nb_victoires": 2,
           "nb_places": 13,
-          "cote": 74.0,
+          "cote": 61.0,
           "cote_tendance": "",
+          "cote_reference": 96.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1457,8 +1538,9 @@
           "nb_courses": 23,
           "nb_victoires": 6,
           "nb_places": 3,
-          "cote": 10.0,
+          "cote": 18.0,
           "cote_tendance": "",
+          "cote_reference": 17.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1480,8 +1562,9 @@
           "nb_courses": 12,
           "nb_victoires": 6,
           "nb_places": 3,
-          "cote": 37.0,
+          "cote": 25.0,
           "cote_tendance": "",
+          "cote_reference": 20.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1503,8 +1586,9 @@
           "nb_courses": 14,
           "nb_victoires": 2,
           "nb_places": 5,
-          "cote": 74.0,
+          "cote": 67.0,
           "cote_tendance": "",
+          "cote_reference": 121.0,
           "avis_entraineur": "NEGATIF"
         },
         {
@@ -1526,8 +1610,9 @@
           "nb_courses": 12,
           "nb_victoires": 4,
           "nb_places": 6,
-          "cote": 18.0,
+          "cote": 39.0,
           "cote_tendance": "",
+          "cote_reference": 30.0,
           "avis_entraineur": "NEGATIF"
         },
         {
@@ -1549,8 +1634,9 @@
           "nb_courses": 24,
           "nb_victoires": 2,
           "nb_places": 11,
-          "cote": 24.0,
+          "cote": 74.0,
           "cote_tendance": "",
+          "cote_reference": 53.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1572,6 +1658,9 @@
           "nb_courses": 30,
           "nb_victoires": 3,
           "nb_places": 13,
+          "cote": 19.0,
+          "cote_tendance": "",
+          "cote_reference": 25.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1593,8 +1682,9 @@
           "nb_courses": 11,
           "nb_victoires": 6,
           "nb_places": 4,
-          "cote": 74.0,
+          "cote": 9.7,
           "cote_tendance": "",
+          "cote_reference": 8.8,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1616,8 +1706,9 @@
           "nb_courses": 16,
           "nb_victoires": 4,
           "nb_places": 7,
-          "cote": 14.0,
+          "cote": 35.0,
           "cote_tendance": "",
+          "cote_reference": 32.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1639,8 +1730,9 @@
           "nb_courses": 16,
           "nb_victoires": 3,
           "nb_places": 9,
-          "cote": 37.0,
+          "cote": 19.0,
           "cote_tendance": "",
+          "cote_reference": 17.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1664,6 +1756,7 @@
           "nb_places": 5,
           "cote": 24.0,
           "cote_tendance": "",
+          "cote_reference": 18.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1685,8 +1778,9 @@
           "nb_courses": 17,
           "nb_victoires": 4,
           "nb_places": 5,
-          "cote": 10.0,
+          "cote": 6.1,
           "cote_tendance": "",
+          "cote_reference": 7.4,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1708,8 +1802,9 @@
           "nb_courses": 18,
           "nb_victoires": 2,
           "nb_places": 11,
-          "cote": 14.0,
+          "cote": 21.0,
           "cote_tendance": "",
+          "cote_reference": 26.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1731,8 +1826,9 @@
           "nb_courses": 14,
           "nb_victoires": 4,
           "nb_places": 10,
-          "cote": 2.2,
+          "cote": 3.9,
           "cote_tendance": "",
+          "cote_reference": 3.7,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1754,8 +1850,9 @@
           "nb_courses": 18,
           "nb_victoires": 2,
           "nb_places": 12,
-          "cote": 8.3,
+          "cote": 10.0,
           "cote_tendance": "",
+          "cote_reference": 10.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1777,8 +1874,9 @@
           "nb_courses": 18,
           "nb_victoires": 5,
           "nb_places": 8,
-          "cote": 37.0,
+          "cote": 10.0,
           "cote_tendance": "",
+          "cote_reference": 11.0,
           "avis_entraineur": "POSITIF"
         }
       ],
@@ -1811,8 +1909,9 @@
           "nb_courses": 26,
           "nb_victoires": 4,
           "nb_places": 10,
-          "cote": 47.0,
+          "cote": 26.0,
           "cote_tendance": "",
+          "cote_reference": 26.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1834,6 +1933,9 @@
           "nb_courses": 28,
           "nb_victoires": 3,
           "nb_places": 15,
+          "cote": 13.0,
+          "cote_tendance": "",
+          "cote_reference": 10.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1855,8 +1957,9 @@
           "nb_courses": 33,
           "nb_victoires": 5,
           "nb_places": 12,
-          "cote": 47.0,
+          "cote": 10.0,
           "cote_tendance": "",
+          "cote_reference": 8.4,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1878,8 +1981,9 @@
           "nb_courses": 31,
           "nb_victoires": 3,
           "nb_places": 19,
-          "cote": 4.7,
+          "cote": 7.9,
           "cote_tendance": "",
+          "cote_reference": 7.2,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1901,8 +2005,9 @@
           "nb_courses": 35,
           "nb_victoires": 3,
           "nb_places": 23,
-          "cote": 23.0,
+          "cote": 41.0,
           "cote_tendance": "",
+          "cote_reference": 53.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1924,6 +2029,9 @@
           "nb_courses": 40,
           "nb_victoires": 2,
           "nb_places": 24,
+          "cote": 41.0,
+          "cote_tendance": "",
+          "cote_reference": 40.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1945,8 +2053,9 @@
           "nb_courses": 22,
           "nb_victoires": 3,
           "nb_places": 7,
-          "cote": 5.2,
+          "cote": 3.8,
           "cote_tendance": "",
+          "cote_reference": 3.4,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1968,8 +2077,9 @@
           "nb_courses": 35,
           "nb_victoires": 4,
           "nb_places": 18,
-          "cote": 6.8,
+          "cote": 7.4,
           "cote_tendance": "",
+          "cote_reference": 10.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1991,8 +2101,9 @@
           "nb_courses": 25,
           "nb_victoires": 3,
           "nb_places": 13,
-          "cote": 15.0,
+          "cote": 7.7,
           "cote_tendance": "",
+          "cote_reference": 10.0,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -2014,6 +2125,9 @@
           "nb_courses": 31,
           "nb_victoires": 5,
           "nb_places": 17,
+          "cote": 139.0,
+          "cote_tendance": "",
+          "cote_reference": 106.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2035,8 +2149,9 @@
           "nb_courses": 14,
           "nb_victoires": 5,
           "nb_places": 4,
-          "cote": 3.4,
+          "cote": 5.4,
           "cote_tendance": "",
+          "cote_reference": 6.2,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -2058,8 +2173,9 @@
           "nb_courses": 33,
           "nb_victoires": 2,
           "nb_places": 19,
-          "cote": 6.8,
+          "cote": 23.0,
           "cote_tendance": "",
+          "cote_reference": 20.0,
           "avis_entraineur": "NEUTRE"
         }
       ],
@@ -2092,6 +2208,9 @@
           "nb_courses": 117,
           "nb_victoires": 7,
           "nb_places": 50,
+          "cote": 100.0,
+          "cote_tendance": "",
+          "cote_reference": 81.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2113,8 +2232,9 @@
           "nb_courses": 70,
           "nb_victoires": 8,
           "nb_places": 40,
-          "cote": 27.0,
+          "cote": 22.0,
           "cote_tendance": "",
+          "cote_reference": 25.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2136,6 +2256,9 @@
           "nb_courses": 110,
           "nb_victoires": 9,
           "nb_places": 42,
+          "cote": 168.0,
+          "cote_tendance": "",
+          "cote_reference": 109.0,
           "avis_entraineur": "NEGATIF"
         },
         {
@@ -2157,8 +2280,9 @@
           "nb_courses": 48,
           "nb_victoires": 2,
           "nb_places": 22,
-          "cote": 2.4,
+          "cote": 3.4,
           "cote_tendance": "",
+          "cote_reference": 3.8,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2180,8 +2304,9 @@
           "nb_courses": 50,
           "nb_victoires": 7,
           "nb_places": 15,
-          "cote": 3.9,
+          "cote": 4.8,
           "cote_tendance": "",
+          "cote_reference": 3.9,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -2205,6 +2330,7 @@
           "nb_places": 29,
           "cote": 13.0,
           "cote_tendance": "",
+          "cote_reference": 11.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2226,8 +2352,9 @@
           "nb_courses": 71,
           "nb_victoires": 11,
           "nb_places": 35,
-          "cote": 6.0,
+          "cote": 3.8,
           "cote_tendance": "",
+          "cote_reference": 3.8,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2249,30 +2376,10 @@
           "nb_courses": 84,
           "nb_victoires": 7,
           "nb_places": 38,
-          "avis_entraineur": "NEUTRE"
-        },
-        {
-          "n°": "9",
-          "cheval": "IDOLE JALLERIE F.TR. 8 a.",
-          "cheval_url": "",
-          "père_mère": "Par: SCIPION DU GOUTIER et URFEE JALLERIE",
-          "corde": "(Corde:09)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/VIN/7/20261216-VIN-7-9.png",
-          "propriétaire": "D. HEON",
-          "entraineur": "D. HEON",
-          "éleveurs": "M. Daniel GUESDON",
-          "jockey": "D. HEON",
-          "poids": "",
-          "gains": "21992500",
-          "musique": "0a0aDaDa1aDaDa3a3a1a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 86,
-          "nb_victoires": 8,
-          "nb_places": 33,
-          "cote": 54.0,
+          "cote": 12.0,
           "cote_tendance": "",
-          "avis_entraineur": "NEGATIF"
+          "cote_reference": 36.0,
+          "avis_entraineur": "NEUTRE"
         },
         {
           "n°": "10",
@@ -2293,8 +2400,9 @@
           "nb_courses": 65,
           "nb_victoires": 6,
           "nb_places": 42,
-          "cote": 54.0,
+          "cote": 126.0,
           "cote_tendance": "",
+          "cote_reference": 81.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2316,8 +2424,9 @@
           "nb_courses": 43,
           "nb_victoires": 3,
           "nb_places": 23,
-          "cote": 18.0,
+          "cote": 13.0,
           "cote_tendance": "",
+          "cote_reference": 13.0,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -2339,8 +2448,9 @@
           "nb_courses": 11,
           "nb_victoires": 0,
           "nb_places": 5,
-          "cote": 10.0,
+          "cote": 12.0,
           "cote_tendance": "",
+          "cote_reference": 10.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2362,11 +2472,13 @@
           "nb_courses": 15,
           "nb_victoires": 1,
           "nb_places": 9,
-          "cote": 54.0,
+          "cote": 100.0,
           "cote_tendance": "",
+          "cote_reference": 109.0,
           "avis_entraineur": "NEUTRE"
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_GAUCHE"
     },
     {
       "nom": "PRIX AUGUSTE FRANCOIS",
@@ -2395,8 +2507,9 @@
           "nb_courses": 48,
           "nb_victoires": 4,
           "nb_places": 15,
-          "cote": 38.0,
+          "cote": 41.0,
           "cote_tendance": "",
+          "cote_reference": 35.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2418,8 +2531,9 @@
           "nb_courses": 108,
           "nb_victoires": 3,
           "nb_places": 67,
-          "cote": 12.0,
+          "cote": 28.0,
           "cote_tendance": "",
+          "cote_reference": 22.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2441,6 +2555,9 @@
           "nb_courses": 81,
           "nb_victoires": 19,
           "nb_places": 39,
+          "cote": 136.0,
+          "cote_tendance": "",
+          "cote_reference": 97.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2462,8 +2579,9 @@
           "nb_courses": 57,
           "nb_victoires": 18,
           "nb_places": 22,
-          "cote": 4.5,
+          "cote": 3.1,
           "cote_tendance": "",
+          "cote_reference": 3.1,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2485,8 +2603,9 @@
           "nb_courses": 33,
           "nb_victoires": 10,
           "nb_places": 8,
-          "cote": 76.0,
+          "cote": 12.0,
           "cote_tendance": "",
+          "cote_reference": 12.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2508,6 +2627,9 @@
           "nb_courses": 84,
           "nb_victoires": 15,
           "nb_places": 33,
+          "cote": 45.0,
+          "cote_tendance": "",
+          "cote_reference": 38.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2529,6 +2651,9 @@
           "nb_courses": 93,
           "nb_victoires": 14,
           "nb_places": 49,
+          "cote": 54.0,
+          "cote_tendance": "",
+          "cote_reference": 129.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2550,8 +2675,9 @@
           "nb_courses": 53,
           "nb_victoires": 17,
           "nb_places": 13,
-          "cote": 10.0,
+          "cote": 16.0,
           "cote_tendance": "",
+          "cote_reference": 14.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2573,8 +2699,9 @@
           "nb_courses": 87,
           "nb_victoires": 11,
           "nb_places": 50,
-          "cote": 76.0,
+          "cote": 17.0,
           "cote_tendance": "",
+          "cote_reference": 13.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2596,8 +2723,9 @@
           "nb_courses": 40,
           "nb_victoires": 11,
           "nb_places": 16,
-          "cote": 76.0,
+          "cote": 13.0,
           "cote_tendance": "",
+          "cote_reference": 18.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2619,8 +2747,9 @@
           "nb_courses": 155,
           "nb_victoires": 9,
           "nb_places": 90,
-          "cote": 76.0,
+          "cote": 68.0,
           "cote_tendance": "",
+          "cote_reference": 55.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2642,8 +2771,9 @@
           "nb_courses": 68,
           "nb_victoires": 15,
           "nb_places": 29,
-          "cote": 38.0,
+          "cote": 17.0,
           "cote_tendance": "",
+          "cote_reference": 15.0,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -2665,8 +2795,9 @@
           "nb_courses": 41,
           "nb_victoires": 7,
           "nb_places": 24,
-          "cote": 5.1,
+          "cote": 6.9,
           "cote_tendance": "",
+          "cote_reference": 7.9,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2688,8 +2819,9 @@
           "nb_courses": 98,
           "nb_victoires": 12,
           "nb_places": 54,
-          "cote": 3.8,
+          "cote": 12.0,
           "cote_tendance": "",
+          "cote_reference": 10.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2711,8 +2843,9 @@
           "nb_courses": 44,
           "nb_victoires": 10,
           "nb_places": 19,
-          "cote": 6.9,
+          "cote": 10.0,
           "cote_tendance": "",
+          "cote_reference": 12.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2734,8 +2867,9 @@
           "nb_courses": 85,
           "nb_victoires": 17,
           "nb_places": 44,
-          "cote": 25.0,
+          "cote": 19.0,
           "cote_tendance": "",
+          "cote_reference": 20.0,
           "avis_entraineur": "NEUTRE"
         }
       ],

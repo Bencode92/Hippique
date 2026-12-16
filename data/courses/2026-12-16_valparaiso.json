@@ -1,7 +1,7 @@
 {
   "hippodrome": "VALPARAISO",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-16T05:39:13.067317",
+  "date_extraction": "2026-12-16T10:10:16.511079",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/16122026/R8",
   "courses": [
     {
@@ -210,7 +210,9 @@
           "equipement(s)": "",
           "nb_courses": 5,
           "nb_victoires": 1,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 1.3,
+          "cote_tendance": ""
         },
         {
           "n°": "11",
@@ -250,7 +252,9 @@
           "equipement(s)": "",
           "nb_courses": 4,
           "nb_victoires": 1,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 2.6,
+          "cote_tendance": ""
         },
         {
           "n°": "13",
@@ -293,6 +297,7 @@
           "nb_places": 10
         }
       ],
+      "typePiste": "HERBE",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -303,26 +308,6 @@
       "distance": "1100m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "EL REY LEON M.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: CALIFORNIA ONE et REINA DEL POP (TIZNOW)",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/VPR/2/20261216-VPR-2-1.png",
-          "propriétaire": "THE GOOD FATHER",
-          "entraineur": "VICTOR HUGO MORIS",
-          "éleveurs": "",
-          "jockey": "ISRAEL ROBINSON VILLAGRAN CASTIL",
-          "poids": "57 kg",
-          "gains": "410220000",
-          "musique": "7p9p0p7p3p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 23,
-          "nb_victoires": 1,
-          "nb_places": 4
-        },
         {
           "n°": "2",
           "cheval": "GRACIOSA COZETTE F.PU. 4 a.",
@@ -341,7 +326,9 @@
           "equipement(s)": "",
           "nb_courses": 30,
           "nb_victoires": 3,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 2.6,
+          "cote_tendance": ""
         },
         {
           "n°": "3",
@@ -424,26 +411,6 @@
           "nb_places": 9
         },
         {
-          "n°": "7",
-          "cheval": "EL NEGRO TOMAS H.PU. 9 a.",
-          "cheval_url": "",
-          "père_mère": "Par: MR SPEAKER et MANOLETA (CAT SCAN)",
-          "corde": "(Corde:07)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/VPR/2/20261216-VPR-2-7.png",
-          "propriétaire": "DON TEOWALDO",
-          "entraineur": "MARCOS ANTONIO CONTRERAS LOPEZ",
-          "éleveurs": "",
-          "jockey": "DIEGO ANDRES CARVACHO AZUA",
-          "poids": "57 kg",
-          "gains": "5607630000",
-          "musique": "7p6p0p0p0p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 199,
-          "nb_victoires": 23,
-          "nb_places": 47
-        },
-        {
           "n°": "8",
           "cheval": "TUTTO A PIACCERE H.PU. 5 a.",
           "cheval_url": "",
@@ -481,7 +448,9 @@
           "equipement(s)": "",
           "nb_courses": 40,
           "nb_victoires": 1,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 2.6,
+          "cote_tendance": ""
         },
         {
           "n°": "10",
@@ -581,7 +550,9 @@
           "equipement(s)": "",
           "nb_courses": 71,
           "nb_victoires": 2,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 2.6,
+          "cote_tendance": ""
         },
         {
           "n°": "15",
@@ -624,6 +595,7 @@
           "nb_places": 30
         }
       ],
+      "typePiste": "GAZON",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -855,6 +827,7 @@
           "nb_places": 36
         }
       ],
+      "typePiste": "GAZON",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -923,7 +896,9 @@
           "equipement(s)": "",
           "nb_courses": 15,
           "nb_victoires": 1,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 1.1,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -1126,6 +1101,7 @@
           "nb_places": 7
         }
       ],
+      "typePiste": "GAZON",
       "cordeCourse": "CORDE_GAUCHE"
     }
   ]

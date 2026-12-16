@@ -1,6 +1,6 @@
 # KEMPTON PARK — 16/12/2026
 
-9 courses (5 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+9 courses (8 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -12,14 +12,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | TWO AND TWO | 1,3 | MARCO GHIANI | 333/–/–/– |
-| 5 | LAZZAR | 2,6 | JOE LEAVY | –/–/–/– |
+| 1 | TWO AND TWO | 3 | MARCO GHIANI | 333/–/–/– |
+| 3 | THE COFFEE POD | 6,1 | LEWIS EDMUNDS | 430/–/–/– |
+| 5 | LAZZAR | 6,1 | JOE LEAVY | –/–/–/– |
+| 6 | BALON D'OR | 6,1 | PADDY BRADLEY | –/–/–/– |
+| 7 | VICTORY SOUND | 6,1 | BEN FFRENCH DAVIS | –/–/–/– |
+| 8 | ARARAT | 6,1 | ROBERT HAVLIN | 493/–/–/– |
 | 2 | DASHING DONKEY | – | BILLY LOUGHNANE | 223/–/–/– |
-| 3 | THE COFFEE POD | – | LEWIS EDMUNDS | 430/–/–/– |
 | 4 | JACKABI | – | ALFIE REDMAN | –/–/–/– |
-| 6 | BALON D'OR | – | PADDY BRADLEY | –/–/–/– |
-| 7 | VICTORY SOUND | – | BEN FFRENCH DAVIS | –/–/–/– |
-| 8 | ARARAT | – | ROBERT HAVLIN | 493/–/–/– |
 | 9 | FAITHFUL DREAM | – | CHARLES BISHOP | –/–/–/– |
 | 10 | MANHATTAN MIRAGE | – | FINLEY MARSH | –/–/–/– |
 | 11 | MASTER DANDY | – | MILLIE WONNACOTT | –/–/–/– |
@@ -31,13 +31,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | BINT SHAQWAR | 1,1 | BILLY LOUGHNANE | 223/267/–/107 |
+| 6 | LUCKY FOR BAILEYS | 1,7 | CALLUM SHEPHERD | 189/101/–/– |
+| 1 | BINT SHAQWAR | 3,5 | BILLY LOUGHNANE | 223/267/–/107 |
+| 7 | PERFECT SUPERNOVA | 3,5 | PADDY BRADLEY | –/662/–/– |
 | 2 | COCONUT STALL | – | JACK DOUGHTY | 485/672/–/– |
 | 3 | DEJA VU DIVA | – | MARCO GHIANI | 333/–/–/– |
 | 4 | DRINK FREE | – | JASON WATSON | 369/72/–/1171 |
 | 5 | LETTER TO HERMIONE | – | GEORGE DOWNING | –/114/–/5148 |
-| 6 | LUCKY FOR BAILEYS | – | CALLUM SHEPHERD | 189/101/–/– |
-| 7 | PERFECT SUPERNOVA | – | PADDY BRADLEY | –/662/–/– |
 | 8 | RHYTHM RUNNER | – | DAVID EGAN | 330/307/–/– |
 | 9 | SWIPE LEFT | – | JOE LEAVY | –/204/–/– |
 | 10 | ZO ZAAL | – | SEAN LEVEY | 277/292/–/– |
@@ -48,9 +48,9 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | WOSTA | 1,1 | ROBERT HAVLIN | 493/16/–/– |
+| 4 | WOSTA | 1,5 | ROBERT HAVLIN | 493/16/–/– |
+| 2 | DANSEUSE | 2 | BILLY LOUGHNANE | 223/44/–/1917 |
 | 1 | SISTER CECILIA | – | DAVID EGAN | 330/–/–/– |
-| 2 | DANSEUSE | – | BILLY LOUGHNANE | 223/44/–/1917 |
 | 3 | MALDIVES | – | ROWAN SCOTT | 509/384/–/79 |
 | 5 | ZUPA TRUPA | – | MARCO GHIANI | 333/–/–/– |
 
@@ -60,13 +60,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 4 | DUST COVER | 2,8 | JOSEPHINE GORDON | –/–/–/– |
+| 5 | KOKOLUNA | 2,8 | CHARLES BISHOP | –/550/–/3810 |
+| 7 | CHAMPION LAWMAN | 2,8 | BILLY LOUGHNANE | 223/101/–/107 |
+| 6 | ARBAAWY | 10 | DAVID EGAN | 330/–/–/– |
 | 1 | GOD OF FIRE | – | JASON WATSON | 369/–/–/– |
 | 2 | DAMBUSTER | – | TOM QUEALLY | –/–/–/– |
 | 3 | FOREST GATE | – | CALLUM SHEPHERD | 189/288/–/– |
-| 4 | DUST COVER | – | JOSEPHINE GORDON | –/–/–/– |
-| 5 | KOKOLUNA | – | CHARLES BISHOP | –/550/–/3810 |
-| 6 | ARBAAWY | – | DAVID EGAN | 330/–/–/– |
-| 7 | CHAMPION LAWMAN | – | BILLY LOUGHNANE | 223/101/–/107 |
 
 ### 5. WILD FLOWER STAKES (CLASS 1) (LISTED RACE)
 
@@ -74,12 +74,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | BY THE BOOK | 1,1 | BILLY LOUGHNANE | 223/104/–/50 |
+| 4 | ROYAL PLAYWRIGHT | 2,2 | JASON WATSON | 369/72/–/173 |
+| 1 | BY THE BOOK | 4,4 | BILLY LOUGHNANE | 223/104/–/50 |
+| 3 | LION'S PRIDE | 4,4 | ROBERT HAVLIN | 493/16/–/– |
+| 6 | STEAMROLLER | 4,4 | DAVID EGAN | 330/148/–/5821 |
 | 2 | DEIRA MILE | – | JOE LEAVY | –/–/–/– |
-| 3 | LION'S PRIDE | – | ROBERT HAVLIN | 493/16/–/– |
-| 4 | ROYAL PLAYWRIGHT | – | JASON WATSON | 369/72/–/173 |
 | 5 | YASHIN | – | SEAN LEVEY | 277/–/–/– |
-| 6 | STEAMROLLER | – | DAVID EGAN | 330/148/–/5821 |
 
 ### 6. HANDICAP (CLASS 4) (DIV I)
 
@@ -87,17 +87,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 5 | DR STRANGELOVE | 1,7 | JOEY HAYNES | –/–/–/– |
+| 11 | RHYTHM N ROCK | 1,7 | DAVID EGAN | 330/–/–/– |
 | 1 | TREMOLO | – | LEWIS EDMUNDS | 430/876/–/– |
 | 2 | TEX | – | BILLY LOUGHNANE | 223/480/–/– |
 | 3 | WARRIOR MODE | – | MARCO GHIANI | 333/–/–/– |
 | 4 | WILD NATURE | – | JAMES GLENNON | –/–/–/– |
-| 5 | DR STRANGELOVE | – | JOEY HAYNES | –/–/–/– |
 | 6 | MISTER BLUEBIRD | – | JASON WATSON | 369/–/–/– |
 | 7 | COGITATE | – | CALLUM HUTCHINSON | –/550/–/– |
 | 8 | ZOFFANDIA | – | JOSEPHINE GORDON | –/34/–/– |
 | 9 | ONE SMACK MAC | – | WILLIAM CARVER | –/–/–/– |
 | 10 | MILITARY AIR | – | CHARLES BISHOP | –/–/–/– |
-| 11 | RHYTHM N ROCK | – | DAVID EGAN | 330/–/–/– |
 
 ### 7. HANDICAP (CLASS 4) (DIV II)
 
@@ -121,12 +121,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | DANDANA | 1,1 | CALLUM SHEPHERD | 189/44/–/– |
-| 1 | MITBAAHY | – | BILLY LOUGHNANE | 223/853/–/2666 |
-| 2 | ANNAF | – | DANIEL MUSCUTT | 450/–/–/– |
+| 1 | MITBAAHY | 2,2 | BILLY LOUGHNANE | 223/853/–/2666 |
+| 2 | ANNAF | 4,4 | DANIEL MUSCUTT | 450/–/–/– |
+| 4 | DANDANA | 4,4 | CALLUM SHEPHERD | 189/44/–/– |
+| 6 | BERKSHIRE WHISPER | 4,4 | SEAN DYLAN BOWEN | –/72/–/– |
 | 3 | FERROUS | – | GEORGE BASS | 367/884/–/– |
 | 5 | LAKERS | – | DAVID EGAN | 330/–/–/– |
-| 6 | BERKSHIRE WHISPER | – | SEAN DYLAN BOWEN | –/72/–/– |
 | 7 | VEBLEN GOOD | – | OLIVIA HAINES | –/–/–/– |
 | 8 | SEA BAAEED | – | TYLER HEARD | –/620/–/– |
 
@@ -136,12 +136,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 6 | MIDDLETON VIEW | 1,1 | SEAN LEVEY | 277/–/–/– |
 | 1 | CHIFA | – | JASON WATSON | 369/–/–/– |
 | 2 | STATION BAR | – | CHARLES BISHOP | –/550/–/– |
 | 3 | TIE FIGHTER | – | PADDY BRADLEY | –/–/–/– |
 | 4 | SUPERSTORM | – | MARCO GHIANI | 333/–/–/– |
 | 5 | PREFERRED | – | BILLY LOUGHNANE | 223/855/–/– |
-| 6 | MIDDLETON VIEW | – | SEAN LEVEY | 277/–/–/– |
 | 7 | SIOUX WARRIOR | – | FINLEY MARSH | –/–/–/– |
 | 8 | SANDITON | – | CALLUM SHEPHERD | 189/101/–/– |
 | 9 | MAURY | – | GEORGIA DOBIE | –/–/–/– |

@@ -1,6 +1,6 @@
 # SAN ISIDRO — 16/12/2026
 
-5 courses (1 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+5 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -12,12 +12,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 3 | IRAQI | 1,1 | JORGE MARCELINO ORTIZ | –/–/–/– |
+| 6 | THE GREAT FOREST | 5,2 | IVAN MONASTEROLO | –/–/–/– |
 | 1 | CAPRICHO DE MAR | – | MARTIN MONTOYA | –/–/–/– |
 | 2 | NEVADO PAMPA | – | LUCAS FRANCISCO GONZALEZ | –/–/–/– |
-| 3 | IRAQI | – | JORGE MARCELINO ORTIZ | –/–/–/– |
 | 4 | OUT OF THE BLUE | – | ADRIAN MAXIMILIANO GIANNETTI | –/–/–/– |
 | 5 | HEROE CON GLORIA | – | MARTIN JAVIER VALLE | –/–/–/– |
-| 6 | THE GREAT FOREST | – | IVAN MONASTEROLO | –/–/–/– |
 | 7 | VIEJO VARIETE | – | EDUARDO ORTEGA PAVON | –/–/–/– |
 | 8 | GREAT DADDY | – | MAXIMILIANO HERNAN MACHADO | –/–/–/– |
 
@@ -27,6 +27,7 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 10 | ZAMBA PERDIDA | 1,1 | FRANCISCO LEANDRO FERNANDES GONC |
 | 1 | CROTERA INFERNAL | – | SANTINO GIL |
 | 2 | QUEEN ALHENA | – | LUCAS FRANCISCO GONZALEZ |
 | 3 | JOY KANDA | – | GUSTAVO EMILIANO CALVENTE |
@@ -36,7 +37,6 @@
 | 7 | ZAMBA ESCONDIDA | – | RODRIGO DANIEL BASCUNAN |
 | 8 | GRACIOSA SONG | – | MARTIN ANTONIO LA PALMA |
 | 9 | NECOCHEA | – | NON COMMUNIQUE. |
-| 10 | ZAMBA PERDIDA | – | FRANCISCO LEANDRO FERNANDES GONC |
 | 11 | JOY MUSICA | – | WILLIAM PEREYRA |
 
 ### 10. PREMIO ORDAK DAN 2016
@@ -45,12 +45,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | SHANIKA | 1,1 | GUSTAVO EMILIANO CALVENTE |
 | 1 | ACUARELA VIL | – | LEOPOLDO MATEO ARMOHA |
 | 2 | EDILLY | – | DIEGO NICOLAS CARDOZO |
 | 3 | DAYLIGHT DAYTIME | – | LUIS FERNANDO VAI |
 | 4 | FIESTECHA | – | FRANCISCO LEANDRO FERNANDES GONC |
 | 5 | CONI BALLADE | – | JORGE MARCELINO ORTIZ |
-| 6 | SHANIKA | – | GUSTAVO EMILIANO CALVENTE |
 | 7 | SOUL LADY | – | RAFAEL FACUNDO TONANEZ |
 
 ### 11. PREMIO ALMA DE ACERO 2014
@@ -59,12 +59,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | SHE'S A LADY PAT | 1,1 | DARIO  ARCE |
 | 1 | BIEN PURA | – | FRANCISCO LEANDRO FERNANDES GONC |
 | 2 | GEMA SOLAR | – | JORGE LUIS PERALTA |
 | 3 | DISTRACCION FATAL | – | MARIA INES FLEITAS |
 | 4 | SENORITA DE GALA | – | MARTIN JAVIER VALLE |
 | 5 | BLONDIE HAT | – | LEO NICOLAS ACUNA |
-| 6 | SHE'S A LADY PAT | – | DARIO  ARCE |
 | 7 | TU BELLEZA | – | SANTINO GIL |
 
 ### 12. PREMIO JOLLY GOOD 2019
@@ -73,8 +73,8 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | BISSET DE GRAMONT | 1,7 | FRANCISCO JESUS LAVIGNA |
-| 5 | DON CHARLY | 1,7 | EDUARDO ORTEGA PAVON |
+| 1 | BISSET DE GRAMONT | 1,3 | FRANCISCO JESUS LAVIGNA |
+| 5 | DON CHARLY | 2,6 | EDUARDO ORTEGA PAVON |
 | 2 | HECHIZADO NIK | – | RODRIGO DANIEL BASCUNAN |
 | 3 | DON ENCANTO | – | BRIAN RODRIGO ENRIQUE |
 | 4 | INTER MIAMI | – | TOMAS DANIEL BAEZ |
