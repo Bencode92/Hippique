@@ -135,18 +135,18 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX DE LA LUDOTHEQUE
 
-*20h00 · plat · 2400 m · 11 partants · cotes à T−3:16*
+*20h00 · plat · 2400 m · 11 partants · cotes à T−0:36*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | LILLY'S LIGHT | 3,3 | 3,4 | 4,00 | -17,5 % | Y.BARILLE | 81/41/239/1359 |
-| 6 | CIRCION CHOP | 5,4 | 8,6 | 5,60 | -3,5 % | B.FLANDRIN | 103/261/6/2132 |
-| 1 | IAKOVOS | 6,8 | 8,5 | 7,25 | -6,2 % | J.GUILLOCHON | 61/42/57/111 |
-| 5 | EXTRAVAGANZA | 7,7 | 7,5 | 9,10 | -15,4 % | L.POGGIONOVO | 75/153/6/1262 |
-| 4 | DESERONTO | 8,1 | 7,1 | 9,65 | -16,1 % | C.RAIMBAULT | 83/28/177/2409 |
-| 8 | OCTOBRE ROSE | 15 | 11 | 19,02 | -21,1 % | S.TISON | 108/159/970/164 |
-| 3 | BYMOON | 17 | 17 | 23,05 | -26,2 % | A.SUBIAS | 102/116/862/1094 |
-| 10 | L'ESPELETTE | 24 | 17 | 35,22 | -31,9 % | L.DELEAU | 195/378/1122/995 |
-| 9 | WOODBRIDGE | 26 | 17 | 38,61 | -32,7 % | C.BELMONT | 146/390/279/3012 |
-| 11 | VISIONNAIRE | 33 | 24 | 47,05 | -29,9 % | C.POIRIER | 154/463/496/1266 |
-| 7 | ERA CHO | 37 | 26 | 53,47 | -30,8 % | J.LACROIX | 97/144/1404/– |
+| 2 | LILLY'S LIGHT | 3,7 | 3,4 | 4,51 | -18,0 % | Y.BARILLE | 81/41/239/1359 |
+| 6 | CIRCION CHOP | 4,7 | 8,6 | 4,80 | -2,0 % | B.FLANDRIN | 103/261/6/2132 |
+| 5 | EXTRAVAGANZA | 6,7 | 7,5 | 7,73 | -13,3 % | L.POGGIONOVO | 75/153/6/1262 |
+| 1 | IAKOVOS | 7,1 | 8,5 | 8,26 | -14,1 % | J.GUILLOCHON | 61/42/57/111 |
+| 4 | DESERONTO | 8,7 | 7,1 | 10,47 | -16,9 % | C.RAIMBAULT | 83/28/177/2409 |
+| 8 | OCTOBRE ROSE | 13 | 11 | 16,79 | -22,6 % | S.TISON | 108/159/970/164 |
+| 3 | BYMOON | 19 | 17 | 26,17 | -27,4 % | A.SUBIAS | 102/116/862/1094 |
+| 10 | L'ESPELETTE | 19 | 17 | 28,10 | -32,4 % | L.DELEAU | 195/378/1122/995 |
+| 9 | WOODBRIDGE | 34 | 17 | 52,18 | -34,8 % | C.BELMONT | 146/390/279/3012 |
+| 11 | VISIONNAIRE | 39 | 24 | 56,55 | -31,0 % | C.POIRIER | 154/463/496/1266 |
+| 7 | ERA CHO | 42 | 26 | 61,37 | -31,6 % | J.LACROIX | 97/144/1404/– |
