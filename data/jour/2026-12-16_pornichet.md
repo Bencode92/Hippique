@@ -135,18 +135,18 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX DE LA LUDOTHEQUE
 
-*20h00 · plat · 2400 m · 11 partants · cotes à T−11:16*
+*20h00 · plat · 2400 m · 11 partants · cotes à T−5:56*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | LILLY'S LIGHT | 3,7 | 3,4 | 4,51 | -18,0 % | Y.BARILLE | 81/41/239/1359 |
-| 1 | IAKOVOS | 5,9 | 8,5 | 6,16 | -4,3 % | J.GUILLOCHON | 61/42/57/111 |
-| 6 | CIRCION CHOP | 6,5 | 8,6 | 6,87 | -5,4 % | B.FLANDRIN | 103/261/6/2132 |
-| 4 | DESERONTO | 7,7 | 7,1 | 9,08 | -15,2 % | C.RAIMBAULT | 83/28/177/2409 |
-| 5 | EXTRAVAGANZA | 8,3 | 7,5 | 9,91 | -16,2 % | L.POGGIONOVO | 75/153/6/1262 |
-| 8 | OCTOBRE ROSE | 12 | 11 | 15,28 | -21,5 % | S.TISON | 108/159/970/164 |
-| 3 | BYMOON | 18 | 17 | 24,57 | -26,8 % | A.SUBIAS | 102/116/862/1094 |
-| 10 | L'ESPELETTE | 20 | 17 | 29,82 | -32,9 % | L.DELEAU | 195/378/1122/995 |
-| 9 | WOODBRIDGE | 23 | 17 | 33,46 | -31,3 % | C.BELMONT | 146/390/279/3012 |
-| 7 | ERA CHO | 27 | 26 | 39,21 | -31,1 % | J.LACROIX | 97/144/1404/– |
-| 11 | VISIONNAIRE | 28 | 24 | 40,87 | -31,5 % | C.POIRIER | 154/463/496/1266 |
+| 2 | LILLY'S LIGHT | 3,3 | 3,4 | 3,98 | -17,1 % | Y.BARILLE | 81/41/239/1359 |
+| 1 | IAKOVOS | 6,4 | 8,5 | 6,74 | -5,0 % | J.GUILLOCHON | 61/42/57/111 |
+| 6 | CIRCION CHOP | 6,4 | 8,6 | 6,74 | -5,0 % | B.FLANDRIN | 103/261/6/2132 |
+| 5 | EXTRAVAGANZA | 7,5 | 7,5 | 8,78 | -14,6 % | L.POGGIONOVO | 75/153/6/1262 |
+| 4 | DESERONTO | 8 | 7,1 | 9,47 | -15,5 % | C.RAIMBAULT | 83/28/177/2409 |
+| 8 | OCTOBRE ROSE | 15 | 11 | 18,92 | -20,7 % | S.TISON | 108/159/970/164 |
+| 3 | BYMOON | 16 | 17 | 21,36 | -25,1 % | A.SUBIAS | 102/116/862/1094 |
+| 10 | L'ESPELETTE | 23 | 17 | 33,37 | -31,1 % | L.DELEAU | 195/378/1122/995 |
+| 9 | WOODBRIDGE | 26 | 17 | 38,41 | -32,3 % | C.BELMONT | 146/390/279/3012 |
+| 7 | ERA CHO | 32 | 26 | 47,41 | -32,5 % | J.LACROIX | 97/144/1404/– |
+| 11 | VISIONNAIRE | 33 | 24 | 46,82 | -29,5 % | C.POIRIER | 154/463/496/1266 |
