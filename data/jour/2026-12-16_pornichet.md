@@ -127,11 +127,11 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
 | 2 | NESTORDELABARRIERE | 2 | 2,14 | -6,6 % | O.ANDIGNE | 77/76/1204/137 |
-| 6 | NATORSPEED ESSEF | 3,8 | 4,26 | -10,8 % | J.GUILLOCHON | 61/6/357/24 |
-| 3 | MY WAY | 5,3 | 5,55 | -4,6 % | R.MANGIONE | 86/89/1990/579 |
-| 1 | LOVING QUEEN | 10 | 11,99 | -16,6 % | N.BOUVRY | 261/42/90/771 |
-| 4 | WINTERBERRY | 10 | 11,99 | -16,6 % | T.BLANCHOUIN | 89/90/174/4380 |
-| 5 | TAYLOR | 91 | 152,65 | -40,4 % | A.BERNARD | 95/413/1541/1163 |
+| 6 | NATORSPEED ESSEF | 3,9 | 4,37 | -10,9 % | J.GUILLOCHON | 61/6/357/24 |
+| 3 | MY WAY | 5,1 | 5,32 | -4,1 % | R.MANGIONE | 86/89/1990/579 |
+| 1 | LOVING QUEEN | 9,6 | 11,93 | -19,6 % | N.BOUVRY | 261/42/90/771 |
+| 4 | WINTERBERRY | 11 | 13,39 | -17,9 % | T.BLANCHOUIN | 89/90/174/4380 |
+| 5 | TAYLOR | 71 | 117,87 | -39,8 % | A.BERNARD | 95/413/1541/1163 |
 
 ### 8. PRIX DE LA LUDOTHEQUE
 
@@ -139,14 +139,14 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | LILLY'S LIGHT | 3,7 | 3,4 | 4,51 | -18,0 % | Y.BARILLE | 81/41/239/1359 |
-| 6 | CIRCION CHOP | 4,7 | 8,6 | 4,80 | -2,0 % | B.FLANDRIN | 103/261/6/2132 |
-| 5 | EXTRAVAGANZA | 6,7 | 7,5 | 7,73 | -13,3 % | L.POGGIONOVO | 75/153/6/1262 |
-| 1 | IAKOVOS | 7,1 | 8,5 | 8,26 | -14,1 % | J.GUILLOCHON | 61/42/57/111 |
-| 4 | DESERONTO | 8,7 | 7,1 | 10,47 | -16,9 % | C.RAIMBAULT | 83/28/177/2409 |
-| 8 | OCTOBRE ROSE | 13 | 11 | 16,79 | -22,6 % | S.TISON | 108/159/970/164 |
-| 3 | BYMOON | 19 | 17 | 26,17 | -27,4 % | A.SUBIAS | 102/116/862/1094 |
-| 10 | L'ESPELETTE | 19 | 17 | 28,10 | -32,4 % | L.DELEAU | 195/378/1122/995 |
-| 9 | WOODBRIDGE | 34 | 17 | 52,18 | -34,8 % | C.BELMONT | 146/390/279/3012 |
-| 11 | VISIONNAIRE | 39 | 24 | 56,55 | -31,0 % | C.POIRIER | 154/463/496/1266 |
-| 7 | ERA CHO | 42 | 26 | 61,37 | -31,6 % | J.LACROIX | 97/144/1404/– |
+| 2 | LILLY'S LIGHT | 3,7 | 3,3 | 4,51 | -18,0 % | Y.BARILLE | 81/41/239/1359 |
+| 6 | CIRCION CHOP | 4,7 | 6,5 | 4,80 | -2,0 % | B.FLANDRIN | 103/261/6/2132 |
+| 5 | EXTRAVAGANZA | 6,7 | 6,1 | 7,73 | -13,3 % | L.POGGIONOVO | 75/153/6/1262 |
+| 1 | IAKOVOS | 7,1 | 4,7 | 8,26 | -14,1 % | J.GUILLOCHON | 61/42/57/111 |
+| 4 | DESERONTO | 8,7 | 12 | 10,47 | -16,9 % | C.RAIMBAULT | 83/28/177/2409 |
+| 8 | OCTOBRE ROSE | 13 | 16 | 16,79 | -22,6 % | S.TISON | 108/159/970/164 |
+| 3 | BYMOON | 19 | 16 | 26,17 | -27,4 % | A.SUBIAS | 102/116/862/1094 |
+| 10 | L'ESPELETTE | 19 | 29 | 28,10 | -32,4 % | L.DELEAU | 195/378/1122/995 |
+| 9 | WOODBRIDGE | 34 | 24 | 52,18 | -34,8 % | C.BELMONT | 146/390/279/3012 |
+| 11 | VISIONNAIRE | 39 | 61 | 56,55 | -31,0 % | C.POIRIER | 154/463/496/1266 |
+| 7 | ERA CHO | 42 | 71 | 61,37 | -31,6 % | J.LACROIX | 97/144/1404/– |

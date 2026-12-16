@@ -85,17 +85,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | TEX | 2,5 | BILLY LOUGHNANE | 223/480/–/– |
-| 3 | WARRIOR MODE | 7,4 | MARCO GHIANI | 333/–/–/– |
-| 6 | MISTER BLUEBIRD | 9 | JASON WATSON | 369/–/–/– |
-| 11 | RHYTHM N ROCK | 11 | DAVID EGAN | 330/–/–/– |
-| 8 | ZOFFANDIA | 12 | JOSEPHINE GORDON | –/34/–/– |
-| 10 | MILITARY AIR | 12 | CHARLES BISHOP | –/–/–/– |
-| 7 | COGITATE | 13 | CALLUM HUTCHINSON | –/550/–/– |
-| 1 | TREMOLO | 17 | LEWIS EDMUNDS | 430/876/–/– |
-| 5 | DR STRANGELOVE | 17 | JOEY HAYNES | –/–/–/– |
-| 9 | ONE SMACK MAC | 27 | WILLIAM CARVER | –/–/–/– |
-| 4 | WILD NATURE | 40 | JAMES GLENNON | –/–/–/– |
+| 2 | TEX | 2,4 | BILLY LOUGHNANE | 223/480/–/– |
+| 7 | COGITATE | 4,8 | CALLUM HUTCHINSON | –/550/–/– |
+| 1 | TREMOLO | 5,8 | LEWIS EDMUNDS | 430/876/–/– |
+| 3 | WARRIOR MODE | 7,1 | MARCO GHIANI | 333/–/–/– |
+| 6 | MISTER BLUEBIRD | 18 | JASON WATSON | 369/–/–/– |
+| 11 | RHYTHM N ROCK | 19 | DAVID EGAN | 330/–/–/– |
+| 8 | ZOFFANDIA | 23 | JOSEPHINE GORDON | –/34/–/– |
+| 10 | MILITARY AIR | 41 | CHARLES BISHOP | –/–/–/– |
+| 4 | WILD NATURE | 61 | JAMES GLENNON | –/–/–/– |
+| 5 | DR STRANGELOVE | 68 | JOEY HAYNES | –/–/–/– |
+| 9 | ONE SMACK MAC | 171 | WILLIAM CARVER | –/–/–/– |
 
 ### 7. HANDICAP (CLASS 4) (DIV II)
 
@@ -103,15 +103,15 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 8 | SEA FOUNDER | 2,6 | BILLY LOUGHNANE | 223/267/–/– |
-| 5 | COMIC HERO | 4,1 | CALLUM HUTCHINSON | –/72/–/– |
-| 4 | HAVANA TOUCH | 5,8 | DAVID EGAN | 330/–/–/– |
-| 6 | ENACTING | 8,8 | DANIEL MUSCUTT | 450/602/–/– |
+| 5 | COMIC HERO | 3,6 | CALLUM HUTCHINSON | –/72/–/– |
+| 8 | SEA FOUNDER | 4,1 | BILLY LOUGHNANE | 223/267/–/– |
+| 6 | ENACTING | 4,5 | DANIEL MUSCUTT | 450/602/–/– |
+| 4 | HAVANA TOUCH | 6,4 | DAVID EGAN | 330/–/–/– |
 | 1 | FANTASTIC FOX | 10 | SEAN DYLAN BOWEN | –/449/–/– |
 | 3 | TILTED KILT | 10 | CALLUM SHEPHERD | 189/840/–/– |
-| 9 | METAL MERCHANT | 70 | SEAN LEVEY | 277/–/–/– |
-| 10 | ROCK IGUANA | 70 | FINLEY MARSH | –/–/–/– |
-| 7 | GINCIDENT | – | CHRISTIAN HOWARTH | –/288/–/– |
+| 9 | METAL MERCHANT | 32 | SEAN LEVEY | 277/–/–/– |
+| 7 | GINCIDENT | 69 | CHRISTIAN HOWARTH | –/288/–/– |
+| 10 | ROCK IGUANA | 144 | FINLEY MARSH | –/–/–/– |
 
 ### 8. HANDICAP (CLASS 2)
 
@@ -119,12 +119,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | DANDANA | 1,3 | CALLUM SHEPHERD | 189/44/–/– |
-| 2 | ANNAF | 6,1 | DANIEL MUSCUTT | 450/–/–/– |
-| 3 | FERROUS | 8,2 | GEORGE BASS | 367/884/–/– |
-| 6 | BERKSHIRE WHISPER | 12 | SEAN DYLAN BOWEN | –/72/–/– |
-| 7 | VEBLEN GOOD | 24 | OLIVIA HAINES | –/–/–/– |
-| 5 | LAKERS | – | DAVID EGAN | 330/–/–/– |
+| 2 | ANNAF | 1,9 | DANIEL MUSCUTT | 450/–/–/– |
+| 4 | DANDANA | 3,7 | CALLUM SHEPHERD | 189/44/–/– |
+| 3 | FERROUS | 9 | GEORGE BASS | 367/884/–/– |
+| 7 | VEBLEN GOOD | 9,9 | OLIVIA HAINES | –/–/–/– |
+| 5 | LAKERS | 10 | DAVID EGAN | 330/–/–/– |
+| 6 | BERKSHIRE WHISPER | 19 | SEAN DYLAN BOWEN | –/72/–/– |
 
 ### 9. HANDICAP CLASS 6
 
@@ -132,14 +132,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 6 | MIDDLETON VIEW | 2,4 | SEAN LEVEY | 277/–/–/– |
-| 1 | CHIFA | 5,7 | JASON WATSON | 369/–/–/– |
-| 7 | SIOUX WARRIOR | 5,7 | FINLEY MARSH | –/–/–/– |
-| 5 | PREFERRED | 11 | BILLY LOUGHNANE | 223/855/–/– |
-| 2 | STATION BAR | 13 | CHARLES BISHOP | –/550/–/– |
-| 4 | SUPERSTORM | 14 | MARCO GHIANI | 333/–/–/– |
-| 10 | LEIA ANTILLES | 14 | JOE LEAVY | –/797/–/– |
-| 8 | SANDITON | 28 | CALLUM SHEPHERD | 189/101/–/– |
-| 11 | MISS RAINCLOUD | 28 | TYLER HEARD | –/–/–/– |
-| 3 | TIE FIGHTER | – | PADDY BRADLEY | –/–/–/– |
-| 9 | MAURY | – | GEORGIA DOBIE | –/–/–/– |
+| 1 | CHIFA | 4,3 | JASON WATSON | 369/–/–/– |
+| 3 | TIE FIGHTER | 4,3 | PADDY BRADLEY | –/–/–/– |
+| 6 | MIDDLETON VIEW | 7,4 | SEAN LEVEY | 277/–/–/– |
+| 8 | SANDITON | 8,6 | CALLUM SHEPHERD | 189/101/–/– |
+| 5 | PREFERRED | 10 | BILLY LOUGHNANE | 223/855/–/– |
+| 10 | LEIA ANTILLES | 12 | JOE LEAVY | –/797/–/– |
+| 7 | SIOUX WARRIOR | 13 | FINLEY MARSH | –/–/–/– |
+| 2 | STATION BAR | 14 | CHARLES BISHOP | –/550/–/– |
+| 4 | SUPERSTORM | 17 | MARCO GHIANI | 333/–/–/– |
+| 11 | MISS RAINCLOUD | 25 | TYLER HEARD | –/–/–/– |
+| 9 | MAURY | 55 | GEORGIA DOBIE | –/–/–/– |
