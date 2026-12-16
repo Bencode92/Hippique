@@ -4,26 +4,26 @@
   "reunion": 4,
   "heure_depart": 1797447600000,
   "distance": 2400,
-  "scraped_at": "2026-12-16T19:40:43.885789+01:00",
-  "minutes_avant_depart": 19,
+  "scraped_at": "2026-12-16T19:44:43.942778+01:00",
+  "minutes_avant_depart": 15,
   "participants": [
     {
       "numPmu": 1,
       "nom": "IAKOVOS",
-      "cote_live": 8.4,
+      "cote_live": 7.8,
       "cote_reference": 8.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797446424000
+      "timestamp_cote": 1797446666000
     },
     {
       "numPmu": 2,
       "nom": "LILLY'S LIGHT",
-      "cote_live": 3.5,
+      "cote_live": 3.3,
       "cote_reference": 3.4,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797446424000
+      "timestamp_cote": 1797446666000
     },
     {
       "numPmu": 3,
@@ -32,79 +32,79 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797446424000
+      "timestamp_cote": 1797446666000
     },
     {
       "numPmu": 4,
       "nom": "DESERONTO",
-      "cote_live": 7.4,
+      "cote_live": 8.5,
       "cote_reference": 7.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797446424000
+      "timestamp_cote": 1797446666000
     },
     {
       "numPmu": 5,
       "nom": "EXTRAVAGANZA",
-      "cote_live": 7.8,
+      "cote_live": 8.0,
       "cote_reference": 7.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797446424000
+      "timestamp_cote": 1797446666000
     },
     {
       "numPmu": 6,
       "nom": "CIRCION CHOP",
-      "cote_live": 7.5,
+      "cote_live": 7.3,
       "cote_reference": 8.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797446424000
+      "timestamp_cote": 1797446666000
     },
     {
       "numPmu": 7,
       "nom": "ERA CHO",
-      "cote_live": 21.0,
+      "cote_live": 25.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797446424000
+      "timestamp_cote": 1797446666000
     },
     {
       "numPmu": 8,
       "nom": "OCTOBRE ROSE",
-      "cote_live": 11.0,
+      "cote_live": 10.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797446424000
+      "timestamp_cote": 1797446666000
     },
     {
       "numPmu": 9,
       "nom": "WOODBRIDGE",
-      "cote_live": 18.0,
+      "cote_live": 22.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797446424000
+      "timestamp_cote": 1797446666000
     },
     {
       "numPmu": 10,
       "nom": "L'ESPELETTE",
-      "cote_live": 16.0,
+      "cote_live": 17.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797446424000
+      "timestamp_cote": 1797446666000
     },
     {
       "numPmu": 11,
       "nom": "VISIONNAIRE",
-      "cote_live": 27.0,
+      "cote_live": 26.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797446424000
+      "timestamp_cote": 1797446666000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -141,6 +141,23 @@
         "9": 18.0,
         "10": 16.0,
         "11": 27.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-16T19:44:43.942778+01:00",
+      "minutes_avant_depart": 15.270579216666667,
+      "cotes": {
+        "1": 7.8,
+        "2": 3.3,
+        "3": 17.0,
+        "4": 8.5,
+        "5": 8.0,
+        "6": 7.3,
+        "7": 25.0,
+        "8": 10.0,
+        "9": 22.0,
+        "10": 17.0,
+        "11": 26.0
       }
     }
   ]

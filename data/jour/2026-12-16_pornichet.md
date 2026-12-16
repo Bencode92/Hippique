@@ -135,18 +135,18 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX DE LA LUDOTHEQUE
 
-*20h00 · plat · 2400 m · 11 partants · cotes à T−19:16*
+*20h00 · plat · 2400 m · 11 partants · cotes à T−15:16*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | LILLY'S LIGHT | 3,5 | 3,4 | 4,27 | -18,0 % | Y.BARILLE | 81/41/239/1359 |
-| 4 | DESERONTO | 7,4 | 7,1 | 8,71 | -15,0 % | C.RAIMBAULT | 83/28/177/2409 |
-| 6 | CIRCION CHOP | 7,5 | 8,6 | 8,85 | -15,2 % | B.FLANDRIN | 103/261/6/2132 |
-| 5 | EXTRAVAGANZA | 7,8 | 7,5 | 9,26 | -15,8 % | L.POGGIONOVO | 75/153/6/1262 |
-| 1 | IAKOVOS | 8,4 | 8,5 | 10,10 | -16,8 % | J.GUILLOCHON | 61/42/57/111 |
-| 8 | OCTOBRE ROSE | 11 | 11 | 13,86 | -20,6 % | S.TISON | 108/159/970/164 |
-| 10 | L'ESPELETTE | 16 | 17 | 23,09 | -30,7 % | L.DELEAU | 195/378/1122/995 |
-| 3 | BYMOON | 17 | 17 | 23,10 | -26,4 % | A.SUBIAS | 102/116/862/1094 |
-| 9 | WOODBRIDGE | 18 | 17 | 26,51 | -32,1 % | C.BELMONT | 146/390/279/3012 |
-| 7 | ERA CHO | 21 | 26 | 29,53 | -28,9 % | J.LACROIX | 97/144/1404/– |
-| 11 | VISIONNAIRE | 27 | 24 | 39,40 | -31,5 % | C.POIRIER | 154/463/496/1266 |
+| 2 | LILLY'S LIGHT | 3,3 | 3,4 | 4,00 | -17,6 % | Y.BARILLE | 81/41/239/1359 |
+| 6 | CIRCION CHOP | 7,3 | 8,6 | 8,56 | -14,7 % | B.FLANDRIN | 103/261/6/2132 |
+| 1 | IAKOVOS | 7,8 | 8,5 | 9,25 | -15,6 % | J.GUILLOCHON | 61/42/57/111 |
+| 5 | EXTRAVAGANZA | 8 | 7,5 | 9,52 | -16,0 % | L.POGGIONOVO | 75/153/6/1262 |
+| 4 | DESERONTO | 8,5 | 7,1 | 10,22 | -16,8 % | C.RAIMBAULT | 83/28/177/2409 |
+| 8 | OCTOBRE ROSE | 10 | 11 | 12,37 | -19,2 % | S.TISON | 108/159/970/164 |
+| 3 | BYMOON | 17 | 17 | 23,07 | -26,3 % | A.SUBIAS | 102/116/862/1094 |
+| 10 | L'ESPELETTE | 17 | 17 | 24,76 | -31,3 % | L.DELEAU | 195/378/1122/995 |
+| 9 | WOODBRIDGE | 22 | 17 | 33,42 | -34,2 % | C.BELMONT | 146/390/279/3012 |
+| 7 | ERA CHO | 25 | 26 | 36,04 | -30,6 % | J.LACROIX | 97/144/1404/– |
+| 11 | VISIONNAIRE | 26 | 24 | 37,69 | -31,0 % | C.POIRIER | 154/463/496/1266 |
