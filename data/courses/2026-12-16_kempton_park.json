@@ -1,7 +1,7 @@
 {
   "hippodrome": "KEMPTON PARK",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-16T09:45:18.212154",
+  "date_extraction": "2026-12-16T17:52:04.735282",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/16122026/R5",
   "courses": [
     {
@@ -12,29 +12,6 @@
       "distance": "1200m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "TWO AND TWO F.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: FAR ABOVE et CHARMING ROSE (KINGMAN)",
-          "corde": "(Corde:09)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-1.png",
-          "propriétaire": "MR C. E. WEARE",
-          "entraineur": "SIMON HODGSON",
-          "éleveurs": "",
-          "jockey": "MARCO GHIANI",
-          "poids": "61 kg",
-          "gains": "1366100",
-          "musique": "8p1p6p8p4p",
-          "valeur": "61.0",
-          "equipement(s)": "",
-          "nb_courses": 13,
-          "nb_victoires": 2,
-          "nb_places": 0,
-          "cote": 3.9,
-          "cote_tendance": "",
-          "cote_reference": 3.9
-        },
         {
           "n°": "2",
           "cheval": "DASHING DONKEY H.PU. 5 a.",
@@ -53,50 +30,11 @@
           "equipement(s)": "",
           "nb_courses": 27,
           "nb_victoires": 5,
-          "nb_places": 7
-        },
-        {
-          "n°": "3",
-          "cheval": "THE COFFEE POD H.PU. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: ACCLAMATION et ETHEL (EXCEED AND EXCEL)",
-          "corde": "(Corde:08)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-3.png",
-          "propriétaire": "BOB & ANNE PATRICK",
-          "entraineur": "WILLIAM MUIR & CHRIS GRASSICK",
-          "éleveurs": "",
-          "jockey": "LEWIS EDMUNDS",
-          "poids": "61 kg",
-          "gains": "4900600",
-          "musique": "8p2p3p5p7p",
-          "valeur": "61.0",
-          "equipement(s)": "",
-          "nb_courses": 32,
-          "nb_victoires": 2,
-          "nb_places": 10,
-          "cote": 7.9,
+          "nb_places": 7,
+          "cote": 2.6,
           "cote_tendance": "",
-          "cote_reference": 7.9
-        },
-        {
-          "n°": "4",
-          "cheval": "JACKABI H.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: HELLO YOUMZAIN et COUNTRYSIDE (MOTIVATOR)",
-          "corde": "(Corde:06)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-4.png",
-          "propriétaire": "THE RACING LIFE PODCAST - S1",
-          "entraineur": "MAX COMLEY",
-          "éleveurs": "",
-          "jockey": "ALFIE REDMAN",
-          "poids": "61 kg",
-          "gains": "922500",
-          "musique": "0p8p0p9p4p",
-          "valeur": "61.0",
-          "equipement(s)": "",
-          "nb_courses": 14,
-          "nb_victoires": 1,
-          "nb_places": 2
+          "cote_reference": 3.9,
+          "arrivee": 1
         },
         {
           "n°": "5",
@@ -117,55 +55,82 @@
           "nb_courses": 29,
           "nb_victoires": 4,
           "nb_places": 6,
-          "cote": 7.9,
+          "cote": 6.3,
           "cote_tendance": "",
-          "cote_reference": 7.9
+          "cote_reference": 5.7,
+          "arrivee": 2
         },
         {
-          "n°": "6",
-          "cheval": "BALON D'OR H.PU. 5 a.",
+          "n°": "1",
+          "cheval": "TWO AND TWO F.PU. 3 a.",
           "cheval_url": "",
-          "père_mère": "Par: KODIAC et USRA (REQUINTO)",
-          "corde": "(Corde:12)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-6.png",
-          "propriétaire": "SNELL AND DOW PARTNERSHIP",
-          "entraineur": "SIMON DOW",
+          "père_mère": "Par: FAR ABOVE et CHARMING ROSE (KINGMAN)",
+          "corde": "(Corde:09)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-1.png",
+          "propriétaire": "MR C. E. WEARE",
+          "entraineur": "SIMON HODGSON",
           "éleveurs": "",
-          "jockey": "PADDY BRADLEY",
-          "poids": "60 kg",
-          "gains": "8865900",
-          "musique": "5p4p0p9p5p",
-          "valeur": "60.0",
+          "jockey": "MARCO GHIANI",
+          "poids": "61 kg",
+          "gains": "1366100",
+          "musique": "8p1p6p8p4p",
+          "valeur": "61.0",
+          "equipement(s)": "",
+          "nb_courses": 13,
+          "nb_victoires": 2,
+          "nb_places": 0,
+          "cote": 9.1,
+          "cote_tendance": "",
+          "cote_reference": 11.0,
+          "arrivee": 3
+        },
+        {
+          "n°": "10",
+          "cheval": "MANHATTAN MIRAGE H.PU. 5 a.",
+          "cheval_url": "",
+          "père_mère": "Par: INNS OF COURT et VIDA AMOROSA (LOPE DE VEGA)",
+          "corde": "(Corde:05)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-10.png",
+          "propriétaire": "MICHELLE HANCOX & PARTNER",
+          "entraineur": "ADRIAN WINTLE",
+          "éleveurs": "",
+          "jockey": "FINLEY MARSH",
+          "poids": "58.5 kg",
+          "gains": "931300",
+          "musique": "9p5p7p7p",
+          "valeur": "58.5",
+          "equipement(s)": "",
+          "nb_courses": 16,
+          "nb_victoires": 0,
+          "nb_places": 5,
+          "cote": 24.0,
+          "cote_tendance": "",
+          "cote_reference": 11.0,
+          "arrivee": 4
+        },
+        {
+          "n°": "11",
+          "cheval": "MASTER DANDY H.PU. 6 a.",
+          "cheval_url": "",
+          "père_mère": "Par: DANDY MAN et HONEYMEAD (PIVOTAL)",
+          "corde": "(Corde:02)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-11.png",
+          "propriétaire": "SIMONELL RACING CLUB",
+          "entraineur": "DAISY HITCHINS",
+          "éleveurs": "",
+          "jockey": "MILLIE WONNACOTT",
+          "poids": "57.5 kg",
+          "gains": "2948500",
+          "musique": "0p4p6p5p3p",
+          "valeur": "57.5",
           "equipement(s)": "A",
-          "nb_courses": 43,
+          "nb_courses": 37,
           "nb_victoires": 4,
-          "nb_places": 6,
-          "cote": 3.9,
+          "nb_places": 9,
+          "cote": 34.0,
           "cote_tendance": "",
-          "cote_reference": 3.9
-        },
-        {
-          "n°": "7",
-          "cheval": "VICTORY SOUND H.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: CHURCHILL et DARAJAAT (ELUSIVE QUALITY)",
-          "corde": "(Corde:07)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-7.png",
-          "propriétaire": "MISS JACINTHA HYNES",
-          "entraineur": "MARK USHER",
-          "éleveurs": "",
-          "jockey": "BEN FFRENCH DAVIS",
-          "poids": "59.5 kg",
-          "gains": "3721600",
-          "musique": "5p6p1p6p2p",
-          "valeur": "59.5",
-          "equipement(s)": "A",
-          "nb_courses": 25,
-          "nb_victoires": 3,
-          "nb_places": 6,
-          "cote": 3.9,
-          "cote_tendance": "",
-          "cote_reference": 3.9
+          "cote_reference": 24.0,
+          "arrivee": 5
         },
         {
           "n°": "8",
@@ -186,69 +151,34 @@
           "nb_courses": 40,
           "nb_victoires": 5,
           "nb_places": 5,
-          "cote": 7.9,
+          "cote": 7.6,
           "cote_tendance": "",
-          "cote_reference": 7.9
+          "cote_reference": 12.0,
+          "arrivee": 6
         },
         {
-          "n°": "9",
-          "cheval": "FAITHFUL DREAM M.PU. 3 a.",
+          "n°": "7",
+          "cheval": "VICTORY SOUND H.PU. 4 a.",
           "cheval_url": "",
-          "père_mère": "Par: DREAM AHEAD et FAITHFUL PROMISE (ACCLAMATION)",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-9.png",
-          "propriétaire": "MR P. PONTING",
-          "entraineur": "JOE PONTING",
+          "père_mère": "Par: CHURCHILL et DARAJAAT (ELUSIVE QUALITY)",
+          "corde": "(Corde:07)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-7.png",
+          "propriétaire": "MISS JACINTHA HYNES",
+          "entraineur": "MARK USHER",
           "éleveurs": "",
-          "jockey": "CHARLES BISHOP",
-          "poids": "59 kg",
-          "gains": "729300",
-          "musique": "0p9p3p5p3p",
-          "valeur": "59.0",
-          "equipement(s)": "",
-          "nb_courses": 14,
-          "nb_victoires": 0,
-          "nb_places": 4
-        },
-        {
-          "n°": "10",
-          "cheval": "MANHATTAN MIRAGE H.PU. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: INNS OF COURT et VIDA AMOROSA (LOPE DE VEGA)",
-          "corde": "(Corde:05)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-10.png",
-          "propriétaire": "MICHELLE HANCOX & PARTNER",
-          "entraineur": "ADRIAN WINTLE",
-          "éleveurs": "",
-          "jockey": "FINLEY MARSH",
-          "poids": "58.5 kg",
-          "gains": "931300",
-          "musique": "9p5p7p7p",
-          "valeur": "58.5",
-          "equipement(s)": "",
-          "nb_courses": 16,
-          "nb_victoires": 0,
-          "nb_places": 5
-        },
-        {
-          "n°": "11",
-          "cheval": "MASTER DANDY H.PU. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: DANDY MAN et HONEYMEAD (PIVOTAL)",
-          "corde": "(Corde:02)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-11.png",
-          "propriétaire": "SIMONELL RACING CLUB",
-          "entraineur": "DAISY HITCHINS",
-          "éleveurs": "",
-          "jockey": "MILLIE WONNACOTT",
-          "poids": "57.5 kg",
-          "gains": "2948500",
-          "musique": "0p4p6p5p3p",
-          "valeur": "57.5",
+          "jockey": "BEN FFRENCH DAVIS",
+          "poids": "59.5 kg",
+          "gains": "3721600",
+          "musique": "5p6p1p6p2p",
+          "valeur": "59.5",
           "equipement(s)": "A",
-          "nb_courses": 37,
-          "nb_victoires": 4,
-          "nb_places": 9
+          "nb_courses": 25,
+          "nb_victoires": 3,
+          "nb_places": 6,
+          "cote": 11.0,
+          "cote_tendance": "",
+          "cote_reference": 10.0,
+          "arrivee": 7
         },
         {
           "n°": "12",
@@ -268,11 +198,90 @@
           "equipement(s)": "A",
           "nb_courses": 13,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 47.0,
+          "cote_tendance": "",
+          "cote_reference": 24.0,
+          "arrivee": 8
+        },
+        {
+          "n°": "4",
+          "cheval": "JACKABI H.PU. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: HELLO YOUMZAIN et COUNTRYSIDE (MOTIVATOR)",
+          "corde": "(Corde:06)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-4.png",
+          "propriétaire": "THE RACING LIFE PODCAST - S1",
+          "entraineur": "MAX COMLEY",
+          "éleveurs": "",
+          "jockey": "ALFIE REDMAN",
+          "poids": "61 kg",
+          "gains": "922500",
+          "musique": "0p8p0p9p4p",
+          "valeur": "61.0",
+          "equipement(s)": "",
+          "nb_courses": 14,
+          "nb_victoires": 1,
+          "nb_places": 2,
+          "cote": 79.0,
+          "cote_tendance": "",
+          "cote_reference": 123.0,
+          "arrivee": 9
+        },
+        {
+          "n°": "6",
+          "cheval": "BALON D'OR H.PU. 5 a.",
+          "cheval_url": "",
+          "père_mère": "Par: KODIAC et USRA (REQUINTO)",
+          "corde": "(Corde:12)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-6.png",
+          "propriétaire": "SNELL AND DOW PARTNERSHIP",
+          "entraineur": "SIMON DOW",
+          "éleveurs": "",
+          "jockey": "PADDY BRADLEY",
+          "poids": "60 kg",
+          "gains": "8865900",
+          "musique": "5p4p0p9p5p",
+          "valeur": "60.0",
+          "equipement(s)": "A",
+          "nb_courses": 43,
+          "nb_victoires": 4,
+          "nb_places": 6,
+          "cote": 17.0,
+          "cote_tendance": "",
+          "cote_reference": 7.9,
+          "arrivee": 10
+        },
+        {
+          "n°": "3",
+          "cheval": "THE COFFEE POD H.PU. 5 a.",
+          "cheval_url": "",
+          "père_mère": "Par: ACCLAMATION et ETHEL (EXCEED AND EXCEL)",
+          "corde": "(Corde:08)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/1/20261216-KEM-1-3.png",
+          "propriétaire": "BOB & ANNE PATRICK",
+          "entraineur": "WILLIAM MUIR & CHRIS GRASSICK",
+          "éleveurs": "",
+          "jockey": "LEWIS EDMUNDS",
+          "poids": "61 kg",
+          "gains": "4900600",
+          "musique": "8p2p3p5p7p",
+          "valeur": "61.0",
+          "equipement(s)": "",
+          "nb_courses": 32,
+          "nb_victoires": 2,
+          "nb_places": 10,
+          "cote": 8.6,
+          "cote_tendance": "",
+          "cote_reference": 7.4,
+          "arrivee": 11
         }
       ],
       "typePiste": "GAZON",
-      "cordeCourse": "CORDE_DROITE"
+      "terrain": "PSF STANDARD",
+      "penetrometre": "",
+      "cordeCourse": "CORDE_DROITE",
+      "arrivee_definitive": true
     },
     {
       "nom": "FILLIES' NOVICE STAKES (CLASS 4)",
@@ -282,109 +291,6 @@
       "distance": "1200m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "BINT SHAQWAR F.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: HELLO YOUMZAIN et SHAQWAR (SEA THE MOON)",
-          "corde": "(Corde:09)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/2/20261216-KEM-2-1.png",
-          "propriétaire": "MR JABER ABDULLAH",
-          "entraineur": "RICHARD HUGHES",
-          "éleveurs": "",
-          "jockey": "BILLY LOUGHNANE",
-          "poids": "58 kg",
-          "gains": "",
-          "musique": "",
-          "valeur": "58.0",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0,
-          "cote": 3.5,
-          "cote_tendance": "",
-          "cote_reference": 3.5
-        },
-        {
-          "n°": "2",
-          "cheval": "COCONUT STALL F.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: SHOWCASING et BREDENBURY (NIGHT OF THUNDER)",
-          "corde": "(Corde:07)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/2/20261216-KEM-2-2.png",
-          "propriétaire": "CHRIS STEDMAN",
-          "entraineur": "DR RICHARD NEWLAND",
-          "éleveurs": "",
-          "jockey": "JACK DOUGHTY",
-          "poids": "58 kg",
-          "gains": "",
-          "musique": "5p",
-          "valeur": "58.0",
-          "equipement(s)": "",
-          "nb_courses": 1,
-          "nb_victoires": 0,
-          "nb_places": 0
-        },
-        {
-          "n°": "3",
-          "cheval": "DEJA VU DIVA F.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: DREAM AHEAD et PRINCESS ROCK (FASTNET ROCK)",
-          "corde": "(Corde:06)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/2/20261216-KEM-2-3.png",
-          "propriétaire": "MRS CLAIRE GODDARD",
-          "entraineur": "CLARE HOBSON",
-          "éleveurs": "",
-          "jockey": "MARCO GHIANI",
-          "poids": "58 kg",
-          "gains": "",
-          "musique": "8p6p9p8p",
-          "valeur": "58.0",
-          "equipement(s)": "A",
-          "nb_courses": 4,
-          "nb_victoires": 0,
-          "nb_places": 0
-        },
-        {
-          "n°": "4",
-          "cheval": "DRINK FREE F.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: NO NAY NEVER et PLYING (HARD SPUN)",
-          "corde": "(Corde:02)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/2/20261216-KEM-2-4.png",
-          "propriétaire": "ACE STUD",
-          "entraineur": "ANDREW BALDING",
-          "éleveurs": "",
-          "jockey": "JASON WATSON",
-          "poids": "58 kg",
-          "gains": "329600",
-          "musique": "2p",
-          "valeur": "58.0",
-          "equipement(s)": "",
-          "nb_courses": 1,
-          "nb_victoires": 0,
-          "nb_places": 1
-        },
-        {
-          "n°": "5",
-          "cheval": "LETTER TO HERMIONE F.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: STARMAN et NANCY HART (SEPOY)",
-          "corde": "(Corde:10)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/2/20261216-KEM-2-5.png",
-          "propriétaire": "DAVID WARD",
-          "entraineur": "ED WALKER",
-          "éleveurs": "",
-          "jockey": "GEORGE DOWNING",
-          "poids": "58 kg",
-          "gains": "",
-          "musique": "5p6p",
-          "valeur": "58.0",
-          "equipement(s)": "",
-          "nb_courses": 2,
-          "nb_victoires": 0,
-          "nb_places": 0
-        },
         {
           "n°": "6",
           "cheval": "LUCKY FOR BAILEYS F.PU. 2 a.",
@@ -404,9 +310,150 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 1.7,
+          "cote": 6.3,
           "cote_tendance": "",
-          "cote_reference": 1.7
+          "cote_reference": 9.2,
+          "arrivee": 1
+        },
+        {
+          "n°": "4",
+          "cheval": "DRINK FREE F.PU. 2 a.",
+          "cheval_url": "",
+          "père_mère": "Par: NO NAY NEVER et PLYING (HARD SPUN)",
+          "corde": "(Corde:02)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/2/20261216-KEM-2-4.png",
+          "propriétaire": "ACE STUD",
+          "entraineur": "ANDREW BALDING",
+          "éleveurs": "",
+          "jockey": "JASON WATSON",
+          "poids": "58 kg",
+          "gains": "329600",
+          "musique": "2p",
+          "valeur": "58.0",
+          "equipement(s)": "",
+          "nb_courses": 1,
+          "nb_victoires": 0,
+          "nb_places": 1,
+          "cote": 2.4,
+          "cote_tendance": "",
+          "cote_reference": 5.6,
+          "arrivee": 2
+        },
+        {
+          "n°": "9",
+          "cheval": "SWIPE LEFT F.PU. 2 a.",
+          "cheval_url": "",
+          "père_mère": "Par: STARSPANGLEDBANNER et SINGLE (SINGSPIEL)",
+          "corde": "(Corde:04)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/2/20261216-KEM-2-9.png",
+          "propriétaire": "MR A. WHELAN",
+          "entraineur": "ROGER TEAL",
+          "éleveurs": "",
+          "jockey": "JOE LEAVY",
+          "poids": "58 kg",
+          "gains": "",
+          "musique": "",
+          "valeur": "58.0",
+          "equipement(s)": "",
+          "nb_courses": 0,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 47.0,
+          "cote_tendance": "",
+          "cote_reference": 27.0,
+          "arrivee": 3
+        },
+        {
+          "n°": "1",
+          "cheval": "BINT SHAQWAR F.PU. 2 a.",
+          "cheval_url": "",
+          "père_mère": "Par: HELLO YOUMZAIN et SHAQWAR (SEA THE MOON)",
+          "corde": "(Corde:09)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/2/20261216-KEM-2-1.png",
+          "propriétaire": "MR JABER ABDULLAH",
+          "entraineur": "RICHARD HUGHES",
+          "éleveurs": "",
+          "jockey": "BILLY LOUGHNANE",
+          "poids": "58 kg",
+          "gains": "",
+          "musique": "",
+          "valeur": "58.0",
+          "equipement(s)": "",
+          "nb_courses": 0,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 2.6,
+          "cote_tendance": "",
+          "cote_reference": 4.7
+        },
+        {
+          "n°": "2",
+          "cheval": "COCONUT STALL F.PU. 2 a.",
+          "cheval_url": "",
+          "père_mère": "Par: SHOWCASING et BREDENBURY (NIGHT OF THUNDER)",
+          "corde": "(Corde:07)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/2/20261216-KEM-2-2.png",
+          "propriétaire": "CHRIS STEDMAN",
+          "entraineur": "DR RICHARD NEWLAND",
+          "éleveurs": "",
+          "jockey": "JACK DOUGHTY",
+          "poids": "58 kg",
+          "gains": "",
+          "musique": "5p",
+          "valeur": "58.0",
+          "equipement(s)": "",
+          "nb_courses": 1,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 56.0,
+          "cote_tendance": "",
+          "cote_reference": 17.0
+        },
+        {
+          "n°": "3",
+          "cheval": "DEJA VU DIVA F.PU. 2 a.",
+          "cheval_url": "",
+          "père_mère": "Par: DREAM AHEAD et PRINCESS ROCK (FASTNET ROCK)",
+          "corde": "(Corde:06)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/2/20261216-KEM-2-3.png",
+          "propriétaire": "MRS CLAIRE GODDARD",
+          "entraineur": "CLARE HOBSON",
+          "éleveurs": "",
+          "jockey": "MARCO GHIANI",
+          "poids": "58 kg",
+          "gains": "",
+          "musique": "8p6p9p8p",
+          "valeur": "58.0",
+          "equipement(s)": "A",
+          "nb_courses": 4,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 138.0,
+          "cote_tendance": "",
+          "cote_reference": 22.0
+        },
+        {
+          "n°": "5",
+          "cheval": "LETTER TO HERMIONE F.PU. 2 a.",
+          "cheval_url": "",
+          "père_mère": "Par: STARMAN et NANCY HART (SEPOY)",
+          "corde": "(Corde:10)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/2/20261216-KEM-2-5.png",
+          "propriétaire": "DAVID WARD",
+          "entraineur": "ED WALKER",
+          "éleveurs": "",
+          "jockey": "GEORGE DOWNING",
+          "poids": "58 kg",
+          "gains": "",
+          "musique": "5p6p",
+          "valeur": "58.0",
+          "equipement(s)": "",
+          "nb_courses": 2,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 69.0,
+          "cote_tendance": "",
+          "cote_reference": 22.0
         },
         {
           "n°": "7",
@@ -427,9 +474,9 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 3.5,
+          "cote": 56.0,
           "cote_tendance": "",
-          "cote_reference": 3.5
+          "cote_reference": 9.6
         },
         {
           "n°": "8",
@@ -449,27 +496,10 @@
           "equipement(s)": "",
           "nb_courses": 1,
           "nb_victoires": 0,
-          "nb_places": 0
-        },
-        {
-          "n°": "9",
-          "cheval": "SWIPE LEFT F.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: STARSPANGLEDBANNER et SINGLE (SINGSPIEL)",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/2/20261216-KEM-2-9.png",
-          "propriétaire": "MR A. WHELAN",
-          "entraineur": "ROGER TEAL",
-          "éleveurs": "",
-          "jockey": "JOE LEAVY",
-          "poids": "58 kg",
-          "gains": "",
-          "musique": "",
-          "valeur": "58.0",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 20.0,
+          "cote_tendance": "",
+          "cote_reference": 6.2
         },
         {
           "n°": "10",
@@ -489,11 +519,17 @@
           "equipement(s)": "",
           "nb_courses": 1,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 16.0,
+          "cote_tendance": "",
+          "cote_reference": 5.2
         }
       ],
       "typePiste": "GAZON",
-      "cordeCourse": "CORDE_DROITE"
+      "terrain": "PSF STANDARD",
+      "penetrometre": "",
+      "cordeCourse": "CORDE_DROITE",
+      "arrivee_definitive": false
     },
     {
       "nom": "FILLIES' NOVICE STAKES (CLASS 3)",
@@ -521,7 +557,10 @@
           "equipement(s)": "",
           "nb_courses": 3,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 5.5,
+          "cote_tendance": "",
+          "cote_reference": 5.5
         },
         {
           "n°": "2",
@@ -542,9 +581,9 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 3,
-          "cote": 2.0,
+          "cote": 5.2,
           "cote_tendance": "",
-          "cote_reference": 2.0
+          "cote_reference": 5.5
         },
         {
           "n°": "3",
@@ -564,7 +603,10 @@
           "equipement(s)": "A",
           "nb_courses": 5,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 9.1,
+          "cote_tendance": "",
+          "cote_reference": 8.9
         },
         {
           "n°": "4",
@@ -585,9 +627,9 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 1.5,
+          "cote": 1.9,
           "cote_tendance": "",
-          "cote_reference": 1.5
+          "cote_reference": 1.9
         },
         {
           "n°": "5",
@@ -607,10 +649,15 @@
           "equipement(s)": "A",
           "nb_courses": 3,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 7.0,
+          "cote_tendance": "",
+          "cote_reference": 6.8
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
+      "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -700,7 +747,7 @@
           "nb_courses": 16,
           "nb_victoires": 4,
           "nb_places": 2,
-          "cote": 2.8,
+          "cote": 4.2,
           "cote_tendance": "",
           "cote_reference": 2.8
         },
@@ -723,7 +770,7 @@
           "nb_courses": 10,
           "nb_victoires": 3,
           "nb_places": 2,
-          "cote": 2.8,
+          "cote": 2.9,
           "cote_tendance": "",
           "cote_reference": 2.8
         },
@@ -746,7 +793,7 @@
           "nb_courses": 17,
           "nb_victoires": 0,
           "nb_places": 10,
-          "cote": 10.0,
+          "cote": 3.3,
           "cote_tendance": "",
           "cote_reference": 10.0
         },
@@ -769,12 +816,14 @@
           "nb_courses": 4,
           "nb_victoires": 1,
           "nb_places": 0,
-          "cote": 2.8,
+          "cote": 3.7,
           "cote_tendance": "",
           "cote_reference": 2.8
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
+      "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -785,29 +834,6 @@
       "distance": "2400m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "BY THE BOOK H.PU. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: FRANKEL et CASH IN THE HAND (EXCHANGE RATE)",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/5/20261216-KEM-5-1.png",
-          "propriétaire": "GODOLPHIN",
-          "entraineur": "CHARLIE APPLEBY",
-          "éleveurs": "",
-          "jockey": "BILLY LOUGHNANE",
-          "poids": "60.5 kg",
-          "gains": "20864200",
-          "musique": "4p4p2p2p6p",
-          "valeur": "60.5",
-          "equipement(s)": "",
-          "nb_courses": 11,
-          "nb_victoires": 3,
-          "nb_places": 5,
-          "cote": 4.4,
-          "cote_tendance": "",
-          "cote_reference": 4.4
-        },
         {
           "n°": "2",
           "cheval": "DEIRA MILE H.PU. 5 a.",
@@ -826,7 +852,9 @@
           "equipement(s)": "",
           "nb_courses": 16,
           "nb_victoires": 1,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 4.6,
+          "cote_tendance": ""
         },
         {
           "n°": "3",
@@ -847,9 +875,9 @@
           "nb_courses": 17,
           "nb_victoires": 3,
           "nb_places": 7,
-          "cote": 4.4,
+          "cote": 3.6,
           "cote_tendance": "",
-          "cote_reference": 4.4
+          "cote_reference": 3.5
         },
         {
           "n°": "4",
@@ -870,9 +898,9 @@
           "nb_courses": 16,
           "nb_victoires": 2,
           "nb_places": 7,
-          "cote": 2.2,
+          "cote": 4.4,
           "cote_tendance": "",
-          "cote_reference": 2.2
+          "cote_reference": 1.7
         },
         {
           "n°": "5",
@@ -892,7 +920,9 @@
           "equipement(s)": "",
           "nb_courses": 25,
           "nb_victoires": 4,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 5.0,
+          "cote_tendance": ""
         },
         {
           "n°": "6",
@@ -913,12 +943,14 @@
           "nb_courses": 3,
           "nb_victoires": 1,
           "nb_places": 0,
-          "cote": 4.4,
+          "cote": 4.6,
           "cote_tendance": "",
-          "cote_reference": 4.4
+          "cote_reference": 3.5
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
+      "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -947,7 +979,9 @@
           "equipement(s)": "",
           "nb_courses": 10,
           "nb_victoires": 3,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 7.0,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -967,7 +1001,9 @@
           "equipement(s)": "A",
           "nb_courses": 18,
           "nb_victoires": 3,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 2.0,
+          "cote_tendance": ""
         },
         {
           "n°": "3",
@@ -987,7 +1023,9 @@
           "equipement(s)": "A",
           "nb_courses": 10,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 14.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -1028,7 +1066,7 @@
           "nb_courses": 14,
           "nb_victoires": 2,
           "nb_places": 5,
-          "cote": 1.7,
+          "cote": 14.0,
           "cote_tendance": "",
           "cote_reference": 1.7
         },
@@ -1130,7 +1168,9 @@
           "equipement(s)": "",
           "nb_courses": 12,
           "nb_victoires": 1,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 4.7,
+          "cote_tendance": ""
         },
         {
           "n°": "11",
@@ -1151,12 +1191,14 @@
           "nb_courses": 34,
           "nb_victoires": 3,
           "nb_places": 8,
-          "cote": 1.7,
+          "cote": 7.0,
           "cote_tendance": "",
           "cote_reference": 1.7
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
+      "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -1185,7 +1227,9 @@
           "equipement(s)": "",
           "nb_courses": 42,
           "nb_victoires": 6,
-          "nb_places": 9
+          "nb_places": 9,
+          "cote": 14.0,
+          "cote_tendance": ""
         },
         {
           "n°": "3",
@@ -1225,7 +1269,9 @@
           "equipement(s)": "",
           "nb_courses": 32,
           "nb_victoires": 6,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 14.0,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -1245,7 +1291,9 @@
           "equipement(s)": "",
           "nb_courses": 8,
           "nb_victoires": 1,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 9.4,
+          "cote_tendance": ""
         },
         {
           "n°": "6",
@@ -1265,7 +1313,9 @@
           "equipement(s)": "",
           "nb_courses": 5,
           "nb_victoires": 1,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 28.0,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -1305,7 +1355,9 @@
           "equipement(s)": "",
           "nb_courses": 21,
           "nb_victoires": 3,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 1.2,
+          "cote_tendance": ""
         },
         {
           "n°": "9",
@@ -1325,7 +1377,9 @@
           "equipement(s)": "",
           "nb_courses": 32,
           "nb_victoires": 4,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 28.0,
+          "cote_tendance": ""
         },
         {
           "n°": "10",
@@ -1349,6 +1403,8 @@
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
+      "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -1359,29 +1415,6 @@
       "distance": "1200m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "MITBAAHY H.PU. 7 a.",
-          "cheval_url": "",
-          "père_mère": "Par: PROFITABLE et WROOD (INVASOR)",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/8/20261216-KEM-8-1.png",
-          "propriétaire": "MRS FITRI HAY",
-          "entraineur": "CHARLES HILLS",
-          "éleveurs": "",
-          "jockey": "BILLY LOUGHNANE",
-          "poids": "61.5 kg",
-          "gains": "30182000",
-          "musique": "0p2p9p3p2p",
-          "valeur": "61.5",
-          "equipement(s)": "",
-          "nb_courses": 30,
-          "nb_victoires": 6,
-          "nb_places": 8,
-          "cote": 2.2,
-          "cote_tendance": "",
-          "cote_reference": 2.2
-        },
         {
           "n°": "2",
           "cheval": "ANNAF M.PU. 7 a.",
@@ -1401,9 +1434,9 @@
           "nb_courses": 54,
           "nb_victoires": 10,
           "nb_places": 13,
-          "cote": 4.4,
+          "cote": 6.1,
           "cote_tendance": "",
-          "cote_reference": 4.4
+          "cote_reference": 2.6
         },
         {
           "n°": "3",
@@ -1423,7 +1456,9 @@
           "equipement(s)": "",
           "nb_courses": 30,
           "nb_victoires": 7,
-          "nb_places": 9
+          "nb_places": 9,
+          "cote": 9.2,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -1444,9 +1479,9 @@
           "nb_courses": 9,
           "nb_victoires": 3,
           "nb_places": 1,
-          "cote": 4.4,
+          "cote": 1.3,
           "cote_tendance": "",
-          "cote_reference": 4.4
+          "cote_reference": 2.6
         },
         {
           "n°": "5",
@@ -1487,9 +1522,9 @@
           "nb_courses": 16,
           "nb_victoires": 3,
           "nb_places": 3,
-          "cote": 4.4,
+          "cote": 9.2,
           "cote_tendance": "",
-          "cote_reference": 4.4
+          "cote_reference": 2.6
         },
         {
           "n°": "7",
@@ -1510,29 +1545,11 @@
           "nb_courses": 16,
           "nb_victoires": 2,
           "nb_places": 5
-        },
-        {
-          "n°": "8",
-          "cheval": "SEA BAAEED H.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: SEA THE STARS et TIGER EYE (FRANKEL)",
-          "corde": "(Corde:08)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/8/20261216-KEM-8-8.png",
-          "propriétaire": "MR SAYED HASHISH",
-          "entraineur": "IAN WILLIAMS",
-          "éleveurs": "",
-          "jockey": "TYLER HEARD",
-          "poids": "51.5 kg",
-          "gains": "2317400",
-          "musique": "9p6p(25)2p4p",
-          "valeur": "51.5",
-          "equipement(s)": "",
-          "nb_courses": 9,
-          "nb_victoires": 1,
-          "nb_places": 3
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
+      "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -1581,7 +1598,10 @@
           "equipement(s)": "",
           "nb_courses": 15,
           "nb_victoires": 1,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 4.5,
+          "cote_tendance": "",
+          "cote_reference": 1.7
         },
         {
           "n°": "3",
@@ -1621,7 +1641,9 @@
           "equipement(s)": "",
           "nb_courses": 19,
           "nb_victoires": 2,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 4.9,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -1641,7 +1663,10 @@
           "equipement(s)": "",
           "nb_courses": 8,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 6.5,
+          "cote_tendance": "",
+          "cote_reference": 7.3
         },
         {
           "n°": "6",
@@ -1662,9 +1687,9 @@
           "nb_courses": 17,
           "nb_victoires": 1,
           "nb_places": 3,
-          "cote": 1.1,
+          "cote": 2.1,
           "cote_tendance": "",
-          "cote_reference": 1.1
+          "cote_reference": 2.4
         },
         {
           "n°": "7",
@@ -1744,7 +1769,9 @@
           "equipement(s)": "",
           "nb_courses": 11,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 9.8,
+          "cote_tendance": ""
         },
         {
           "n°": "11",
@@ -1765,29 +1792,11 @@
           "nb_courses": 15,
           "nb_victoires": 0,
           "nb_places": 2
-        },
-        {
-          "n°": "12",
-          "cheval": "ROKUNI H.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: SAXON WARRIOR et RIYAZA (DARK ANGEL)",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261216/KEM/9/20261216-KEM-9-12.png",
-          "propriétaire": "ALAN & BARBARA BROWN",
-          "entraineur": "CHARLIE WALLIS",
-          "éleveurs": "",
-          "jockey": "JACK DACE",
-          "poids": "54.5 kg",
-          "gains": "1150500",
-          "musique": "0p0p3p6p9p",
-          "valeur": "54.5",
-          "equipement(s)": "A",
-          "nb_courses": 32,
-          "nb_victoires": 1,
-          "nb_places": 4
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
+      "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     }
   ]

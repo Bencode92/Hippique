@@ -1,6 +1,6 @@
 # KEMPTON PARK — 16/12/2026
 
-9 courses (8 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+9 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -8,22 +8,21 @@
 
 ### 1. HANDICAP (CLASS 6)
 
-*17h15 · plat · 1200 m · 12 partants · cotes de l'extraction*
+*17h15 · plat · 1200 m · 11 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | TWO AND TWO | 3,9 | MARCO GHIANI | 333/–/–/– |
-| 6 | BALON D'OR | 3,9 | PADDY BRADLEY | –/–/–/– |
-| 7 | VICTORY SOUND | 3,9 | BEN FFRENCH DAVIS | –/–/–/– |
-| 3 | THE COFFEE POD | 7,9 | LEWIS EDMUNDS | 430/–/–/– |
-| 5 | LAZZAR | 7,9 | JOE LEAVY | –/–/–/– |
-| 8 | ARARAT | 7,9 | ROBERT HAVLIN | 493/–/–/– |
-| 2 | DASHING DONKEY | – | BILLY LOUGHNANE | 223/–/–/– |
-| 4 | JACKABI | – | ALFIE REDMAN | –/–/–/– |
-| 9 | FAITHFUL DREAM | – | CHARLES BISHOP | –/–/–/– |
-| 10 | MANHATTAN MIRAGE | – | FINLEY MARSH | –/–/–/– |
-| 11 | MASTER DANDY | – | MILLIE WONNACOTT | –/–/–/– |
-| 12 | HAVANA HALO | – | DAVID EGAN | 330/–/–/– |
+| 2 | DASHING DONKEY | 2,6 | BILLY LOUGHNANE | 223/–/–/– |
+| 5 | LAZZAR | 6,3 | JOE LEAVY | –/–/–/– |
+| 8 | ARARAT | 7,6 | ROBERT HAVLIN | 493/–/–/– |
+| 3 | THE COFFEE POD | 8,6 | LEWIS EDMUNDS | 430/–/–/– |
+| 1 | TWO AND TWO | 9,1 | MARCO GHIANI | 333/–/–/– |
+| 7 | VICTORY SOUND | 11 | BEN FFRENCH DAVIS | –/–/–/– |
+| 6 | BALON D'OR | 17 | PADDY BRADLEY | –/–/–/– |
+| 10 | MANHATTAN MIRAGE | 24 | FINLEY MARSH | –/–/–/– |
+| 11 | MASTER DANDY | 34 | MILLIE WONNACOTT | –/–/–/– |
+| 12 | HAVANA HALO | 47 | DAVID EGAN | 330/–/–/– |
+| 4 | JACKABI | 79 | ALFIE REDMAN | –/–/–/– |
 
 ### 2. FILLIES' NOVICE STAKES (CLASS 4)
 
@@ -31,16 +30,16 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 6 | LUCKY FOR BAILEYS | 1,7 | CALLUM SHEPHERD | 189/101/–/– |
-| 1 | BINT SHAQWAR | 3,5 | BILLY LOUGHNANE | 223/267/–/107 |
-| 7 | PERFECT SUPERNOVA | 3,5 | PADDY BRADLEY | –/662/–/– |
-| 2 | COCONUT STALL | – | JACK DOUGHTY | 485/672/–/– |
-| 3 | DEJA VU DIVA | – | MARCO GHIANI | 333/–/–/– |
-| 4 | DRINK FREE | – | JASON WATSON | 369/72/–/1171 |
-| 5 | LETTER TO HERMIONE | – | GEORGE DOWNING | –/114/–/5148 |
-| 8 | RHYTHM RUNNER | – | DAVID EGAN | 330/307/–/– |
-| 9 | SWIPE LEFT | – | JOE LEAVY | –/204/–/– |
-| 10 | ZO ZAAL | – | SEAN LEVEY | 277/292/–/– |
+| 4 | DRINK FREE | 2,4 | JASON WATSON | 369/72/–/1171 |
+| 1 | BINT SHAQWAR | 2,6 | BILLY LOUGHNANE | 223/267/–/107 |
+| 6 | LUCKY FOR BAILEYS | 6,3 | CALLUM SHEPHERD | 189/101/–/– |
+| 10 | ZO ZAAL | 16 | SEAN LEVEY | 277/292/–/– |
+| 8 | RHYTHM RUNNER | 20 | DAVID EGAN | 330/307/–/– |
+| 9 | SWIPE LEFT | 47 | JOE LEAVY | –/204/–/– |
+| 2 | COCONUT STALL | 56 | JACK DOUGHTY | 485/672/–/– |
+| 7 | PERFECT SUPERNOVA | 56 | PADDY BRADLEY | –/662/–/– |
+| 5 | LETTER TO HERMIONE | 69 | GEORGE DOWNING | –/114/–/5148 |
+| 3 | DEJA VU DIVA | 138 | MARCO GHIANI | 333/–/–/– |
 
 ### 3. FILLIES' NOVICE STAKES (CLASS 3)
 
@@ -48,11 +47,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | WOSTA | 1,5 | ROBERT HAVLIN | 493/16/–/– |
-| 2 | DANSEUSE | 2 | BILLY LOUGHNANE | 223/44/–/1917 |
-| 1 | SISTER CECILIA | – | DAVID EGAN | 330/–/–/– |
-| 3 | MALDIVES | – | ROWAN SCOTT | 509/384/–/79 |
-| 5 | ZUPA TRUPA | – | MARCO GHIANI | 333/–/–/– |
+| 4 | WOSTA | 1,9 | ROBERT HAVLIN | 493/16/–/– |
+| 2 | DANSEUSE | 5,2 | BILLY LOUGHNANE | 223/44/–/1917 |
+| 1 | SISTER CECILIA | 5,5 | DAVID EGAN | 330/–/–/– |
+| 5 | ZUPA TRUPA | 7 | MARCO GHIANI | 333/–/–/– |
+| 3 | MALDIVES | 9,1 | ROWAN SCOTT | 509/384/–/79 |
 
 ### 4. HANDICAP (CLASS 4)
 
@@ -60,26 +59,25 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | DUST COVER | 2,8 | JOSEPHINE GORDON | –/–/–/– |
-| 5 | KOKOLUNA | 2,8 | CHARLES BISHOP | –/550/–/3810 |
-| 7 | CHAMPION LAWMAN | 2,8 | BILLY LOUGHNANE | 223/101/–/107 |
-| 6 | ARBAAWY | 10 | DAVID EGAN | 330/–/–/– |
+| 5 | KOKOLUNA | 2,9 | CHARLES BISHOP | –/550/–/3810 |
+| 6 | ARBAAWY | 3,3 | DAVID EGAN | 330/–/–/– |
+| 7 | CHAMPION LAWMAN | 3,7 | BILLY LOUGHNANE | 223/101/–/107 |
+| 4 | DUST COVER | 4,2 | JOSEPHINE GORDON | –/–/–/– |
 | 1 | GOD OF FIRE | – | JASON WATSON | 369/–/–/– |
 | 2 | DAMBUSTER | – | TOM QUEALLY | –/–/–/– |
 | 3 | FOREST GATE | – | CALLUM SHEPHERD | 189/288/–/– |
 
 ### 5. WILD FLOWER STAKES (CLASS 1) (LISTED RACE)
 
-*19h15 · plat · 2400 m · 6 partants · cotes de l'extraction*
+*19h15 · plat · 2400 m · 5 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | ROYAL PLAYWRIGHT | 2,2 | JASON WATSON | 369/72/–/173 |
-| 1 | BY THE BOOK | 4,4 | BILLY LOUGHNANE | 223/104/–/50 |
-| 3 | LION'S PRIDE | 4,4 | ROBERT HAVLIN | 493/16/–/– |
-| 6 | STEAMROLLER | 4,4 | DAVID EGAN | 330/148/–/5821 |
-| 2 | DEIRA MILE | – | JOE LEAVY | –/–/–/– |
-| 5 | YASHIN | – | SEAN LEVEY | 277/–/–/– |
+| 3 | LION'S PRIDE | 3,6 | ROBERT HAVLIN | 493/16/–/– |
+| 4 | ROYAL PLAYWRIGHT | 4,4 | JASON WATSON | 369/72/–/173 |
+| 2 | DEIRA MILE | 4,6 | JOE LEAVY | –/–/–/– |
+| 6 | STEAMROLLER | 4,6 | DAVID EGAN | 330/148/–/5821 |
+| 5 | YASHIN | 5 | SEAN LEVEY | 277/–/–/– |
 
 ### 6. HANDICAP (CLASS 4) (DIV I)
 
@@ -87,17 +85,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | DR STRANGELOVE | 1,7 | JOEY HAYNES | –/–/–/– |
-| 11 | RHYTHM N ROCK | 1,7 | DAVID EGAN | 330/–/–/– |
-| 1 | TREMOLO | – | LEWIS EDMUNDS | 430/876/–/– |
-| 2 | TEX | – | BILLY LOUGHNANE | 223/480/–/– |
-| 3 | WARRIOR MODE | – | MARCO GHIANI | 333/–/–/– |
+| 2 | TEX | 2 | BILLY LOUGHNANE | 223/480/–/– |
+| 10 | MILITARY AIR | 4,7 | CHARLES BISHOP | –/–/–/– |
+| 1 | TREMOLO | 7 | LEWIS EDMUNDS | 430/876/–/– |
+| 11 | RHYTHM N ROCK | 7 | DAVID EGAN | 330/–/–/– |
+| 3 | WARRIOR MODE | 14 | MARCO GHIANI | 333/–/–/– |
+| 5 | DR STRANGELOVE | 14 | JOEY HAYNES | –/–/–/– |
 | 4 | WILD NATURE | – | JAMES GLENNON | –/–/–/– |
 | 6 | MISTER BLUEBIRD | – | JASON WATSON | 369/–/–/– |
 | 7 | COGITATE | – | CALLUM HUTCHINSON | –/550/–/– |
 | 8 | ZOFFANDIA | – | JOSEPHINE GORDON | –/34/–/– |
 | 9 | ONE SMACK MAC | – | WILLIAM CARVER | –/–/–/– |
-| 10 | MILITARY AIR | – | CHARLES BISHOP | –/–/–/– |
 
 ### 7. HANDICAP (CLASS 4) (DIV II)
 
@@ -105,46 +103,43 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | FANTASTIC FOX | – | SEAN DYLAN BOWEN | –/449/–/– |
+| 8 | SEA FOUNDER | 1,2 | BILLY LOUGHNANE | 223/267/–/– |
+| 5 | COMIC HERO | 9,4 | CALLUM HUTCHINSON | –/72/–/– |
+| 1 | FANTASTIC FOX | 14 | SEAN DYLAN BOWEN | –/449/–/– |
+| 4 | HAVANA TOUCH | 14 | DAVID EGAN | 330/–/–/– |
+| 6 | ENACTING | 28 | DANIEL MUSCUTT | 450/602/–/– |
+| 9 | METAL MERCHANT | 28 | SEAN LEVEY | 277/–/–/– |
 | 3 | TILTED KILT | – | CALLUM SHEPHERD | 189/840/–/– |
-| 4 | HAVANA TOUCH | – | DAVID EGAN | 330/–/–/– |
-| 5 | COMIC HERO | – | CALLUM HUTCHINSON | –/72/–/– |
-| 6 | ENACTING | – | DANIEL MUSCUTT | 450/602/–/– |
 | 7 | GINCIDENT | – | CHRISTIAN HOWARTH | –/288/–/– |
-| 8 | SEA FOUNDER | – | BILLY LOUGHNANE | 223/267/–/– |
-| 9 | METAL MERCHANT | – | SEAN LEVEY | 277/–/–/– |
 | 10 | ROCK IGUANA | – | FINLEY MARSH | –/–/–/– |
 
 ### 8. HANDICAP (CLASS 2)
 
-*20h45 · plat · 1200 m · 8 partants · cotes de l'extraction*
+*20h45 · plat · 1200 m · 6 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | MITBAAHY | 2,2 | BILLY LOUGHNANE | 223/853/–/2666 |
-| 2 | ANNAF | 4,4 | DANIEL MUSCUTT | 450/–/–/– |
-| 4 | DANDANA | 4,4 | CALLUM SHEPHERD | 189/44/–/– |
-| 6 | BERKSHIRE WHISPER | 4,4 | SEAN DYLAN BOWEN | –/72/–/– |
-| 3 | FERROUS | – | GEORGE BASS | 367/884/–/– |
+| 4 | DANDANA | 1,3 | CALLUM SHEPHERD | 189/44/–/– |
+| 2 | ANNAF | 6,1 | DANIEL MUSCUTT | 450/–/–/– |
+| 3 | FERROUS | 9,2 | GEORGE BASS | 367/884/–/– |
+| 6 | BERKSHIRE WHISPER | 9,2 | SEAN DYLAN BOWEN | –/72/–/– |
 | 5 | LAKERS | – | DAVID EGAN | 330/–/–/– |
 | 7 | VEBLEN GOOD | – | OLIVIA HAINES | –/–/–/– |
-| 8 | SEA BAAEED | – | TYLER HEARD | –/620/–/– |
 
 ### 9. HANDICAP CLASS 6
 
-*21h15 · plat · 1400 m · 12 partants · cotes de l'extraction*
+*21h15 · plat · 1400 m · 11 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 6 | MIDDLETON VIEW | 1,1 | SEAN LEVEY | 277/–/–/– |
+| 6 | MIDDLETON VIEW | 2,1 | SEAN LEVEY | 277/–/–/– |
+| 2 | STATION BAR | 4,5 | CHARLES BISHOP | –/550/–/– |
+| 4 | SUPERSTORM | 4,9 | MARCO GHIANI | 333/–/–/– |
+| 5 | PREFERRED | 6,5 | BILLY LOUGHNANE | 223/855/–/– |
+| 10 | LEIA ANTILLES | 9,8 | JOE LEAVY | –/797/–/– |
 | 1 | CHIFA | – | JASON WATSON | 369/–/–/– |
-| 2 | STATION BAR | – | CHARLES BISHOP | –/550/–/– |
 | 3 | TIE FIGHTER | – | PADDY BRADLEY | –/–/–/– |
-| 4 | SUPERSTORM | – | MARCO GHIANI | 333/–/–/– |
-| 5 | PREFERRED | – | BILLY LOUGHNANE | 223/855/–/– |
 | 7 | SIOUX WARRIOR | – | FINLEY MARSH | –/–/–/– |
 | 8 | SANDITON | – | CALLUM SHEPHERD | 189/101/–/– |
 | 9 | MAURY | – | GEORGIA DOBIE | –/–/–/– |
-| 10 | LEIA ANTILLES | – | JOE LEAVY | –/797/–/– |
 | 11 | MISS RAINCLOUD | – | TYLER HEARD | –/–/–/– |
-| 12 | ROKUNI | – | JACK DACE | –/–/–/– |
