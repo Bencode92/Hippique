@@ -1,6 +1,6 @@
 # PORNICHET — 16/12/2026
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -71,23 +71,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DES FORGES
 
-*17h55 · plat · 3100 m · 13 partants · cotes de l'extraction*
+*17h55 · plat · 3100 m · 13 partants · cotes à T−15:04*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 2 | SPINNING MIST | 3,5 | 4,34 | -19,4 % | H.LEBOUC | 22/116/3201/124 |
-| 1 | BUGATTI DESJY | 5,1 | 5,17 | -1,4 % | S.JUST | 153/116/884/124 |
-| 5 | MONTE CINTO | 8,6 | 9,72 | -11,5 % | A.BARON | 38/435/4069/1066 |
-| 3 | DREAM IN NORMANDY | 9,7 | 12,21 | -20,5 % | Y.ROUSSET | 56/86/28/2284 |
-| 10 | DEPENDE | 9,7 | 13,07 | -25,8 % | P.REMOUE | 35/158/1371/– |
-| 4 | MATCH BALL | 11 | 14,16 | -22,3 % | C.GROSBOIS | 26/116/367/4686 |
-| 6 | JOLEK LISES | 12 | 15,69 | -23,5 % | J.GUILLOCHON | 61/351/2382/3963 |
-| 13 | KUNGSLAND | 15 | 17,87 | -16,1 % | S.TISON | 108/310/940/509 |
-| 7 | FIVE BY FIVE | 38 | 53,89 | -29,5 % | A.BERNARD | 95/413/3024/1163 |
-| 9 | PENNYWELL | 38 | 51,63 | -26,4 % | M.JUSTUM | 87/413/2707/1163 |
-| 11 | QUEEN LADY GOLD | 38 | 55,50 | -31,5 % | A.SUBIAS | 102/116/684/3444 |
-| 12 | LOUNA BEACH | 38 | 56,48 | -32,7 % | J.LACROIX | 97/705/2832/3429 |
-| 8 | ROCK OF SPIRIT | – | – |  | R.JUTEAU | 144/524/1505/1625 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 2 | SPINNING MIST | 3,9 | 3,5 | 4,87 | -20,0 % | H.LEBOUC | 22/116/3201/124 |
+| 3 | DREAM IN NORMANDY | 4,8 | 9,7 | 5,01 | -4,1 % | Y.ROUSSET | 56/86/28/2284 |
+| 5 | MONTE CINTO | 7,7 | 8,6 | 8,52 | -9,7 % | A.BARON | 38/435/4069/1066 |
+| 6 | JOLEK LISES | 9,6 | 12 | 11,02 | -12,9 % | J.GUILLOCHON | 61/351/2382/3963 |
+| 10 | DEPENDE | 9,9 | 9,7 | 13,35 | -25,8 % | P.REMOUE | 35/158/1371/– |
+| 13 | KUNGSLAND | 14 | 15 | 16,44 | -14,8 % | S.TISON | 108/310/940/509 |
+| 1 | BUGATTI DESJY | 15 | 5,1 | 17,03 | -11,9 % | S.JUST | 153/116/884/124 |
+| 4 | MATCH BALL | 15 | 11 | 19,43 | -22,8 % | C.GROSBOIS | 26/116/367/4686 |
+| 7 | FIVE BY FIVE | 26 | 38 | 31,97 | -18,7 % | A.BERNARD | 95/413/3024/1163 |
+| 8 | ROCK OF SPIRIT | 33 | – | 50,44 | -34,6 % | R.JUTEAU | 144/524/1505/1625 |
+| 11 | QUEEN LADY GOLD | 33 | 38 | 47,29 | -30,2 % | A.SUBIAS | 102/116/684/3444 |
+| 9 | PENNYWELL | 34 | 38 | 45,49 | -25,3 % | M.JUSTUM | 87/413/2707/1163 |
+| 12 | LOUNA BEACH | 67 | 38 | 104,19 | -35,7 % | J.LACROIX | 97/705/2832/3429 |
 
 ### 5. PRIX LA P'TITE CASQUETTE LA TURBALLE (PRIX DU BOIS JOLI)
 
