@@ -74,36 +74,36 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | DREAM IN NORMANDY | 3,7 | 4,2 | 4,05 | -8,6 % | Y.ROUSSET | 56/86/28/2284 |
-| 2 | SPINNING MIST | 4,1 | 3,2 | 4,83 | -15,2 % | H.LEBOUC | 22/116/3201/124 |
-| 6 | JOLEK LISES | 8 | 7,9 | 8,94 | -10,5 % | J.GUILLOCHON | 61/351/2382/3963 |
-| 5 | MONTE CINTO | 9,1 | 10 | 10,37 | -12,3 % | A.BARON | 38/435/4069/1066 |
-| 4 | MATCH BALL | 12 | 11 | 14,34 | -16,3 % | C.GROSBOIS | 26/116/367/4686 |
-| 10 | DEPENDE | 14 | 14 | 19,26 | -27,3 % | P.REMOUE | 35/158/1371/– |
-| 1 | BUGATTI DESJY | 15 | 15 | 17,86 | -16,0 % | S.JUST | 153/116/884/124 |
-| 7 | FIVE BY FIVE | 24 | 24 | 30,61 | -21,6 % | A.BERNARD | 95/413/3024/1163 |
-| 13 | KUNGSLAND | 27 | 31 | 33,55 | -19,5 % | S.TISON | 108/310/940/509 |
-| 8 | ROCK OF SPIRIT | 28 | 37 | 41,98 | -33,3 % | R.JUTEAU | 144/524/1505/1625 |
-| 11 | QUEEN LADY GOLD | 36 | 34 | 52,23 | -31,1 % | A.SUBIAS | 102/116/684/3444 |
-| 9 | PENNYWELL | 47 | 52 | 65,17 | -27,9 % | M.JUSTUM | 87/413/2707/1163 |
-| 12 | LOUNA BEACH | 62 | 60 | 91,78 | -32,4 % | J.LACROIX | 97/705/2832/3429 |
+| 3 | DREAM IN NORMANDY | 3,7 | 4,7 | 4,05 | -8,6 % | Y.ROUSSET | 56/86/28/2284 |
+| 2 | SPINNING MIST | 4,1 | 3 | 4,83 | -15,2 % | H.LEBOUC | 22/116/3201/124 |
+| 6 | JOLEK LISES | 8 | 5,7 | 8,94 | -10,5 % | J.GUILLOCHON | 61/351/2382/3963 |
+| 5 | MONTE CINTO | 9,1 | 9,4 | 10,37 | -12,3 % | A.BARON | 38/435/4069/1066 |
+| 4 | MATCH BALL | 12 | 10 | 14,34 | -16,3 % | C.GROSBOIS | 26/116/367/4686 |
+| 10 | DEPENDE | 14 | 23 | 19,26 | -27,3 % | P.REMOUE | 35/158/1371/– |
+| 1 | BUGATTI DESJY | 15 | 17 | 17,86 | -16,0 % | S.JUST | 153/116/884/124 |
+| 7 | FIVE BY FIVE | 24 | 25 | 30,61 | -21,6 % | A.BERNARD | 95/413/3024/1163 |
+| 13 | KUNGSLAND | 27 | 57 | 33,55 | -19,5 % | S.TISON | 108/310/940/509 |
+| 8 | ROCK OF SPIRIT | 28 | 83 | 41,98 | -33,3 % | R.JUTEAU | 144/524/1505/1625 |
+| 11 | QUEEN LADY GOLD | 36 | 46 | 52,23 | -31,1 % | A.SUBIAS | 102/116/684/3444 |
+| 9 | PENNYWELL | 47 | 36 | 65,17 | -27,9 % | M.JUSTUM | 87/413/2707/1163 |
+| 12 | LOUNA BEACH | 62 | 156 | 91,78 | -32,4 % | J.LACROIX | 97/705/2832/3429 |
 
 ### 5. PRIX LA P'TITE CASQUETTE LA TURBALLE (PRIX DU BOIS JOLI)
 
-*18h30 · plat · 1700 m · 10 partants · cotes de l'extraction*
+*18h32 · plat · 1700 m · 10 partants · cotes de l'extraction*
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 2 | VATICAN | 1,8 | 2,05 | -12,0 % | M.GRANDIN | 3/10/22/1106 |
-| 8 | WHY AM I BEAUTIFUL | 7,6 | 8,51 | -10,7 % | A.MOLINS | 28/41/1404/313 |
-| 5 | MORGANA GOLD | 10 | 12,77 | -21,7 % | H.JOURNIAC | 41/9/156/165 |
-| 1 | ANDRESY | 14 | 18,97 | -26,2 % | H.LEBOUC | 22/81/1541/434 |
-| 3 | BLUE DAHLIA | 14 | 17,34 | -19,3 % | R.MANGIONE | 86/41/168/1981 |
-| 9 | MOON BE STILL | 16 | 23,80 | -32,8 % | S.TISON | 108/310/37/4665 |
-| 4 | DREAM D'ARMOR | 18 | 23,23 | -22,5 % | L.ROUSSEL | 18/203/2426/1485 |
-| 7 | MISS DYA | 18 | 23,23 | -22,5 % | C.BELMONT | 146/219/4034/1864 |
-| 6 | PEGGY DEUX | 25 | 35,47 | -29,5 % | Y.ROUSSET | 56/241/62/122 |
-| 10 | ROMAN SONG | 25 | 39,94 | -37,4 % | E.CRUBLET | 137/215/107/343 |
+| 2 | VATICAN | 1,5 | 1,79 | -16,3 % | M.GRANDIN | 3/10/22/1106 |
+| 5 | MORGANA GOLD | 5,3 | 5,62 | -5,6 % | H.JOURNIAC | 41/9/156/165 |
+| 8 | WHY AM I BEAUTIFUL | 11 | 13,57 | -18,9 % | A.MOLINS | 28/41/1404/313 |
+| 3 | BLUE DAHLIA | 15 | 20,43 | -26,6 % | R.MANGIONE | 86/41/168/1981 |
+| 4 | DREAM D'ARMOR | 27 | 38,46 | -29,8 % | L.ROUSSEL | 18/203/2426/1485 |
+| 9 | MOON BE STILL | 28 | 43,07 | -35,0 % | S.TISON | 108/310/37/4665 |
+| 1 | ANDRESY | 28 | 40,08 | -30,1 % | H.LEBOUC | 22/81/1541/434 |
+| 10 | ROMAN SONG | 35 | 58,05 | -39,7 % | E.CRUBLET | 137/215/107/343 |
+| 6 | PEGGY DEUX | 52 | 79,53 | -34,6 % | Y.ROUSSET | 56/241/62/122 |
+| 7 | MISS DYA | 134 | 211,17 | -36,5 % | C.BELMONT | 146/219/4034/1864 |
 
 ### 6. PRIX MACXENCE AUTOMOBILE (PRIX DE LA MEDIATHEQUE)
 
@@ -111,27 +111,27 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 4 | NABAB ' K | 2,5 | 2,97 | -15,9 % | A.MOLINS | 28/93/510/1789 |
-| 2 | MICKAEL D'OO | 4,4 | 4,91 | -10,4 % | J.GUILLOCHON | 61/42/270/223 |
-| 1 | HORAGE | 5,6 | 5,81 | -3,6 % | T.BREBION | 84/45/1682/2159 |
-| 3 | VAL SUN | 6,6 | 6,99 | -5,5 % | O.ANDIGNE | 77/76/1966/4517 |
-| 7 | NAGLO | 8,2 | 9,35 | -12,3 % | Y.ROUSSET | 56/241/2101/2472 |
-| 5 | NEW BLUE | 33 | 52,85 | -37,6 % | C.GROSBOIS | 26/279/3804/392 |
-| 6 | FULGURANT OLIVIER | 54 | 76,98 | -29,9 % | L.DENUAULT | 151/467/–/– |
-| 8 | ADEMA DES CHAIL | 54 | 82,80 | -34,8 % | A.SUBIAS | 102/549/1939/1962 |
+| 4 | NABAB ' K | 3,2 | 3,68 | -12,9 % | A.MOLINS | 28/93/510/1789 |
+| 2 | MICKAEL D'OO | 4 | 4,28 | -6,5 % | J.GUILLOCHON | 61/42/270/223 |
+| 3 | VAL SUN | 4,2 | 4,26 | -1,3 % | O.ANDIGNE | 77/76/1966/4517 |
+| 1 | HORAGE | 5,7 | 6,42 | -11,3 % | T.BREBION | 84/45/1682/2159 |
+| 7 | NAGLO | 12 | 15,28 | -21,5 % | Y.ROUSSET | 56/241/2101/2472 |
+| 5 | NEW BLUE | 23 | 35,08 | -34,4 % | C.GROSBOIS | 26/279/3804/392 |
+| 6 | FULGURANT OLIVIER | 41 | 57,09 | -28,2 % | L.DENUAULT | 151/467/–/– |
+| 8 | ADEMA DES CHAIL | 48 | 80,16 | -40,1 % | A.SUBIAS | 102/549/1939/1962 |
 
 ### 7. PRIX QUAI DES ARTS
 
-*19h30 · plat · 2100 m · 6 partants · cotes de l'extraction*
+*19h31 · plat · 2100 m · 6 partants · cotes de l'extraction*
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 2 | NESTORDELABARRIERE | 2,6 | 3,32 | -21,6 % | O.ANDIGNE | 77/76/1204/137 |
-| 6 | NATORSPEED ESSEF | 2,6 | 3,32 | -21,6 % | J.GUILLOCHON | 61/6/357/24 |
-| 4 | WINTERBERRY | 4,9 | 5,13 | -4,5 % | T.BLANCHOUIN | 89/90/174/4380 |
-| 3 | MY WAY | 10 | 12,09 | -17,3 % | R.MANGIONE | 86/89/1990/579 |
-| 1 | LOVING QUEEN | 12 | 15,66 | -23,4 % | N.BOUVRY | 261/42/90/771 |
-| 5 | TAYLOR | 72 | 126,47 | -43,1 % | A.BERNARD | 95/413/1541/1163 |
+| 2 | NESTORDELABARRIERE | 2 | 2,14 | -6,6 % | O.ANDIGNE | 77/76/1204/137 |
+| 6 | NATORSPEED ESSEF | 3,8 | 4,26 | -10,8 % | J.GUILLOCHON | 61/6/357/24 |
+| 3 | MY WAY | 5,3 | 5,55 | -4,6 % | R.MANGIONE | 86/89/1990/579 |
+| 1 | LOVING QUEEN | 10 | 11,99 | -16,6 % | N.BOUVRY | 261/42/90/771 |
+| 4 | WINTERBERRY | 10 | 11,99 | -16,6 % | T.BLANCHOUIN | 89/90/174/4380 |
+| 5 | TAYLOR | 91 | 152,65 | -40,4 % | A.BERNARD | 95/413/1541/1163 |
 
 ### 8. PRIX DE LA LUDOTHEQUE
 
@@ -139,14 +139,14 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 1 | IAKOVOS | 4 | 4,44 | -9,8 % | J.GUILLOCHON | 61/42/57/111 |
-| 2 | LILLY'S LIGHT | 4,1 | 4,73 | -13,3 % | Y.BARILLE | 81/41/239/1359 |
-| 5 | EXTRAVAGANZA | 6,5 | 7,46 | -12,9 % | L.POGGIONOVO | 75/153/6/1262 |
-| 6 | CIRCION CHOP | 8 | 8,72 | -8,3 % | B.FLANDRIN | 103/261/6/2132 |
-| 8 | OCTOBRE ROSE | 9,2 | 10,70 | -14,0 % | S.TISON | 108/159/970/164 |
-| 9 | WOODBRIDGE | 15 | 19,46 | -22,9 % | C.BELMONT | 146/390/279/3012 |
-| 4 | DESERONTO | 17 | 21,96 | -22,6 % | C.RAIMBAULT | 83/28/177/2409 |
-| 10 | L'ESPELETTE | 20 | 28,47 | -29,8 % | L.DELEAU | 195/378/1122/995 |
-| 3 | BYMOON | 25 | 34,28 | -27,1 % | A.SUBIAS | 102/116/862/1094 |
-| 11 | VISIONNAIRE | 31 | 45,87 | -32,4 % | C.POIRIER | 154/463/496/1266 |
-| 7 | ERA CHO | 50 | 77,88 | -35,8 % | J.LACROIX | 97/144/1404/– |
+| 2 | LILLY'S LIGHT | 3,4 | 4,12 | -17,5 % | Y.BARILLE | 81/41/239/1359 |
+| 4 | DESERONTO | 7,1 | 8,27 | -14,1 % | C.RAIMBAULT | 83/28/177/2409 |
+| 5 | EXTRAVAGANZA | 7,5 | 8,81 | -14,9 % | L.POGGIONOVO | 75/153/6/1262 |
+| 1 | IAKOVOS | 8,5 | 10,19 | -16,6 % | J.GUILLOCHON | 61/42/57/111 |
+| 6 | CIRCION CHOP | 8,6 | 10,33 | -16,8 % | B.FLANDRIN | 103/261/6/2132 |
+| 8 | OCTOBRE ROSE | 11 | 13,80 | -20,3 % | S.TISON | 108/159/970/164 |
+| 3 | BYMOON | 17 | 23,00 | -26,1 % | A.SUBIAS | 102/116/862/1094 |
+| 9 | WOODBRIDGE | 17 | 24,69 | -31,1 % | C.BELMONT | 146/390/279/3012 |
+| 10 | L'ESPELETTE | 17 | 24,69 | -31,1 % | L.DELEAU | 195/378/1122/995 |
+| 11 | VISIONNAIRE | 24 | 34,30 | -30,0 % | C.POIRIER | 154/463/496/1266 |
+| 7 | ERA CHO | 26 | 37,59 | -30,8 % | J.LACROIX | 97/144/1404/– |
