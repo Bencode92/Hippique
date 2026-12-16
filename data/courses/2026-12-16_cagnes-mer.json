@@ -1,7 +1,7 @@
 {
   "hippodrome": "CAGNES/MER",
   "type_reunion": "STEEPLECHASE",
-  "date_extraction": "2026-12-16T10:09:29.086116",
+  "date_extraction": "2026-12-16T09:44:58.304076",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/16122026/R2",
   "courses": [
     {
@@ -31,7 +31,7 @@
           "nb_courses": 16,
           "nb_victoires": 3,
           "nb_places": 13,
-          "cote": 2.0,
+          "cote": 2.2,
           "cote_tendance": "",
           "cote_reference": 2.5
         },
@@ -54,7 +54,7 @@
           "nb_courses": 7,
           "nb_victoires": 0,
           "nb_places": 6,
-          "cote": 11.0,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 11.0
         },
@@ -100,7 +100,7 @@
           "nb_courses": 8,
           "nb_victoires": 0,
           "nb_places": 6,
-          "cote": 8.2,
+          "cote": 6.7,
           "cote_tendance": "",
           "cote_reference": 8.0
         },
@@ -123,7 +123,7 @@
           "nb_courses": 12,
           "nb_victoires": 1,
           "nb_places": 5,
-          "cote": 10.0,
+          "cote": 8.6,
           "cote_tendance": "",
           "cote_reference": 7.2
         },
@@ -146,7 +146,7 @@
           "nb_courses": 8,
           "nb_victoires": 1,
           "nb_places": 3,
-          "cote": 7.0,
+          "cote": 6.7,
           "cote_tendance": "",
           "cote_reference": 6.0
         },
@@ -169,7 +169,7 @@
           "nb_courses": 16,
           "nb_victoires": 1,
           "nb_places": 8,
-          "cote": 10.0,
+          "cote": 12.0,
           "cote_tendance": "",
           "cote_reference": 10.0
         },
@@ -192,12 +192,14 @@
           "nb_courses": 10,
           "nb_victoires": 1,
           "nb_places": 7,
-          "cote": 16.0,
+          "cote": 17.0,
           "cote_tendance": "",
           "cote_reference": 11.0
         }
       ],
-      "typePiste": "HERBE"
+      "typePiste": "HERBE",
+      "terrain": "Souple",
+      "penetrometre": "3,7"
     },
     {
       "nom": "PRIX DU COL DE FENESTRE",
@@ -226,7 +228,7 @@
           "nb_courses": 11,
           "nb_victoires": 0,
           "nb_places": 9,
-          "cote": 3.2,
+          "cote": 4.3,
           "cote_tendance": "",
           "cote_reference": 3.0
         },
@@ -249,7 +251,7 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 10.0,
+          "cote": 13.0,
           "cote_tendance": "",
           "cote_reference": 9.0
         },
@@ -272,7 +274,7 @@
           "nb_courses": 7,
           "nb_victoires": 0,
           "nb_places": 4,
-          "cote": 9.5,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 9.0
         },
@@ -295,7 +297,7 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 15.0,
+          "cote": 19.0,
           "cote_tendance": "",
           "cote_reference": 14.0
         },
@@ -318,7 +320,7 @@
           "nb_courses": 11,
           "nb_victoires": 2,
           "nb_places": 7,
-          "cote": 3.8,
+          "cote": 2.4,
           "cote_tendance": "",
           "cote_reference": 4.7
         },
@@ -341,12 +343,14 @@
           "nb_courses": 5,
           "nb_victoires": 0,
           "nb_places": 4,
-          "cote": 3.2,
+          "cote": 3.5,
           "cote_tendance": "",
           "cote_reference": 3.2
         }
       ],
-      "typePiste": "HERBE"
+      "typePiste": "HERBE",
+      "terrain": "Souple",
+      "penetrometre": "3,7"
     },
     {
       "nom": "PRIX DU MONT FALOURDE",
@@ -398,7 +402,7 @@
           "nb_courses": 4,
           "nb_victoires": 1,
           "nb_places": 2,
-          "cote": 7.4,
+          "cote": 6.5,
           "cote_tendance": "",
           "cote_reference": 10.0
         },
@@ -421,7 +425,7 @@
           "nb_courses": 3,
           "nb_victoires": 2,
           "nb_places": 1,
-          "cote": 3.0,
+          "cote": 3.2,
           "cote_tendance": "",
           "cote_reference": 3.5
         },
@@ -444,7 +448,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 12.0,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 17.0
         },
@@ -490,7 +494,7 @@
           "nb_courses": 5,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 7.9,
+          "cote": 8.3,
           "cote_tendance": "",
           "cote_reference": 6.5
         },
@@ -541,7 +545,9 @@
           "cote_reference": 10.0
         }
       ],
-      "typePiste": "HERBE"
+      "typePiste": "HERBE",
+      "terrain": "Souple",
+      "penetrometre": "3,7"
     },
     {
       "nom": "PRIX LE BOUIF",
@@ -593,7 +599,7 @@
           "nb_courses": 5,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 8.5,
+          "cote": 9.8,
           "cote_tendance": "",
           "cote_reference": 18.0
         },
@@ -616,7 +622,7 @@
           "nb_courses": 40,
           "nb_victoires": 4,
           "nb_places": 29,
-          "cote": 2.6,
+          "cote": 2.7,
           "cote_tendance": "",
           "cote_reference": 2.5
         },
@@ -639,7 +645,7 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 8.1,
+          "cote": 8.9,
           "cote_tendance": "",
           "cote_reference": 6.3
         },
@@ -662,7 +668,7 @@
           "nb_courses": 6,
           "nb_victoires": 0,
           "nb_places": 4,
-          "cote": 11.0,
+          "cote": 13.0,
           "cote_tendance": "",
           "cote_reference": 11.0
         },
@@ -685,7 +691,7 @@
           "nb_courses": 25,
           "nb_victoires": 3,
           "nb_places": 16,
-          "cote": 17.0,
+          "cote": 9.4,
           "cote_tendance": "",
           "cote_reference": 14.0
         },
@@ -708,7 +714,7 @@
           "nb_courses": 5,
           "nb_victoires": 0,
           "nb_places": 4,
-          "cote": 57.0,
+          "cote": 32.0,
           "cote_tendance": "",
           "cote_reference": 42.0
         },
@@ -777,12 +783,14 @@
           "nb_courses": 6,
           "nb_victoires": 1,
           "nb_places": 4,
-          "cote": 34.0,
+          "cote": 39.0,
           "cote_tendance": "",
           "cote_reference": 31.0
         }
       ],
-      "typePiste": "HERBE"
+      "typePiste": "HERBE",
+      "terrain": "Souple",
+      "penetrometre": "3,7"
     },
     {
       "nom": "PRIX DE LA VESUBIE",
@@ -811,7 +819,7 @@
           "nb_courses": 2,
           "nb_victoires": 1,
           "nb_places": 1,
-          "cote": 5.4,
+          "cote": 5.9,
           "cote_tendance": "",
           "cote_reference": 4.7
         },
@@ -834,7 +842,7 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 3,
-          "cote": 14.0,
+          "cote": 13.0,
           "cote_tendance": "",
           "cote_reference": 10.0
         },
@@ -857,7 +865,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 7.0,
+          "cote": 7.9,
           "cote_tendance": "",
           "cote_reference": 18.0
         },
@@ -880,7 +888,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 6.0,
+          "cote": 6.3,
           "cote_tendance": "",
           "cote_reference": 8.1
         },
@@ -903,7 +911,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 3.7,
+          "cote": 4.2,
           "cote_tendance": "",
           "cote_reference": 3.0
         },
@@ -926,7 +934,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 9.5,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 14.0
         },
@@ -949,7 +957,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 18.0,
+          "cote": 20.0,
           "cote_tendance": "",
           "cote_reference": 14.0
         },
@@ -972,7 +980,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 27.0,
+          "cote": 26.0,
           "cote_tendance": "",
           "cote_reference": 18.0
         },
@@ -995,7 +1003,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 12.0,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 10.0
         },
@@ -1018,12 +1026,14 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 32.0,
+          "cote": 11.0,
           "cote_tendance": "",
           "cote_reference": 28.0
         }
       ],
-      "typePiste": "HERBE"
+      "typePiste": "HERBE",
+      "terrain": "Souple",
+      "penetrometre": "3,7"
     },
     {
       "nom": "PRIX D'AUTEUIL",
@@ -1052,7 +1062,7 @@
           "nb_courses": 4,
           "nb_victoires": 0,
           "nb_places": 3,
-          "cote": 13.0,
+          "cote": 12.0,
           "cote_tendance": "",
           "cote_reference": 16.0
         },
@@ -1075,7 +1085,7 @@
           "nb_courses": 8,
           "nb_victoires": 1,
           "nb_places": 4,
-          "cote": 22.0,
+          "cote": 23.0,
           "cote_tendance": "",
           "cote_reference": 18.0
         },
@@ -1098,7 +1108,7 @@
           "nb_courses": 6,
           "nb_victoires": 0,
           "nb_places": 5,
-          "cote": 8.9,
+          "cote": 9.3,
           "cote_tendance": "",
           "cote_reference": 14.0
         },
@@ -1121,7 +1131,7 @@
           "nb_courses": 4,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 250.0,
+          "cote": 65.0,
           "cote_tendance": ""
         },
         {
@@ -1166,7 +1176,7 @@
           "nb_courses": 4,
           "nb_victoires": 0,
           "nb_places": 4,
-          "cote": 6.7,
+          "cote": 6.8,
           "cote_tendance": "",
           "cote_reference": 6.9
         },
@@ -1212,7 +1222,7 @@
           "nb_courses": 8,
           "nb_victoires": 0,
           "nb_places": 4,
-          "cote": 16.0,
+          "cote": 17.0,
           "cote_tendance": "",
           "cote_reference": 17.0
         },
@@ -1235,7 +1245,7 @@
           "nb_courses": 9,
           "nb_victoires": 0,
           "nb_places": 7,
-          "cote": 17.0,
+          "cote": 18.0,
           "cote_tendance": "",
           "cote_reference": 52.0
         },
@@ -1258,7 +1268,7 @@
           "nb_courses": 9,
           "nb_victoires": 0,
           "nb_places": 8,
-          "cote": 16.0,
+          "cote": 17.0,
           "cote_tendance": "",
           "cote_reference": 16.0
         },
@@ -1281,7 +1291,7 @@
           "nb_courses": 4,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 250.0,
+          "cote": 261.0,
           "cote_tendance": "",
           "cote_reference": 208.0
         },
@@ -1304,12 +1314,14 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 22.0,
+          "cote": 23.0,
           "cote_tendance": "",
           "cote_reference": 18.0
         }
       ],
-      "typePiste": "HERBE"
+      "typePiste": "HERBE",
+      "terrain": "Souple",
+      "penetrometre": "3,7"
     },
     {
       "nom": "PRIX KATKO",
@@ -1338,7 +1350,7 @@
           "nb_courses": 24,
           "nb_victoires": 6,
           "nb_places": 14,
-          "cote": 7.7,
+          "cote": 7.2,
           "cote_tendance": "",
           "cote_reference": 6.1
         },
@@ -1361,7 +1373,7 @@
           "nb_courses": 24,
           "nb_victoires": 5,
           "nb_places": 14,
-          "cote": 3.4,
+          "cote": 3.7,
           "cote_tendance": "",
           "cote_reference": 3.4
         },
@@ -1384,7 +1396,7 @@
           "nb_courses": 33,
           "nb_victoires": 7,
           "nb_places": 25,
-          "cote": 14.0,
+          "cote": 15.0,
           "cote_tendance": "",
           "cote_reference": 27.0
         },
@@ -1407,7 +1419,7 @@
           "nb_courses": 20,
           "nb_victoires": 2,
           "nb_places": 10,
-          "cote": 10.0,
+          "cote": 12.0,
           "cote_tendance": "",
           "cote_reference": 7.9
         },
@@ -1453,7 +1465,7 @@
           "nb_courses": 19,
           "nb_victoires": 2,
           "nb_places": 11,
-          "cote": 4.7,
+          "cote": 4.8,
           "cote_tendance": "",
           "cote_reference": 6.1
         },
@@ -1476,7 +1488,7 @@
           "nb_courses": 15,
           "nb_victoires": 2,
           "nb_places": 12,
-          "cote": 14.0,
+          "cote": 8.6,
           "cote_tendance": "",
           "cote_reference": 27.0
         },
@@ -1499,7 +1511,7 @@
           "nb_courses": 33,
           "nb_victoires": 7,
           "nb_places": 13,
-          "cote": 12.0,
+          "cote": 13.0,
           "cote_tendance": "",
           "cote_reference": 8.5
         },
@@ -1522,7 +1534,7 @@
           "nb_courses": 26,
           "nb_victoires": 3,
           "nb_places": 17,
-          "cote": 16.0,
+          "cote": 18.0,
           "cote_tendance": "",
           "cote_reference": 13.0
         },
@@ -1545,12 +1557,14 @@
           "nb_courses": 16,
           "nb_victoires": 2,
           "nb_places": 10,
-          "cote": 23.0,
+          "cote": 25.0,
           "cote_tendance": "",
           "cote_reference": 18.0
         }
       ],
-      "typePiste": "HERBE"
+      "typePiste": "HERBE",
+      "terrain": "Souple",
+      "penetrometre": "3,7"
     }
   ]
 }
