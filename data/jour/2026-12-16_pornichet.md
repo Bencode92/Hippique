@@ -71,23 +71,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DES FORGES
 
-*17h55 · plat · 3100 m · 13 partants · cotes à T−10:24*
+*17h55 · plat · 3100 m · 13 partants · cotes à T−5:04*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | SPINNING MIST | 3,8 | 3,5 | 4,78 | -20,5 % | H.LEBOUC | 22/116/3201/124 |
-| 3 | DREAM IN NORMANDY | 5,3 | 9,7 | 5,63 | -5,9 % | Y.ROUSSET | 56/86/28/2284 |
-| 6 | JOLEK LISES | 6,9 | 12 | 7,59 | -9,1 % | J.GUILLOCHON | 61/351/2382/3963 |
-| 5 | MONTE CINTO | 9 | 8,6 | 10,31 | -12,7 % | A.BARON | 38/435/4069/1066 |
-| 10 | DEPENDE | 10 | 9,7 | 13,64 | -26,7 % | P.REMOUE | 35/158/1371/– |
-| 1 | BUGATTI DESJY | 14 | 5,1 | 15,86 | -11,7 % | S.JUST | 153/116/884/124 |
-| 4 | MATCH BALL | 15 | 11 | 19,61 | -23,5 % | C.GROSBOIS | 26/116/367/4686 |
-| 13 | KUNGSLAND | 16 | 15 | 19,39 | -17,5 % | S.TISON | 108/310/940/509 |
-| 8 | ROCK OF SPIRIT | 26 | – | 38,85 | -33,1 % | R.JUTEAU | 144/524/1505/1625 |
-| 7 | FIVE BY FIVE | 30 | 38 | 37,93 | -20,9 % | A.BERNARD | 95/413/3024/1163 |
-| 9 | PENNYWELL | 32 | 38 | 42,88 | -25,4 % | M.JUSTUM | 87/413/2707/1163 |
-| 11 | QUEEN LADY GOLD | 33 | 38 | 47,71 | -30,8 % | A.SUBIAS | 102/116/684/3444 |
-| 12 | LOUNA BEACH | 65 | 38 | 101,76 | -36,1 % | J.LACROIX | 97/705/2832/3429 |
+| 3 | DREAM IN NORMANDY | 3,7 | 9,7 | 4,05 | -8,6 % | Y.ROUSSET | 56/86/28/2284 |
+| 2 | SPINNING MIST | 4,1 | 3,5 | 4,83 | -15,2 % | H.LEBOUC | 22/116/3201/124 |
+| 6 | JOLEK LISES | 8 | 12 | 8,94 | -10,5 % | J.GUILLOCHON | 61/351/2382/3963 |
+| 5 | MONTE CINTO | 9,1 | 8,6 | 10,37 | -12,3 % | A.BARON | 38/435/4069/1066 |
+| 4 | MATCH BALL | 12 | 11 | 15,68 | -23,5 % | C.GROSBOIS | 26/116/367/4686 |
+| 10 | DEPENDE | 14 | 9,7 | 19,26 | -27,3 % | P.REMOUE | 35/158/1371/– |
+| 1 | BUGATTI DESJY | 15 | 5,1 | 17,06 | -12,1 % | S.JUST | 153/116/884/124 |
+| 7 | FIVE BY FIVE | 24 | 38 | 29,25 | -17,9 % | A.BERNARD | 95/413/3024/1163 |
+| 13 | KUNGSLAND | 27 | 15 | 33,55 | -19,5 % | S.TISON | 108/310/940/509 |
+| 8 | ROCK OF SPIRIT | 28 | – | 41,98 | -33,3 % | R.JUTEAU | 144/524/1505/1625 |
+| 11 | QUEEN LADY GOLD | 36 | 38 | 52,23 | -31,1 % | A.SUBIAS | 102/116/684/3444 |
+| 9 | PENNYWELL | 47 | 38 | 65,17 | -27,9 % | M.JUSTUM | 87/413/2707/1163 |
+| 12 | LOUNA BEACH | 62 | 38 | 96,15 | -35,5 % | J.LACROIX | 97/705/2832/3429 |
 
 ### 5. PRIX LA P'TITE CASQUETTE LA TURBALLE (PRIX DU BOIS JOLI)
 
