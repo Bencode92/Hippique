@@ -1,0 +1,89 @@
+# VALPARAISO — 16/12/2026
+
+4 courses.
+
+*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+
+---
+
+### 1. VICTOR RABY Y CARLOS RABY S.
+
+*22h00 · plat · 1500 m · 14 partants · cotes de l'extraction*
+
+| n° | cheval | cote | jockey |
+|--:|:--|--:|:--|
+| 1 | MARGARET COURT | – | MANUEL AVELINO MARTINEZ GUAJARDO |
+| 2 | MURASAME | – | PIERO IGNACIO REYES PODESTA |
+| 3 | DOTTORESSA | – | OSCAR ALEJANDRO ULLOA PEREZ |
+| 4 | PER TUTTI | – | ALEJANDRO ISAIAS MAUREIRA |
+| 5 | SAMOIDEO | – | RAFAEL FRANCISCO CISTERNAS AYALA |
+| 6 | TAN ESPECIAL | – | VICTOR MANUEL CIFUENTES PEDRAZA |
+| 7 | LAWBREAKER | – | NELSON ANDRES ROJAS |
+| 8 | SAMPIERDARENA | – | NICOLAS ALEJANDRO RAMIREZ MUNOZ |
+| 9 | LA DEL ESTRIBO | – | RODOLFO S DORES |
+| 10 | ROSA CLARA | – | NICOLAS SANTIBANEZ |
+| 11 | CUFFINA | – | GUILLERMO ANTONIO PEREZ ASTUDILL |
+| 12 | CHARLOTTE YORK | – | IGNACIO ISAIAS VALDIVIA |
+| 13 | ODELIA | – | JORGE ALEJANDRO GONZALEZ MORENO |
+| 14 | PIENSA EN SILENCIO | – | GUSTAVO ADRIAN AROS |
+
+### 2. RABINO H.
+
+*22h30 · plat · 1100 m · 16 partants · cotes de l'extraction*
+
+| n° | cheval | cote | jockey | jk/ent/él/pr |
+|--:|:--|--:|:--|--:|
+| 1 | EL REY LEON | – | ISRAEL ROBINSON VILLAGRAN CASTIL | –/–/–/– |
+| 2 | GRACIOSA COZETTE | – | MANUEL AVELINO MARTINEZ GUAJARDO | –/–/–/– |
+| 3 | AMIGO CALICHEI | – | CLAUDIO SEBASTIAN POBLETE BRAVO | –/–/–/– |
+| 4 | MISTER CESAR | – | MOISES ABRAHAM DONOSO | –/–/–/– |
+| 5 | STAR RATE | – | RONALD FABIANO FOURNET | –/–/–/– |
+| 6 | VIDEL | – | OSCAR ALEJANDRO ULLOA PEREZ | –/–/–/– |
+| 7 | EL NEGRO TOMAS | – | DIEGO ANDRES CARVACHO AZUA | –/–/–/– |
+| 8 | TUTTO A PIACCERE | – | CARLOS ALEJANDRO ORTEGA TAPIA | –/–/–/– |
+| 9 | BAD ROMANCE | – | MIGUEL ANGEL GUTIERREZ BADILLA | –/–/–/– |
+| 10 | RUBIO ALOCADO | – | SEBASTIAN EDUARDO GONZALEZ | –/–/–/– |
+| 11 | AFIRMATE GATO | – | ALEJANDRO ISAIAS MAUREIRA | –/–/–/– |
+| 12 | ADIOS | – | FELIPE TAPIA | –/–/–/– |
+| 13 | LA CHULA | – | FRANCO PABLO SANCHEZ LUCERO | –/–/–/– |
+| 14 | PELUKA | – | JOHAN AGUSTIN GONZALEZ | –/–/–/– |
+| 15 | SHIVERS | – | SEBASTIAN ANDRES MARIN QUEZADA | –/–/–/– |
+| 16 | WATAKIN | – | BENJAMIN  SANCHO | –/–/–/– |
+
+### 3. RACCONTO H.
+
+*23h00 · plat · 1100 m · 11 partants · cotes de l'extraction*
+
+| n° | cheval | cote | jockey | jk/ent/él/pr |
+|--:|:--|--:|:--|--:|
+| 1 | HOOTEROAD | – | MIGUEL ANGEL GUTIERREZ BADILLA | –/–/–/– |
+| 2 | ROPOPOMPOM | – | BENJAMIN  SANCHO | –/–/–/– |
+| 3 | GHOST JOKE | – | ALEJANDRO ISAIAS MAUREIRA | –/–/–/– |
+| 4 | RUBATO | – | SEBASTIAN EDUARDO GONZALEZ | –/–/–/– |
+| 5 | AQUIMBAO | – | PEDRO ROBERTO ROBLES | –/–/–/– |
+| 6 | PARSIFAL | – | SEBASTIAN ANDRES MARIN QUEZADA | –/–/–/– |
+| 7 | ENCANTO VELOZ | – | ISRAEL ROBINSON VILLAGRAN CASTIL | –/–/–/– |
+| 8 | BLACK THUNDER | – | JOAQUIN ALEJANDRO HERRERA OLIVAR | –/–/–/– |
+| 9 | OMAYGOD | – | MOISES ABRAHAM DONOSO | –/–/–/– |
+| 10 | SUGAR LIGHT | – | MANUEL AVELINO MARTINEZ GUAJARDO | –/–/–/– |
+| 11 | MUY AMIGO | – | RAFAEL FRANCISCO CISTERNAS AYALA | –/–/–/– |
+
+### 4. ROY H.
+
+*23h30 · plat · 1100 m · 13 partants · cotes de l'extraction*
+
+| n° | cheval | cote | jockey |
+|--:|:--|--:|:--|
+| 1 | HIJO DEL REY | – | RONALD FABIANO FOURNET |
+| 2 | OTRA HONRADA | – | MIGUEL ANGEL GUTIERREZ BADILLA |
+| 3 | BOM BOM ASESINO | – | ALEJANDRO ISAIAS MAUREIRA |
+| 4 | SENORA BERNI | – | JOSE DANIEL VILLAGRAN |
+| 5 | DESERT DANCER | – | BENJAMIN  SANCHO |
+| 6 | MUY AVISPADA | – | NICOLAS ALEJANDRO RAMIREZ MUNOZ |
+| 7 | EL NINJA | – | MAXIMILIANO JOSE SALINAS |
+| 8 | LA CHAMBEKA | – | PIERO IGNACIO REYES PODESTA |
+| 9 | CALIFORNIA SPRING | – | ISRAEL ROBINSON VILLAGRAN CASTIL |
+| 10 | DALE FLACA | – | RAFAEL FRANCISCO CISTERNAS AYALA |
+| 11 | ANDREI BOLKONSKY | – | GUILLERMO ANTONIO PEREZ ASTUDILL |
+| 12 | ALBERTO EL GRANDE | – | PEDRO ROBERTO ROBLES |
+| 13 | RUNA | – | MANUEL AVELINO MARTINEZ GUAJARDO |
