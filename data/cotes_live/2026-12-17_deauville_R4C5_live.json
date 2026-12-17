@@ -4,8 +4,8 @@
   "reunion": 4,
   "heure_depart": 1797530100000,
   "distance": 2500,
-  "scraped_at": "2026-12-17T18:42:20.560746+01:00",
-  "minutes_avant_depart": 13,
+  "scraped_at": "2026-12-17T18:46:20.485000+01:00",
+  "minutes_avant_depart": 9,
   "participants": [
     {
       "numPmu": 1,
@@ -14,7 +14,7 @@
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797529329000
+      "timestamp_cote": 1797529576000
     },
     {
       "numPmu": 2,
@@ -23,70 +23,70 @@
       "cote_reference": 6.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797529329000
+      "timestamp_cote": 1797529576000
     },
     {
       "numPmu": 3,
       "nom": "WINGS OF FIRE",
-      "cote_live": 16.0,
+      "cote_live": 15.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797529329000
+      "timestamp_cote": 1797529576000
     },
     {
       "numPmu": 4,
       "nom": "L'ENNEMI",
-      "cote_live": 7.4,
+      "cote_live": 6.9,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797529329000
+      "timestamp_cote": 1797529576000
     },
     {
       "numPmu": 5,
       "nom": "NATH SHOW",
-      "cote_live": 6.4,
+      "cote_live": 6.6,
       "cote_reference": 6.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797529329000
+      "timestamp_cote": 1797529576000
     },
     {
       "numPmu": 6,
       "nom": "BELLE VICTORIA",
-      "cote_live": 49.0,
+      "cote_live": 54.0,
       "cote_reference": 48.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797529329000
+      "timestamp_cote": 1797529576000
     },
     {
       "numPmu": 7,
       "nom": "CLOUD MAN",
-      "cote_live": 14.0,
+      "cote_live": 15.0,
       "cote_reference": 37.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797529329000
+      "timestamp_cote": 1797529576000
     },
     {
       "numPmu": 8,
       "nom": "AMICIS",
-      "cote_live": 9.5,
+      "cote_live": 9.6,
       "cote_reference": 6.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797529329000
+      "timestamp_cote": 1797529576000
     },
     {
       "numPmu": 9,
       "nom": "ARNAGA",
-      "cote_live": 80.0,
+      "cote_live": 84.0,
       "cote_reference": 58.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797529329000
+      "timestamp_cote": 1797529576000
     },
     {
       "numPmu": 10,
@@ -95,25 +95,25 @@
       "cote_reference": 6.8,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797529329000
+      "timestamp_cote": 1797529576000
     },
     {
       "numPmu": 11,
       "nom": "ECLAIR DE VATI",
-      "cote_live": 7.8,
+      "cote_live": 7.6,
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797529329000
+      "timestamp_cote": 1797529576000
     },
     {
       "numPmu": 12,
       "nom": "JOHNNY JANE",
-      "cote_live": 32.0,
+      "cote_live": 35.0,
       "cote_reference": 30.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797529329000
+      "timestamp_cote": 1797529576000
     },
     {
       "numPmu": 14,
@@ -122,7 +122,7 @@
       "cote_reference": 9.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797529329000
+      "timestamp_cote": 1797529576000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -219,6 +219,25 @@
         "10": 5.8,
         "11": 7.8,
         "12": 32.0,
+        "14": 11.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T18:46:20.485000+01:00",
+      "minutes_avant_depart": 8.660564266666666,
+      "cotes": {
+        "1": 30.0,
+        "2": 7.8,
+        "3": 15.0,
+        "4": 6.9,
+        "5": 6.6,
+        "6": 54.0,
+        "7": 15.0,
+        "8": 9.6,
+        "9": 84.0,
+        "10": 5.8,
+        "11": 7.6,
+        "12": 35.0,
         "14": 11.0
       }
     }
