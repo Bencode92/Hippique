@@ -1,6 +1,6 @@
 # DEAUVILLE — 17/12/2026
 
-9 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+9 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -10,44 +10,44 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX DE MORTAGNE-AU-PERCHE
 
-*16h32 · plat · 2500 m · 12 partants · cotes à T−1:59*
+*16h32 · plat · 2500 m · 12 partants · cotes à T−0:39*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 11 | INCREMENTAL | 3,4 | 4,1 | 3,34 | **+1,7 %** | L.POGGIONOVO | 75/48/3405/481 |
-| 7 | NEPALAIS | 4,2 | 5 | 4,33 | -3,0 % | T.PICCONE | 9/50/98/110 |
-| 5 | HOLLYWOOD AFRICANS | 8,1 | 11 | 9,02 | -10,2 % | M.VELON | 27/184/45/366 |
-| 2 | QUALIAND | 9,3 | 9,9 | 10,88 | -14,5 % | A.MOLINS | 28/232/53/998 |
-| 6 | LETTYT FIGHT | 11 | 7,2 | 13,46 | -18,3 % | M.GRANDIN | 3/96/171/361 |
-| 3 | ORION ROCK | 13 | 7,8 | 14,37 | -9,5 % | A.BARON | 38/98/48/2439 |
-| 4 | EXTRAPOL | 20 | 19 | 28,36 | -29,5 % | A.LEMAITRE | 10/42/1/1314 |
-| 8 | QUEEN D'AUNOU | 21 | 24 | 30,01 | -30,0 % | R.MANGIONE | 86/89/1280/1193 |
-| 10 | LORNE | 21 | 23 | 29,40 | -28,6 % | L.ROUSSEL | 18/28/164/1103 |
-| 9 | MONDIALEO | 24 | 16 | 33,40 | -28,2 % | J.MOUTARD | 42/108/2119/3067 |
-| 1 | SARASTRO | 31 | 23 | 45,87 | -32,4 % | E.SOLINAS | 129/23/192/923 |
-| 12 | WHAT DO YOU SAY | 220 | 230 | 322,99 | -31,9 % | E.GAVARD | 385/772/115/4432 |
+| 11 | INCREMENTAL | 3,3 | 4,1 | 3,04 | **+8,6 %** | L.POGGIONOVO | 75/48/3405/481 |
+| 7 | NEPALAIS | 4,3 | 5 | 4,43 | -3,0 % | T.PICCONE | 9/50/98/110 |
+| 5 | HOLLYWOOD AFRICANS | 6,7 | 11 | 7,24 | -7,5 % | M.VELON | 27/184/45/366 |
+| 2 | QUALIAND | 9,3 | 9,9 | 10,86 | -14,4 % | A.MOLINS | 28/232/53/998 |
+| 6 | LETTYT FIGHT | 12 | 7,2 | 14,89 | -19,4 % | M.GRANDIN | 3/96/171/361 |
+| 3 | ORION ROCK | 14 | 7,8 | 15,64 | -10,5 % | A.BARON | 38/98/48/2439 |
+| 4 | EXTRAPOL | 20 | 19 | 28,32 | -29,4 % | A.LEMAITRE | 10/42/1/1314 |
+| 10 | LORNE | 22 | 23 | 30,97 | -29,0 % | L.ROUSSEL | 18/28/164/1103 |
+| 8 | QUEEN D'AUNOU | 25 | 24 | 34,95 | -28,5 % | R.MANGIONE | 86/89/1280/1193 |
+| 9 | MONDIALEO | 27 | 16 | 38,15 | -29,2 % | J.MOUTARD | 42/108/2119/3067 |
+| 1 | SARASTRO | 34 | 23 | 50,81 | -33,1 % | E.SOLINAS | 129/23/192/923 |
+| 12 | WHAT DO YOU SAY | 245 | 230 | 356,35 | -31,2 % | E.GAVARD | 385/772/115/4432 |
 
 ### 2. PRIX DU PARC DES AIGLES
 
-*17h07 · plat · 2500 m · 15 partants · cotes de l'extraction*
+*17h07 · plat · 2500 m · 15 partants · cotes à T−29:39*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 8 | ZARTOP | 6,6 | 6,67 | -1,0 % | L.ROUSSEL | 18/81/74/434 |
-| 7 | BIALYSTOK | 8,7 | 9,88 | -12,0 % | S.PASQUIER | 20/213/168/4297 |
-| 15 | MAHJOUBA | 9,5 | 12,78 | -25,7 % | E.CORALLO | 59/100/421/303 |
-| 11 | LE GARDOLOT | 10 | 12,44 | -19,6 % | A.MOLINS | 28/544/1247/1907 |
-| 13 | LOOK OF CECCA | 10 | 11,62 | -13,9 % | F.VALLE SKAR | 32/142/647/1025 |
-| 6 | SIN CITY | 12 | 15,73 | -23,7 % | J.MOUTARD | 42/96/21/361 |
-| 9 | ZODD | 13 | 16,52 | -21,3 % | M.GRANDIN | 3/167/41/1947 |
-| 4 | FLAMBOYANTE | 15 | 18,67 | -19,6 % | T.BACHELOT | 16/277/1262/2490 |
-| 12 | LOU MARINA | 15 | 18,67 | -19,6 % | C.GROSBOIS | 26/116/2078/4329 |
-| 2 | IN THE ARMY NOW | 16 | 18,44 | -13,3 % | L.BOISSEAU | 37/147/233/1951 |
-| 5 | MISS BRESIL DELF | 16 | 22,05 | -27,4 % | D.PROVOST 4e | 33/170/2163/393 |
-| 10 | ANNA MANDARA | 17 | 22,22 | -23,5 % | J.GUILLOCHON | 61/420/930/971 |
-| 14 | ZILCOVER | 23 | 30,65 | -25,0 % | H.TABET | 201/452/–/1293 |
-| 1 | LOUIS DEUX | 28 | 38,35 | -27,0 % | H.LEBOUC | 22/298/8/1578 |
-| 3 | CATHERINE'S GIFT | 28 | 36,56 | -23,4 % | A.LEMAITRE | 10/42/57/1559 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 8 | ZARTOP | 6,5 | 6,6 | 6,53 | -0,5 % | L.ROUSSEL | 18/81/74/434 |
+| 7 | BIALYSTOK | 8,6 | 8,7 | 9,72 | -11,5 % | S.PASQUIER | 20/213/168/4297 |
+| 15 | MAHJOUBA | 8,7 | 9,5 | 11,48 | -24,2 % | E.CORALLO | 59/100/421/303 |
+| 11 | LE GARDOLOT | 11 | 10 | 15,16 | -27,4 % | A.MOLINS | 28/544/1247/1907 |
+| 4 | FLAMBOYANTE | 12 | 15 | 13,12 | -8,5 % | T.BACHELOT | 16/277/1262/2490 |
+| 6 | SIN CITY | 12 | 12 | 15,68 | -23,4 % | J.MOUTARD | 42/96/21/361 |
+| 13 | LOOK OF CECCA | 13 | 10 | 15,05 | -13,6 % | F.VALLE SKAR | 32/142/647/1025 |
+| 12 | LOU MARINA | 14 | 15 | 17,16 | -18,4 % | C.GROSBOIS | 26/116/2078/4329 |
+| 2 | IN THE ARMY NOW | 16 | 16 | 18,38 | -13,0 % | L.BOISSEAU | 37/147/233/1951 |
+| 9 | ZODD | 16 | 13 | 20,99 | -23,8 % | M.GRANDIN | 3/167/41/1947 |
+| 10 | ANNA MANDARA | 16 | 17 | 20,64 | -22,5 % | J.GUILLOCHON | 61/420/930/971 |
+| 5 | MISS BRESIL DELF | 17 | 16 | 23,59 | -27,9 % | D.PROVOST 4e | 33/170/2163/393 |
+| 3 | CATHERINE'S GIFT | 21 | 28 | 27,49 | -23,6 % | A.LEMAITRE | 10/42/57/1559 |
+| 14 | ZILCOVER | 23 | 23 | 30,55 | -24,7 % | H.TABET | 201/452/–/1293 |
+| 1 | LOUIS DEUX | 31 | 28 | 42,88 | -27,7 % | H.LEBOUC | 22/298/8/1578 |
 
 ### 3. PRIX DES CANTERS
 
