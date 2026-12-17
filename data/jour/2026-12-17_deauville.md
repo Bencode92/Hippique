@@ -10,22 +10,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX DE MORTAGNE-AU-PERCHE
 
-*16h32 · plat · 2500 m · 12 partants · cotes à T−17:19*
+*16h32 · plat · 2500 m · 12 partants · cotes à T−14:38*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 11 | INCREMENTAL | 3,9 | 4,1 | 3,85 | **+1,3 %** | L.POGGIONOVO | 75/48/3405/481 |
-| 7 | NEPALAIS | 5,5 | 5 | 6,31 | -12,8 % | T.PICCONE | 9/50/98/110 |
-| 3 | ORION ROCK | 8,2 | 7,8 | 8,83 | -7,1 % | A.BARON | 38/98/48/2439 |
-| 6 | LETTYT FIGHT | 9 | 7,2 | 11,16 | -19,4 % | M.GRANDIN | 3/96/171/361 |
-| 5 | HOLLYWOOD AFRICANS | 9,3 | 11 | 10,64 | -12,6 % | M.VELON | 27/184/45/366 |
-| 2 | QUALIAND | 10 | 9,9 | 11,89 | -15,9 % | A.MOLINS | 28/232/53/998 |
-| 9 | MONDIALEO | 14 | 16 | 17,94 | -22,0 % | J.MOUTARD | 42/108/2119/3067 |
-| 4 | EXTRAPOL | 15 | 19 | 20,36 | -26,3 % | A.LEMAITRE | 10/42/1/1314 |
-| 10 | LORNE | 19 | 23 | 26,29 | -27,7 % | L.ROUSSEL | 18/28/164/1103 |
-| 8 | QUEEN D'AUNOU | 22 | 24 | 31,80 | -30,8 % | R.MANGIONE | 86/89/1280/1193 |
-| 1 | SARASTRO | 30 | 23 | 44,38 | -32,4 % | E.SOLINAS | 129/23/192/923 |
-| 12 | WHAT DO YOU SAY | 96 | 230 | 144,34 | -33,5 % | E.GAVARD | 385/772/115/4432 |
+| 11 | INCREMENTAL | 3,8 | 4,1 | 3,72 | **+2,1 %** | L.POGGIONOVO | 75/48/3405/481 |
+| 7 | NEPALAIS | 5,1 | 5 | 5,75 | -11,3 % | T.PICCONE | 9/50/98/110 |
+| 6 | LETTYT FIGHT | 7,8 | 7,2 | 9,36 | -16,7 % | M.GRANDIN | 3/96/171/361 |
+| 3 | ORION ROCK | 9 | 7,8 | 9,35 | -3,7 % | A.BARON | 38/98/48/2439 |
+| 5 | HOLLYWOOD AFRICANS | 10 | 11 | 11,49 | -12,9 % | M.VELON | 27/184/45/366 |
+| 2 | QUALIAND | 12 | 9,9 | 14,61 | -17,9 % | A.MOLINS | 28/232/53/998 |
+| 4 | EXTRAPOL | 14 | 19 | 17,03 | -17,8 % | A.LEMAITRE | 10/42/1/1314 |
+| 9 | MONDIALEO | 17 | 16 | 22,33 | -23,9 % | J.MOUTARD | 42/108/2119/3067 |
+| 10 | LORNE | 20 | 23 | 27,68 | -27,8 % | L.ROUSSEL | 18/28/164/1103 |
+| 8 | QUEEN D'AUNOU | 21 | 24 | 29,90 | -29,8 % | R.MANGIONE | 86/89/1280/1193 |
+| 1 | SARASTRO | 31 | 23 | 45,70 | -32,2 % | E.SOLINAS | 129/23/192/923 |
+| 12 | WHAT DO YOU SAY | 111 | 230 | 166,05 | -33,2 % | E.GAVARD | 385/772/115/4432 |
 
 ### 2. PRIX DU PARC DES AIGLES
 
