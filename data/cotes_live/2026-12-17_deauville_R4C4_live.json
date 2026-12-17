@@ -4,17 +4,17 @@
   "reunion": 4,
   "heure_depart": 1797528000000,
   "distance": 2500,
-  "scraped_at": "2026-12-17T17:55:00.499055+01:00",
-  "minutes_avant_depart": 25,
+  "scraped_at": "2026-12-17T17:59:00.470501+01:00",
+  "minutes_avant_depart": 21,
   "participants": [
     {
       "numPmu": 1,
       "nom": "SORELINO",
-      "cote_live": 5.8,
+      "cote_live": 6.0,
       "cote_reference": 5.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797526482000
+      "timestamp_cote": 1797526724000
     },
     {
       "numPmu": 2,
@@ -23,7 +23,7 @@
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526482000
+      "timestamp_cote": 1797526724000
     },
     {
       "numPmu": 3,
@@ -32,7 +32,7 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526482000
+      "timestamp_cote": 1797526724000
     },
     {
       "numPmu": 4,
@@ -41,34 +41,34 @@
       "cote_reference": 7.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526482000
+      "timestamp_cote": 1797526724000
     },
     {
       "numPmu": 5,
       "nom": "MICHEL",
-      "cote_live": 10.0,
+      "cote_live": 9.3,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526482000
+      "timestamp_cote": 1797526724000
     },
     {
       "numPmu": 6,
       "nom": "MONTE CUPOLINO",
-      "cote_live": 7.9,
+      "cote_live": 8.7,
       "cote_reference": 7.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526482000
+      "timestamp_cote": 1797526724000
     },
     {
       "numPmu": 7,
       "nom": "SYDNEY SUNSET",
-      "cote_live": 7.7,
+      "cote_live": 6.3,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526482000
+      "timestamp_cote": 1797526724000
     },
     {
       "numPmu": 8,
@@ -77,25 +77,25 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526482000
+      "timestamp_cote": 1797526724000
     },
     {
       "numPmu": 9,
       "nom": "CHIPRANA",
-      "cote_live": 9.2,
+      "cote_live": 9.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526482000
+      "timestamp_cote": 1797526724000
     },
     {
       "numPmu": 10,
       "nom": "ZANINA",
-      "cote_live": 6.5,
+      "cote_live": 7.3,
       "cote_reference": 5.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526482000
+      "timestamp_cote": 1797526724000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -130,6 +130,22 @@
         "8": 15.0,
         "9": 9.2,
         "10": 6.5
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T17:59:00.470501+01:00",
+      "minutes_avant_depart": 20.994043366666666,
+      "cotes": {
+        "1": 6.0,
+        "2": 15.0,
+        "3": 11.0,
+        "4": 7.5,
+        "5": 9.3,
+        "6": 8.7,
+        "7": 6.3,
+        "8": 15.0,
+        "9": 9.0,
+        "10": 7.3
       }
     }
   ]
