@@ -2,91 +2,91 @@
   "course": "PRIX DE PENNEDEPIE",
   "numero": 4,
   "reunion": 4,
-  "heure_depart": 1797528240000,
+  "heure_depart": 1797528120000,
   "distance": 2500,
-  "scraped_at": "2026-12-17T18:03:00.478311+01:00",
-  "minutes_avant_depart": 21,
+  "scraped_at": "2026-12-17T18:07:00.897583+01:00",
+  "minutes_avant_depart": 15,
   "participants": [
     {
       "numPmu": 1,
       "nom": "SORELINO",
-      "cote_live": 6.6,
+      "cote_live": 6.0,
       "cote_reference": 5.2,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797526961000
+      "favoris": true,
+      "timestamp_cote": 1797527203000
     },
     {
       "numPmu": 2,
       "nom": "IRON TRIUMPH",
-      "cote_live": 15.0,
+      "cote_live": 16.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526961000
+      "timestamp_cote": 1797527203000
     },
     {
       "numPmu": 3,
       "nom": "ASALET",
-      "cote_live": 8.4,
+      "cote_live": 9.1,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526961000
+      "timestamp_cote": 1797527203000
     },
     {
       "numPmu": 4,
       "nom": "STIR CRAZY",
-      "cote_live": 7.7,
+      "cote_live": 7.2,
       "cote_reference": 7.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526961000
+      "timestamp_cote": 1797527203000
     },
     {
       "numPmu": 5,
       "nom": "MICHEL",
-      "cote_live": 9.4,
+      "cote_live": 10.0,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526961000
+      "timestamp_cote": 1797527203000
     },
     {
       "numPmu": 6,
       "nom": "MONTE CUPOLINO",
-      "cote_live": 8.1,
+      "cote_live": 7.9,
       "cote_reference": 7.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526961000
+      "timestamp_cote": 1797527203000
     },
     {
       "numPmu": 7,
       "nom": "SYDNEY SUNSET",
-      "cote_live": 6.5,
+      "cote_live": 6.3,
       "cote_reference": 13.0,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1797526961000
+      "favoris": false,
+      "timestamp_cote": 1797527203000
     },
     {
       "numPmu": 8,
       "nom": "AL PASO",
-      "cote_live": 15.0,
+      "cote_live": 16.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526961000
+      "timestamp_cote": 1797527203000
     },
     {
       "numPmu": 9,
       "nom": "CHIPRANA",
-      "cote_live": 9.6,
+      "cote_live": 10.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526961000
+      "timestamp_cote": 1797527203000
     },
     {
       "numPmu": 10,
@@ -95,7 +95,7 @@
       "cote_reference": 5.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797526961000
+      "timestamp_cote": 1797527203000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -161,6 +161,22 @@
         "7": 6.5,
         "8": 15.0,
         "9": 9.6,
+        "10": 8.1
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T18:07:00.897583+01:00",
+      "minutes_avant_depart": 14.986842966666668,
+      "cotes": {
+        "1": 6.0,
+        "2": 16.0,
+        "3": 9.1,
+        "4": 7.2,
+        "5": 10.0,
+        "6": 7.9,
+        "7": 6.3,
+        "8": 16.0,
+        "9": 10.0,
         "10": 8.1
       }
     }
