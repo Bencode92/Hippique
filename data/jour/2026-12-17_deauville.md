@@ -130,25 +130,25 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DU PETIT GUE
 
-*19h59 · plat · 1400 m · 15 partants · cotes à T−25:59*
+*19h59 · plat · 1400 m · 15 partants · cotes à T−21:59*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | ALPHA LEPORIS | 5,3 | 5,8 | 6,39 | -17,0 % | T.PICCONE | 9/25/1706/612 |
-| 8 | EGERIA | 6,8 | 7,6 | 7,94 | -14,4 % | A.HAMELIN | 23/150/3327/5 |
-| 15 | FONTANA DI TREVI | 6,8 | 11 | 7,31 | -7,0 % | F.VALLE SKAR | 32/59/279/2678 |
-| 5 | DUBARA | 7,3 | 6,7 | 8,82 | -17,2 % | M.VELON | 27/71/2432/4603 |
-| 10 | ALGARADE | 9,8 | 15 | 12,17 | -19,5 % | T.TRULLIER | 24/95/340/72 |
-| 12 | DICANTO | 9,8 | 5,3 | 10,23 | -4,2 % | D.SANTIAGO | 19/86/545/42 |
-| 6 | RIVER DREAM | 18 | 12 | 20,71 | -13,1 % | C.CARBONI | 111/80/947/17 |
-| 2 | NEW EVE | 20 | 22 | 23,39 | -14,5 % | C.BELMONT | 146/128/26/4050 |
-| 4 | LUCKY VOWS | 24 | 14 | 37,27 | -35,6 % | C.COLLET-VIDAL | 107/523/1040/2796 |
-| 14 | NINAO | 26 | 36 | 40,86 | -36,4 % | D.PROVOST | 33/152/1990/2194 |
-| 11 | JISIR | 27 | 96 | 39,69 | -32,0 % | A.BARON | 38/28/3816/505 |
-| 13 | SAOUDIENNE | 33 | 26 | 47,52 | -30,5 % | A.LEMAITRE | 10/5/653/30 |
-| 9 | FINACRA FAL | 34 | 36 | 46,92 | -27,5 % | C.LECOEUVRE | 13/243/31/35 |
-| 1 | NYMPHENBURG | 36 | 36 | 54,91 | -34,4 % | H.LEBOUC | 22/86/121/42 |
-| 7 | OLLA | 79 | 48 | 111,18 | -28,9 % | C.PACAUT | 44/584/5/185 |
+| 3 | ALPHA LEPORIS | 4,9 | 5,8 | 5,89 | -16,8 % | T.PICCONE | 9/25/1706/612 |
+| 15 | FONTANA DI TREVI | 7,2 | 11 | 7,87 | -8,5 % | F.VALLE SKAR | 32/59/279/2678 |
+| 8 | EGERIA | 7,3 | 7,6 | 8,33 | -12,4 % | A.HAMELIN | 23/150/3327/5 |
+| 5 | DUBARA | 7,8 | 6,7 | 9,61 | -18,8 % | M.VELON | 27/71/2432/4603 |
+| 10 | ALGARADE | 10 | 15 | 12,57 | -20,5 % | T.TRULLIER | 24/95/340/72 |
+| 12 | DICANTO | 10 | 5,3 | 10,56 | -5,3 % | D.SANTIAGO | 19/86/545/42 |
+| 11 | JISIR | 16 | 96 | 21,85 | -26,8 % | A.BARON | 38/28/3816/505 |
+| 6 | RIVER DREAM | 18 | 12 | 20,89 | -13,8 % | C.CARBONI | 111/80/947/17 |
+| 2 | NEW EVE | 19 | 22 | 22,23 | -14,5 % | C.BELMONT | 146/128/26/4050 |
+| 4 | LUCKY VOWS | 25 | 14 | 39,38 | -36,5 % | C.COLLET-VIDAL | 107/523/1040/2796 |
+| 14 | NINAO | 28 | 36 | 44,83 | -37,5 % | D.PROVOST | 33/152/1990/2194 |
+| 13 | SAOUDIENNE | 30 | 26 | 43,03 | -30,3 % | A.LEMAITRE | 10/5/653/30 |
+| 9 | FINACRA FAL | 37 | 36 | 57,07 | -35,2 % | C.LECOEUVRE | 13/243/31/35 |
+| 1 | NYMPHENBURG | 39 | 36 | 57,71 | -32,4 % | H.LEBOUC | 22/86/121/42 |
+| 7 | OLLA | 69 | 48 | 97,23 | -29,0 % | C.PACAUT | 44/584/5/185 |
 
 ### 8. PRIX DU LIEU CALICE
 
