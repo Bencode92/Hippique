@@ -4,125 +4,125 @@
   "reunion": 4,
   "heure_depart": 1797530100000,
   "distance": 2500,
-  "scraped_at": "2026-12-17T18:29:40.486724+01:00",
-  "minutes_avant_depart": 25,
+  "scraped_at": "2026-12-17T18:33:40.582626+01:00",
+  "minutes_avant_depart": 21,
   "participants": [
     {
       "numPmu": 1,
       "nom": "YES BOY",
-      "cote_live": 30.0,
+      "cote_live": 27.0,
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797528559000
+      "timestamp_cote": 1797528801000
     },
     {
       "numPmu": 2,
       "nom": "LUNATICOS",
-      "cote_live": 6.8,
+      "cote_live": 7.0,
       "cote_reference": 6.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797528559000
+      "timestamp_cote": 1797528801000
     },
     {
       "numPmu": 3,
       "nom": "WINGS OF FIRE",
-      "cote_live": 15.0,
+      "cote_live": 13.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797528559000
+      "timestamp_cote": 1797528801000
     },
     {
       "numPmu": 4,
       "nom": "L'ENNEMI",
-      "cote_live": 8.8,
+      "cote_live": 9.1,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797528559000
+      "timestamp_cote": 1797528801000
     },
     {
       "numPmu": 5,
       "nom": "NATH SHOW",
-      "cote_live": 6.1,
+      "cote_live": 6.3,
       "cote_reference": 6.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797528559000
+      "timestamp_cote": 1797528801000
     },
     {
       "numPmu": 6,
       "nom": "BELLE VICTORIA",
-      "cote_live": 48.0,
+      "cote_live": 47.0,
       "cote_reference": 48.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797528559000
+      "timestamp_cote": 1797528801000
     },
     {
       "numPmu": 7,
       "nom": "CLOUD MAN",
-      "cote_live": 27.0,
+      "cote_live": 20.0,
       "cote_reference": 37.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797528559000
+      "timestamp_cote": 1797528801000
     },
     {
       "numPmu": 8,
       "nom": "AMICIS",
-      "cote_live": 7.3,
+      "cote_live": 7.9,
       "cote_reference": 6.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797528559000
+      "timestamp_cote": 1797528801000
     },
     {
       "numPmu": 9,
       "nom": "ARNAGA",
-      "cote_live": 62.0,
+      "cote_live": 64.0,
       "cote_reference": 58.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797528559000
+      "timestamp_cote": 1797528801000
     },
     {
       "numPmu": 10,
       "nom": "MAESTRO CHOP",
-      "cote_live": 6.7,
+      "cote_live": 6.3,
       "cote_reference": 6.8,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797528559000
+      "favoris": true,
+      "timestamp_cote": 1797528801000
     },
     {
       "numPmu": 11,
       "nom": "ECLAIR DE VATI",
-      "cote_live": 8.5,
+      "cote_live": 8.8,
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797528559000
+      "timestamp_cote": 1797528801000
     },
     {
       "numPmu": 12,
       "nom": "JOHNNY JANE",
-      "cote_live": 26.0,
+      "cote_live": 24.0,
       "cote_reference": 30.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797528559000
+      "timestamp_cote": 1797528801000
     },
     {
       "numPmu": 14,
       "nom": "CRIN NOIR",
-      "cote_live": 9.8,
+      "cote_live": 10.0,
       "cote_reference": 9.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797528559000
+      "timestamp_cote": 1797528801000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -163,6 +163,25 @@
         "11": 8.5,
         "12": 26.0,
         "14": 9.8
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T18:33:40.582626+01:00",
+      "minutes_avant_depart": 21.3254409,
+      "cotes": {
+        "1": 27.0,
+        "2": 7.0,
+        "3": 13.0,
+        "4": 9.1,
+        "5": 6.3,
+        "6": 47.0,
+        "7": 20.0,
+        "8": 7.9,
+        "9": 64.0,
+        "10": 6.3,
+        "11": 8.8,
+        "12": 24.0,
+        "14": 10.0
       }
     }
   ]
