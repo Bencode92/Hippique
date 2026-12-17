@@ -4,35 +4,35 @@
   "reunion": 4,
   "heure_depart": 1797525960000,
   "distance": 2500,
-  "scraped_at": "2026-12-17T17:43:00.473041+01:00",
-  "minutes_avant_depart": 3,
+  "scraped_at": "2026-12-17T17:45:40.474802+01:00",
+  "minutes_avant_depart": 0,
   "participants": [
     {
       "numPmu": 1,
       "nom": "AIMANT",
-      "cote_live": 12.0,
+      "cote_live": 11.0,
       "cote_reference": 34.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 2,
       "nom": "KEEN LADY",
-      "cote_live": 6.8,
+      "cote_live": 7.1,
       "cote_reference": 7.4,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 3,
       "nom": "MARYLIN CITY",
-      "cote_live": 14.0,
+      "cote_live": 17.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 4,
@@ -41,70 +41,70 @@
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 5,
       "nom": "ZAMASIYA",
-      "cote_live": 19.0,
+      "cote_live": 20.0,
       "cote_reference": 36.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 6,
       "nom": "COOL HEART",
-      "cote_live": 111.0,
+      "cote_live": 118.0,
       "cote_reference": 152.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 7,
       "nom": "ALROMY",
-      "cote_live": 15.0,
+      "cote_live": 16.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 8,
       "nom": "HADYA",
-      "cote_live": 9.0,
+      "cote_live": 7.4,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 9,
       "nom": "ARGYRON",
-      "cote_live": 15.0,
+      "cote_live": 16.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 10,
       "nom": "BORN TO WIN",
-      "cote_live": 7.4,
+      "cote_live": 7.6,
       "cote_reference": 3.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 11,
       "nom": "SECRET D'ETE",
-      "cote_live": 106.0,
+      "cote_live": 99.0,
       "cote_reference": 82.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 12,
@@ -113,34 +113,34 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 13,
       "nom": "MONSIEUR GEORGE",
-      "cote_live": 13.0,
+      "cote_live": 12.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 14,
       "nom": "RIVER QUARTZ",
-      "cote_live": 7.1,
+      "cote_live": 7.8,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     },
     {
       "numPmu": 15,
       "nom": "ANGE NOIR PELEM",
-      "cote_live": 17.0,
+      "cote_live": 16.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525772000
+      "timestamp_cote": 1797525937000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -374,6 +374,90 @@
         "13": 13.0,
         "14": 7.1,
         "15": 17.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T17:43:40.388059+01:00",
+      "minutes_avant_depart": 2.3271271500000004,
+      "cotes": {
+        "1": 11.0,
+        "2": 6.8,
+        "3": 15.0,
+        "4": 31.0,
+        "5": 20.0,
+        "6": 113.0,
+        "7": 15.0,
+        "8": 9.1,
+        "9": 15.0,
+        "10": 7.1,
+        "11": 110.0,
+        "12": 10.0,
+        "13": 13.0,
+        "14": 7.4,
+        "15": 17.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T17:44:20.637936+01:00",
+      "minutes_avant_depart": 1.6607573666666666,
+      "cotes": {
+        "1": 12.0,
+        "2": 6.7,
+        "3": 16.0,
+        "4": 32.0,
+        "5": 18.0,
+        "6": 102.0,
+        "7": 15.0,
+        "8": 8.0,
+        "9": 15.0,
+        "10": 7.3,
+        "11": 104.0,
+        "12": 10.0,
+        "13": 13.0,
+        "14": 7.5,
+        "15": 18.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T17:45:00.461044+01:00",
+      "minutes_avant_depart": 0.9940872666666666,
+      "cotes": {
+        "1": 10.0,
+        "2": 6.9,
+        "3": 17.0,
+        "4": 31.0,
+        "5": 20.0,
+        "6": 110.0,
+        "7": 16.0,
+        "8": 7.4,
+        "9": 16.0,
+        "10": 7.4,
+        "11": 109.0,
+        "12": 11.0,
+        "13": 12.0,
+        "14": 7.9,
+        "15": 16.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T17:45:40.474802+01:00",
+      "minutes_avant_depart": 0.3274180166666667,
+      "cotes": {
+        "1": 11.0,
+        "2": 7.1,
+        "3": 17.0,
+        "4": 31.0,
+        "5": 20.0,
+        "6": 118.0,
+        "7": 16.0,
+        "8": 7.4,
+        "9": 16.0,
+        "10": 7.6,
+        "11": 99.0,
+        "12": 10.0,
+        "13": 12.0,
+        "14": 7.8,
+        "15": 16.0
       }
     }
   ]

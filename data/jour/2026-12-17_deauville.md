@@ -51,25 +51,25 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX DES CANTERS
 
-*17h42 · plat · 2500 m · 15 partants · cotes à T−3:00*
+*17h42 · plat · 2500 m · 15 partants · cotes à T−0:20*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | KEEN LADY | 6,8 | 7,5 | 7,33 | -7,2 % | L.BOISSEAU | 37/62/15/25 |
-| 14 | RIVER QUARTZ | 7,1 | 19 | 7,79 | -8,9 % | A.MOLINS | 28/341/287/578 |
-| 10 | BORN TO WIN | 7,4 | 3,3 | 7,54 | -1,8 % | H.LEBOUC | 22/413/77/1163 |
-| 8 | HADYA | 9 | 13 | 8,31 | **+8,3 %** | A.HAMELIN | 23/197/317/2441 |
-| 12 | VESINABA | 10 | 13 | 11,60 | -13,8 % | C.LECOEUVRE | 13/129/384/376 |
-| 1 | AIMANT | 12 | 32 | 13,13 | -8,6 % | L.PLOMMEE | 36/116/5/3105 |
-| 13 | MONSIEUR GEORGE | 13 | 10 | 15,06 | -13,7 % | D.PROVOST 4e | 33/170/2585/3853 |
-| 3 | MARYLIN CITY | 14 | 17 | 18,43 | -24,0 % | Y.BARILLE | 81/116/1325/819 |
-| 7 | ALROMY | 15 | 15 | 21,88 | -31,4 % | C.PACAUT | 44/283/177/243 |
-| 9 | ARGYRON | 15 | 10 | 19,48 | -23,0 % | A.MADAMET | 12/229/138/1469 |
-| 15 | ANGE NOIR PELEM | 17 | 14 | 21,54 | -21,1 % | M.VELON | 27/28/973/1202 |
-| 5 | ZAMASIYA | 19 | 34 | 24,52 | -22,5 % | L.ROUSSEL | 18/197/1662/1019 |
-| 4 | ANTAIOS | 31 | 20 | 44,92 | -31,0 % | T.BREBION | 84/354/145/2760 |
-| 11 | SECRET D'ETE | 106 | 78 | 152,85 | -30,6 % | L.POGGIONOVO | 75/354/2986/4628 |
-| 6 | COOL HEART | 111 | 122 | 145,66 | -23,8 % | C.GROSBOIS | 26/500/228/1060 |
+| 2 | KEEN LADY | 7,1 | 7,5 | 7,67 | -7,4 % | L.BOISSEAU | 37/62/15/25 |
+| 8 | HADYA | 7,4 | 13 | 6,64 | **+11,4 %** | A.HAMELIN | 23/197/317/2441 |
+| 10 | BORN TO WIN | 7,6 | 3,3 | 7,74 | -1,8 % | H.LEBOUC | 22/413/77/1163 |
+| 14 | RIVER QUARTZ | 7,8 | 19 | 8,65 | -9,8 % | A.MOLINS | 28/341/287/578 |
+| 12 | VESINABA | 10 | 13 | 11,55 | -13,4 % | C.LECOEUVRE | 13/129/384/376 |
+| 1 | AIMANT | 11 | 32 | 11,82 | -6,9 % | L.PLOMMEE | 36/116/5/3105 |
+| 13 | MONSIEUR GEORGE | 12 | 10 | 14,28 | -16,0 % | D.PROVOST 4e | 33/170/2585/3853 |
+| 7 | ALROMY | 16 | 15 | 23,50 | -31,9 % | C.PACAUT | 44/283/177/243 |
+| 9 | ARGYRON | 16 | 10 | 20,92 | -23,5 % | A.MADAMET | 12/229/138/1469 |
+| 15 | ANGE NOIR PELEM | 16 | 14 | 19,99 | -19,9 % | M.VELON | 27/28/973/1202 |
+| 3 | MARYLIN CITY | 17 | 17 | 25,23 | -32,6 % | Y.BARILLE | 81/116/1325/819 |
+| 5 | ZAMASIYA | 20 | 34 | 25,92 | -22,8 % | L.ROUSSEL | 18/197/1662/1019 |
+| 4 | ANTAIOS | 31 | 20 | 44,74 | -30,7 % | T.BREBION | 84/354/145/2760 |
+| 11 | SECRET D'ETE | 99 | 78 | 142,12 | -30,3 % | L.POGGIONOVO | 75/354/2986/4628 |
+| 6 | COOL HEART | 118 | 122 | 154,28 | -23,5 % | C.GROSBOIS | 26/500/228/1060 |
 
 ### 4. PRIX DE PENNEDEPIE
 
