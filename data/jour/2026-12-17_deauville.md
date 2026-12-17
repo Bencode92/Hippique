@@ -110,23 +110,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DU HAUT GUE
 
-*19h27 · plat · 1400 m · 13 partants · cotes à T−29:59*
+*19h27 · plat · 1400 m · 13 partants · cotes à T−25:19*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | DRIBBLE | 3,2 | 2,2 | 3,92 | -18,4 % | H.JOURNIAC | 41/9/1/2 |
-| 8 | ALPSEE | 5,7 | 27 | 6,02 | -5,4 % | A.HAMELIN | 23/5/23/30 |
-| 2 | TAKAVOR | 9,2 | 6,7 | 11,64 | -21,0 % | T.PICCONE | 9/105/4/205 |
-| 13 | PETIT GENIE | 11 | 9,2 | 15,03 | -26,8 % | F.VALLE SKAR | 32/36/89/815 |
-| 1 | AZAMRA | 14 | 17 | 17,03 | -17,8 % | A.ORANI | 5/28/26/108 |
-| 5 | QUIET STRENGTH | 14 | 21 | 17,04 | -17,8 % | R.THOMAS | 68/128/293/457 |
-| 7 | ZEN STORM | 14 | 10 | 17,81 | -21,4 % | M.GRANDIN | 3/68/26/5 |
-| 12 | ADHARA | 14 | 31 | 17,04 | -17,8 % | M.VELON | 27/25/423/612 |
-| 9 | WESTMINSTER FIRE | 21 | 18 | 28,56 | -26,5 % | M.PROTTI | 29/6/4350/24 |
-| 6 | REINE ESTHER | 22 | 33 | 31,57 | -30,3 % | T.BACHELOT | 16/169/942/48 |
-| 4 | BLEACH | 25 | 24 | 31,80 | -21,4 % | A.LEMAITRE | 10/46/3310/915 |
-| 10 | MENKENT | 35 | 60 | 53,52 | -34,6 % | T.TRULLIER | 24/157/120/5012 |
-| 11 | FEEL WELL | 58 | 60 | 93,07 | -37,7 % | C.PACAUT | 44/584/5/185 |
+| 3 | DRIBBLE | 3,2 | 2,2 | 3,95 | -18,9 % | H.JOURNIAC | 41/9/1/2 |
+| 8 | ALPSEE | 6,6 | 27 | 7,16 | -7,8 % | A.HAMELIN | 23/5/23/30 |
+| 2 | TAKAVOR | 9,6 | 6,7 | 12,33 | -22,1 % | T.PICCONE | 9/105/4/205 |
+| 13 | PETIT GENIE | 10 | 9,2 | 12,39 | -19,3 % | F.VALLE SKAR | 32/36/89/815 |
+| 7 | ZEN STORM | 13 | 10 | 16,45 | -21,0 % | M.GRANDIN | 3/68/26/5 |
+| 5 | QUIET STRENGTH | 14 | 21 | 17,16 | -18,4 % | R.THOMAS | 68/128/293/457 |
+| 12 | ADHARA | 14 | 31 | 17,16 | -18,4 % | M.VELON | 27/25/423/612 |
+| 1 | AZAMRA | 15 | 17 | 17,76 | -15,5 % | A.ORANI | 5/28/26/108 |
+| 10 | MENKENT | 19 | 60 | 24,49 | -22,4 % | T.TRULLIER | 24/157/120/5012 |
+| 6 | REINE ESTHER | 21 | 33 | 30,14 | -30,3 % | T.BACHELOT | 16/169/942/48 |
+| 9 | WESTMINSTER FIRE | 22 | 18 | 30,35 | -27,5 % | M.PROTTI | 29/6/4350/24 |
+| 4 | BLEACH | 25 | 24 | 32,02 | -21,9 % | A.LEMAITRE | 10/46/3310/915 |
+| 11 | FEEL WELL | 53 | 60 | 85,03 | -37,7 % | C.PACAUT | 44/584/5/185 |
 
 ### 7. PRIX DU PETIT GUE
 
