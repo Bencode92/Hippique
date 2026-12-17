@@ -4,80 +4,80 @@
   "reunion": 4,
   "heure_depart": 1797525960000,
   "distance": 2500,
-  "scraped_at": "2026-12-17T17:33:40.590300+01:00",
-  "minutes_avant_depart": 12,
+  "scraped_at": "2026-12-17T17:40:20.951236+01:00",
+  "minutes_avant_depart": 6,
   "participants": [
     {
       "numPmu": 1,
       "nom": "AIMANT",
-      "cote_live": 25.0,
+      "cote_live": 23.0,
       "cote_reference": 34.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525200000
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 2,
       "nom": "KEEN LADY",
-      "cote_live": 5.2,
+      "cote_live": 5.3,
       "cote_reference": 7.4,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797525200000
+      "favoris": true,
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 3,
       "nom": "MARYLIN CITY",
-      "cote_live": 15.0,
+      "cote_live": 13.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525200000
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 4,
       "nom": "ANTAIOS",
-      "cote_live": 29.0,
+      "cote_live": 35.0,
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525200000
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 5,
       "nom": "ZAMASIYA",
-      "cote_live": 42.0,
+      "cote_live": 44.0,
       "cote_reference": 36.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525200000
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 6,
       "nom": "COOL HEART",
-      "cote_live": 142.0,
+      "cote_live": 103.0,
       "cote_reference": 152.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525200000
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 7,
       "nom": "ALROMY",
-      "cote_live": 15.0,
+      "cote_live": 13.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525200000
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 8,
       "nom": "HADYA",
-      "cote_live": 11.0,
+      "cote_live": 9.7,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525200000
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 9,
@@ -86,61 +86,61 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525200000
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 10,
       "nom": "BORN TO WIN",
-      "cote_live": 4.4,
+      "cote_live": 5.6,
       "cote_reference": 3.2,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1797525200000
+      "favoris": false,
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 11,
       "nom": "SECRET D'ETE",
-      "cote_live": 91.0,
+      "cote_live": 98.0,
       "cote_reference": 82.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525200000
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 12,
       "nom": "VESINABA",
-      "cote_live": 9.5,
+      "cote_live": 9.1,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525200000
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 13,
       "nom": "MONSIEUR GEORGE",
-      "cote_live": 11.0,
+      "cote_live": 12.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525200000
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 14,
       "nom": "RIVER QUARTZ",
-      "cote_live": 17.0,
+      "cote_live": 15.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525200000
+      "timestamp_cote": 1797525596000
     },
     {
       "numPmu": 15,
       "nom": "ANGE NOIR PELEM",
-      "cote_live": 15.0,
+      "cote_live": 13.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797525200000
+      "timestamp_cote": 1797525596000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -248,6 +248,48 @@
         "13": 11.0,
         "14": 17.0,
         "15": 15.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T17:38:20.468746+01:00",
+      "minutes_avant_depart": 7.660777616666667,
+      "cotes": {
+        "1": 26.0,
+        "2": 5.7,
+        "3": 15.0,
+        "4": 32.0,
+        "5": 46.0,
+        "6": 107.0,
+        "7": 14.0,
+        "8": 8.9,
+        "9": 11.0,
+        "10": 5.1,
+        "11": 96.0,
+        "12": 8.9,
+        "13": 11.0,
+        "14": 16.0,
+        "15": 16.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T17:40:20.951236+01:00",
+      "minutes_avant_depart": 5.652562083333334,
+      "cotes": {
+        "1": 23.0,
+        "2": 5.3,
+        "3": 13.0,
+        "4": 35.0,
+        "5": 44.0,
+        "6": 103.0,
+        "7": 13.0,
+        "8": 9.7,
+        "9": 12.0,
+        "10": 5.6,
+        "11": 98.0,
+        "12": 9.1,
+        "13": 12.0,
+        "14": 15.0,
+        "15": 13.0
       }
     }
   ]
