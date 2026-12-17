@@ -2,19 +2,19 @@
   "course": "PRIX DU PARC DES AIGLES",
   "numero": 2,
   "reunion": 4,
-  "heure_depart": 1797523620000,
+  "heure_depart": 1797523860000,
   "distance": 2500,
-  "scraped_at": "2026-12-17T16:54:01.440427+01:00",
+  "scraped_at": "2026-12-17T16:58:01.330356+01:00",
   "minutes_avant_depart": 13,
   "participants": [
     {
       "numPmu": 1,
       "nom": "LOUIS DEUX",
-      "cote_live": 20.0,
+      "cote_live": 22.0,
       "cote_reference": 30.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 2,
@@ -23,16 +23,16 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 3,
       "nom": "CATHERINE'S GIFT",
-      "cote_live": 19.0,
+      "cote_live": 16.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 4,
@@ -41,61 +41,61 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 5,
       "nom": "MISS BRESIL DELF",
-      "cote_live": 14.0,
+      "cote_live": 15.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 6,
       "nom": "SIN CITY",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 7,
       "nom": "BIALYSTOK",
-      "cote_live": 8.7,
+      "cote_live": 7.7,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 8,
       "nom": "ZARTOP",
-      "cote_live": 5.5,
+      "cote_live": 5.7,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 9,
       "nom": "ZODD",
-      "cote_live": 24.0,
+      "cote_live": 22.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 10,
       "nom": "ANNA MANDARA",
-      "cote_live": 22.0,
+      "cote_live": 24.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 11,
@@ -104,16 +104,16 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 12,
       "nom": "LOU MARINA",
-      "cote_live": 16.0,
+      "cote_live": 15.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 13,
@@ -122,16 +122,16 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 14,
       "nom": "ZILCOVER",
-      "cote_live": 26.0,
+      "cote_live": 22.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     },
     {
       "numPmu": 15,
@@ -140,7 +140,7 @@
       "cote_reference": 8.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797522818000
+      "timestamp_cote": 1797523064000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -247,6 +247,27 @@
         "12": 16.0,
         "13": 13.0,
         "14": 26.0,
+        "15": 10.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T16:58:01.330356+01:00",
+      "minutes_avant_depart": 12.982384849999999,
+      "cotes": {
+        "1": 22.0,
+        "2": 16.0,
+        "3": 16.0,
+        "4": 11.0,
+        "5": 15.0,
+        "6": 11.0,
+        "7": 7.7,
+        "8": 5.7,
+        "9": 22.0,
+        "10": 24.0,
+        "11": 15.0,
+        "12": 15.0,
+        "13": 13.0,
+        "14": 22.0,
         "15": 10.0
       }
     }
