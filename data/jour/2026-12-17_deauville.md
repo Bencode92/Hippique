@@ -1,6 +1,6 @@
 # DEAUVILLE — 17/12/2026
 
-9 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+9 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -90,43 +90,43 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DES PISTES
 
-*18h55 · plat · 2500 m · 13 partants · cotes à T−4:59*
+*18h55 · plat · 2500 m · 13 partants · cotes à T−2:20*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 10 | MAESTRO CHOP | 5,7 | 4 | 7,30 | -21,9 % | T.PICCONE | 9/261/6/1477 |
-| 4 | L'ENNEMI | 6 | 13 | 5,73 | **+4,8 %** | A.LEMAITRE | 10/206/10/4549 |
-| 5 | NATH SHOW | 6,3 | 11 | 6,97 | -9,6 % | L.BOISSEAU | 37/147/40/1676 |
-| 2 | LUNATICOS | 8,3 | 9,3 | 10,17 | -18,4 % | L.POGGIONOVO | 75/145/380/5374 |
-| 11 | ECLAIR DE VATI | 8,4 | 8,7 | 10,31 | -18,5 % | C.GROSBOIS | 26/116/606/2049 |
-| 8 | AMICIS | 10 | 7,2 | 11,40 | -12,3 % | H.LEBOUC | 22/116/2384/4017 |
-| 14 | CRIN NOIR | 11 | 10 | 12,95 | -15,1 % | F.VALLE SKAR | 32/706/138/2173 |
-| 3 | WINGS OF FIRE | 16 | 16 | 21,01 | -23,8 % | A.BARON | 38/400/200/242 |
-| 1 | YES BOY | 17 | 20 | 17,24 | -1,4 % | L.PLOMMEE | 36/187/189/906 |
-| 7 | CLOUD MAN | 17 | 44 | 21,56 | -21,1 % | C.PACAUT | 44/385/139/1133 |
-| 12 | JOHNNY JANE | 43 | 11 | 69,54 | -38,2 % | S.JUST | 153/116/1783/124 |
-| 6 | BELLE VICTORIA | 68 | 44 | 96,31 | -29,4 % | M.FLEURY | 126/328/1925/760 |
-| 9 | ARNAGA | 88 | 32 | 138,54 | -36,5 % | E.GAVARD | 385/772/128/4432 |
+| 4 | L'ENNEMI | 6,1 | 13 | 5,16 | **+18,1 %** | A.LEMAITRE | 10/206/10/4549 |
+| 10 | MAESTRO CHOP | 6,3 | 4 | 7,34 | -14,1 % | T.PICCONE | 9/261/6/1477 |
+| 5 | NATH SHOW | 6,8 | 11 | 7,56 | -10,1 % | L.BOISSEAU | 37/147/40/1676 |
+| 1 | YES BOY | 7 | 20 | 6,23 | **+12,3 %** | L.PLOMMEE | 36/187/189/906 |
+| 2 | LUNATICOS | 9,1 | 9,3 | 11,26 | -19,2 % | L.POGGIONOVO | 75/145/380/5374 |
+| 11 | ECLAIR DE VATI | 9,6 | 8,7 | 11,99 | -19,9 % | C.GROSBOIS | 26/116/606/2049 |
+| 8 | AMICIS | 12 | 7,2 | 14,02 | -14,4 % | H.LEBOUC | 22/116/2384/4017 |
+| 14 | CRIN NOIR | 13 | 10 | 14,97 | -13,1 % | F.VALLE SKAR | 32/706/138/2173 |
+| 7 | CLOUD MAN | 15 | 44 | 18,52 | -19,0 % | C.PACAUT | 44/385/139/1133 |
+| 3 | WINGS OF FIRE | 18 | 16 | 23,96 | -24,9 % | A.BARON | 38/400/200/242 |
+| 12 | JOHNNY JANE | 46 | 11 | 74,46 | -38,2 % | S.JUST | 153/116/1783/124 |
+| 6 | BELLE VICTORIA | 70 | 44 | 98,76 | -29,1 % | M.FLEURY | 126/328/1925/760 |
+| 9 | ARNAGA | 103 | 32 | 161,83 | -36,4 % | E.GAVARD | 385/772/128/4432 |
 
 ### 6. PRIX DU HAUT GUE
 
-*19h27 · plat · 1400 m · 13 partants · cotes de l'extraction*
+*19h27 · plat · 1400 m · 13 partants · cotes à T−29:59*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 3 | DRIBBLE | 2,2 | 2,24 | -1,7 % | H.JOURNIAC | 41/9/1/2 |
-| 2 | TAKAVOR | 6,7 | 8,35 | -19,8 % | T.PICCONE | 9/105/4/205 |
-| 13 | PETIT GENIE | 9,2 | 11,12 | -17,3 % | F.VALLE SKAR | 32/36/89/815 |
-| 7 | ZEN STORM | 10 | 11,96 | -16,4 % | M.GRANDIN | 3/68/26/5 |
-| 1 | AZAMRA | 17 | 20,33 | -16,4 % | A.ORANI | 5/28/26/108 |
-| 9 | WESTMINSTER FIRE | 18 | 24,94 | -27,8 % | M.PROTTI | 29/6/4350/24 |
-| 5 | QUIET STRENGTH | 21 | 29,83 | -29,6 % | R.THOMAS | 68/128/293/457 |
-| 4 | BLEACH | 24 | 31,70 | -24,3 % | A.LEMAITRE | 10/46/3310/915 |
-| 8 | ALPSEE | 27 | 37,99 | -28,9 % | A.HAMELIN | 23/5/23/30 |
-| 12 | ADHARA | 31 | 44,42 | -30,2 % | M.VELON | 27/25/423/612 |
-| 6 | REINE ESTHER | 33 | 47,66 | -30,8 % | T.BACHELOT | 16/169/942/48 |
-| 10 | MENKENT | 60 | 91,76 | -34,6 % | T.TRULLIER | 24/157/120/5012 |
-| 11 | FEEL WELL | 60 | 96,24 | -37,7 % | C.PACAUT | 44/584/5/185 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 3 | DRIBBLE | 3,2 | 2,2 | 3,92 | -18,4 % | H.JOURNIAC | 41/9/1/2 |
+| 8 | ALPSEE | 5,7 | 27 | 6,02 | -5,4 % | A.HAMELIN | 23/5/23/30 |
+| 2 | TAKAVOR | 9,2 | 6,7 | 11,64 | -21,0 % | T.PICCONE | 9/105/4/205 |
+| 13 | PETIT GENIE | 11 | 9,2 | 15,03 | -26,8 % | F.VALLE SKAR | 32/36/89/815 |
+| 1 | AZAMRA | 14 | 17 | 17,03 | -17,8 % | A.ORANI | 5/28/26/108 |
+| 5 | QUIET STRENGTH | 14 | 21 | 17,04 | -17,8 % | R.THOMAS | 68/128/293/457 |
+| 7 | ZEN STORM | 14 | 10 | 17,81 | -21,4 % | M.GRANDIN | 3/68/26/5 |
+| 12 | ADHARA | 14 | 31 | 17,04 | -17,8 % | M.VELON | 27/25/423/612 |
+| 9 | WESTMINSTER FIRE | 21 | 18 | 28,56 | -26,5 % | M.PROTTI | 29/6/4350/24 |
+| 6 | REINE ESTHER | 22 | 33 | 31,57 | -30,3 % | T.BACHELOT | 16/169/942/48 |
+| 4 | BLEACH | 25 | 24 | 31,80 | -21,4 % | A.LEMAITRE | 10/46/3310/915 |
+| 10 | MENKENT | 35 | 60 | 53,52 | -34,6 % | T.TRULLIER | 24/157/120/5012 |
+| 11 | FEEL WELL | 58 | 60 | 93,07 | -37,7 % | C.PACAUT | 44/584/5/185 |
 
 ### 7. PRIX DU PETIT GUE
 
