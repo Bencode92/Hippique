@@ -73,20 +73,20 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE PENNEDEPIE
 
-*18h20 · plat · 2500 m · 10 partants · cotes à T−29:39*
+*18h20 · plat · 2500 m · 10 partants · cotes à T−25:00*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | SORELINO | 5,2 | 4,9 | 6,38 | -18,5 % | L.PLOMMEE | 36/77/1/1384 |
-| 10 | ZANINA | 5,4 | 4,2 | 6,40 | -15,6 % | L.ROUSSEL | 18/86/1/133 |
-| 4 | STIR CRAZY | 7 | 7 | 8,09 | -13,4 % | M.GRANDIN | 3/177/213/1783 |
-| 6 | MONTE CUPOLINO | 7,8 | 13 | 9,17 | -14,9 % | M.PROTTI | 29/6/1685/149 |
-| 5 | MICHEL | 8,4 | 9,7 | 9,57 | -12,2 % | A.MOLINS | 28/117/105/3694 |
-| 9 | CHIPRANA | 10 | 20 | 12,26 | -18,5 % | A.LEMAITRE | 10/108/130/117 |
-| 3 | ASALET | 12 | 9,9 | 15,19 | -21,0 % | D.SANTIAGO | 19/625/4169/2810 |
-| 7 | SYDNEY SUNSET | 13 | 12 | 16,36 | -20,5 % | J.CLAUDIC | 40/119/22/1787 |
-| 2 | IRON TRIUMPH | 15 | 13 | 21,18 | -29,2 % | T.PICCONE | 9/563/837/2938 |
-| 8 | AL PASO | 17 | 13 | 20,87 | -18,6 % | P.BAZIRE | 57/23/22/91 |
+| 1 | SORELINO | 5,8 | 4,9 | 7,20 | -19,4 % | L.PLOMMEE | 36/77/1/1384 |
+| 10 | ZANINA | 6,5 | 4,2 | 7,88 | -17,5 % | L.ROUSSEL | 18/86/1/133 |
+| 4 | STIR CRAZY | 7,5 | 7 | 8,72 | -14,0 % | M.GRANDIN | 3/177/213/1783 |
+| 7 | SYDNEY SUNSET | 7,7 | 12 | 8,82 | -12,7 % | J.CLAUDIC | 40/119/22/1787 |
+| 6 | MONTE CUPOLINO | 7,9 | 13 | 9,26 | -14,7 % | M.PROTTI | 29/6/1685/149 |
+| 9 | CHIPRANA | 9,2 | 20 | 11,07 | -16,9 % | A.LEMAITRE | 10/108/130/117 |
+| 5 | MICHEL | 10 | 9,7 | 11,68 | -14,4 % | A.MOLINS | 28/117/105/3694 |
+| 3 | ASALET | 11 | 9,9 | 13,66 | -19,4 % | D.SANTIAGO | 19/625/4169/2810 |
+| 2 | IRON TRIUMPH | 15 | 13 | 21,09 | -28,9 % | T.PICCONE | 9/563/837/2938 |
+| 8 | AL PASO | 15 | 13 | 17,96 | -16,5 % | P.BAZIRE | 57/23/22/91 |
 
 ### 5. PRIX DES PISTES
 
