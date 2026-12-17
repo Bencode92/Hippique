@@ -90,23 +90,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DES PISTES
 
-*18h55 · plat · 2500 m · 13 partants · cotes à T−2:20*
+*18h55 · plat · 2500 m · 13 partants · cotes à T−0:20*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 4 | L'ENNEMI | 6,1 | 13 | 5,16 | **+18,1 %** | A.LEMAITRE | 10/206/10/4549 |
-| 10 | MAESTRO CHOP | 6,3 | 4 | 7,34 | -14,1 % | T.PICCONE | 9/261/6/1477 |
-| 5 | NATH SHOW | 6,8 | 11 | 7,56 | -10,1 % | L.BOISSEAU | 37/147/40/1676 |
-| 1 | YES BOY | 7 | 20 | 6,23 | **+12,3 %** | L.PLOMMEE | 36/187/189/906 |
-| 2 | LUNATICOS | 9,1 | 9,3 | 11,26 | -19,2 % | L.POGGIONOVO | 75/145/380/5374 |
-| 11 | ECLAIR DE VATI | 9,6 | 8,7 | 11,99 | -19,9 % | C.GROSBOIS | 26/116/606/2049 |
-| 8 | AMICIS | 12 | 7,2 | 14,02 | -14,4 % | H.LEBOUC | 22/116/2384/4017 |
-| 14 | CRIN NOIR | 13 | 10 | 14,97 | -13,1 % | F.VALLE SKAR | 32/706/138/2173 |
-| 7 | CLOUD MAN | 15 | 44 | 18,52 | -19,0 % | C.PACAUT | 44/385/139/1133 |
-| 3 | WINGS OF FIRE | 18 | 16 | 23,96 | -24,9 % | A.BARON | 38/400/200/242 |
-| 12 | JOHNNY JANE | 46 | 11 | 74,46 | -38,2 % | S.JUST | 153/116/1783/124 |
-| 6 | BELLE VICTORIA | 70 | 44 | 98,76 | -29,1 % | M.FLEURY | 126/328/1925/760 |
-| 9 | ARNAGA | 103 | 32 | 161,83 | -36,4 % | E.GAVARD | 385/772/128/4432 |
+| 4 | L'ENNEMI | 5,7 | 13 | 5,90 | -3,5 % | A.LEMAITRE | 10/206/10/4549 |
+| 10 | MAESTRO CHOP | 5,8 | 4 | 6,62 | -12,4 % | T.PICCONE | 9/261/6/1477 |
+| 5 | NATH SHOW | 6,8 | 11 | 7,51 | -9,4 % | L.BOISSEAU | 37/147/40/1676 |
+| 1 | YES BOY | 7,4 | 20 | 6,58 | **+12,4 %** | L.PLOMMEE | 36/187/189/906 |
+| 2 | LUNATICOS | 10 | 9,3 | 12,48 | -19,9 % | L.POGGIONOVO | 75/145/380/5374 |
+| 11 | ECLAIR DE VATI | 10 | 8,7 | 12,48 | -19,9 % | C.GROSBOIS | 26/116/606/2049 |
+| 7 | CLOUD MAN | 13 | 44 | 15,55 | -16,4 % | C.PACAUT | 44/385/139/1133 |
+| 8 | AMICIS | 13 | 7,2 | 15,28 | -14,9 % | H.LEBOUC | 22/116/2384/4017 |
+| 14 | CRIN NOIR | 15 | 10 | 17,55 | -14,5 % | F.VALLE SKAR | 32/706/138/2173 |
+| 3 | WINGS OF FIRE | 21 | 16 | 28,42 | -26,1 % | A.BARON | 38/400/200/242 |
+| 12 | JOHNNY JANE | 40 | 11 | 63,39 | -36,9 % | S.JUST | 153/116/1783/124 |
+| 6 | BELLE VICTORIA | 74 | 44 | 103,97 | -28,8 % | M.FLEURY | 126/328/1925/760 |
+| 9 | ARNAGA | 94 | 32 | 146,48 | -35,8 % | E.GAVARD | 385/772/128/4432 |
 
 ### 6. PRIX DU HAUT GUE
 
