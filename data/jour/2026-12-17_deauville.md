@@ -1,6 +1,6 @@
 # DEAUVILLE — 17/12/2026
 
-9 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+9 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -10,22 +10,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX DE MORTAGNE-AU-PERCHE
 
-*16h32 · plat · 2500 m · 12 partants · cotes de l'extraction*
+*16h32 · plat · 2500 m · 12 partants · cotes à T−29:58*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 11 | INCREMENTAL | 4,1 | 4,14 | -1,1 % | L.POGGIONOVO | 75/48/3405/481 |
-| 7 | NEPALAIS | 5 | 5,63 | -11,1 % | T.PICCONE | 9/50/98/110 |
-| 6 | LETTYT FIGHT | 7,2 | 8,53 | -15,6 % | M.GRANDIN | 3/96/171/361 |
-| 3 | ORION ROCK | 7,8 | 8,27 | -5,7 % | A.BARON | 38/98/48/2439 |
-| 2 | QUALIAND | 9,9 | 11,66 | -15,1 % | A.MOLINS | 28/232/53/998 |
-| 5 | HOLLYWOOD AFRICANS | 11 | 12,84 | -14,3 % | M.VELON | 27/184/45/366 |
-| 9 | MONDIALEO | 16 | 20,81 | -23,1 % | J.MOUTARD | 42/108/2119/3067 |
-| 4 | EXTRAPOL | 19 | 26,62 | -28,6 % | A.LEMAITRE | 10/42/1/1314 |
-| 1 | SARASTRO | 23 | 32,53 | -29,3 % | E.SOLINAS | 129/23/192/923 |
-| 10 | LORNE | 23 | 32,53 | -29,3 % | L.ROUSSEL | 18/28/164/1103 |
-| 8 | QUEEN D'AUNOU | 24 | 34,87 | -31,2 % | R.MANGIONE | 86/89/1280/1193 |
-| 12 | WHAT DO YOU SAY | 230 | 335,60 | -31,5 % | E.GAVARD | 385/772/115/4432 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 11 | INCREMENTAL | 4,3 | 4,1 | 4,41 | -2,6 % | L.POGGIONOVO | 75/48/3405/481 |
+| 7 | NEPALAIS | 5,1 | 5 | 5,83 | -12,5 % | T.PICCONE | 9/50/98/110 |
+| 3 | ORION ROCK | 7,3 | 7,8 | 7,77 | -6,1 % | A.BARON | 38/98/48/2439 |
+| 6 | LETTYT FIGHT | 8,4 | 7,2 | 10,36 | -18,9 % | M.GRANDIN | 3/96/171/361 |
+| 2 | QUALIAND | 10 | 9,9 | 11,96 | -16,4 % | A.MOLINS | 28/232/53/998 |
+| 5 | HOLLYWOOD AFRICANS | 10 | 11 | 11,65 | -14,2 % | M.VELON | 27/184/45/366 |
+| 9 | MONDIALEO | 15 | 16 | 19,57 | -23,4 % | J.MOUTARD | 42/108/2119/3067 |
+| 10 | LORNE | 16 | 23 | 21,65 | -26,1 % | L.ROUSSEL | 18/28/164/1103 |
+| 4 | EXTRAPOL | 17 | 19 | 23,72 | -28,3 % | A.LEMAITRE | 10/42/1/1314 |
+| 8 | QUEEN D'AUNOU | 22 | 24 | 31,99 | -31,2 % | R.MANGIONE | 86/89/1280/1193 |
+| 1 | SARASTRO | 27 | 23 | 39,62 | -31,9 % | E.SOLINAS | 129/23/192/923 |
+| 12 | WHAT DO YOU SAY | 102 | 230 | 154,34 | -33,9 % | E.GAVARD | 385/772/115/4432 |
 
 ### 2. PRIX DU PARC DES AIGLES
 
