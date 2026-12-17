@@ -4,44 +4,44 @@
   "reunion": 4,
   "heure_depart": 1797528120000,
   "distance": 2500,
-  "scraped_at": "2026-12-17T18:07:00.897583+01:00",
-  "minutes_avant_depart": 15,
+  "scraped_at": "2026-12-17T18:11:40.393857+01:00",
+  "minutes_avant_depart": 10,
   "participants": [
     {
       "numPmu": 1,
       "nom": "SORELINO",
-      "cote_live": 6.0,
+      "cote_live": 5.7,
       "cote_reference": 5.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797527203000
+      "timestamp_cote": 1797527489000
     },
     {
       "numPmu": 2,
       "nom": "IRON TRIUMPH",
-      "cote_live": 16.0,
+      "cote_live": 17.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797527203000
+      "timestamp_cote": 1797527489000
     },
     {
       "numPmu": 3,
       "nom": "ASALET",
-      "cote_live": 9.1,
+      "cote_live": 9.5,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797527203000
+      "timestamp_cote": 1797527489000
     },
     {
       "numPmu": 4,
       "nom": "STIR CRAZY",
-      "cote_live": 7.2,
+      "cote_live": 7.4,
       "cote_reference": 7.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797527203000
+      "timestamp_cote": 1797527489000
     },
     {
       "numPmu": 5,
@@ -50,34 +50,34 @@
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797527203000
+      "timestamp_cote": 1797527489000
     },
     {
       "numPmu": 6,
       "nom": "MONTE CUPOLINO",
-      "cote_live": 7.9,
+      "cote_live": 6.8,
       "cote_reference": 7.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797527203000
+      "timestamp_cote": 1797527489000
     },
     {
       "numPmu": 7,
       "nom": "SYDNEY SUNSET",
-      "cote_live": 6.3,
+      "cote_live": 7.1,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797527203000
+      "timestamp_cote": 1797527489000
     },
     {
       "numPmu": 8,
       "nom": "AL PASO",
-      "cote_live": 16.0,
+      "cote_live": 10.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797527203000
+      "timestamp_cote": 1797527489000
     },
     {
       "numPmu": 9,
@@ -86,16 +86,16 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797527203000
+      "timestamp_cote": 1797527489000
     },
     {
       "numPmu": 10,
       "nom": "ZANINA",
-      "cote_live": 8.1,
+      "cote_live": 10.0,
       "cote_reference": 5.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797527203000
+      "timestamp_cote": 1797527489000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -178,6 +178,22 @@
         "8": 16.0,
         "9": 10.0,
         "10": 8.1
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T18:11:40.393857+01:00",
+      "minutes_avant_depart": 10.327338933333333,
+      "cotes": {
+        "1": 5.7,
+        "2": 17.0,
+        "3": 9.5,
+        "4": 7.4,
+        "5": 10.0,
+        "6": 6.8,
+        "7": 7.1,
+        "8": 10.0,
+        "9": 10.0,
+        "10": 10.0
       }
     }
   ]
