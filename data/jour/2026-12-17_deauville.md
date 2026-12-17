@@ -90,23 +90,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DES PISTES
 
-*18h55 · plat · 2500 m · 13 partants · cotes à T−16:40*
+*18h55 · plat · 2500 m · 13 partants · cotes à T−12:39*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 10 | MAESTRO CHOP | 5,2 | 4 | 6,49 | -19,8 % | T.PICCONE | 9/261/6/1477 |
-| 5 | NATH SHOW | 6,7 | 11 | 7,39 | -9,3 % | L.BOISSEAU | 37/147/40/1676 |
-| 2 | LUNATICOS | 7,5 | 9,3 | 8,92 | -15,9 % | L.POGGIONOVO | 75/145/380/5374 |
-| 8 | AMICIS | 8 | 7,2 | 9,06 | -11,7 % | H.LEBOUC | 22/116/2384/4017 |
-| 11 | ECLAIR DE VATI | 8 | 8,7 | 9,61 | -16,8 % | C.GROSBOIS | 26/116/606/2049 |
-| 4 | L'ENNEMI | 8,8 | 13 | 8,71 | **+1,1 %** | A.LEMAITRE | 10/206/10/4549 |
-| 14 | CRIN NOIR | 11 | 10 | 12,79 | -14,0 % | F.VALLE SKAR | 32/706/138/2173 |
-| 3 | WINGS OF FIRE | 15 | 16 | 19,23 | -22,0 % | A.BARON | 38/400/200/242 |
-| 7 | CLOUD MAN | 21 | 44 | 27,19 | -22,8 % | C.PACAUT | 44/385/139/1133 |
-| 1 | YES BOY | 28 | 20 | 30,06 | -6,8 % | L.PLOMMEE | 36/187/189/906 |
-| 12 | JOHNNY JANE | 29 | 11 | 46,37 | -37,5 % | S.JUST | 153/116/1783/124 |
-| 6 | BELLE VICTORIA | 47 | 44 | 64,08 | -26,6 % | M.FLEURY | 126/328/1925/760 |
-| 9 | ARNAGA | 77 | 32 | 125,13 | -38,5 % | E.GAVARD | 385/772/128/4432 |
+| 10 | MAESTRO CHOP | 5,8 | 4 | 7,35 | -21,1 % | T.PICCONE | 9/261/6/1477 |
+| 5 | NATH SHOW | 6,4 | 11 | 7,01 | -8,7 % | L.BOISSEAU | 37/147/40/1676 |
+| 4 | L'ENNEMI | 7,4 | 13 | 7,15 | **+3,5 %** | A.LEMAITRE | 10/206/10/4549 |
+| 2 | LUNATICOS | 7,8 | 9,3 | 9,33 | -16,4 % | L.POGGIONOVO | 75/145/380/5374 |
+| 11 | ECLAIR DE VATI | 7,8 | 8,7 | 8,57 | -9,0 % | C.GROSBOIS | 26/116/606/2049 |
+| 8 | AMICIS | 9,5 | 7,2 | 10,60 | -10,3 % | H.LEBOUC | 22/116/2384/4017 |
+| 14 | CRIN NOIR | 11 | 10 | 12,78 | -14,0 % | F.VALLE SKAR | 32/706/138/2173 |
+| 7 | CLOUD MAN | 14 | 44 | 16,97 | -17,5 % | C.PACAUT | 44/385/139/1133 |
+| 3 | WINGS OF FIRE | 16 | 16 | 20,73 | -22,8 % | A.BARON | 38/400/200/242 |
+| 1 | YES BOY | 30 | 20 | 32,47 | -7,6 % | L.PLOMMEE | 36/187/189/906 |
+| 12 | JOHNNY JANE | 32 | 11 | 51,81 | -38,2 % | S.JUST | 153/116/1783/124 |
+| 6 | BELLE VICTORIA | 49 | 44 | 67,02 | -26,9 % | M.FLEURY | 126/328/1925/760 |
+| 9 | ARNAGA | 80 | 32 | 130,17 | -38,5 % | E.GAVARD | 385/772/128/4432 |
 
 ### 6. PRIX DU HAUT GUE
 
