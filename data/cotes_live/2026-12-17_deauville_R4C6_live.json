@@ -2,82 +2,82 @@
   "course": "PRIX DU HAUT GUE",
   "numero": 6,
   "reunion": 4,
-  "heure_depart": 1797532020000,
+  "heure_depart": 1797532380000,
   "distance": 1400,
-  "scraped_at": "2026-12-17T19:15:00.492416+01:00",
-  "minutes_avant_depart": 12,
+  "scraped_at": "2026-12-17T19:23:00.656254+01:00",
+  "minutes_avant_depart": 10,
   "participants": [
     {
       "numPmu": 1,
       "nom": "AZAMRA",
-      "cote_live": 13.0,
+      "cote_live": 12.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797531286000
+      "timestamp_cote": 1797531779000
     },
     {
       "numPmu": 2,
       "nom": "TAKAVOR",
-      "cote_live": 8.8,
+      "cote_live": 9.6,
       "cote_reference": 9.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797531286000
+      "timestamp_cote": 1797531779000
     },
     {
       "numPmu": 3,
       "nom": "DRIBBLE",
-      "cote_live": 3.5,
+      "cote_live": 3.6,
       "cote_reference": 3.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797531286000
+      "timestamp_cote": 1797531779000
     },
     {
       "numPmu": 4,
       "nom": "BLEACH",
-      "cote_live": 27.0,
+      "cote_live": 20.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797531286000
+      "timestamp_cote": 1797531779000
     },
     {
       "numPmu": 5,
       "nom": "QUIET STRENGTH",
-      "cote_live": 13.0,
+      "cote_live": 9.5,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797531286000
+      "timestamp_cote": 1797531779000
     },
     {
       "numPmu": 6,
       "nom": "REINE ESTHER",
-      "cote_live": 16.0,
+      "cote_live": 18.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797531286000
+      "timestamp_cote": 1797531779000
     },
     {
       "numPmu": 7,
       "nom": "ZEN STORM",
-      "cote_live": 14.0,
+      "cote_live": 13.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797531286000
+      "timestamp_cote": 1797531779000
     },
     {
       "numPmu": 8,
       "nom": "ALPSEE",
-      "cote_live": 8.8,
+      "cote_live": 10.0,
       "cote_reference": 6.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797531286000
+      "timestamp_cote": 1797531779000
     },
     {
       "numPmu": 9,
@@ -86,43 +86,43 @@
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797531286000
+      "timestamp_cote": 1797531779000
     },
     {
       "numPmu": 10,
       "nom": "MENKENT",
-      "cote_live": 19.0,
+      "cote_live": 23.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797531286000
+      "timestamp_cote": 1797531779000
     },
     {
       "numPmu": 11,
       "nom": "FEEL WELL",
-      "cote_live": 47.0,
+      "cote_live": 49.0,
       "cote_reference": 53.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797531286000
+      "timestamp_cote": 1797531779000
     },
     {
       "numPmu": 12,
       "nom": "ADHARA",
-      "cote_live": 12.0,
+      "cote_live": 13.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797531286000
+      "timestamp_cote": 1797531779000
     },
     {
       "numPmu": 13,
       "nom": "PETIT GENIE",
-      "cote_live": 8.7,
+      "cote_live": 8.2,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797531286000
+      "timestamp_cote": 1797531779000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -220,6 +220,25 @@
         "11": 47.0,
         "12": 12.0,
         "13": 8.7
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T19:23:00.656254+01:00",
+      "minutes_avant_depart": 9.993790733333332,
+      "cotes": {
+        "1": 12.0,
+        "2": 9.6,
+        "3": 3.6,
+        "4": 20.0,
+        "5": 9.5,
+        "6": 18.0,
+        "7": 13.0,
+        "8": 10.0,
+        "9": 24.0,
+        "10": 23.0,
+        "11": 49.0,
+        "12": 13.0,
+        "13": 8.2
       }
     }
   ]
