@@ -4,98 +4,98 @@
   "reunion": 4,
   "heure_depart": 1797533940000,
   "distance": 1400,
-  "scraped_at": "2026-12-17T19:37:00.676836+01:00",
-  "minutes_avant_depart": 22,
+  "scraped_at": "2026-12-17T19:41:40.491324+01:00",
+  "minutes_avant_depart": 17,
   "participants": [
     {
       "numPmu": 1,
       "nom": "NYMPHENBURG",
-      "cote_live": 39.0,
+      "cote_live": 31.0,
       "cote_reference": 40.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 2,
       "nom": "NEW EVE",
-      "cote_live": 19.0,
+      "cote_live": 22.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 3,
       "nom": "ALPHA LEPORIS",
-      "cote_live": 4.9,
+      "cote_live": 4.2,
       "cote_reference": 5.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 4,
       "nom": "LUCKY VOWS",
-      "cote_live": 25.0,
+      "cote_live": 28.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 5,
       "nom": "DUBARA",
-      "cote_live": 7.8,
+      "cote_live": 7.6,
       "cote_reference": 7.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 6,
       "nom": "RIVER DREAM",
-      "cote_live": 18.0,
+      "cote_live": 21.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 7,
       "nom": "OLLA",
-      "cote_live": 69.0,
+      "cote_live": 77.0,
       "cote_reference": 84.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 8,
       "nom": "EGERIA",
-      "cote_live": 7.3,
+      "cote_live": 7.2,
       "cote_reference": 7.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 9,
       "nom": "FINACRA FAL",
-      "cote_live": 37.0,
+      "cote_live": 32.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 10,
       "nom": "ALGARADE",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 9.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 11,
@@ -104,43 +104,43 @@
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 12,
       "nom": "DICANTO",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 9.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 13,
       "nom": "SAOUDIENNE",
-      "cote_live": 30.0,
+      "cote_live": 35.0,
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 14,
       "nom": "NINAO",
-      "cote_live": 28.0,
+      "cote_live": 32.0,
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     },
     {
       "numPmu": 15,
       "nom": "FONTANA DI TREVI",
-      "cote_live": 7.2,
+      "cote_live": 7.6,
       "cote_reference": 6.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797532614000
+      "timestamp_cote": 1797532878000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -206,6 +206,27 @@
         "13": 30.0,
         "14": 28.0,
         "15": 7.2
+      }
+    },
+    {
+      "scraped_at": "2026-12-17T19:41:40.491324+01:00",
+      "minutes_avant_depart": 17.327068383333334,
+      "cotes": {
+        "1": 31.0,
+        "2": 22.0,
+        "3": 4.2,
+        "4": 28.0,
+        "5": 7.6,
+        "6": 21.0,
+        "7": 77.0,
+        "8": 7.2,
+        "9": 32.0,
+        "10": 11.0,
+        "11": 16.0,
+        "12": 11.0,
+        "13": 35.0,
+        "14": 32.0,
+        "15": 7.6
       }
     }
   ]
