@@ -1,6 +1,6 @@
 # DEAUVILLE — 17/12/2026
 
-9 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+9 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -73,20 +73,20 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE PENNEDEPIE
 
-*18h20 · plat · 2500 m · 10 partants · cotes de l'extraction*
+*18h20 · plat · 2500 m · 10 partants · cotes à T−29:39*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 10 | ZANINA | 4,2 | 4,93 | -14,9 % | L.ROUSSEL | 18/86/1/133 |
-| 1 | SORELINO | 4,9 | 5,00 | -1,9 % | L.PLOMMEE | 36/77/1/1384 |
-| 4 | STIR CRAZY | 7 | 8,08 | -13,4 % | M.GRANDIN | 3/177/213/1783 |
-| 5 | MICHEL | 9,7 | 11,32 | -14,3 % | A.MOLINS | 28/117/105/3694 |
-| 3 | ASALET | 9,9 | 11,11 | -10,9 % | D.SANTIAGO | 19/625/4169/2810 |
-| 7 | SYDNEY SUNSET | 12 | 14,89 | -19,4 % | J.CLAUDIC | 40/119/22/1787 |
-| 2 | IRON TRIUMPH | 13 | 16,36 | -20,5 % | T.PICCONE | 9/563/837/2938 |
-| 6 | MONTE CUPOLINO | 13 | 15,95 | -18,5 % | M.PROTTI | 29/6/1685/149 |
-| 8 | AL PASO | 13 | 15,27 | -14,9 % | P.BAZIRE | 57/23/22/91 |
-| 9 | CHIPRANA | 20 | 26,36 | -24,1 % | A.LEMAITRE | 10/108/130/117 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 1 | SORELINO | 5,2 | 4,9 | 6,38 | -18,5 % | L.PLOMMEE | 36/77/1/1384 |
+| 10 | ZANINA | 5,4 | 4,2 | 6,40 | -15,6 % | L.ROUSSEL | 18/86/1/133 |
+| 4 | STIR CRAZY | 7 | 7 | 8,09 | -13,4 % | M.GRANDIN | 3/177/213/1783 |
+| 6 | MONTE CUPOLINO | 7,8 | 13 | 9,17 | -14,9 % | M.PROTTI | 29/6/1685/149 |
+| 5 | MICHEL | 8,4 | 9,7 | 9,57 | -12,2 % | A.MOLINS | 28/117/105/3694 |
+| 9 | CHIPRANA | 10 | 20 | 12,26 | -18,5 % | A.LEMAITRE | 10/108/130/117 |
+| 3 | ASALET | 12 | 9,9 | 15,19 | -21,0 % | D.SANTIAGO | 19/625/4169/2810 |
+| 7 | SYDNEY SUNSET | 13 | 12 | 16,36 | -20,5 % | J.CLAUDIC | 40/119/22/1787 |
+| 2 | IRON TRIUMPH | 15 | 13 | 21,18 | -29,2 % | T.PICCONE | 9/563/837/2938 |
+| 8 | AL PASO | 17 | 13 | 20,87 | -18,6 % | P.BAZIRE | 57/23/22/91 |
 
 ### 5. PRIX DES PISTES
 
