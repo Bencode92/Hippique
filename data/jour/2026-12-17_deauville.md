@@ -1,6 +1,6 @@
 # DEAUVILLE — 17/12/2026
 
-9 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+9 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -90,23 +90,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DES PISTES
 
-*18h55 · plat · 2500 m · 13 partants · cotes de l'extraction*
+*18h55 · plat · 2500 m · 13 partants · cotes à T−29:59*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 10 | MAESTRO CHOP | 4 | 4,88 | -18,1 % | T.PICCONE | 9/261/6/1477 |
-| 8 | AMICIS | 7,2 | 8,11 | -11,3 % | H.LEBOUC | 22/116/2384/4017 |
-| 11 | ECLAIR DE VATI | 8,7 | 10,73 | -18,9 % | C.GROSBOIS | 26/116/606/2049 |
-| 2 | LUNATICOS | 9,3 | 11,60 | -19,8 % | L.POGGIONOVO | 75/145/380/5374 |
-| 14 | CRIN NOIR | 10 | 11,57 | -13,6 % | F.VALLE SKAR | 32/706/138/2173 |
-| 5 | NATH SHOW | 11 | 12,72 | -13,5 % | L.BOISSEAU | 37/147/40/1676 |
-| 12 | JOHNNY JANE | 11 | 13,86 | -20,6 % | S.JUST | 153/116/1783/124 |
-| 4 | L'ENNEMI | 13 | 13,82 | -5,9 % | A.LEMAITRE | 10/206/10/4549 |
-| 3 | WINGS OF FIRE | 16 | 20,98 | -23,7 % | A.BARON | 38/400/200/242 |
-| 1 | YES BOY | 20 | 20,74 | -3,6 % | L.PLOMMEE | 36/187/189/906 |
-| 9 | ARNAGA | 32 | 44,41 | -27,9 % | E.GAVARD | 385/772/128/4432 |
-| 6 | BELLE VICTORIA | 44 | 60,25 | -27,0 % | M.FLEURY | 126/328/1925/760 |
-| 7 | CLOUD MAN | 44 | 63,23 | -30,4 % | C.PACAUT | 44/385/139/1133 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 5 | NATH SHOW | 5,7 | 11 | 6,85 | -16,8 % | L.BOISSEAU | 37/147/40/1676 |
+| 8 | AMICIS | 5,7 | 7,2 | 6,85 | -16,8 % | H.LEBOUC | 22/116/2384/4017 |
+| 10 | MAESTRO CHOP | 6,2 | 4 | 7,19 | -13,8 % | T.PICCONE | 9/261/6/1477 |
+| 2 | LUNATICOS | 7,7 | 9,3 | 9,24 | -16,7 % | L.POGGIONOVO | 75/145/380/5374 |
+| 14 | CRIN NOIR | 8,1 | 10 | 9,00 | -10,0 % | F.VALLE SKAR | 32/706/138/2173 |
+| 11 | ECLAIR DE VATI | 10 | 8,7 | 12,56 | -20,4 % | C.GROSBOIS | 26/116/606/2049 |
+| 4 | L'ENNEMI | 12 | 13 | 12,52 | -4,1 % | A.LEMAITRE | 10/206/10/4549 |
+| 3 | WINGS OF FIRE | 14 | 16 | 17,83 | -21,5 % | A.BARON | 38/400/200/242 |
+| 12 | JOHNNY JANE | 26 | 11 | 41,15 | -36,8 % | S.JUST | 153/116/1783/124 |
+| 1 | YES BOY | 30 | 20 | 32,64 | -8,1 % | L.PLOMMEE | 36/187/189/906 |
+| 6 | BELLE VICTORIA | 40 | 44 | 53,95 | -25,9 % | M.FLEURY | 126/328/1925/760 |
+| 7 | CLOUD MAN | 51 | 44 | 73,84 | -30,9 % | C.PACAUT | 44/385/139/1133 |
+| 9 | ARNAGA | 60 | 32 | 96,61 | -37,9 % | E.GAVARD | 385/772/128/4432 |
 
 ### 6. PRIX DU HAUT GUE
 
