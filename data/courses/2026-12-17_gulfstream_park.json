@@ -1,7 +1,7 @@
 {
   "hippodrome": "GULFSTREAM PARK",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-17T15:44:32.772809",
+  "date_extraction": "2026-12-17T17:14:31.749108",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/17122026/R6",
   "courses": [
     {
@@ -31,7 +31,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 2.2,
+          "cote": 3.0,
           "cote_tendance": "",
           "cote_reference": 1.3
         },
@@ -54,7 +54,7 @@
           "nb_courses": 4,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 2.5,
+          "cote": 3.1,
           "cote_tendance": "",
           "cote_reference": 6.0
         },
@@ -77,7 +77,7 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 84.0,
+          "cote": 30.0,
           "cote_tendance": ""
         },
         {
@@ -99,7 +99,7 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 33.0,
+          "cote": 16.0,
           "cote_tendance": "",
           "cote_reference": 32.0
         },
@@ -122,7 +122,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 28.0,
+          "cote": 15.0,
           "cote_tendance": "",
           "cote_reference": 24.0
         },
@@ -145,7 +145,7 @@
           "nb_courses": 6,
           "nb_victoires": 0,
           "nb_places": 5,
-          "cote": 9.3,
+          "cote": 9.0,
           "cote_tendance": "",
           "cote_reference": 7.0
         },
@@ -168,7 +168,7 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 84.0,
+          "cote": 8.4,
           "cote_tendance": ""
         },
         {
@@ -195,6 +195,8 @@
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -205,29 +207,6 @@
       "distance": "1600m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "HIGH AMBITION H.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: HIGHLY MOTIVATED et ROXANNE ROX ON (TEMPLE CITY)",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261217/GPD/2/20261217-GPD-2-1.png",
-          "propriétaire": "JULIO MANUEL GARRIGA AND PRORACI",
-          "entraineur": "J F D'ANGELO",
-          "éleveurs": "",
-          "jockey": "L REYES",
-          "poids": "54.5 kg",
-          "gains": "3837500",
-          "musique": "1p2p6p5p3p",
-          "valeur": "54.5",
-          "equipement(s)": "",
-          "nb_courses": 5,
-          "nb_victoires": 1,
-          "nb_places": 3,
-          "cote": 14.0,
-          "cote_tendance": "",
-          "cote_reference": 16.0
-        },
         {
           "n°": "2",
           "cheval": "TY WEBB H.PU. 2 a.",
@@ -247,32 +226,9 @@
           "nb_courses": 2,
           "nb_victoires": 1,
           "nb_places": 1,
-          "cote": 13.0,
+          "cote": 7.9,
           "cote_tendance": "",
-          "cote_reference": 13.0
-        },
-        {
-          "n°": "3",
-          "cheval": "READY TO RAGE M.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: RAGING BULL et READY LOVE (MORE THAN READY)",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261217/GPD/2/20261217-GPD-2-3.png",
-          "propriétaire": "TROY JOHNSON, CHARLES LO, WENDEL",
-          "entraineur": "C A DAVID",
-          "éleveurs": "",
-          "jockey": "L SAEZ",
-          "poids": "54.5 kg",
-          "gains": "2732300",
-          "musique": "4p4p1p3p4p",
-          "valeur": "54.5",
-          "equipement(s)": "",
-          "nb_courses": 5,
-          "nb_victoires": 1,
-          "nb_places": 4,
-          "cote": 2.2,
-          "cote_tendance": "",
-          "cote_reference": 4.9
+          "cote_reference": 10.0
         },
         {
           "n°": "4",
@@ -293,7 +249,7 @@
           "nb_courses": 5,
           "nb_victoires": 1,
           "nb_places": 3,
-          "cote": 19.0,
+          "cote": 5.7,
           "cote_tendance": ""
         },
         {
@@ -315,9 +271,9 @@
           "nb_courses": 3,
           "nb_victoires": 1,
           "nb_places": 2,
-          "cote": 2.6,
+          "cote": 1.5,
           "cote_tendance": "",
-          "cote_reference": 1.3
+          "cote_reference": 1.1
         },
         {
           "n°": "6",
@@ -338,9 +294,9 @@
           "nb_courses": 3,
           "nb_victoires": 1,
           "nb_places": 2,
-          "cote": 19.0,
+          "cote": 11.0,
           "cote_tendance": "",
-          "cote_reference": 49.0
+          "cote_reference": 37.0
         },
         {
           "n°": "7",
@@ -361,12 +317,14 @@
           "nb_courses": 2,
           "nb_victoires": 1,
           "nb_places": 0,
-          "cote": 16.0,
+          "cote": 9.8,
           "cote_tendance": "",
-          "cote_reference": 24.0
+          "cote_reference": 18.0
         }
       ],
-      "typePiste": "HERBE",
+      "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -377,26 +335,6 @@
       "distance": "1200m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "LAWLER M.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: BREAKING LUCKY et MY LERLER (A. P. WARRIOR)",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261217/GPD/3/20261217-GPD-3-1.png",
-          "propriétaire": "JUST FOR FUN STABLE, INC. (RUBEN",
-          "entraineur": "R SIERRA",
-          "éleveurs": "",
-          "jockey": "J Z SANTANA",
-          "poids": "56 kg",
-          "gains": "7045000",
-          "musique": "7p6p6p(25)3p",
-          "valeur": "56.0",
-          "equipement(s)": "",
-          "nb_courses": 16,
-          "nb_victoires": 2,
-          "nb_places": 8
-        },
         {
           "n°": "2",
           "cheval": "P FOUR H.PU. 4 a.",
@@ -438,7 +376,9 @@
           "equipement(s)": "",
           "nb_courses": 14,
           "nb_victoires": 3,
-          "nb_places": 9
+          "nb_places": 9,
+          "cote": 37.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -528,31 +468,11 @@
           "cote": 37.0,
           "cote_tendance": "",
           "cote_reference": 32.0
-        },
-        {
-          "n°": "8",
-          "cheval": "NOBLE PRINCE H.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: KHOZAN et SKY GODDESS (SKY MESA)",
-          "corde": "(Corde:08)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261217/GPD/3/20261217-GPD-3-8.png",
-          "propriétaire": "BRUNO SCHICKEDANZ",
-          "entraineur": "S SANTORO",
-          "éleveurs": "",
-          "jockey": "P LOPEZ",
-          "poids": "56 kg",
-          "gains": "6319500",
-          "musique": "3p2p5p5p1p",
-          "valeur": "56.0",
-          "equipement(s)": "",
-          "nb_courses": 14,
-          "nb_victoires": 2,
-          "nb_places": 12,
-          "cote": 37.0,
-          "cote_tendance": ""
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -582,7 +502,7 @@
           "nb_courses": 4,
           "nb_victoires": 0,
           "nb_places": 3,
-          "cote": 42.0,
+          "cote": 44.0,
           "cote_tendance": ""
         },
         {
@@ -604,7 +524,7 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 1.1,
+          "cote": 1.2,
           "cote_tendance": "",
           "cote_reference": 1.1
         },
@@ -627,7 +547,7 @@
           "nb_courses": 5,
           "nb_victoires": 0,
           "nb_places": 4,
-          "cote": 42.0,
+          "cote": 14.0,
           "cote_tendance": ""
         },
         {
@@ -649,7 +569,7 @@
           "nb_courses": 10,
           "nb_victoires": 0,
           "nb_places": 7,
-          "cote": 16.0,
+          "cote": 17.0,
           "cote_tendance": "",
           "cote_reference": 21.0
         },
@@ -672,7 +592,7 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 3,
-          "cote": 10.0,
+          "cote": 8.9,
           "cote_tendance": ""
         },
         {
@@ -694,12 +614,14 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 21.0,
+          "cote": 22.0,
           "cote_tendance": "",
           "cote_reference": 32.0
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -729,7 +651,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 66.0,
+          "cote": 64.0,
           "cote_tendance": "",
           "cote_reference": 64.0
         },
@@ -778,28 +700,6 @@
           "cote": 16.0,
           "cote_tendance": "",
           "cote_reference": 16.0
-        },
-        {
-          "n°": "4",
-          "cheval": "STARSHIP CONTENDER F.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: HIGHLY MOTIVATED et CAJUN KID (LEMON DROP KID)",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261217/GPD/5/20261217-GPD-5-4.png",
-          "propriétaire": "STARSHIP STABLES (LAURENCE LEAVY",
-          "entraineur": "J F D'ANGELO",
-          "éleveurs": "",
-          "jockey": "J CASTELLANO",
-          "poids": "54.5 kg",
-          "gains": "2311500",
-          "musique": "5p2p2p5p",
-          "valeur": "54.5",
-          "equipement(s)": "",
-          "nb_courses": 4,
-          "nb_victoires": 0,
-          "nb_places": 4,
-          "cote": 33.0,
-          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -925,7 +825,9 @@
           "nb_places": 0
         }
       ],
-      "typePiste": "HERBE",
+      "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -975,7 +877,7 @@
           "nb_courses": 4,
           "nb_victoires": 1,
           "nb_places": 2,
-          "cote": 14.0,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 14.0
         },
@@ -1061,7 +963,7 @@
           "nb_courses": 5,
           "nb_victoires": 1,
           "nb_places": 3,
-          "cote": 31.0,
+          "cote": 32.0,
           "cote_tendance": "",
           "cote_reference": 31.0
         },
@@ -1104,12 +1006,14 @@
           "nb_courses": 8,
           "nb_victoires": 1,
           "nb_places": 6,
-          "cote": 63.0,
+          "cote": 64.0,
           "cote_tendance": "",
           "cote_reference": 63.0
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1159,7 +1063,7 @@
           "nb_courses": 10,
           "nb_victoires": 3,
           "nb_places": 6,
-          "cote": 15.0,
+          "cote": 16.0,
           "cote_tendance": "",
           "cote_reference": 15.0
         },
@@ -1202,7 +1106,7 @@
           "nb_courses": 17,
           "nb_victoires": 3,
           "nb_places": 6,
-          "cote": 34.0,
+          "cote": 35.0,
           "cote_tendance": "",
           "cote_reference": 33.0
         },
@@ -1239,7 +1143,7 @@
           "propriétaire": "APEX RACING GROUP",
           "entraineur": "N J TOMLINSON",
           "éleveurs": "",
-          "jockey": "S CAMACHO",
+          "jockey": "M J HUSBANDS",
           "poids": "55 kg",
           "gains": "11602000",
           "musique": "3p7p3p3p5p",
@@ -1248,7 +1152,7 @@
           "nb_courses": 15,
           "nb_victoires": 5,
           "nb_places": 8,
-          "cote": 22.0,
+          "cote": 23.0,
           "cote_tendance": "",
           "cote_reference": 22.0
         },
@@ -1273,7 +1177,9 @@
           "nb_places": 19
         }
       ],
-      "typePiste": "HERBE",
+      "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1303,7 +1209,7 @@
           "nb_courses": 7,
           "nb_victoires": 1,
           "nb_places": 6,
-          "cote": 5.7,
+          "cote": 5.3,
           "cote_tendance": ""
         },
         {
@@ -1325,7 +1231,7 @@
           "nb_courses": 1,
           "nb_victoires": 1,
           "nb_places": 0,
-          "cote": 24.0,
+          "cote": 25.0,
           "cote_tendance": "",
           "cote_reference": 16.0
         },
@@ -1348,9 +1254,9 @@
           "nb_courses": 5,
           "nb_victoires": 1,
           "nb_places": 3,
-          "cote": 5.1,
+          "cote": 5.3,
           "cote_tendance": "",
-          "cote_reference": 35.0
+          "cote_reference": 36.0
         },
         {
           "n°": "4",
@@ -1370,27 +1276,9 @@
           "equipement(s)": "",
           "nb_courses": 5,
           "nb_victoires": 1,
-          "nb_places": 4
-        },
-        {
-          "n°": "5",
-          "cheval": "AZTEC RAIN M.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: SHARP AZTECA et RAIN DANCE (THE FACTOR)",
-          "corde": "(Corde:05)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261217/GPD/8/20261217-GPD-8-5.png",
-          "propriétaire": "LIBERTYMERE RACING",
-          "entraineur": "N RAMSEY",
-          "éleveurs": "",
-          "jockey": "P LOPEZ",
-          "poids": "54.5 kg",
-          "gains": "1777500",
-          "musique": "1p8p",
-          "valeur": "54.5",
-          "equipement(s)": "",
-          "nb_courses": 2,
-          "nb_victoires": 1,
-          "nb_places": 0
+          "nb_places": 4,
+          "cote": 53.0,
+          "cote_tendance": ""
         },
         {
           "n°": "6",
@@ -1411,9 +1299,9 @@
           "nb_courses": 3,
           "nb_victoires": 1,
           "nb_places": 1,
-          "cote": 34.0,
+          "cote": 35.0,
           "cote_tendance": "",
-          "cote_reference": 23.0
+          "cote_reference": 24.0
         },
         {
           "n°": "7",
@@ -1440,6 +1328,8 @@
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1537,26 +1427,6 @@
           "nb_places": 23
         },
         {
-          "n°": "5",
-          "cheval": "RACHEL'S COACH H.PU. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: COACH BOB et RACHELS BELLE (PERFECT MANDATE)",
-          "corde": "(Corde:05)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261217/GPD/9/20261217-GPD-9-5.png",
-          "propriétaire": "21 RACING STABLES",
-          "entraineur": "C L PEREZ",
-          "éleveurs": "",
-          "jockey": "L REYES",
-          "poids": "56 kg",
-          "gains": "23410500",
-          "musique": "7p1p4p5p2p",
-          "valeur": "56.0",
-          "equipement(s)": "",
-          "nb_courses": 34,
-          "nb_victoires": 9,
-          "nb_places": 18
-        },
-        {
           "n°": "6",
           "cheval": "SWEN H.PU. 5 a.",
           "cheval_url": "",
@@ -1623,7 +1493,9 @@
           "nb_places": 9
         }
       ],
-      "typePiste": "HERBE",
+      "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     }
   ]
