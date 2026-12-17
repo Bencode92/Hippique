@@ -29,25 +29,25 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 2. PRIX DU PARC DES AIGLES
 
-*17h07 · plat · 2500 m · 15 partants · cotes à T−25:39*
+*17h07 · plat · 2500 m · 15 partants · cotes à T−21:39*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 8 | ZARTOP | 6,8 | 6,6 | 6,89 | -1,3 % | L.ROUSSEL | 18/81/74/434 |
-| 7 | BIALYSTOK | 9 | 8,7 | 10,28 | -12,4 % | S.PASQUIER | 20/213/168/4297 |
-| 15 | MAHJOUBA | 9,2 | 9,5 | 12,30 | -25,2 % | E.CORALLO | 59/100/421/303 |
-| 5 | MISS BRESIL DELF | 11 | 16 | 12,99 | -15,3 % | D.PROVOST 4e | 33/170/2163/393 |
-| 4 | FLAMBOYANTE | 12 | 15 | 13,16 | -8,8 % | T.BACHELOT | 16/277/1262/2490 |
-| 6 | SIN CITY | 12 | 12 | 15,72 | -23,7 % | J.MOUTARD | 42/96/21/361 |
-| 11 | LE GARDOLOT | 12 | 10 | 16,85 | -28,8 % | A.MOLINS | 28/544/1247/1907 |
-| 13 | LOOK OF CECCA | 14 | 10 | 16,45 | -14,9 % | F.VALLE SKAR | 32/142/647/1025 |
-| 12 | LOU MARINA | 15 | 15 | 18,66 | -19,6 % | C.GROSBOIS | 26/116/2078/4329 |
-| 2 | IN THE ARMY NOW | 18 | 16 | 21,13 | -14,8 % | L.BOISSEAU | 37/147/233/1951 |
-| 3 | CATHERINE'S GIFT | 18 | 28 | 23,07 | -22,0 % | A.LEMAITRE | 10/42/57/1559 |
-| 9 | ZODD | 18 | 13 | 24,15 | -25,5 % | M.GRANDIN | 3/167/41/1947 |
-| 10 | ANNA MANDARA | 18 | 17 | 23,74 | -24,2 % | J.GUILLOCHON | 61/420/930/971 |
-| 1 | LOUIS DEUX | 20 | 28 | 26,08 | -23,3 % | H.LEBOUC | 22/298/8/1578 |
-| 14 | ZILCOVER | 22 | 23 | 29,11 | -24,4 % | H.TABET | 201/452/–/1293 |
+| 8 | ZARTOP | 6,8 | 6,6 | 6,93 | -1,9 % | L.ROUSSEL | 18/81/74/434 |
+| 7 | BIALYSTOK | 8 | 8,7 | 9,02 | -11,3 % | S.PASQUIER | 20/213/168/4297 |
+| 4 | FLAMBOYANTE | 10 | 15 | 10,72 | -6,7 % | T.BACHELOT | 16/277/1262/2490 |
+| 15 | MAHJOUBA | 10 | 9,5 | 13,66 | -26,8 % | E.CORALLO | 59/100/421/303 |
+| 6 | SIN CITY | 11 | 12 | 14,28 | -23,0 % | J.MOUTARD | 42/96/21/361 |
+| 5 | MISS BRESIL DELF | 12 | 16 | 14,47 | -17,1 % | D.PROVOST 4e | 33/170/2163/393 |
+| 13 | LOOK OF CECCA | 13 | 10 | 15,18 | -14,4 % | F.VALLE SKAR | 32/142/647/1025 |
+| 11 | LE GARDOLOT | 14 | 10 | 20,34 | -31,2 % | A.MOLINS | 28/544/1247/1907 |
+| 12 | LOU MARINA | 14 | 15 | 17,32 | -19,2 % | C.GROSBOIS | 26/116/2078/4329 |
+| 2 | IN THE ARMY NOW | 17 | 16 | 19,90 | -14,6 % | L.BOISSEAU | 37/147/233/1951 |
+| 3 | CATHERINE'S GIFT | 18 | 28 | 23,21 | -22,4 % | A.LEMAITRE | 10/42/57/1559 |
+| 9 | ZODD | 20 | 13 | 27,46 | -27,2 % | M.GRANDIN | 3/167/41/1947 |
+| 10 | ANNA MANDARA | 20 | 17 | 26,99 | -25,9 % | J.GUILLOCHON | 61/420/930/971 |
+| 1 | LOUIS DEUX | 21 | 28 | 27,76 | -24,4 % | H.LEBOUC | 22/298/8/1578 |
+| 14 | ZILCOVER | 24 | 23 | 32,36 | -25,8 % | H.TABET | 201/452/–/1293 |
 
 ### 3. PRIX DES CANTERS
 
