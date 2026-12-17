@@ -12,14 +12,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | CONFIDENCEFROM MOM | 1,3 | T GAFFALIONE | –/–/–/– |
-| 2 | GIDDYUPLILMOMMA | 5,4 | P LOPEZ | –/–/–/– |
-| 6 | GRANT ME PEACE | 7,1 | J OCASIO | –/–/–/– |
-| 5 | NIC'S AND NAT'S | 25 | R ROJAS | –/–/–/– |
+| 1 | CONFIDENCEFROM MOM | 2,2 | T GAFFALIONE | –/–/–/– |
+| 2 | GIDDYUPLILMOMMA | 2,5 | P LOPEZ | –/–/–/– |
+| 6 | GRANT ME PEACE | 9,3 | J OCASIO | –/–/–/– |
+| 8 | MY SWEET BELLE | 10 | J SANTOS | 245/–/–/– |
+| 5 | NIC'S AND NAT'S | 28 | R ROJAS | –/–/–/– |
 | 4 | ST MARGARET'S BAY | 33 | J E MORELOS | –/–/–/– |
-| 3 | BEAUTIFUL TAPDANCE | – | J E FELIX | –/–/–/– |
-| 7 | POSITANO PRINCESS | – | N JUAREZ | –/–/–/– |
-| 8 | MY SWEET BELLE | – | J SANTOS | 245/–/–/– |
+| 3 | BEAUTIFUL TAPDANCE | 84 | J E FELIX | –/–/–/– |
+| 7 | POSITANO PRINCESS | 84 | N JUAREZ | –/–/–/– |
 
 ### 2. STARTER OPTIONAL CLAIMING 1600
 
@@ -27,13 +27,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | FULL TANK | 1,7 | T GAFFALIONE | –/–/–/– |
-| 3 | READY TO RAGE | 5,1 | L SAEZ | –/–/–/– |
-| 2 | TY WEBB | 8,9 | J E MORELOS | –/–/–/– |
-| 1 | HIGH AMBITION | 9,6 | L REYES | –/–/–/– |
-| 7 | AUTHENTIC QUALITY | 11 | R HUGHES | –/–/–/– |
-| 6 | MR. HETTY | 12 | J SANTOS | 245/–/–/– |
-| 4 | ASTROGEM | – | Y TORRES | –/–/–/– |
+| 3 | READY TO RAGE | 2,2 | L SAEZ | –/–/–/– |
+| 5 | FULL TANK | 2,6 | T GAFFALIONE | –/–/–/– |
+| 2 | TY WEBB | 13 | J E MORELOS | –/–/–/– |
+| 1 | HIGH AMBITION | 14 | L REYES | –/–/–/– |
+| 7 | AUTHENTIC QUALITY | 16 | R HUGHES | –/–/–/– |
+| 4 | ASTROGEM | 19 | Y TORRES | –/–/–/– |
+| 6 | MR. HETTY | 19 | J SANTOS | 245/–/–/– |
 
 ### 3. CLAIMING 1200
 
@@ -42,13 +42,13 @@
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
 | 4 | COSSATOT | 1,1 | J E MORELOS |
-| 2 | P FOUR | 15 | M A VASQUEZ |
-| 6 | RODHAN | 32 | L SAEZ |
-| 7 | ADIOS MATE | 32 | L REYES |
+| 2 | P FOUR | 17 | M A VASQUEZ |
+| 6 | RODHAN | 37 | L SAEZ |
+| 7 | ADIOS MATE | 37 | L REYES |
+| 8 | NOBLE PRINCE | 37 | P LOPEZ |
 | 1 | LAWLER | – | J Z SANTANA |
 | 3 | EL OREJON | – | D A HERRERA |
 | 5 | LOBO GO | – | H FIGUEROA |
-| 8 | NOBLE PRINCE | – | P LOPEZ |
 
 ### 4. MAIDEN SPECIAL WEIGHT 1700
 
@@ -72,8 +72,8 @@
 | 5 | GIN GINS FIREWORK | 1,1 | P LOPEZ |
 | 2 | BUTTER B GOOD | 15 | T GAFFALIONE |
 | 3 | NO HAY MOON | 16 | J OCASIO |
-| 1 | COME ON DUDE | 64 | D A HERRERA |
-| 4 | STARSHIP CONTENDER | – | J CASTELLANO |
+| 4 | STARSHIP CONTENDER | 33 | J CASTELLANO |
+| 1 | COME ON DUDE | 66 | D A HERRERA |
 | 6 | PATRONA OF OSIRIS | – | M MENESES |
 | 7 | BAMA JAMMA | – | L SAEZ |
 | 8 | STARSHIP DIPLOMAT | – | D CARRASCO |
@@ -115,11 +115,11 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 7 | TWEED | 1,1 | M MENESES |
-| 2 | CODE THREE | 16 | J E MORELOS |
-| 6 | MITTS | 23 | D A HERRERA |
-| 3 | ROAD TO MIDNIGHT | 35 | T GAFFALIONE |
-| 1 | OLYMPIC DREAMER | – | L SAEZ |
+| 7 | TWEED | 1,4 | M MENESES |
+| 3 | ROAD TO MIDNIGHT | 5,1 | T GAFFALIONE |
+| 1 | OLYMPIC DREAMER | 5,7 | L SAEZ |
+| 2 | CODE THREE | 24 | J E MORELOS |
+| 6 | MITTS | 34 | D A HERRERA |
 | 4 | TILOU | – | M A VASQUEZ |
 | 5 | AZTEC RAIN | – | P LOPEZ |
 
