@@ -28,18 +28,18 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 2. PRIX DU MERLERAULT
 
-*16h38 · plat · 1300 m · 8 partants · cotes à T−24:49*
+*16h38 · plat · 1300 m · 8 partants · cotes à T−20:49*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 6 | FOREIGN MINISTER | 2,2 | 2,3 | 2,37 | -7,0 % | M.PROTTI | 29/6/303/425 |
-| 2 | CARAMAN | 6,1 | 5,8 | 7,03 | -13,2 % | A.ORANI | 5/11/143/18 |
-| 7 | DRYAS | 6,4 | 7,8 | 7,57 | -15,4 % | H.LEBOUC | 22/149/67/3210 |
-| 3 | STORM RUN | 6,7 | 5,7 | 7,65 | -12,4 % | A.MADAMET | 12/82/1235/21 |
-| 5 | HOMBRE VERTICAL | 11 | 11 | 13,06 | -15,7 % | C.LECOEUVRE | 13/85/4124/– |
-| 4 | TOLOMEIH | 14 | 11 | 17,31 | -19,1 % | M.GRANDIN | 3/56/28/235 |
-| 1 | LAMEGO | 15 | 15 | 21,05 | -28,7 % | E.VERHESTRAETEN | 50/13/3237/68 |
-| 8 | VLATY'LEZ | 79 | 135 | 134,23 | -41,1 % | M.Z .SAHEBJAN | 240/715/1609/5043 |
+| 6 | FOREIGN MINISTER | 2,3 | 2,3 | 2,45 | -6,1 % | M.PROTTI | 29/6/303/425 |
+| 2 | CARAMAN | 5,7 | 5,8 | 6,48 | -12,1 % | A.ORANI | 5/11/143/18 |
+| 3 | STORM RUN | 6,4 | 5,7 | 7,23 | -11,5 % | A.MADAMET | 12/82/1235/21 |
+| 7 | DRYAS | 6,7 | 7,8 | 7,62 | -12,1 % | H.LEBOUC | 22/149/67/3210 |
+| 5 | HOMBRE VERTICAL | 11 | 11 | 13,00 | -15,4 % | C.LECOEUVRE | 13/85/4124/– |
+| 4 | TOLOMEIH | 13 | 11 | 15,81 | -17,8 % | M.GRANDIN | 3/56/28/235 |
+| 1 | LAMEGO | 15 | 15 | 20,96 | -28,4 % | E.VERHESTRAETEN | 50/13/3237/68 |
+| 8 | VLATY'LEZ | 87 | 135 | 147,80 | -41,1 % | M.Z .SAHEBJAN | 240/715/1609/5043 |
 
 ### 3. PRIX DE LA PLACIERE
 
