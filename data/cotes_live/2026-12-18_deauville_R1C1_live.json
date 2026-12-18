@@ -2,28 +2,28 @@
   "course": "PRIX BILL WILLIAMSON",
   "numero": 1,
   "reunion": 1,
-  "heure_depart": 1797606240000,
+  "heure_depart": 1797606300000,
   "distance": 1500,
-  "scraped_at": "2026-12-18T15:50:31.259215+01:00",
-  "minutes_avant_depart": 13,
+  "scraped_at": "2026-12-18T15:54:31.981937+01:00",
+  "minutes_avant_depart": 10,
   "participants": [
     {
       "numPmu": 1,
       "nom": "IT'S PISTACHIO",
-      "cote_live": 4.3,
+      "cote_live": 4.0,
       "cote_reference": 4.8,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797605414000
+      "timestamp_cote": 1797605656000
     },
     {
       "numPmu": 2,
       "nom": "SKY DREAM",
-      "cote_live": 8.7,
+      "cote_live": 9.1,
       "cote_reference": 7.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797605414000
+      "timestamp_cote": 1797605656000
     },
     {
       "numPmu": 3,
@@ -32,52 +32,52 @@
       "cote_reference": 6.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797605414000
+      "timestamp_cote": 1797605656000
     },
     {
       "numPmu": 4,
       "nom": "DORADO",
-      "cote_live": 12.0,
+      "cote_live": 11.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797605414000
+      "timestamp_cote": 1797605656000
     },
     {
       "numPmu": 5,
       "nom": "GARIGA",
-      "cote_live": 10.0,
+      "cote_live": 12.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797605414000
+      "timestamp_cote": 1797605656000
     },
     {
       "numPmu": 6,
       "nom": "ZODIACO",
-      "cote_live": 5.5,
+      "cote_live": 5.9,
       "cote_reference": 4.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797605414000
+      "timestamp_cote": 1797605656000
     },
     {
       "numPmu": 7,
       "nom": "SILA MIA",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797605414000
+      "timestamp_cote": 1797605656000
     },
     {
       "numPmu": 8,
       "nom": "ZARWALYAH",
-      "cote_live": 19.0,
+      "cote_live": 17.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797605414000
+      "timestamp_cote": 1797605656000
     },
     {
       "numPmu": 9,
@@ -86,16 +86,16 @@
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797605414000
+      "timestamp_cote": 1797605656000
     },
     {
       "numPmu": 10,
       "nom": "ORYA",
-      "cote_live": 15.0,
+      "cote_live": 13.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797605414000
+      "timestamp_cote": 1797605656000
     },
     {
       "numPmu": 11,
@@ -104,7 +104,7 @@
       "cote_reference": 41.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797605414000
+      "timestamp_cote": 1797605656000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -174,6 +174,23 @@
         "8": 19.0,
         "9": 35.0,
         "10": 15.0,
+        "11": 29.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-18T15:54:31.981937+01:00",
+      "minutes_avant_depart": 10.469878733333333,
+      "cotes": {
+        "1": 4.0,
+        "2": 9.1,
+        "3": 6.2,
+        "4": 11.0,
+        "5": 12.0,
+        "6": 5.9,
+        "7": 11.0,
+        "8": 17.0,
+        "9": 35.0,
+        "10": 13.0,
         "11": 29.0
       }
     }
