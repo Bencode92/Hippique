@@ -1,6 +1,6 @@
 # DEAUVILLE — 18/12/2026
 
-8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 7 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -128,25 +128,25 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DE SAINT-COME-DU-MONT
 
-*19h33 · plat · 1900 m · 15 partants · cotes de l'extraction*
+*19h33 · plat · 1900 m · 15 partants · cotes à T−29:41*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 8 | SAINT LAURENT | 4,6 | 5,40 | -14,8 % | M.GRANDIN | 3/105/4/205 |
-| 3 | INTRIGUING | 5,3 | 5,47 | -3,2 % | A.ORANI | 5/4/46/102 |
-| 15 | PARISA | 6,1 | 7,10 | -14,1 % | C.BELMONT | 146/258/34/1098 |
-| 5 | COUNTRY CLUB | 10 | 12,10 | -17,4 % | J.MOUTARD | 42/82/1350/162 |
-| 2 | CHARLESTON DANCER | 11 | 11,58 | -5,0 % | M.FAVRIAUX | 54/152/2369/4054 |
-| 4 | DANAFLO | 13 | 15,37 | -15,4 % | D.PROVOST | 33/265/1249/– |
-| 13 | ANDUGAL | 15 | 19,87 | -24,5 % | T.BACHELOT | 16/49/662/3710 |
-| 6 | LADIES DAY | 17 | 21,97 | -22,6 % | M.JUSTUM | 87/359/914/762 |
-| 9 | MANGAS | 19 | 23,90 | -20,5 % | M.VELON | 27/121/4143/727 |
-| 7 | NOCTURNE BLOU | 29 | 38,76 | -25,2 % | M.WALDHAUSER | 45/49/988/559 |
-| 10 | SPARKS OF LOVE | 32 | 39,43 | -18,8 % | L.BOISSEAU | 37/48/20/62 |
-| 1 | SFUSATO | 34 | 46,31 | -26,6 % | F.VERON | 25/42/101/799 |
-| 16 | VOGUE A L'AME | 43 | 60,06 | -28,4 % | C.CARBONI | 111/152/199/1823 |
-| 14 | DEUX DE COUPE | 50 | 70,85 | -29,4 % | E.GAVARD | 385/772/45/4432 |
-| 12 | EVEROSE | 139 | 219,16 | -36,6 % | C.PACAUT | 44/105/3429/205 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 8 | SAINT LAURENT | 2 | 4,6 | 1,95 | **+2,6 %** | M.GRANDIN | 3/105/4/205 |
+| 3 | INTRIGUING | 6,3 | 5,3 | 6,37 | -1,1 % | A.ORANI | 5/4/46/102 |
+| 15 | PARISA | 9,1 | 6,1 | 11,30 | -19,5 % | C.BELMONT | 146/258/34/1098 |
+| 2 | CHARLESTON DANCER | 17 | 11 | 20,98 | -19,0 % | M.FAVRIAUX | 54/152/2369/4054 |
+| 5 | COUNTRY CLUB | 19 | 10 | 26,82 | -29,2 % | J.MOUTARD | 42/82/1350/162 |
+| 4 | DANAFLO | 23 | 13 | 31,14 | -26,1 % | D.PROVOST | 33/265/1249/– |
+| 10 | SPARKS OF LOVE | 26 | 32 | 31,19 | -16,6 % | L.BOISSEAU | 37/48/20/62 |
+| 6 | LADIES DAY | 30 | 17 | 42,14 | -28,8 % | M.JUSTUM | 87/359/914/762 |
+| 13 | ANDUGAL | 30 | 15 | 42,14 | -28,8 % | T.BACHELOT | 16/49/662/3710 |
+| 9 | MANGAS | 31 | 19 | 45,83 | -32,4 % | M.VELON | 27/121/4143/727 |
+| 12 | EVEROSE | 37 | 139 | 54,72 | -32,4 % | C.PACAUT | 44/105/3429/205 |
+| 7 | NOCTURNE BLOU | 44 | 29 | 67,66 | -35,0 % | M.WALDHAUSER | 45/49/988/559 |
+| 16 | VOGUE A L'AME | 45 | 43 | 63,09 | -28,7 % | C.CARBONI | 111/152/199/1823 |
+| 1 | SFUSATO | 51 | 34 | 68,93 | -26,0 % | F.VERON | 25/42/101/799 |
+| 14 | DEUX DE COUPE | 119 | 50 | 191,90 | -38,0 % | E.GAVARD | 385/772/45/4432 |
 
 ### 8. PRIX DE SAINTE-MERE-EGLISE
 
