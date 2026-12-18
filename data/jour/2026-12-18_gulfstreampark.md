@@ -13,12 +13,12 @@
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
 | 1 | MAHOVLICH | 1,1 | J E MORELOS | –/–/–/– |
-| 2 | MARILYN'S MATE | 14 | P LOPEZ | –/–/–/– |
-| 9 | SIMO AT THE BIG A | 61 | D A HERRERA | –/–/–/– |
-| 3 | MY PAL RONNY B | – | E PEREZ | –/–/–/– |
-| 4 | TOO BAD | – | M A VASQUEZ | –/–/–/– |
+| 2 | MARILYN'S MATE | 15 | P LOPEZ | –/–/–/– |
+| 3 | MY PAL RONNY B | 34 | E PEREZ | –/–/–/– |
+| 4 | TOO BAD | 34 | M A VASQUEZ | –/–/–/– |
+| 6 | TACITAP | 34 | J TORREALBA | –/–/–/– |
+| 9 | SIMO AT THE BIG A | 68 | D A HERRERA | –/–/–/– |
 | 5 | WORDSOFINSPIRATION | – | J SANTOS | 245/–/–/– |
-| 6 | TACITAP | – | J TORREALBA | –/–/–/– |
 | 7 | CHING CHING | – | J E FELIX | –/–/–/– |
 | 8 | MR. KHOZAN | – | J OCASIO | –/–/–/– |
 | 10 | HOLY COW | – | M MENESES | –/–/–/– |
@@ -60,11 +60,11 @@
 |--:|:--|--:|:--|
 | 4 | MUSICAL DESIGN | 1,1 | M A VASQUEZ |
 | 2 | MISPRINT | 15 | P LOPEZ |
-| 5 | AMANDE | 32 | L REYES |
-| 6 | TAKE CHARGE BOO | 32 | J M RIOS |
-| 3 | FIRE ON THE WIRE | 65 | D A HERRERA |
+| 5 | AMANDE | 33 | L REYES |
+| 6 | TAKE CHARGE BOO | 33 | J M RIOS |
+| 7 | WINDRUSH | 33 | S CAMACHO, JR. |
+| 3 | FIRE ON THE WIRE | 66 | D A HERRERA |
 | 1 | FREE TO ROAM | – | M MENESES |
-| 7 | WINDRUSH | – | S CAMACHO, JR. |
 
 ### 5. MAIDEN OPTIONAL CLAIMING 1600
 
@@ -94,7 +94,7 @@
 | 6 | FLETCH'S ROCKETTE | 1,2 | J ALVARADO | –/–/–/– |
 | 5 | ISLA GRANDE | 4,5 | J CASTELLANO | –/–/–/898 |
 | 2 | MILITIA | 12 | D A HERRERA | –/–/–/– |
-| 4 | LOVE LIKE LUCY | 45 | M J HUSBANDS | –/–/–/– |
+| 4 | LOVE LIKE LUCY | 22 | M J HUSBANDS | –/–/–/– |
 | 1 | TWIZZLE | – | U CASIQUE | –/–/–/– |
 | 3 | MISS T BOBO | – | P LOPEZ | –/–/–/– |
 
