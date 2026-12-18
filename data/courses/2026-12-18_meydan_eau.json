@@ -1,7 +1,7 @@
 {
   "hippodrome": "MEYDAN (E.A.U)",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-18T01:20:08.643044",
+  "date_extraction": "2026-12-18T13:13:36.859732",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/18122026/R5",
   "courses": [
     {
@@ -30,7 +30,10 @@
           "equipement(s)": "",
           "nb_courses": 11,
           "nb_victoires": 6,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 3.0,
+          "cote_tendance": "",
+          "cote_reference": 2.1
         },
         {
           "n°": "2",
@@ -50,7 +53,10 @@
           "equipement(s)": "",
           "nb_courses": 15,
           "nb_victoires": 7,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 6.7,
+          "cote_tendance": "",
+          "cote_reference": 7.2
         },
         {
           "n°": "3",
@@ -70,7 +76,10 @@
           "equipement(s)": "",
           "nb_courses": 13,
           "nb_victoires": 4,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 34.0,
+          "cote_tendance": "",
+          "cote_reference": 24.0
         },
         {
           "n°": "4",
@@ -90,7 +99,10 @@
           "equipement(s)": "",
           "nb_courses": 23,
           "nb_victoires": 5,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 29.0,
+          "cote_tendance": "",
+          "cote_reference": 21.0
         },
         {
           "n°": "5",
@@ -110,7 +122,10 @@
           "equipement(s)": "",
           "nb_courses": 17,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 14.0,
+          "cote_tendance": "",
+          "cote_reference": 12.0
         },
         {
           "n°": "6",
@@ -130,7 +145,10 @@
           "equipement(s)": "",
           "nb_courses": 29,
           "nb_victoires": 7,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 12.0
         },
         {
           "n°": "7",
@@ -150,7 +168,10 @@
           "equipement(s)": "",
           "nb_courses": 7,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 6.8,
+          "cote_tendance": "",
+          "cote_reference": 37.0
         },
         {
           "n°": "8",
@@ -190,7 +211,10 @@
           "equipement(s)": "",
           "nb_courses": 32,
           "nb_victoires": 8,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 102.0,
+          "cote_tendance": "",
+          "cote_reference": 74.0
         },
         {
           "n°": "10",
@@ -210,7 +234,10 @@
           "equipement(s)": "",
           "nb_courses": 23,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 20.0,
+          "cote_tendance": "",
+          "cote_reference": 18.0
         },
         {
           "n°": "11",
@@ -250,7 +277,10 @@
           "equipement(s)": "",
           "nb_courses": 17,
           "nb_victoires": 3,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 22.0,
+          "cote_tendance": "",
+          "cote_reference": 16.0
         },
         {
           "n°": "13",
@@ -270,7 +300,10 @@
           "equipement(s)": "",
           "nb_courses": 24,
           "nb_victoires": 4,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 102.0,
+          "cote_tendance": "",
+          "cote_reference": 74.0
         },
         {
           "n°": "14",
@@ -290,7 +323,10 @@
           "equipement(s)": "",
           "nb_courses": 7,
           "nb_victoires": 1,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 102.0,
+          "cote_tendance": "",
+          "cote_reference": 74.0
         },
         {
           "n°": "15",
@@ -310,9 +346,15 @@
           "equipement(s)": "",
           "nb_courses": 11,
           "nb_victoires": 4,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 5.6,
+          "cote_tendance": "",
+          "cote_reference": 9.2
         }
       ],
+      "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -341,7 +383,10 @@
           "equipement(s)": "",
           "nb_courses": 10,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 5.0,
+          "cote_tendance": "",
+          "cote_reference": 5.1
         },
         {
           "n°": "2",
@@ -361,7 +406,10 @@
           "equipement(s)": "",
           "nb_courses": 14,
           "nb_victoires": 3,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 11.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0
         },
         {
           "n°": "3",
@@ -381,7 +429,10 @@
           "equipement(s)": "A",
           "nb_courses": 13,
           "nb_victoires": 3,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 16.0,
+          "cote_tendance": "",
+          "cote_reference": 14.0
         },
         {
           "n°": "4",
@@ -401,7 +452,10 @@
           "equipement(s)": "",
           "nb_courses": 18,
           "nb_victoires": 4,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 17.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0
         },
         {
           "n°": "5",
@@ -421,7 +475,10 @@
           "equipement(s)": "",
           "nb_courses": 42,
           "nb_victoires": 6,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 20.0
         },
         {
           "n°": "6",
@@ -441,7 +498,10 @@
           "equipement(s)": "A",
           "nb_courses": 10,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 17.0,
+          "cote_tendance": "",
+          "cote_reference": 20.0
         },
         {
           "n°": "7",
@@ -461,7 +521,10 @@
           "equipement(s)": "",
           "nb_courses": 14,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 9.4,
+          "cote_tendance": "",
+          "cote_reference": 8.4
         },
         {
           "n°": "8",
@@ -481,7 +544,10 @@
           "equipement(s)": "",
           "nb_courses": 41,
           "nb_victoires": 6,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 2.0,
+          "cote_tendance": "",
+          "cote_reference": 1.8
         },
         {
           "n°": "9",
@@ -504,6 +570,9 @@
           "nb_places": 5
         }
       ],
+      "typePiste": "HERBE",
+      "terrain": "Bon",
+      "penetrometre": "3,0",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -532,7 +601,10 @@
           "equipement(s)": "",
           "nb_courses": 3,
           "nb_victoires": 1,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 1.8,
+          "cote_tendance": "",
+          "cote_reference": 1.9
         },
         {
           "n°": "2",
@@ -552,7 +624,10 @@
           "equipement(s)": "",
           "nb_courses": 1,
           "nb_victoires": 1,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 4.9,
+          "cote_tendance": "",
+          "cote_reference": 4.6
         },
         {
           "n°": "3",
@@ -572,7 +647,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 51.0,
+          "cote_tendance": "",
+          "cote_reference": 47.0
         },
         {
           "n°": "4",
@@ -592,7 +670,10 @@
           "equipement(s)": "",
           "nb_courses": 1,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 8.5,
+          "cote_tendance": "",
+          "cote_reference": 7.9
         },
         {
           "n°": "5",
@@ -612,27 +693,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
-        },
-        {
-          "n°": "6",
-          "cheval": "FLIGHT VISION F.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: FLIGHTLINE et SHOW ME THE GOLD (MEDAGLIA D'ORO)",
-          "corde": "(Corde:05)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261218/DUB/3/20261218-DUB-3-6.png",
-          "propriétaire": "SH JUMA BIN DALMOOK AL MAKTOUM",
-          "entraineur": "AHMAD BIN HARMASH",
-          "éleveurs": "",
-          "jockey": "RAY DAWSON",
-          "poids": "55.5 kg",
-          "gains": "",
-          "musique": "7p",
-          "valeur": "55.5",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 4.6,
+          "cote_tendance": "",
+          "cote_reference": 4.3
         },
         {
           "n°": "7",
@@ -652,7 +716,10 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 25.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0
         },
         {
           "n°": "8",
@@ -715,6 +782,9 @@
           "nb_places": 0
         }
       ],
+      "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -743,7 +813,10 @@
           "equipement(s)": "",
           "nb_courses": 32,
           "nb_victoires": 10,
-          "nb_places": 10
+          "nb_places": 10,
+          "cote": 3.6,
+          "cote_tendance": "",
+          "cote_reference": 3.7
         },
         {
           "n°": "2",
@@ -763,7 +836,10 @@
           "equipement(s)": "",
           "nb_courses": 22,
           "nb_victoires": 6,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 4.9,
+          "cote_tendance": "",
+          "cote_reference": 4.8
         },
         {
           "n°": "3",
@@ -783,7 +859,10 @@
           "equipement(s)": "",
           "nb_courses": 8,
           "nb_victoires": 4,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 4.2,
+          "cote_tendance": "",
+          "cote_reference": 4.1
         },
         {
           "n°": "4",
@@ -803,7 +882,10 @@
           "equipement(s)": "",
           "nb_courses": 64,
           "nb_victoires": 13,
-          "nb_places": 13
+          "nb_places": 13,
+          "cote": 5.6,
+          "cote_tendance": "",
+          "cote_reference": 5.6
         },
         {
           "n°": "5",
@@ -843,7 +925,10 @@
           "equipement(s)": "",
           "nb_courses": 26,
           "nb_victoires": 6,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 28.0,
+          "cote_tendance": "",
+          "cote_reference": 28.0
         },
         {
           "n°": "7",
@@ -883,7 +968,10 @@
           "equipement(s)": "",
           "nb_courses": 24,
           "nb_victoires": 6,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 7.5,
+          "cote_tendance": "",
+          "cote_reference": 7.5
         },
         {
           "n°": "9",
@@ -903,7 +991,10 @@
           "equipement(s)": "",
           "nb_courses": 9,
           "nb_victoires": 1,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 13.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0
         },
         {
           "n°": "10",
@@ -924,28 +1015,11 @@
           "nb_courses": 34,
           "nb_victoires": 4,
           "nb_places": 4
-        },
-        {
-          "n°": "11",
-          "cheval": "DESPERATE HERO H.PU. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: CAPTAIN GERRARD et EL CHE (WINKER WATSON)",
-          "corde": "(Corde:11)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261218/DUB/4/20261218-DUB-4-11.png",
-          "propriétaire": "SH HAMDAN BIN MOHAMMED AL MAKTOU",
-          "entraineur": "SALEM BIN GHADAYER",
-          "éleveurs": "",
-          "jockey": "BERNARDO PINHEIRO",
-          "poids": "57 kg",
-          "gains": "99471100",
-          "musique": "1p8p1p7p7p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 37,
-          "nb_victoires": 8,
-          "nb_places": 8
         }
       ],
+      "typePiste": "HERBE",
+      "terrain": "Bon",
+      "penetrometre": "3,0",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -974,7 +1048,10 @@
           "equipement(s)": "",
           "nb_courses": 20,
           "nb_victoires": 4,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 21.0,
+          "cote_tendance": "",
+          "cote_reference": 59.0
         },
         {
           "n°": "2",
@@ -994,7 +1071,10 @@
           "equipement(s)": "",
           "nb_courses": 14,
           "nb_victoires": 4,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 15.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0
         },
         {
           "n°": "3",
@@ -1014,7 +1094,9 @@
           "equipement(s)": "",
           "nb_courses": 10,
           "nb_victoires": 4,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 32.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -1034,7 +1116,10 @@
           "equipement(s)": "",
           "nb_courses": 16,
           "nb_victoires": 3,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 2.3,
+          "cote_tendance": "",
+          "cote_reference": 2.1
         },
         {
           "n°": "5",
@@ -1074,7 +1159,10 @@
           "equipement(s)": "A",
           "nb_courses": 15,
           "nb_victoires": 6,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 9.2,
+          "cote_tendance": "",
+          "cote_reference": 8.4
         },
         {
           "n°": "7",
@@ -1094,7 +1182,10 @@
           "equipement(s)": "",
           "nb_courses": 18,
           "nb_victoires": 5,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 2.6,
+          "cote_tendance": "",
+          "cote_reference": 2.6
         },
         {
           "n°": "8",
@@ -1134,7 +1225,10 @@
           "equipement(s)": "A",
           "nb_courses": 18,
           "nb_victoires": 3,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 32.0,
+          "cote_tendance": "",
+          "cote_reference": 29.0
         },
         {
           "n°": "10",
@@ -1154,9 +1248,15 @@
           "equipement(s)": "",
           "nb_courses": 7,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 16.0,
+          "cote_tendance": "",
+          "cote_reference": 14.0
         }
       ],
+      "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1185,7 +1285,10 @@
           "equipement(s)": "",
           "nb_courses": 10,
           "nb_victoires": 6,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 2.2,
+          "cote_tendance": "",
+          "cote_reference": 2.2
         },
         {
           "n°": "2",
@@ -1205,7 +1308,10 @@
           "equipement(s)": "",
           "nb_courses": 34,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 18.0
         },
         {
           "n°": "3",
@@ -1225,7 +1331,10 @@
           "equipement(s)": "",
           "nb_courses": 28,
           "nb_victoires": 7,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 19.0,
+          "cote_tendance": "",
+          "cote_reference": 19.0
         },
         {
           "n°": "4",
@@ -1245,7 +1354,10 @@
           "equipement(s)": "",
           "nb_courses": 24,
           "nb_victoires": 3,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 4.9,
+          "cote_tendance": "",
+          "cote_reference": 4.9
         },
         {
           "n°": "5",
@@ -1285,7 +1397,10 @@
           "equipement(s)": "",
           "nb_courses": 21,
           "nb_victoires": 5,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 39.0,
+          "cote_tendance": "",
+          "cote_reference": 39.0
         },
         {
           "n°": "7",
@@ -1305,7 +1420,10 @@
           "equipement(s)": "",
           "nb_courses": 4,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 9.9,
+          "cote_tendance": "",
+          "cote_reference": 9.9
         },
         {
           "n°": "8",
@@ -1325,9 +1443,15 @@
           "equipement(s)": "",
           "nb_courses": 24,
           "nb_victoires": 6,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 3.7,
+          "cote_tendance": "",
+          "cote_reference": 3.7
         }
       ],
+      "typePiste": "HERBE",
+      "terrain": "Bon",
+      "penetrometre": "3,0",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1356,27 +1480,10 @@
           "equipement(s)": "",
           "nb_courses": 14,
           "nb_victoires": 7,
-          "nb_places": 7
-        },
-        {
-          "n°": "2",
-          "cheval": "COMMISSIONER KING H.PU. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: COMMISSIONER et EK HASEENA (SONGANDAPRAYER)",
-          "corde": "(Corde:06)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261218/DUB/7/20261218-DUB-7-2.png",
-          "propriétaire": "FAISAL MOHAMMED A. ALQAHTANI",
-          "entraineur": "BHUPAT SEEMAR",
-          "éleveurs": "",
-          "jockey": "OISIN MURPHY",
-          "poids": "57 kg",
-          "gains": "574895100",
-          "musique": "2p1p2p(25)2p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 13,
-          "nb_victoires": 6,
-          "nb_places": 6
+          "nb_places": 7,
+          "cote": 2.6,
+          "cote_tendance": "",
+          "cote_reference": 2.6
         },
         {
           "n°": "3",
@@ -1396,7 +1503,10 @@
           "equipement(s)": "",
           "nb_courses": 15,
           "nb_victoires": 5,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 14.0,
+          "cote_tendance": "",
+          "cote_reference": 14.0
         },
         {
           "n°": "4",
@@ -1416,7 +1526,10 @@
           "equipement(s)": "",
           "nb_courses": 15,
           "nb_victoires": 5,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 2.9,
+          "cote_tendance": "",
+          "cote_reference": 2.9
         },
         {
           "n°": "5",
@@ -1436,7 +1549,10 @@
           "equipement(s)": "",
           "nb_courses": 9,
           "nb_victoires": 3,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 6.8,
+          "cote_tendance": "",
+          "cote_reference": 6.8
         },
         {
           "n°": "6",
@@ -1456,7 +1572,10 @@
           "equipement(s)": "",
           "nb_courses": 5,
           "nb_victoires": 1,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 14.0,
+          "cote_tendance": "",
+          "cote_reference": 14.0
         },
         {
           "n°": "7",
@@ -1476,7 +1595,10 @@
           "equipement(s)": "",
           "nb_courses": 15,
           "nb_victoires": 4,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 6.8,
+          "cote_tendance": "",
+          "cote_reference": 6.8
         },
         {
           "n°": "8",
@@ -1519,6 +1641,9 @@
           "nb_places": 5
         }
       ],
+      "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1567,7 +1692,10 @@
           "equipement(s)": "",
           "nb_courses": 12,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 5.8,
+          "cote_tendance": "",
+          "cote_reference": 5.8
         },
         {
           "n°": "3",
@@ -1607,7 +1735,10 @@
           "equipement(s)": "A",
           "nb_courses": 17,
           "nb_victoires": 6,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 3.5,
+          "cote_tendance": "",
+          "cote_reference": 3.5
         },
         {
           "n°": "5",
@@ -1627,7 +1758,10 @@
           "equipement(s)": "",
           "nb_courses": 11,
           "nb_victoires": 1,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 24.0,
+          "cote_tendance": "",
+          "cote_reference": 24.0
         },
         {
           "n°": "6",
@@ -1647,7 +1781,10 @@
           "equipement(s)": "",
           "nb_courses": 30,
           "nb_victoires": 3,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 4.1,
+          "cote_tendance": "",
+          "cote_reference": 4.1
         },
         {
           "n°": "7",
@@ -1667,7 +1804,10 @@
           "equipement(s)": "",
           "nb_courses": 7,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 6.2,
+          "cote_tendance": "",
+          "cote_reference": 6.2
         },
         {
           "n°": "8",
@@ -1687,7 +1827,10 @@
           "equipement(s)": "",
           "nb_courses": 47,
           "nb_victoires": 12,
-          "nb_places": 12
+          "nb_places": 12,
+          "cote": 6.2,
+          "cote_tendance": "",
+          "cote_reference": 6.2
         },
         {
           "n°": "9",
@@ -1747,9 +1890,15 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 12.0
         }
       ],
+      "typePiste": "HERBE",
+      "terrain": "Bon",
+      "penetrometre": "3,0",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1798,7 +1947,10 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 3.2,
+          "cote_tendance": "",
+          "cote_reference": 2.8
         },
         {
           "n°": "3",
@@ -1838,7 +1990,10 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 4.2,
+          "cote_tendance": "",
+          "cote_reference": 3.8
         },
         {
           "n°": "5",
@@ -1890,7 +2045,7 @@
           "propriétaire": "BAKHTIYAR BAYZAKOV",
           "entraineur": "EDUARD AKHMOLDIN",
           "éleveurs": "",
-          "jockey": "SULTAN PSHIZOV",
+          "jockey": "MELISSA IORIO",
           "poids": "57 kg",
           "gains": "",
           "musique": "2p",
@@ -1918,7 +2073,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 17.0,
+          "cote_tendance": "",
+          "cote_reference": 15.0
         },
         {
           "n°": "9",
@@ -1938,7 +2096,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 2.1,
+          "cote_tendance": "",
+          "cote_reference": 2.5
         },
         {
           "n°": "10",
@@ -1958,7 +2119,10 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 17.0,
+          "cote_tendance": "",
+          "cote_reference": 15.0
         },
         {
           "n°": "11",
@@ -1977,26 +2141,6 @@
           "valeur": "57.0",
           "equipement(s)": "",
           "nb_courses": 3,
-          "nb_victoires": 0,
-          "nb_places": 0
-        },
-        {
-          "n°": "12",
-          "cheval": "STORMY WINTER H.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: DARK ANGEL et TAMZARA (DUBAWI)",
-          "corde": "(Corde:12)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261218/DUB/9/20261218-DUB-9-12.png",
-          "propriétaire": "GODOLPHIN",
-          "entraineur": "SAEED BIN SUROOR",
-          "éleveurs": "",
-          "jockey": "BILLY LOUGHNANE",
-          "poids": "57 kg",
-          "gains": "1137700",
-          "musique": "0p2p5p5p4p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 5,
           "nb_victoires": 0,
           "nb_places": 0
         },
@@ -2021,6 +2165,9 @@
           "nb_places": 0
         }
       ],
+      "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     }
   ]
