@@ -4,80 +4,80 @@
   "reunion": 2,
   "heure_depart": 1797596700000,
   "distance": 4000,
-  "scraped_at": "2026-12-18T12:57:03.293482+01:00",
-  "minutes_avant_depart": 28,
+  "scraped_at": "2026-12-18T13:01:42.405738+01:00",
+  "minutes_avant_depart": 23,
   "participants": [
     {
       "numPmu": 1,
       "nom": "THE MUST",
-      "cote_live": 7.9,
+      "cote_live": 8.6,
       "cote_reference": 7.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797595014000
+      "timestamp_cote": 1797595278000
     },
     {
       "numPmu": 2,
       "nom": "LADY DI LA COLMINE",
-      "cote_live": 18.0,
+      "cote_live": 17.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797595014000
+      "timestamp_cote": 1797595278000
     },
     {
       "numPmu": 3,
       "nom": "LINDA SLIDE",
-      "cote_live": 14.0,
+      "cote_live": 15.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797595014000
+      "timestamp_cote": 1797595278000
     },
     {
       "numPmu": 4,
       "nom": "KACOU",
-      "cote_live": 2.6,
+      "cote_live": 3.0,
       "cote_reference": 2.5,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797595014000
+      "timestamp_cote": 1797595278000
     },
     {
       "numPmu": 5,
       "nom": "LERIKA",
-      "cote_live": 6.4,
+      "cote_live": 6.7,
       "cote_reference": 6.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797595014000
+      "timestamp_cote": 1797595278000
     },
     {
       "numPmu": 6,
       "nom": "HALITE",
-      "cote_live": 13.0,
+      "cote_live": 15.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797595014000
+      "timestamp_cote": 1797595278000
     },
     {
       "numPmu": 7,
       "nom": "TOUGH TIMES",
-      "cote_live": 13.0,
+      "cote_live": 8.2,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797595014000
+      "timestamp_cote": 1797595278000
     },
     {
       "numPmu": 9,
       "nom": "NOVA SCOTIA",
-      "cote_live": 8.8,
+      "cote_live": 7.3,
       "cote_reference": 9.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797595014000
+      "timestamp_cote": 1797595278000
     },
     {
       "numPmu": 10,
@@ -86,7 +86,7 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797595014000
+      "timestamp_cote": 1797595278000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -103,6 +103,21 @@
         "6": 13.0,
         "7": 13.0,
         "9": 8.8,
+        "10": 10.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-18T13:01:42.405738+01:00",
+      "minutes_avant_depart": 23.301867633333334,
+      "cotes": {
+        "1": 8.6,
+        "2": 17.0,
+        "3": 15.0,
+        "4": 3.0,
+        "5": 6.7,
+        "6": 15.0,
+        "7": 8.2,
+        "9": 7.3,
         "10": 10.0
       }
     }
