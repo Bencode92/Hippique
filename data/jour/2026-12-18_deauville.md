@@ -61,26 +61,26 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE BOURGEAUVILLE
 
-*17h48 · plat · 1400 m · 16 partants · cotes à T−8:42*
+*17h48 · plat · 1400 m · 16 partants · cotes à T−5:22*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 14 | APAX | 4,4 | 6,5 | 4,06 | **+8,3 %** | M.VELON | 27/52/95/512 |
-| 6 | CIEL DE PARIS | 6,4 | 5,2 | 8,02 | -20,2 % | T.BACHELOT | 16/17/22/291 |
-| 15 | SHIAWASE | 10 | 12 | 11,60 | -13,8 % | F.VERON | 25/124/78/1214 |
-| 5 | SIR DAVID | 11 | 12 | 15,19 | -27,6 % | A.MOLINS | 28/42/3/– |
-| 4 | ALPARSLAN | 13 | 15 | 14,43 | -9,9 % | M.GRANDIN | 3/178/428/414 |
-| 3 | MEHMIST | 14 | 17 | 17,21 | -18,7 % | D.SANTIAGO | 19/207/13/1147 |
-| 7 | MISTER SKETCH | 14 | 8,8 | 14,42 | -2,9 % | A.ORANI | 5/140/3813/3207 |
-| 11 | CROWDFUNDING | 14 | 12 | 17,21 | -18,7 % | H.BOUTIN | 17/33/73/21 |
-| 13 | DURYTHME | 16 | 11 | 18,42 | -13,1 % | A.LEMAITRE | 10/10/105/1365 |
-| 2 | WAZIERS | 18 | 17 | 21,66 | -16,9 % | L.PLOMMEE | 36/49/383/2120 |
-| 1 | KOHAKOU | 25 | 39 | 32,79 | -23,8 % | N.M..LOPES DUARTE | 62/381/3/417 |
-| 12 | BACKES | 27 | 28 | 32,09 | -15,9 % | A.MADAMET | 12/227/–/4334 |
-| 9 | DISTOR | 29 | 22 | 39,85 | -27,2 % | C.CARBONI | 111/163/3212/2072 |
-| 8 | LORD BERTIE | 34 | 29 | 45,62 | -25,5 % | S.PASQUIER | 20/96/54/3623 |
-| 10 | RASCAL RECKNELL | 43 | 36 | 59,16 | -27,3 % | G.MEURY | 73/42/254/223 |
-| 16 | FORZA BELLA | 66 | 106 | 89,19 | -26,0 % | E.GAVARD | 385/772/1139/4432 |
+| 14 | APAX | 4,7 | 6,5 | 4,31 | **+9,0 %** | M.VELON | 27/52/95/512 |
+| 6 | CIEL DE PARIS | 5,8 | 5,2 | 7,09 | -18,2 % | T.BACHELOT | 16/17/22/291 |
+| 15 | SHIAWASE | 8 | 12 | 8,15 | -1,9 % | F.VERON | 25/124/78/1214 |
+| 5 | SIR DAVID | 13 | 12 | 17,51 | -25,8 % | A.MOLINS | 28/42/3/– |
+| 3 | MEHMIST | 14 | 17 | 17,05 | -17,9 % | D.SANTIAGO | 19/207/13/1147 |
+| 4 | ALPARSLAN | 14 | 15 | 15,58 | -10,1 % | M.GRANDIN | 3/178/428/414 |
+| 11 | CROWDFUNDING | 14 | 12 | 17,05 | -17,9 % | H.BOUTIN | 17/33/73/21 |
+| 7 | MISTER SKETCH | 15 | 8,8 | 15,47 | -3,0 % | A.ORANI | 5/140/3813/3207 |
+| 13 | DURYTHME | 16 | 11 | 18,25 | -12,3 % | A.LEMAITRE | 10/10/105/1365 |
+| 2 | WAZIERS | 19 | 17 | 22,84 | -16,8 % | L.PLOMMEE | 36/49/383/2120 |
+| 1 | KOHAKOU | 22 | 39 | 28,06 | -21,6 % | N.M..LOPES DUARTE | 62/381/3/417 |
+| 12 | BACKES | 27 | 28 | 31,79 | -15,1 % | A.MADAMET | 12/227/–/4334 |
+| 9 | DISTOR | 35 | 22 | 53,54 | -34,6 % | C.CARBONI | 111/163/3212/2072 |
+| 8 | LORD BERTIE | 37 | 29 | 47,37 | -21,9 % | S.PASQUIER | 20/96/54/3623 |
+| 10 | RASCAL RECKNELL | 50 | 36 | 69,10 | -27,6 % | G.MEURY | 73/42/254/223 |
+| 16 | FORZA BELLA | 82 | 106 | 110,94 | -26,1 % | E.GAVARD | 385/772/1139/4432 |
 
 ### 5. PRIX DE SAINT-SAUVEUR-LE-VICOMTE
 
