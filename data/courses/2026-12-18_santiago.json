@@ -1,7 +1,7 @@
 {
   "hippodrome": "SANTIAGO",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-18T15:30:28.245312",
+  "date_extraction": "2026-12-18T17:02:10.616251",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/18122026/R7",
   "courses": [
     {
@@ -31,7 +31,7 @@
           "nb_courses": 16,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 9.0,
+          "cote": 17.0,
           "cote_tendance": "",
           "cote_reference": 7.3
         },
@@ -54,7 +54,7 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 2.1,
+          "cote": 1.2,
           "cote_tendance": "",
           "cote_reference": 1.7
         },
@@ -97,7 +97,7 @@
           "nb_courses": 14,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 2.2,
+          "cote": 4.4,
           "cote_tendance": "",
           "cote_reference": 3.6
         },
@@ -200,7 +200,7 @@
           "nb_courses": 12,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 9.0,
+          "cote": 17.0,
           "cote_tendance": "",
           "cote_reference": 7.3
         },
@@ -226,6 +226,8 @@
         }
       ],
       "typePiste": "HERBE",
+      "terrain": "Bon",
+      "penetrometre": "3,0",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -275,7 +277,7 @@
           "nb_courses": 64,
           "nb_victoires": 6,
           "nb_places": 26,
-          "cote": 1.9,
+          "cote": 1.4,
           "cote_tendance": "",
           "cote_reference": 1.6
         },
@@ -318,9 +320,9 @@
           "nb_courses": 21,
           "nb_victoires": 6,
           "nb_places": 9,
-          "cote": 6.9,
+          "cote": 8.0,
           "cote_tendance": "",
-          "cote_reference": 12.0
+          "cote_reference": 11.0
         },
         {
           "n°": "5",
@@ -361,9 +363,9 @@
           "nb_courses": 13,
           "nb_victoires": 4,
           "nb_places": 5,
-          "cote": 2.7,
+          "cote": 3.2,
           "cote_tendance": "",
-          "cote_reference": 2.4
+          "cote_reference": 2.3
         },
         {
           "n°": "7",
@@ -384,32 +386,11 @@
           "nb_courses": 114,
           "nb_victoires": 10,
           "nb_places": 36
-        },
-        {
-          "n°": "8",
-          "cheval": "TAP LUCKY H.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: LOOKIN AT LUCKY et UNICA SALIDA (TAPIT)",
-          "corde": "(Corde:08)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261218/S88/2/20261218-S88-2-8.png",
-          "propriétaire": "FORTUNA",
-          "entraineur": "HERNAN EDUARDO ULLOA PEREZ",
-          "éleveurs": "",
-          "jockey": "JOAQUIN ALEJANDRO HERRERA OLIVAR",
-          "poids": "59 kg",
-          "gains": "1572390000",
-          "musique": "1p1p3p1p6p",
-          "valeur": "59.0",
-          "equipement(s)": "",
-          "nb_courses": 18,
-          "nb_victoires": 5,
-          "nb_places": 7,
-          "cote": 9.2,
-          "cote_tendance": "",
-          "cote_reference": 24.0
         }
       ],
       "typePiste": "HERBE",
+      "terrain": "Bon",
+      "penetrometre": "3,0",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -577,6 +558,8 @@
         }
       ],
       "typePiste": "HERBE",
+      "terrain": "Bon",
+      "penetrometre": "3,0",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -866,6 +849,8 @@
         }
       ],
       "typePiste": "HERBE",
+      "terrain": "Bon",
+      "penetrometre": "3,0",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -1067,6 +1052,8 @@
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -1268,6 +1255,8 @@
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     },
     {
@@ -1575,6 +1564,8 @@
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     }
   ]
