@@ -43,21 +43,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX DE LA PLACIERE
 
-*17h13 · plat · 1300 m · 11 partants · cotes à T−20:29*
+*17h13 · plat · 1300 m · 11 partants · cotes à T−16:29*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
 | 7 | PATH OF THE STAR | 4,4 | 5,3 | 5,43 | -19,0 % | A.MADAMET | 12/25/41/106 |
-| 10 | VERITE VRAI | 4,6 | 4,6 | 4,97 | -7,5 % | J.CLAUDIC | 40/92/366/3173 |
-| 6 | HARMONY IN BLUE | 6 | 4,7 | 6,84 | -12,3 % | A.HAMELIN | 23/93/491/5 |
-| 5 | OLYMPIQUE | 7,8 | 6,5 | 9,44 | -17,4 % | A.LEMAITRE | 10/42/2201/1444 |
-| 1 | MAGNA GRACE | 11 | 17 | 14,14 | -22,2 % | E.VERHESTRAETEN | 50/13/3207/68 |
+| 10 | VERITE VRAI | 4,8 | 4,6 | 5,21 | -7,9 % | J.CLAUDIC | 40/92/366/3173 |
+| 6 | HARMONY IN BLUE | 6,6 | 4,7 | 7,63 | -13,6 % | A.HAMELIN | 23/93/491/5 |
+| 5 | OLYMPIQUE | 7,9 | 6,5 | 9,59 | -17,6 % | A.LEMAITRE | 10/42/2201/1444 |
+| 1 | MAGNA GRACE | 10 | 17 | 11,59 | -13,7 % | E.VERHESTRAETEN | 50/13/3207/68 |
+| 4 | LATISANAH | 13 | 24 | 15,75 | -17,5 % | D.PROVOST | 33/56/28/594 |
 | 11 | TOUNGE | 14 | 31 | 17,17 | -18,5 % | T.TRULLIER | 24/77/7/16 |
 | 2 | YAFTABELLA | 15 | 8,3 | 19,46 | -22,9 % | M.PIEN | 155/332/1139/585 |
-| 4 | LATISANAH | 15 | 24 | 18,61 | -19,4 % | D.PROVOST | 33/56/28/594 |
-| 9 | CHICA LATINA | 17 | 12 | 25,32 | -32,9 % | M.PROTTI | 29/6/165/218 |
-| 3 | FLAMING ROSE | 25 | 43 | 33,60 | -25,6 % | F.VERON | 25/563/397/5287 |
-| 8 | AUTRICHE | 40 | 62 | 61,25 | -34,7 % | X.BERGERON | 71/805/1117/4945 |
+| 9 | CHICA LATINA | 16 | 12 | 23,58 | -32,1 % | M.PROTTI | 29/6/165/218 |
+| 3 | FLAMING ROSE | 23 | 43 | 30,54 | -24,7 % | F.VERON | 25/563/397/5287 |
+| 8 | AUTRICHE | 41 | 62 | 62,95 | -34,9 % | X.BERGERON | 71/805/1117/4945 |
 
 ### 4. PRIX DE BOURGEAUVILLE
 

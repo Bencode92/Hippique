@@ -4,17 +4,17 @@
   "reunion": 1,
   "heure_depart": 1797610380000,
   "distance": 1300,
-  "scraped_at": "2026-12-18T16:52:31.281021+01:00",
-  "minutes_avant_depart": 20,
+  "scraped_at": "2026-12-18T16:56:31.279451+01:00",
+  "minutes_avant_depart": 16,
   "participants": [
     {
       "numPmu": 1,
       "nom": "MAGNA GRACE",
-      "cote_live": 11.0,
+      "cote_live": 10.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797609127000
+      "timestamp_cote": 1797609369000
     },
     {
       "numPmu": 2,
@@ -23,43 +23,43 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797609127000
+      "timestamp_cote": 1797609369000
     },
     {
       "numPmu": 3,
       "nom": "FLAMING ROSE",
-      "cote_live": 25.0,
+      "cote_live": 23.0,
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797609127000
+      "timestamp_cote": 1797609369000
     },
     {
       "numPmu": 4,
       "nom": "LATISANAH",
-      "cote_live": 15.0,
+      "cote_live": 13.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797609127000
+      "timestamp_cote": 1797609369000
     },
     {
       "numPmu": 5,
       "nom": "OLYMPIQUE",
-      "cote_live": 7.8,
+      "cote_live": 7.9,
       "cote_reference": 7.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797609127000
+      "timestamp_cote": 1797609369000
     },
     {
       "numPmu": 6,
       "nom": "HARMONY IN BLUE",
-      "cote_live": 6.0,
+      "cote_live": 6.6,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797609127000
+      "timestamp_cote": 1797609369000
     },
     {
       "numPmu": 7,
@@ -68,34 +68,34 @@
       "cote_reference": 5.7,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797609127000
+      "timestamp_cote": 1797609369000
     },
     {
       "numPmu": 8,
       "nom": "AUTRICHE",
-      "cote_live": 40.0,
+      "cote_live": 41.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797609127000
+      "timestamp_cote": 1797609369000
     },
     {
       "numPmu": 9,
       "nom": "CHICA LATINA",
-      "cote_live": 17.0,
+      "cote_live": 16.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797609127000
+      "timestamp_cote": 1797609369000
     },
     {
       "numPmu": 10,
       "nom": "VERITE VRAI",
-      "cote_live": 4.6,
+      "cote_live": 4.8,
       "cote_reference": 4.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797609127000
+      "timestamp_cote": 1797609369000
     },
     {
       "numPmu": 11,
@@ -104,7 +104,7 @@
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797609127000
+      "timestamp_cote": 1797609369000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -157,6 +157,23 @@
         "8": 40.0,
         "9": 17.0,
         "10": 4.6,
+        "11": 14.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-18T16:56:31.279451+01:00",
+      "minutes_avant_depart": 16.482143483333335,
+      "cotes": {
+        "1": 10.0,
+        "2": 15.0,
+        "3": 23.0,
+        "4": 13.0,
+        "5": 7.9,
+        "6": 6.6,
+        "7": 4.4,
+        "8": 41.0,
+        "9": 16.0,
+        "10": 4.8,
         "11": 14.0
       }
     }
