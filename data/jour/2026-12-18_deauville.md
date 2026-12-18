@@ -1,6 +1,6 @@
 # DEAUVILLE — 18/12/2026
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -10,21 +10,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX BILL WILLIAMSON
 
-*16h03 · plat · 1500 m · 11 partants · cotes de l'extraction*
+*16h03 · plat · 1500 m · 11 partants · cotes à T−25:08*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 6 | ZODIACO | 4,5 | 5,36 | -16,1 % | M.PROTTI | 29/32/254/341 |
-| 1 | IT'S PISTACHIO | 5,2 | 5,58 | -6,8 % | W.LEVESQUE | 88/11/20/10 |
-| 3 | FEELGOOD | 5,9 | 7,13 | -17,3 % | A.VILCHIEN | 98/41/184/853 |
-| 2 | SKY DREAM | 7,8 | 9,24 | -15,6 % | L.PLOMMEE | 36/19/34/2759 |
-| 5 | GARIGA | 10 | 12,36 | -19,1 % | C.CARBONI | 111/85/86/1839 |
-| 10 | ORYA | 10 | 12,12 | -17,5 % | B.LABATE | 106/612/90/108 |
-| 4 | DORADO | 14 | 18,35 | -23,7 % | G.MEURY | 73/73/163/3534 |
-| 7 | SILA MIA | 15 | 19,90 | -24,6 % | T.BREBION | 84/59/784/921 |
-| 8 | ZARWALYAH | 22 | 29,64 | -25,8 % | M.CALBRIX | 105/56/56/594 |
-| 9 | RUN VICTORIA | 24 | 32,76 | -26,7 % | G.SEIGNEUL | 172/81/89/188 |
-| 11 | STENI | 42 | 64,40 | -34,8 % | E.SOLINAS | 129/23/120/120 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 6 | ZODIACO | 4,7 | 4,5 | 5,60 | -16,0 % | M.PROTTI | 29/32/254/341 |
+| 1 | IT'S PISTACHIO | 4,9 | 5,2 | 5,40 | -9,3 % | W.LEVESQUE | 88/11/20/10 |
+| 3 | FEELGOOD | 6,4 | 5,9 | 7,78 | -17,8 % | A.VILCHIEN | 98/41/184/853 |
+| 2 | SKY DREAM | 7,4 | 7,8 | 8,63 | -14,3 % | L.PLOMMEE | 36/19/34/2759 |
+| 5 | GARIGA | 10 | 10 | 12,28 | -18,5 % | C.CARBONI | 111/85/86/1839 |
+| 10 | ORYA | 12 | 10 | 14,91 | -19,5 % | B.LABATE | 106/612/90/108 |
+| 4 | DORADO | 13 | 14 | 16,71 | -22,2 % | G.MEURY | 73/73/163/3534 |
+| 7 | SILA MIA | 15 | 15 | 19,77 | -24,1 % | T.BREBION | 84/59/784/921 |
+| 8 | ZARWALYAH | 19 | 22 | 26,04 | -27,0 % | M.CALBRIX | 105/56/56/594 |
+| 9 | RUN VICTORIA | 26 | 24 | 35,66 | -27,1 % | G.SEIGNEUL | 172/81/89/188 |
+| 11 | STENI | 35 | 42 | 47,63 | -26,5 % | E.SOLINAS | 129/23/120/120 |
 
 ### 2. PRIX DU MERLERAULT
 
