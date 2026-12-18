@@ -84,24 +84,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DE SAINT-SAUVEUR-LE-VICOMTE
 
-*18h23 · plat · 1900 m · 14 partants · cotes à T−13:02*
+*18h23 · plat · 1900 m · 14 partants · cotes à T−8:22*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 7 | HEY JO | 5,3 | 8,4 | 6,18 | -14,2 % | J.CLAUDIC | 40/92/1311/1866 |
-| 5 | BACHEROVKA | 6 | 7,1 | 6,24 | -3,9 % | A.MADAMET | 12/163/13/1164 |
-| 4 | PARVAGE | 8,7 | 7,7 | 9,55 | -8,9 % | D.PROVOST | 33/9/76/1037 |
-| 3 | INGEBORG | 11 | 9,3 | 14,68 | -25,1 % | H.BOUTIN | 17/47/265/432 |
-| 10 | DREAMFORFUTURE | 12 | 11 | 12,72 | -5,6 % | A.HAMELIN | 23/419/979/2493 |
-| 12 | FRANCQUEVILLE | 13 | 11 | 15,95 | -18,5 % | M.VELON | 27/9/14/123 |
-| 2 | BABADOO | 15 | 20 | 18,03 | -16,8 % | M.GRANDIN | 3/41/3/467 |
-| 9 | ESPARTINAS | 15 | 11 | 20,22 | -25,8 % | L.BOISSEAU | 37/92/533/1794 |
-| 8 | STRATOVULCANO | 16 | 12 | 18,56 | -13,8 % | J.MOUTARD | 42/22/3316/166 |
-| 6 | THE TINKER | 18 | 20 | 21,27 | -15,4 % | S.PASQUIER | 20/84/1132/– |
-| 11 | MERVEILLE | 19 | 16 | 23,73 | -19,9 % | T.BACHELOT | 16/170/10/4961 |
-| 14 | PERCEVAL | 19 | 17 | 24,83 | -23,5 % | M.PROTTI | 29/6/120/611 |
-| 1 | MACKAYA | 24 | 20 | 34,05 | -29,5 % | C.LECOEUVRE | 13/85/139/928 |
-| 15 | LACALAS | 29 | 29 | 38,50 | -24,7 % | A.LEMAITRE | 10/126/43/965 |
+| 5 | BACHEROVKA | 5,2 | 7,1 | 5,27 | -1,4 % | A.MADAMET | 12/163/13/1164 |
+| 7 | HEY JO | 7,1 | 8,4 | 8,80 | -19,3 % | J.CLAUDIC | 40/92/1311/1866 |
+| 4 | PARVAGE | 9,2 | 7,7 | 11,15 | -17,5 % | D.PROVOST | 33/9/76/1037 |
+| 3 | INGEBORG | 9,6 | 9,3 | 12,54 | -23,4 % | H.BOUTIN | 17/47/265/432 |
+| 8 | STRATOVULCANO | 12 | 12 | 13,93 | -13,9 % | J.MOUTARD | 42/22/3316/166 |
+| 12 | FRANCQUEVILLE | 13 | 11 | 16,00 | -18,7 % | M.VELON | 27/9/14/123 |
+| 2 | BABADOO | 14 | 20 | 16,69 | -16,1 % | M.GRANDIN | 3/41/3/467 |
+| 10 | DREAMFORFUTURE | 14 | 11 | 16,68 | -16,1 % | A.HAMELIN | 23/419/979/2493 |
+| 14 | PERCEVAL | 14 | 17 | 18,26 | -23,3 % | M.PROTTI | 29/6/120/611 |
+| 11 | MERVEILLE | 17 | 16 | 20,92 | -18,8 % | T.BACHELOT | 16/170/10/4961 |
+| 1 | MACKAYA | 20 | 20 | 25,26 | -20,8 % | C.LECOEUVRE | 13/85/139/928 |
+| 9 | ESPARTINAS | 20 | 11 | 28,37 | -29,5 % | L.BOISSEAU | 37/92/533/1794 |
+| 6 | THE TINKER | 21 | 20 | 25,49 | -17,6 % | S.PASQUIER | 20/84/1132/– |
+| 15 | LACALAS | 33 | 29 | 44,66 | -26,1 % | A.LEMAITRE | 10/126/43/965 |
 
 ### 6. PRIX DE SAINTE-MARIE DU MONT
 
