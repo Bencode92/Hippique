@@ -4,80 +4,80 @@
   "reunion": 1,
   "heure_depart": 1797608340000,
   "distance": 1300,
-  "scraped_at": "2026-12-18T16:35:51.509796+01:00",
-  "minutes_avant_depart": 3,
+  "scraped_at": "2026-12-18T16:38:31.245045+01:00",
+  "minutes_avant_depart": 0,
   "participants": [
     {
       "numPmu": 1,
       "nom": "LAMEGO",
-      "cote_live": 13.0,
+      "cote_live": 12.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797608145000
+      "timestamp_cote": 1797608301000
     },
     {
       "numPmu": 2,
       "nom": "CARAMAN",
-      "cote_live": 5.6,
+      "cote_live": 4.7,
       "cote_reference": 6.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797608145000
+      "timestamp_cote": 1797608301000
     },
     {
       "numPmu": 3,
       "nom": "STORM RUN",
-      "cote_live": 4.9,
+      "cote_live": 4.8,
       "cote_reference": 6.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797608145000
+      "timestamp_cote": 1797608301000
     },
     {
       "numPmu": 4,
       "nom": "TOLOMEIH",
-      "cote_live": 20.0,
+      "cote_live": 21.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797608145000
+      "timestamp_cote": 1797608301000
     },
     {
       "numPmu": 5,
       "nom": "HOMBRE VERTICAL",
-      "cote_live": 22.0,
+      "cote_live": 21.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797608145000
+      "timestamp_cote": 1797608301000
     },
     {
       "numPmu": 6,
       "nom": "FOREIGN MINISTER",
-      "cote_live": 4.3,
+      "cote_live": 4.2,
       "cote_reference": 2.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797608145000
+      "timestamp_cote": 1797608301000
     },
     {
       "numPmu": 7,
       "nom": "DRYAS",
-      "cote_live": 2.8,
+      "cote_live": 3.3,
       "cote_reference": 7.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797608145000
+      "timestamp_cote": 1797608301000
     },
     {
       "numPmu": 8,
       "nom": "VLATY'LEZ",
-      "cote_live": 84.0,
+      "cote_live": 94.0,
       "cote_reference": 83.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797608145000
+      "timestamp_cote": 1797608301000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -234,6 +234,62 @@
         "6": 4.3,
         "7": 2.8,
         "8": 84.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-18T16:36:31.273904+01:00",
+      "minutes_avant_depart": 2.4822113333333333,
+      "cotes": {
+        "1": 13.0,
+        "2": 5.7,
+        "3": 4.8,
+        "4": 20.0,
+        "5": 21.0,
+        "6": 4.3,
+        "7": 2.9,
+        "8": 87.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-18T16:37:11.244536+01:00",
+      "minutes_avant_depart": 1.8155432,
+      "cotes": {
+        "1": 12.0,
+        "2": 4.6,
+        "3": 4.9,
+        "4": 20.0,
+        "5": 21.0,
+        "6": 4.4,
+        "7": 3.2,
+        "8": 93.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-18T16:37:51.900314+01:00",
+      "minutes_avant_depart": 1.1356305,
+      "cotes": {
+        "1": 13.0,
+        "2": 4.7,
+        "3": 5.0,
+        "4": 20.0,
+        "5": 22.0,
+        "6": 4.1,
+        "7": 3.2,
+        "8": 93.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-18T16:38:31.245045+01:00",
+      "minutes_avant_depart": 0.48220425,
+      "cotes": {
+        "1": 12.0,
+        "2": 4.7,
+        "3": 4.8,
+        "4": 21.0,
+        "5": 21.0,
+        "6": 4.2,
+        "7": 3.3,
+        "8": 94.0
       }
     }
   ]
