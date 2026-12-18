@@ -43,21 +43,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX DE LA PLACIERE
 
-*17h13 · plat · 1300 m · 11 partants · cotes à T−9:41*
+*17h13 · plat · 1300 m · 11 partants · cotes à T−5:02*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 10 | VERITE VRAI | 4,6 | 4,2 | 5,67 | -18,9 % | J.CLAUDIC | 40/92/366/3173 |
-| 7 | PATH OF THE STAR | 5,4 | 4,9 | 6,15 | -12,1 % | A.MADAMET | 12/25/41/106 |
-| 5 | OLYMPIQUE | 6,4 | 8,8 | 7,46 | -14,2 % | A.LEMAITRE | 10/42/2201/1444 |
-| 6 | HARMONY IN BLUE | 7,2 | 6,9 | 9,13 | -21,1 % | A.HAMELIN | 23/93/491/5 |
-| 1 | MAGNA GRACE | 9,4 | 11 | 11,68 | -19,5 % | E.VERHESTRAETEN | 50/13/3207/68 |
-| 11 | TOUNGE | 12 | 12 | 14,25 | -15,8 % | T.TRULLIER | 24/77/7/16 |
-| 4 | LATISANAH | 13 | 12 | 15,65 | -16,9 % | D.PROVOST | 33/56/28/594 |
-| 9 | CHICA LATINA | 15 | 14 | 21,72 | -30,9 % | M.PROTTI | 29/6/165/218 |
-| 2 | YAFTABELLA | 18 | 16 | 23,92 | -24,8 % | M.PIEN | 155/332/1139/585 |
-| 3 | FLAMING ROSE | 23 | 28 | 33,28 | -30,9 % | F.VERON | 25/563/397/5287 |
-| 8 | AUTRICHE | 44 | 42 | 74,28 | -40,8 % | X.BERGERON | 71/805/1117/4945 |
+| 7 | PATH OF THE STAR | 3,3 | 4,9 | 3,57 | -7,5 % | A.MADAMET | 12/25/41/106 |
+| 1 | MAGNA GRACE | 5,3 | 11 | 5,54 | -4,4 % | E.VERHESTRAETEN | 50/13/3207/68 |
+| 10 | VERITE VRAI | 5,8 | 4,2 | 6,38 | -9,0 % | J.CLAUDIC | 40/92/366/3173 |
+| 6 | HARMONY IN BLUE | 8,3 | 6,9 | 10,29 | -19,4 % | A.HAMELIN | 23/93/491/5 |
+| 5 | OLYMPIQUE | 9,8 | 8,8 | 11,70 | -16,2 % | A.LEMAITRE | 10/42/2201/1444 |
+| 4 | LATISANAH | 15 | 12 | 18,43 | -18,6 % | D.PROVOST | 33/56/28/594 |
+| 11 | TOUNGE | 18 | 12 | 22,79 | -21,0 % | T.TRULLIER | 24/77/7/16 |
+| 9 | CHICA LATINA | 20 | 14 | 30,31 | -34,0 % | M.PROTTI | 29/6/165/218 |
+| 2 | YAFTABELLA | 27 | 16 | 38,02 | -29,0 % | M.PIEN | 155/332/1139/585 |
+| 3 | FLAMING ROSE | 27 | 28 | 39,85 | -32,2 % | F.VERON | 25/563/397/5287 |
+| 8 | AUTRICHE | 61 | 42 | 100,57 | -39,3 % | X.BERGERON | 71/805/1117/4945 |
 
 ### 4. PRIX DE BOURGEAUVILLE
 
