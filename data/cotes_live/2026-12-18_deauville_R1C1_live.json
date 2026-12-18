@@ -4,35 +4,35 @@
   "reunion": 1,
   "heure_depart": 1797606180000,
   "distance": 1500,
-  "scraped_at": "2026-12-18T15:42:31.257410+01:00",
-  "minutes_avant_depart": 20,
+  "scraped_at": "2026-12-18T15:46:31.259729+01:00",
+  "minutes_avant_depart": 16,
   "participants": [
     {
       "numPmu": 1,
       "nom": "IT'S PISTACHIO",
-      "cote_live": 4.8,
+      "cote_live": 5.3,
       "cote_reference": 4.8,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1797604932000
+      "favoris": false,
+      "timestamp_cote": 1797605172000
     },
     {
       "numPmu": 2,
       "nom": "SKY DREAM",
-      "cote_live": 7.4,
+      "cote_live": 7.7,
       "cote_reference": 7.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797604932000
+      "timestamp_cote": 1797605172000
     },
     {
       "numPmu": 3,
       "nom": "FEELGOOD",
-      "cote_live": 6.7,
+      "cote_live": 6.6,
       "cote_reference": 6.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797604932000
+      "timestamp_cote": 1797605172000
     },
     {
       "numPmu": 4,
@@ -41,34 +41,34 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797604932000
+      "timestamp_cote": 1797605172000
     },
     {
       "numPmu": 5,
       "nom": "GARIGA",
-      "cote_live": 9.8,
+      "cote_live": 9.6,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797604932000
+      "timestamp_cote": 1797605172000
     },
     {
       "numPmu": 6,
       "nom": "ZODIACO",
-      "cote_live": 4.9,
+      "cote_live": 5.2,
       "cote_reference": 4.9,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797604932000
+      "favoris": true,
+      "timestamp_cote": 1797605172000
     },
     {
       "numPmu": 7,
       "nom": "SILA MIA",
-      "cote_live": 14.0,
+      "cote_live": 9.8,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797604932000
+      "timestamp_cote": 1797605172000
     },
     {
       "numPmu": 8,
@@ -77,16 +77,16 @@
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797604932000
+      "timestamp_cote": 1797605172000
     },
     {
       "numPmu": 9,
       "nom": "RUN VICTORIA",
-      "cote_live": 29.0,
+      "cote_live": 33.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797604932000
+      "timestamp_cote": 1797605172000
     },
     {
       "numPmu": 10,
@@ -95,16 +95,16 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797604932000
+      "timestamp_cote": 1797605172000
     },
     {
       "numPmu": 11,
       "nom": "STENI",
-      "cote_live": 31.0,
+      "cote_live": 33.0,
       "cote_reference": 41.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797604932000
+      "timestamp_cote": 1797605172000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -141,6 +141,23 @@
         "9": 29.0,
         "10": 14.0,
         "11": 31.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-18T15:46:31.259729+01:00",
+      "minutes_avant_depart": 16.482369316666666,
+      "cotes": {
+        "1": 5.3,
+        "2": 7.7,
+        "3": 6.6,
+        "4": 11.0,
+        "5": 9.6,
+        "6": 5.2,
+        "7": 9.8,
+        "8": 20.0,
+        "9": 33.0,
+        "10": 14.0,
+        "11": 33.0
       }
     }
   ]
