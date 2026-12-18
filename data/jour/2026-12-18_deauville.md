@@ -1,6 +1,6 @@
 # DEAUVILLE — 18/12/2026
 
-8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -43,21 +43,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX DE LA PLACIERE
 
-*17h13 · plat · 1300 m · 11 partants · cotes de l'extraction*
+*17h13 · plat · 1300 m · 11 partants · cotes à T−29:49*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 10 | VERITE VRAI | 4,6 | 5,43 | -15,3 % | J.CLAUDIC | 40/92/366/3173 |
-| 6 | HARMONY IN BLUE | 4,7 | 5,15 | -8,8 % | A.HAMELIN | 23/93/491/5 |
-| 7 | PATH OF THE STAR | 5,3 | 5,76 | -8,0 % | A.MADAMET | 12/25/41/106 |
-| 5 | OLYMPIQUE | 6,5 | 6,97 | -6,7 % | A.LEMAITRE | 10/42/2201/1444 |
-| 2 | YAFTABELLA | 8,3 | 10,05 | -17,4 % | M.PIEN | 155/332/1139/585 |
-| 9 | CHICA LATINA | 12 | 15,20 | -21,0 % | M.PROTTI | 29/6/165/218 |
-| 1 | MAGNA GRACE | 17 | 22,29 | -23,7 % | E.VERHESTRAETEN | 50/13/3207/68 |
-| 4 | LATISANAH | 24 | 34,80 | -31,0 % | D.PROVOST | 33/56/28/594 |
-| 11 | TOUNGE | 31 | 42,44 | -27,0 % | T.TRULLIER | 24/77/7/16 |
-| 3 | FLAMING ROSE | 43 | 61,08 | -29,6 % | F.VERON | 25/563/397/5287 |
-| 8 | AUTRICHE | 62 | 97,61 | -36,5 % | X.BERGERON | 71/805/1117/4945 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 10 | VERITE VRAI | 4,2 | 4,6 | 5,12 | -17,9 % | J.CLAUDIC | 40/92/366/3173 |
+| 6 | HARMONY IN BLUE | 5,4 | 4,7 | 6,03 | -10,4 % | A.HAMELIN | 23/93/491/5 |
+| 7 | PATH OF THE STAR | 5,5 | 5,3 | 6,02 | -8,6 % | A.MADAMET | 12/25/41/106 |
+| 5 | OLYMPIQUE | 7,1 | 6,5 | 8,40 | -15,4 % | A.LEMAITRE | 10/42/2201/1444 |
+| 2 | YAFTABELLA | 9,8 | 8,3 | 11,71 | -16,3 % | M.PIEN | 155/332/1139/585 |
+| 1 | MAGNA GRACE | 11 | 17 | 14,03 | -21,6 % | E.VERHESTRAETEN | 50/13/3207/68 |
+| 9 | CHICA LATINA | 17 | 12 | 25,11 | -32,3 % | M.PROTTI | 29/6/165/218 |
+| 3 | FLAMING ROSE | 20 | 43 | 25,79 | -22,5 % | F.VERON | 25/563/397/5287 |
+| 4 | LATISANAH | 21 | 24 | 29,91 | -29,8 % | D.PROVOST | 33/56/28/594 |
+| 11 | TOUNGE | 25 | 31 | 33,33 | -25,0 % | T.TRULLIER | 24/77/7/16 |
+| 8 | AUTRICHE | 64 | 62 | 101,18 | -36,7 % | X.BERGERON | 71/805/1117/4945 |
 
 ### 4. PRIX DE BOURGEAUVILLE
 
