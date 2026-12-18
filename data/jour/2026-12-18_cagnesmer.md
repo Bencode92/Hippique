@@ -49,19 +49,19 @@
 
 ### 4. PRIX DE CARDIFF
 
-*13h25 · haies · 4000 m · 9 partants · cotes à T−23:18*
+*13h25 · haies · 4000 m · 9 partants · cotes à T−19:18*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | KACOU | 3 | C.LEFEBVRE | 262/26/–/515 |
+| 4 | KACOU | 3,2 | C.LEFEBVRE | 262/26/–/515 |
+| 9 | NOVA SCOTIA | 5,7 | T.CHEVILLARD | 162/642/59/4683 |
 | 5 | LERIKA | 6,7 | L.BEAUBOIS | –/642/795/1485 |
-| 9 | NOVA SCOTIA | 7,3 | T.CHEVILLARD | 162/642/59/4683 |
-| 7 | TOUGH TIMES | 8,2 | F.GILES | –/–/4386/– |
-| 1 | THE MUST | 8,6 | T.LEMAIRE | –/443/1990/187 |
+| 7 | TOUGH TIMES | 8,1 | F.GILES | –/–/4386/– |
+| 1 | THE MUST | 8,4 | T.LEMAIRE | –/443/1990/187 |
 | 10 | SHINCO DU FICHEAU | 10 | T.SERVIER | 305/443/1194/4048 |
-| 3 | LINDA SLIDE | 15 | JF.RAMBUR | 396/26/415/1888 |
-| 6 | HALITE | 15 | B.MARCHAND | 315/213/3579/191 |
-| 2 | LADY DI LA COLMINE | 17 | J.PHELIPPE | 345/75/1062/4408 |
+| 3 | LINDA SLIDE | 16 | JF.RAMBUR | 396/26/415/1888 |
+| 6 | HALITE | 16 | B.MARCHAND | 315/213/3579/191 |
+| 2 | LADY DI LA COLMINE | 19 | J.PHELIPPE | 345/75/1062/4408 |
 
 ### 5. PRIX CAVALU (PRIX WUTZELINE)
 
