@@ -4,17 +4,17 @@
   "reunion": 1,
   "heure_depart": 1797618780000,
   "distance": 1900,
-  "scraped_at": "2026-12-18T19:07:18.674851+01:00",
-  "minutes_avant_depart": 26,
+  "scraped_at": "2026-12-18T19:11:58.199743+01:00",
+  "minutes_avant_depart": 21,
   "participants": [
     {
       "numPmu": 1,
       "nom": "SFUSATO",
-      "cote_live": 48.0,
+      "cote_live": 47.0,
       "cote_reference": 51.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 2,
@@ -23,16 +23,16 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 3,
       "nom": "INTRIGUING",
-      "cote_live": 6.3,
+      "cote_live": 5.8,
       "cote_reference": 6.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 4,
@@ -41,106 +41,106 @@
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 5,
       "nom": "COUNTRY CLUB",
-      "cote_live": 18.0,
+      "cote_live": 17.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 6,
       "nom": "LADIES DAY",
-      "cote_live": 31.0,
+      "cote_live": 28.0,
       "cote_reference": 30.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 7,
       "nom": "NOCTURNE BLOU",
-      "cote_live": 45.0,
+      "cote_live": 48.0,
       "cote_reference": 44.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 8,
       "nom": "SAINT LAURENT",
-      "cote_live": 2.0,
+      "cote_live": 2.2,
       "cote_reference": 2.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 9,
       "nom": "MANGAS",
-      "cote_live": 31.0,
+      "cote_live": 26.0,
       "cote_reference": 31.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 10,
       "nom": "SPARKS OF LOVE",
-      "cote_live": 26.0,
+      "cote_live": 27.0,
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 12,
       "nom": "EVEROSE",
-      "cote_live": 37.0,
+      "cote_live": 41.0,
       "cote_reference": 37.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 13,
       "nom": "ANDUGAL",
-      "cote_live": 30.0,
+      "cote_live": 24.0,
       "cote_reference": 30.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 14,
       "nom": "DEUX DE COUPE",
-      "cote_live": 120.0,
+      "cote_live": 132.0,
       "cote_reference": 119.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 15,
       "nom": "PARISA",
-      "cote_live": 9.2,
+      "cote_live": 8.3,
       "cote_reference": 9.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     },
     {
       "numPmu": 16,
       "nom": "VOGUE A L'AME",
-      "cote_live": 46.0,
+      "cote_live": 48.0,
       "cote_reference": 45.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797617230000
+      "timestamp_cote": 1797617494000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -185,6 +185,27 @@
         "14": 120.0,
         "15": 9.2,
         "16": 46.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-18T19:11:58.199743+01:00",
+      "minutes_avant_depart": 21.037493083333334,
+      "cotes": {
+        "1": 47.0,
+        "2": 16.0,
+        "3": 5.8,
+        "4": 23.0,
+        "5": 17.0,
+        "6": 28.0,
+        "7": 48.0,
+        "8": 2.2,
+        "9": 26.0,
+        "10": 27.0,
+        "12": 41.0,
+        "13": 24.0,
+        "14": 132.0,
+        "15": 8.3,
+        "16": 48.0
       }
     }
   ]
