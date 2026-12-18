@@ -4,26 +4,26 @@
   "reunion": 1,
   "heure_depart": 1797612480000,
   "distance": 1400,
-  "scraped_at": "2026-12-18T17:42:38.421636+01:00",
-  "minutes_avant_depart": 5,
+  "scraped_at": "2026-12-18T17:45:18.230530+01:00",
+  "minutes_avant_depart": 3,
   "participants": [
     {
       "numPmu": 1,
       "nom": "KOHAKOU",
-      "cote_live": 22.0,
+      "cote_live": 21.0,
       "cote_reference": 30.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 2,
       "nom": "WAZIERS",
-      "cote_live": 19.0,
+      "cote_live": 21.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 3,
@@ -32,61 +32,61 @@
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 4,
       "nom": "ALPARSLAN",
-      "cote_live": 14.0,
+      "cote_live": 16.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 5,
       "nom": "SIR DAVID",
-      "cote_live": 13.0,
+      "cote_live": 14.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 6,
       "nom": "CIEL DE PARIS",
-      "cote_live": 5.8,
+      "cote_live": 6.6,
       "cote_reference": 5.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 7,
       "nom": "MISTER SKETCH",
-      "cote_live": 15.0,
+      "cote_live": 16.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 8,
       "nom": "LORD BERTIE",
-      "cote_live": 37.0,
+      "cote_live": 44.0,
       "cote_reference": 30.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 9,
       "nom": "DISTOR",
-      "cote_live": 35.0,
+      "cote_live": 44.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 10,
@@ -95,7 +95,7 @@
       "cote_reference": 40.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 11,
@@ -104,7 +104,7 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 12,
@@ -113,43 +113,43 @@
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 13,
       "nom": "DURYTHME",
-      "cote_live": 16.0,
+      "cote_live": 18.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 14,
       "nom": "APAX",
-      "cote_live": 4.7,
+      "cote_live": 5.1,
       "cote_reference": 6.5,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1797612133000
+      "favoris": false,
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 15,
       "nom": "SHIAWASE",
-      "cote_live": 8.0,
+      "cote_live": 4.8,
       "cote_reference": 12.0,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797612133000
+      "favoris": true,
+      "timestamp_cote": 1797612311000
     },
     {
       "numPmu": 16,
       "nom": "FORZA BELLA",
-      "cote_live": 82.0,
+      "cote_live": 111.0,
       "cote_reference": 80.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797612133000
+      "timestamp_cote": 1797612311000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -306,6 +306,94 @@
         "14": 4.7,
         "15": 8.0,
         "16": 82.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-18T17:43:18.617849+01:00",
+      "minutes_avant_depart": 4.69334035,
+      "cotes": {
+        "1": 21.0,
+        "2": 18.0,
+        "3": 13.0,
+        "4": 15.0,
+        "5": 11.0,
+        "6": 6.0,
+        "7": 14.0,
+        "8": 38.0,
+        "9": 35.0,
+        "10": 52.0,
+        "11": 14.0,
+        "12": 26.0,
+        "13": 16.0,
+        "14": 4.9,
+        "15": 8.2,
+        "16": 85.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-18T17:43:57.945897+01:00",
+      "minutes_avant_depart": 4.0377150833333335,
+      "cotes": {
+        "1": 20.0,
+        "2": 20.0,
+        "3": 15.0,
+        "4": 17.0,
+        "5": 13.0,
+        "6": 6.9,
+        "7": 16.0,
+        "8": 43.0,
+        "9": 40.0,
+        "10": 60.0,
+        "11": 15.0,
+        "12": 30.0,
+        "13": 17.0,
+        "14": 5.1,
+        "15": 4.7,
+        "16": 100.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-18T17:44:38.111175+01:00",
+      "minutes_avant_depart": 3.3710468666666666,
+      "cotes": {
+        "1": 20.0,
+        "2": 20.0,
+        "3": 13.0,
+        "4": 17.0,
+        "5": 13.0,
+        "6": 7.0,
+        "7": 16.0,
+        "8": 43.0,
+        "9": 41.0,
+        "10": 59.0,
+        "11": 15.0,
+        "12": 30.0,
+        "13": 17.0,
+        "14": 4.9,
+        "15": 4.9,
+        "16": 100.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-18T17:45:18.230530+01:00",
+      "minutes_avant_depart": 2.7043782666666667,
+      "cotes": {
+        "1": 21.0,
+        "2": 21.0,
+        "3": 14.0,
+        "4": 16.0,
+        "5": 14.0,
+        "6": 6.6,
+        "7": 16.0,
+        "8": 44.0,
+        "9": 44.0,
+        "10": 50.0,
+        "11": 14.0,
+        "12": 27.0,
+        "13": 18.0,
+        "14": 5.1,
+        "15": 4.8,
+        "16": 111.0
       }
     }
   ]
