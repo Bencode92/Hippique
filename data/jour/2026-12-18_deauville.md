@@ -128,25 +128,25 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DE SAINT-COME-DU-MONT
 
-*19h33 · plat · 1900 m · 15 partants · cotes à T−21:02*
+*19h33 · plat · 1900 m · 15 partants · cotes à T−17:02*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 8 | SAINT LAURENT | 2,2 | 4,6 | 2,09 | **+5,4 %** | M.GRANDIN | 3/105/4/205 |
-| 3 | INTRIGUING | 5,8 | 5,3 | 5,81 | -0,1 % | A.ORANI | 5/4/46/102 |
-| 15 | PARISA | 8,3 | 6,1 | 10,14 | -18,1 % | C.BELMONT | 146/258/34/1098 |
-| 2 | CHARLESTON DANCER | 16 | 11 | 19,53 | -18,1 % | M.FAVRIAUX | 54/152/2369/4054 |
-| 5 | COUNTRY CLUB | 17 | 10 | 24,65 | -31,0 % | J.MOUTARD | 42/82/1350/162 |
-| 4 | DANAFLO | 23 | 13 | 31,11 | -26,1 % | D.PROVOST | 33/265/1249/– |
-| 13 | ANDUGAL | 24 | 15 | 32,67 | -26,5 % | T.BACHELOT | 16/49/662/3710 |
-| 9 | MANGAS | 26 | 19 | 34,20 | -24,0 % | M.VELON | 27/121/4143/727 |
-| 10 | SPARKS OF LOVE | 27 | 32 | 32,52 | -17,0 % | L.BOISSEAU | 37/48/20/62 |
-| 6 | LADIES DAY | 28 | 17 | 38,94 | -28,1 % | M.JUSTUM | 87/359/914/762 |
-| 12 | EVEROSE | 41 | 139 | 61,25 | -33,1 % | C.PACAUT | 44/105/3429/205 |
-| 1 | SFUSATO | 47 | 34 | 66,10 | -28,9 % | F.VERON | 25/42/101/799 |
-| 7 | NOCTURNE BLOU | 48 | 29 | 74,35 | -35,4 % | M.WALDHAUSER | 45/49/988/559 |
-| 16 | VOGUE A L'AME | 48 | 43 | 67,63 | -29,0 % | C.CARBONI | 111/152/199/1823 |
-| 14 | DEUX DE COUPE | 132 | 50 | 202,56 | -34,8 % | E.GAVARD | 385/772/45/4432 |
+| 8 | SAINT LAURENT | 2,5 | 4,6 | 2,63 | -5,0 % | M.GRANDIN | 3/105/4/205 |
+| 3 | INTRIGUING | 6 | 5,3 | 6,02 | -0,3 % | A.ORANI | 5/4/46/102 |
+| 15 | PARISA | 8,7 | 6,1 | 10,69 | -18,6 % | C.BELMONT | 146/258/34/1098 |
+| 13 | ANDUGAL | 12 | 15 | 13,95 | -14,0 % | T.BACHELOT | 16/49/662/3710 |
+| 5 | COUNTRY CLUB | 15 | 10 | 21,25 | -29,4 % | J.MOUTARD | 42/82/1350/162 |
+| 2 | CHARLESTON DANCER | 18 | 11 | 22,35 | -19,5 % | M.FAVRIAUX | 54/152/2369/4054 |
+| 6 | LADIES DAY | 21 | 17 | 27,97 | -24,9 % | M.JUSTUM | 87/359/914/762 |
+| 4 | DANAFLO | 22 | 13 | 30,92 | -28,8 % | D.PROVOST | 33/265/1249/– |
+| 9 | MANGAS | 24 | 19 | 31,16 | -23,0 % | M.VELON | 27/121/4143/727 |
+| 10 | SPARKS OF LOVE | 29 | 32 | 35,19 | -17,6 % | L.BOISSEAU | 37/48/20/62 |
+| 7 | NOCTURNE BLOU | 31 | 29 | 41,65 | -25,6 % | M.WALDHAUSER | 45/49/988/559 |
+| 12 | EVEROSE | 43 | 139 | 64,43 | -33,3 % | C.PACAUT | 44/105/3429/205 |
+| 1 | SFUSATO | 49 | 34 | 65,84 | -25,6 % | F.VERON | 25/42/101/799 |
+| 16 | VOGUE A L'AME | 52 | 43 | 73,63 | -29,4 % | C.CARBONI | 111/152/199/1823 |
+| 14 | DEUX DE COUPE | 150 | 50 | 229,21 | -34,6 % | E.GAVARD | 385/772/45/4432 |
 
 ### 8. PRIX DE SAINTE-MERE-EGLISE
 
