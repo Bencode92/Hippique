@@ -10,21 +10,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX BILL WILLIAMSON
 
-*16h03 · plat · 1500 m · 11 partants · cotes à T−10:28*
+*16h03 · plat · 1500 m · 11 partants · cotes à T−3:48*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | IT'S PISTACHIO | 4 | 5,2 | 4,76 | -16,0 % | W.LEVESQUE | 88/11/20/10 |
-| 6 | ZODIACO | 5,9 | 4,5 | 7,08 | -16,7 % | M.PROTTI | 29/32/254/341 |
-| 3 | FEELGOOD | 6,2 | 5,9 | 7,50 | -17,3 % | A.VILCHIEN | 98/41/184/853 |
-| 2 | SKY DREAM | 9,1 | 7,8 | 10,99 | -17,2 % | L.PLOMMEE | 36/19/34/2759 |
-| 4 | DORADO | 11 | 14 | 13,73 | -19,9 % | G.MEURY | 73/73/163/3534 |
-| 7 | SILA MIA | 11 | 15 | 12,57 | -12,5 % | T.BREBION | 84/59/784/921 |
-| 5 | GARIGA | 12 | 10 | 14,54 | -17,5 % | C.CARBONI | 111/85/86/1839 |
-| 10 | ORYA | 13 | 10 | 16,38 | -20,6 % | B.LABATE | 106/612/90/108 |
-| 8 | ZARWALYAH | 17 | 22 | 22,88 | -25,7 % | M.CALBRIX | 105/56/56/594 |
-| 11 | STENI | 29 | 42 | 38,56 | -24,8 % | E.SOLINAS | 129/23/120/120 |
-| 9 | RUN VICTORIA | 35 | 24 | 49,87 | -29,8 % | G.SEIGNEUL | 172/81/89/188 |
+| 2 | SKY DREAM | 2,8 | 7,8 | 2,98 | -6,0 % | L.PLOMMEE | 36/19/34/2759 |
+| 1 | IT'S PISTACHIO | 5,2 | 5,2 | 5,51 | -5,6 % | W.LEVESQUE | 88/11/20/10 |
+| 6 | ZODIACO | 6,9 | 4,5 | 8,44 | -18,2 % | M.PROTTI | 29/32/254/341 |
+| 3 | FEELGOOD | 7,3 | 5,9 | 9,01 | -19,0 % | A.VILCHIEN | 98/41/184/853 |
+| 5 | GARIGA | 15 | 10 | 18,76 | -20,0 % | C.CARBONI | 111/85/86/1839 |
+| 8 | ZARWALYAH | 17 | 22 | 22,73 | -25,2 % | M.CALBRIX | 105/56/56/594 |
+| 10 | ORYA | 17 | 10 | 22,27 | -23,7 % | B.LABATE | 106/612/90/108 |
+| 4 | DORADO | 22 | 14 | 29,26 | -24,8 % | G.MEURY | 73/73/163/3534 |
+| 7 | SILA MIA | 22 | 15 | 30,66 | -28,2 % | T.BREBION | 84/59/784/921 |
+| 11 | STENI | 46 | 42 | 70,29 | -34,6 % | E.SOLINAS | 129/23/120/120 |
+| 9 | RUN VICTORIA | 50 | 24 | 73,41 | -31,9 % | G.SEIGNEUL | 172/81/89/188 |
 
 ### 2. PRIX DU MERLERAULT
 
