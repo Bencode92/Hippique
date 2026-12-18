@@ -1,6 +1,6 @@
 # DEAUVILLE — 18/12/2026
 
-8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -28,18 +28,18 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 2. PRIX DU MERLERAULT
 
-*16h38 · plat · 1300 m · 8 partants · cotes de l'extraction*
+*16h38 · plat · 1300 m · 8 partants · cotes à T−29:29*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 6 | FOREIGN MINISTER | 2,3 | 2,46 | -6,4 % | M.PROTTI | 29/6/303/425 |
-| 3 | STORM RUN | 5,7 | 6,63 | -14,1 % | A.MADAMET | 12/82/1235/21 |
-| 2 | CARAMAN | 5,8 | 6,64 | -12,7 % | A.ORANI | 5/11/143/18 |
-| 7 | DRYAS | 7,8 | 9,13 | -14,6 % | H.LEBOUC | 22/149/67/3210 |
-| 4 | TOLOMEIH | 11 | 13,07 | -15,8 % | M.GRANDIN | 3/56/28/235 |
-| 5 | HOMBRE VERTICAL | 11 | 13,07 | -15,8 % | C.LECOEUVRE | 13/85/4124/– |
-| 1 | LAMEGO | 15 | 21,07 | -28,8 % | E.VERHESTRAETEN | 50/13/3237/68 |
-| 8 | VLATY'LEZ | 135 | 231,00 | -41,6 % | M.Z .SAHEBJAN | 240/715/1609/5043 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 6 | FOREIGN MINISTER | 2,2 | 2,3 | 2,33 | -5,7 % | M.PROTTI | 29/6/303/425 |
+| 2 | CARAMAN | 6 | 5,8 | 6,77 | -11,3 % | A.ORANI | 5/11/143/18 |
+| 3 | STORM RUN | 6,2 | 5,7 | 6,86 | -9,7 % | A.MADAMET | 12/82/1235/21 |
+| 7 | DRYAS | 7,7 | 7,8 | 8,81 | -12,6 % | H.LEBOUC | 22/149/67/3210 |
+| 5 | HOMBRE VERTICAL | 11 | 11 | 12,80 | -14,1 % | C.LECOEUVRE | 13/85/4124/– |
+| 4 | TOLOMEIH | 14 | 11 | 16,97 | -17,5 % | M.GRANDIN | 3/56/28/235 |
+| 1 | LAMEGO | 17 | 15 | 23,89 | -28,8 % | E.VERHESTRAETEN | 50/13/3237/68 |
+| 8 | VLATY'LEZ | 80 | 135 | 133,62 | -40,1 % | M.Z .SAHEBJAN | 240/715/1609/5043 |
 
 ### 3. PRIX DE LA PLACIERE
 
