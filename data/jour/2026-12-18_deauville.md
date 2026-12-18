@@ -105,26 +105,26 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DE SAINTE-MARIE DU MONT
 
-*18h58 · plat · 1900 m · 16 partants · cotes à T−9:42*
+*18h58 · plat · 1900 m · 16 partants · cotes à T−5:42*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 12 | WHAKA | 6,6 | 12 | 5,99 | **+10,2 %** | H.LEBOUC | 22/28/5/1214 |
-| 14 | AVENUE OF HONOUR | 7,5 | 4,4 | 8,43 | -11,1 % | A.MADAMET | 12/149/46/102 |
-| 2 | NOVA DU CHENET | 7,9 | 7,3 | 8,59 | -8,0 % | O.ANDIGNE | 77/76/204/141 |
-| 4 | GRAND MARRAKCHI | 8,2 | 8,6 | 8,97 | -8,6 % | A.VILCHIEN | 98/395/45/3623 |
-| 1 | ORASHI | 10 | 13 | 13,19 | -24,2 % | L.POGGIONOVO | 75/117/1088/300 |
-| 13 | DONNALUCATA | 10 | 21 | 10,35 | -3,4 % | S.PASQUIER | 20/96/241/1240 |
-| 3 | DEVIL'STORY | 14 | 9,4 | 16,71 | -16,2 % | M.GRANDIN | 3/89/407/39 |
-| 8 | STEEL DRUM | 15 | 22 | 16,56 | -9,4 % | C.LECOEUVRE | 13/121/878/727 |
-| 10 | REDOUTABLE | 15 | 16 | 20,33 | -26,2 % | J.CLAUDIC | 40/130/51/269 |
-| 5 | BIG RED SOLO | 22 | 8,8 | 30,97 | -29,0 % | G.TROLLEY DE PREVAUX | 43/73/4141/3834 |
-| 9 | JOUR DE COEUR | 23 | 28 | 29,72 | -22,6 % | A.HAMELIN | 23/625/874/– |
-| 15 | FIRST LADY STAR | 30 | 37 | 36,61 | -18,1 % | T.TRULLIER | 24/100/15/2314 |
-| 7 | LIGHTASS FAL | 33 | 41 | 50,36 | -34,5 % | A.LEMAITRE | 10/243/31/2610 |
-| 16 | LIGHTNING BONNIE | 33 | 53 | 44,75 | -26,3 % | E.VERHESTRAETEN | 50/13/3356/1046 |
-| 11 | NUENCE'K | 48 | 82 | 67,67 | -29,1 % | M.JUSTUM | 87/130/1086/1353 |
-| 6 | ALBATH'OR | 55 | 65 | 71,31 | -22,9 % | T.BACHELOT | 16/639/4163/2690 |
+| 4 | GRAND MARRAKCHI | 4,5 | 8,6 | 4,82 | -6,6 % | A.VILCHIEN | 98/395/45/3623 |
+| 12 | WHAKA | 6,5 | 12 | 6,78 | -4,2 % | H.LEBOUC | 22/28/5/1214 |
+| 2 | NOVA DU CHENET | 7,4 | 7,3 | 7,87 | -5,9 % | O.ANDIGNE | 77/76/204/141 |
+| 13 | DONNALUCATA | 9,5 | 21 | 9,63 | -1,3 % | S.PASQUIER | 20/96/241/1240 |
+| 14 | AVENUE OF HONOUR | 9,7 | 4,4 | 11,23 | -13,6 % | A.MADAMET | 12/149/46/102 |
+| 1 | ORASHI | 13 | 13 | 16,95 | -23,3 % | L.POGGIONOVO | 75/117/1088/300 |
+| 8 | STEEL DRUM | 14 | 22 | 15,09 | -7,2 % | C.LECOEUVRE | 13/121/878/727 |
+| 3 | DEVIL'STORY | 16 | 9,4 | 18,41 | -13,1 % | M.GRANDIN | 3/89/407/39 |
+| 10 | REDOUTABLE | 20 | 16 | 28,06 | -28,7 % | J.CLAUDIC | 40/130/51/269 |
+| 5 | BIG RED SOLO | 32 | 8,8 | 44,69 | -28,4 % | G.TROLLEY DE PREVAUX | 43/73/4141/3834 |
+| 9 | JOUR DE COEUR | 35 | 28 | 47,19 | -25,8 % | A.HAMELIN | 23/625/874/– |
+| 15 | FIRST LADY STAR | 37 | 37 | 45,69 | -19,0 % | T.TRULLIER | 24/100/15/2314 |
+| 16 | LIGHTNING BONNIE | 37 | 53 | 50,20 | -26,3 % | E.VERHESTRAETEN | 50/13/3356/1046 |
+| 7 | LIGHTASS FAL | 42 | 41 | 65,04 | -35,4 % | A.LEMAITRE | 10/243/31/2610 |
+| 6 | ALBATH'OR | 66 | 65 | 85,55 | -22,8 % | T.BACHELOT | 16/639/4163/2690 |
+| 11 | NUENCE'K | 73 | 82 | 104,60 | -30,2 % | M.JUSTUM | 87/130/1086/1353 |
 
 ### 7. PRIX DE SAINT-COME-DU-MONT
 
