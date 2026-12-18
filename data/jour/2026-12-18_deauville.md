@@ -1,6 +1,6 @@
 # DEAUVILLE — 18/12/2026
 
-8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -61,26 +61,26 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE BOURGEAUVILLE
 
-*17h48 · plat · 1400 m · 16 partants · cotes de l'extraction*
+*17h48 · plat · 1400 m · 16 partants · cotes à T−29:22*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 6 | CIEL DE PARIS | 5,2 | 6,76 | -23,1 % | T.BACHELOT | 16/17/22/291 |
-| 14 | APAX | 6,5 | 5,79 | **+12,3 %** | M.VELON | 27/52/95/512 |
-| 7 | MISTER SKETCH | 8,8 | 8,46 | **+4,0 %** | A.ORANI | 5/140/3813/3207 |
-| 13 | DURYTHME | 11 | 11,93 | -7,8 % | A.LEMAITRE | 10/10/105/1365 |
-| 5 | SIR DAVID | 12 | 16,84 | -28,8 % | A.MOLINS | 28/42/3/– |
-| 11 | CROWDFUNDING | 12 | 14,38 | -16,6 % | H.BOUTIN | 17/33/73/21 |
-| 15 | SHIAWASE | 12 | 14,37 | -16,5 % | F.VERON | 25/124/78/1214 |
-| 4 | ALPARSLAN | 15 | 17,05 | -12,0 % | M.GRANDIN | 3/178/428/414 |
-| 2 | WAZIERS | 17 | 20,28 | -16,2 % | L.PLOMMEE | 36/49/383/2120 |
-| 3 | MEHMIST | 17 | 23,65 | -28,1 % | D.SANTIAGO | 19/207/13/1147 |
-| 9 | DISTOR | 22 | 29,10 | -24,4 % | C.CARBONI | 111/163/3212/2072 |
-| 12 | BACKES | 28 | 33,45 | -16,3 % | A.MADAMET | 12/227/–/4334 |
-| 8 | LORD BERTIE | 29 | 38,17 | -24,0 % | S.PASQUIER | 20/96/54/3623 |
-| 10 | RASCAL RECKNELL | 36 | 44,31 | -18,8 % | G.MEURY | 73/42/254/223 |
-| 1 | KOHAKOU | 39 | 54,07 | -27,9 % | N.M..LOPES DUARTE | 62/381/3/417 |
-| 16 | FORZA BELLA | 106 | 159,90 | -33,7 % | E.GAVARD | 385/772/1139/4432 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 6 | CIEL DE PARIS | 5,3 | 5,2 | 6,87 | -22,9 % | T.BACHELOT | 16/17/22/291 |
+| 14 | APAX | 6,6 | 6,5 | 5,85 | **+12,8 %** | M.VELON | 27/52/95/512 |
+| 7 | MISTER SKETCH | 10 | 8,8 | 9,73 | **+2,8 %** | A.ORANI | 5/140/3813/3207 |
+| 11 | CROWDFUNDING | 12 | 12 | 14,29 | -16,0 % | H.BOUTIN | 17/33/73/21 |
+| 13 | DURYTHME | 12 | 11 | 13,11 | -8,5 % | A.LEMAITRE | 10/10/105/1365 |
+| 15 | SHIAWASE | 12 | 12 | 14,28 | -15,9 % | F.VERON | 25/124/78/1214 |
+| 5 | SIR DAVID | 13 | 12 | 17,58 | -26,0 % | A.MOLINS | 28/42/3/– |
+| 4 | ALPARSLAN | 14 | 15 | 15,64 | -10,5 % | M.GRANDIN | 3/178/428/414 |
+| 2 | WAZIERS | 15 | 17 | 17,43 | -13,9 % | L.PLOMMEE | 36/49/383/2120 |
+| 3 | MEHMIST | 15 | 17 | 18,55 | -19,1 % | D.SANTIAGO | 19/207/13/1147 |
+| 9 | DISTOR | 25 | 22 | 33,48 | -25,3 % | C.CARBONI | 111/163/3212/2072 |
+| 12 | BACKES | 25 | 28 | 29,24 | -14,5 % | A.MADAMET | 12/227/–/4334 |
+| 1 | KOHAKOU | 30 | 39 | 40,09 | -25,2 % | N.M..LOPES DUARTE | 62/381/3/417 |
+| 8 | LORD BERTIE | 30 | 29 | 39,42 | -23,9 % | S.PASQUIER | 20/96/54/3623 |
+| 10 | RASCAL RECKNELL | 39 | 36 | 48,13 | -19,0 % | G.MEURY | 73/42/254/223 |
+| 16 | FORZA BELLA | 77 | 106 | 104,27 | -26,2 % | E.GAVARD | 385/772/1139/4432 |
 
 ### 5. PRIX DE SAINT-SAUVEUR-LE-VICOMTE
 
