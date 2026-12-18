@@ -49,19 +49,19 @@
 
 ### 4. PRIX DE CARDIFF
 
-*13h25 · haies · 4000 m · 9 partants · cotes de l'extraction*
+*13h25 · haies · 4000 m · 9 partants · cotes à T−27:57*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | THE MUST | – | T.LEMAIRE | –/443/1990/187 |
-| 2 | LADY DI LA COLMINE | – | J.PHELIPPE | 345/75/1062/4408 |
-| 3 | LINDA SLIDE | – | JF.RAMBUR | 396/26/415/1888 |
-| 4 | KACOU | – | C.LEFEBVRE | 262/26/–/515 |
-| 5 | LERIKA | – | L.BEAUBOIS | –/642/795/1485 |
-| 6 | HALITE | – | B.MARCHAND | 315/213/3579/191 |
-| 7 | TOUGH TIMES | – | F.GILES | –/–/4386/– |
-| 9 | NOVA SCOTIA | – | T.CHEVILLARD | 162/642/59/4683 |
-| 10 | SHINCO DU FICHEAU | – | T.SERVIER | 305/443/1194/4048 |
+| 4 | KACOU | 2,6 | C.LEFEBVRE | 262/26/–/515 |
+| 5 | LERIKA | 6,4 | L.BEAUBOIS | –/642/795/1485 |
+| 1 | THE MUST | 7,9 | T.LEMAIRE | –/443/1990/187 |
+| 9 | NOVA SCOTIA | 8,8 | T.CHEVILLARD | 162/642/59/4683 |
+| 10 | SHINCO DU FICHEAU | 10 | T.SERVIER | 305/443/1194/4048 |
+| 6 | HALITE | 13 | B.MARCHAND | 315/213/3579/191 |
+| 7 | TOUGH TIMES | 13 | F.GILES | –/–/4386/– |
+| 3 | LINDA SLIDE | 14 | JF.RAMBUR | 396/26/415/1888 |
+| 2 | LADY DI LA COLMINE | 18 | J.PHELIPPE | 345/75/1062/4408 |
 
 ### 5. PRIX CAVALU (PRIX WUTZELINE)
 
