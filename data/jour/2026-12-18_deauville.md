@@ -1,6 +1,6 @@
 # DEAUVILLE — 18/12/2026
 
-8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -105,26 +105,26 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DE SAINTE-MARIE DU MONT
 
-*18h58 · plat · 1900 m · 16 partants · cotes de l'extraction*
+*18h58 · plat · 1900 m · 16 partants · cotes à T−29:22*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 14 | AVENUE OF HONOUR | 4,4 | 4,89 | -10,1 % | A.MADAMET | 12/149/46/102 |
-| 2 | NOVA DU CHENET | 7,3 | 7,77 | -6,0 % | O.ANDIGNE | 77/76/204/141 |
-| 4 | GRAND MARRAKCHI | 8,6 | 9,38 | -8,3 % | A.VILCHIEN | 98/395/45/3623 |
-| 5 | BIG RED SOLO | 8,8 | 9,64 | -8,7 % | G.TROLLEY DE PREVAUX | 43/73/4141/3834 |
-| 3 | DEVIL'STORY | 9,4 | 10,39 | -9,6 % | M.GRANDIN | 3/89/407/39 |
-| 12 | WHAKA | 12 | 13,83 | -13,2 % | H.LEBOUC | 22/28/5/1214 |
-| 1 | ORASHI | 13 | 17,01 | -23,6 % | L.POGGIONOVO | 75/117/1088/300 |
-| 10 | REDOUTABLE | 16 | 21,70 | -26,3 % | J.CLAUDIC | 40/130/51/269 |
-| 13 | DONNALUCATA | 21 | 26,49 | -20,7 % | S.PASQUIER | 20/96/241/1240 |
-| 8 | STEEL DRUM | 22 | 27,94 | -21,3 % | C.LECOEUVRE | 13/121/878/727 |
-| 9 | JOUR DE COEUR | 28 | 36,82 | -24,0 % | A.HAMELIN | 23/625/874/– |
-| 15 | FIRST LADY STAR | 37 | 45,83 | -19,3 % | T.TRULLIER | 24/100/15/2314 |
-| 7 | LIGHTASS FAL | 41 | 63,52 | -35,4 % | A.LEMAITRE | 10/243/31/2610 |
-| 16 | LIGHTNING BONNIE | 53 | 74,62 | -29,0 % | E.VERHESTRAETEN | 50/13/3356/1046 |
-| 6 | ALBATH'OR | 65 | 84,41 | -23,0 % | T.BACHELOT | 16/639/4163/2690 |
-| 11 | NUENCE'K | 82 | 118,39 | -30,7 % | M.JUSTUM | 87/130/1086/1353 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 14 | AVENUE OF HONOUR | 5,9 | 4,4 | 6,91 | -14,6 % | A.MADAMET | 12/149/46/102 |
+| 1 | ORASHI | 6,7 | 13 | 8,30 | -19,3 % | L.POGGIONOVO | 75/117/1088/300 |
+| 12 | WHAKA | 8,7 | 12 | 9,67 | -10,1 % | H.LEBOUC | 22/28/5/1214 |
+| 2 | NOVA DU CHENET | 10 | 7,3 | 11,37 | -12,1 % | O.ANDIGNE | 77/76/204/141 |
+| 4 | GRAND MARRAKCHI | 10 | 8,6 | 12,41 | -19,4 % | A.VILCHIEN | 98/395/45/3623 |
+| 13 | DONNALUCATA | 11 | 21 | 11,64 | -5,5 % | S.PASQUIER | 20/96/241/1240 |
+| 3 | DEVIL'STORY | 12 | 9,4 | 14,06 | -14,7 % | M.GRANDIN | 3/89/407/39 |
+| 5 | BIG RED SOLO | 14 | 8,8 | 18,43 | -24,0 % | G.TROLLEY DE PREVAUX | 43/73/4141/3834 |
+| 10 | REDOUTABLE | 14 | 16 | 18,88 | -25,9 % | J.CLAUDIC | 40/130/51/269 |
+| 8 | STEEL DRUM | 24 | 22 | 31,40 | -23,6 % | C.LECOEUVRE | 13/121/878/727 |
+| 15 | FIRST LADY STAR | 26 | 37 | 31,37 | -17,1 % | T.TRULLIER | 24/100/15/2314 |
+| 7 | LIGHTASS FAL | 30 | 41 | 45,55 | -34,1 % | A.LEMAITRE | 10/243/31/2610 |
+| 9 | JOUR DE COEUR | 30 | 28 | 40,48 | -25,9 % | A.HAMELIN | 23/625/874/– |
+| 16 | LIGHTNING BONNIE | 32 | 53 | 43,53 | -26,5 % | E.VERHESTRAETEN | 50/13/3356/1046 |
+| 6 | ALBATH'OR | 46 | 65 | 59,18 | -22,3 % | T.BACHELOT | 16/639/4163/2690 |
+| 11 | NUENCE'K | 60 | 82 | 86,61 | -30,7 % | M.JUSTUM | 87/130/1086/1353 |
 
 ### 7. PRIX DE SAINT-COME-DU-MONT
 
