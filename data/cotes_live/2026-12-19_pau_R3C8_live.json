@@ -4,80 +4,80 @@
   "reunion": 3,
   "heure_depart": 1797690720000,
   "distance": 3500,
-  "scraped_at": "2026-12-19T15:10:49.621585+01:00",
-  "minutes_avant_depart": 21,
+  "scraped_at": "2026-12-19T15:14:49.206356+01:00",
+  "minutes_avant_depart": 17,
   "participants": [
     {
       "numPmu": 1,
       "nom": "MITSUKO",
-      "cote_live": 17.0,
+      "cote_live": 15.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797689435000
+      "timestamp_cote": 1797689677000
     },
     {
       "numPmu": 2,
       "nom": "MARTAGNAN D ATHON",
-      "cote_live": 3.0,
+      "cote_live": 2.6,
       "cote_reference": 2.5,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797689435000
+      "timestamp_cote": 1797689677000
     },
     {
       "numPmu": 3,
       "nom": "MASTER LAW",
-      "cote_live": 44.0,
+      "cote_live": 51.0,
       "cote_reference": 50.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797689435000
+      "timestamp_cote": 1797689677000
     },
     {
       "numPmu": 4,
       "nom": "MESTIVEL",
-      "cote_live": 20.0,
+      "cote_live": 23.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797689435000
+      "timestamp_cote": 1797689677000
     },
     {
       "numPmu": 5,
       "nom": "MUSIQUE ROYALE",
-      "cote_live": 11.0,
+      "cote_live": 12.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797689435000
+      "timestamp_cote": 1797689677000
     },
     {
       "numPmu": 6,
       "nom": "MY LADY RAISELLE",
-      "cote_live": 28.0,
+      "cote_live": 29.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797689435000
+      "timestamp_cote": 1797689677000
     },
     {
       "numPmu": 7,
       "nom": "MACARIA",
-      "cote_live": 15.0,
+      "cote_live": 17.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797689435000
+      "timestamp_cote": 1797689677000
     },
     {
       "numPmu": 8,
       "nom": "MILS BAM'S",
-      "cote_live": 16.0,
+      "cote_live": 14.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797689435000
+      "timestamp_cote": 1797689677000
     },
     {
       "numPmu": 9,
@@ -86,43 +86,43 @@
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797689435000
+      "timestamp_cote": 1797689677000
     },
     {
       "numPmu": 10,
       "nom": "MAYENNEKA",
-      "cote_live": 44.0,
+      "cote_live": 48.0,
       "cote_reference": 46.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797689435000
+      "timestamp_cote": 1797689677000
     },
     {
       "numPmu": 11,
       "nom": "MAXICO",
-      "cote_live": 3.4,
+      "cote_live": 4.0,
       "cote_reference": 4.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797689435000
+      "timestamp_cote": 1797689677000
     },
     {
       "numPmu": 12,
       "nom": "MISTRAL DIVIN",
-      "cote_live": 20.0,
+      "cote_live": 22.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797689435000
+      "timestamp_cote": 1797689677000
     },
     {
       "numPmu": 13,
       "nom": "MIGHTY RAFFLES",
-      "cote_live": 42.0,
+      "cote_live": 26.0,
       "cote_reference": 43.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797689435000
+      "timestamp_cote": 1797689677000
     }
   ],
   "hippodrome": "PAU",
@@ -182,6 +182,25 @@
         "11": 3.4,
         "12": 20.0,
         "13": 42.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T15:14:49.206356+01:00",
+      "minutes_avant_depart": 17.181906883333333,
+      "cotes": {
+        "1": 15.0,
+        "2": 2.6,
+        "3": 51.0,
+        "4": 23.0,
+        "5": 12.0,
+        "6": 29.0,
+        "7": 17.0,
+        "8": 14.0,
+        "9": 23.0,
+        "10": 48.0,
+        "11": 4.0,
+        "12": 22.0,
+        "13": 26.0
       }
     }
   ]
