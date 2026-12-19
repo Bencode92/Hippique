@@ -4,89 +4,89 @@
   "reunion": 3,
   "heure_depart": 1797679980000,
   "distance": 3500,
-  "scraped_at": "2026-12-19T12:29:30.258674+01:00",
-  "minutes_avant_depart": 3,
+  "scraped_at": "2026-12-19T12:32:10.728769+01:00",
+  "minutes_avant_depart": 1,
   "participants": [
     {
       "numPmu": 1,
       "nom": "NINA D'ANGE",
-      "cote_live": 2.5,
-      "cote_reference": 3.5,
+      "cote_live": 2.2,
+      "cote_reference": 2.3,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797679758000
+      "timestamp_cote": 1797679921000
     },
     {
       "numPmu": 2,
       "nom": "NICORIKO",
-      "cote_live": 8.8,
-      "cote_reference": 4.3,
+      "cote_live": 7.2,
+      "cote_reference": 8.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797679758000
+      "timestamp_cote": 1797679921000
     },
     {
       "numPmu": 3,
       "nom": "NISHIMURA",
       "cote_live": 9.0,
-      "cote_reference": 9.4,
+      "cote_reference": 9.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797679758000
+      "timestamp_cote": 1797679921000
     },
     {
       "numPmu": 4,
       "nom": "NUPSSA DE MEE",
-      "cote_live": 19.0,
-      "cote_reference": 19.0,
+      "cote_live": 25.0,
+      "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797679758000
+      "timestamp_cote": 1797679921000
     },
     {
       "numPmu": 5,
       "nom": "NUSHABA",
-      "cote_live": 28.0,
-      "cote_reference": 23.0,
+      "cote_live": 41.0,
+      "cote_reference": 30.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797679758000
+      "timestamp_cote": 1797679921000
     },
     {
       "numPmu": 6,
       "nom": "NUANCE D'AINAY",
-      "cote_live": 7.1,
-      "cote_reference": 5.5,
+      "cote_live": 10.0,
+      "cote_reference": 9.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797679758000
+      "timestamp_cote": 1797679921000
     },
     {
       "numPmu": 7,
       "nom": "NORMALIENNE",
       "cote_live": 6.0,
-      "cote_reference": 5.3,
+      "cote_reference": 5.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797679758000
+      "timestamp_cote": 1797679921000
     },
     {
       "numPmu": 8,
       "nom": "NANA DES BRIERES",
       "cote_live": 12.0,
-      "cote_reference": 33.0,
+      "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797679758000
+      "timestamp_cote": 1797679921000
     },
     {
       "numPmu": 9,
       "nom": "NEW DEFI",
-      "cote_live": 21.0,
-      "cote_reference": 33.0,
+      "cote_live": 26.0,
+      "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797679758000
+      "timestamp_cote": 1797679921000
     }
   ],
   "hippodrome": "PAU",
@@ -149,6 +149,66 @@
         "7": 6.0,
         "8": 12.0,
         "9": 21.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T12:30:10.445464+01:00",
+      "minutes_avant_depart": 2.8300627333333335,
+      "cotes": {
+        "1": 2.3,
+        "2": 8.2,
+        "3": 9.6,
+        "4": 21.0,
+        "5": 30.0,
+        "6": 9.0,
+        "7": 5.7,
+        "8": 12.0,
+        "9": 23.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T12:30:50.902380+01:00",
+      "minutes_avant_depart": 2.15578,
+      "cotes": {
+        "1": 2.4,
+        "2": 6.9,
+        "3": 8.6,
+        "4": 22.0,
+        "5": 34.0,
+        "6": 9.5,
+        "7": 5.7,
+        "8": 12.0,
+        "9": 25.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T12:31:30.565652+01:00",
+      "minutes_avant_depart": 1.4967261666666665,
+      "cotes": {
+        "1": 2.3,
+        "2": 7.3,
+        "3": 8.6,
+        "4": 24.0,
+        "5": 37.0,
+        "6": 10.0,
+        "7": 5.9,
+        "8": 13.0,
+        "9": 27.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T12:32:10.728769+01:00",
+      "minutes_avant_depart": 0.8300577333333333,
+      "cotes": {
+        "1": 2.2,
+        "2": 7.2,
+        "3": 9.0,
+        "4": 25.0,
+        "5": 41.0,
+        "6": 10.0,
+        "7": 6.0,
+        "8": 12.0,
+        "9": 26.0
       }
     }
   ]
