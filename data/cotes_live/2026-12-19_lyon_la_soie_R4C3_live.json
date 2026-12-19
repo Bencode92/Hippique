@@ -4,80 +4,80 @@
   "reunion": 4,
   "heure_depart": 1797697080000,
   "distance": 1800,
-  "scraped_at": "2026-12-19T17:16:54.069962+01:00",
-  "minutes_avant_depart": 1,
+  "scraped_at": "2026-12-19T17:19:33.944748+01:00",
+  "minutes_avant_depart": -2,
   "participants": [
     {
       "numPmu": 1,
       "nom": "DIVINE CHRISNAT",
-      "cote_live": 14.0,
+      "cote_live": 13.0,
       "cote_reference": 9.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797697000000
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 2,
       "nom": "ZELMAN",
-      "cote_live": 5.5,
+      "cote_live": 5.6,
       "cote_reference": 8.2,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1797697000000
+      "favoris": false,
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 3,
       "nom": "NOCE DE RUBIS",
-      "cote_live": 21.0,
+      "cote_live": 25.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797697000000
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 4,
       "nom": "OUT OF AFRICA",
-      "cote_live": 5.8,
+      "cote_live": 5.2,
       "cote_reference": 7.1,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797697000000
+      "favoris": true,
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 5,
       "nom": "I AM PARADOU",
-      "cote_live": 23.0,
+      "cote_live": 29.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797697000000
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 6,
       "nom": "MEMPHIS TENNESSEE",
-      "cote_live": 8.9,
+      "cote_live": 9.5,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797697000000
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 7,
       "nom": "IZASTEP",
-      "cote_live": 14.0,
+      "cote_live": 15.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797697000000
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 8,
       "nom": "TERREDEGUERRE",
-      "cote_live": 13.0,
+      "cote_live": 16.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797697000000
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 9,
@@ -86,61 +86,61 @@
       "cote_reference": 33.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797697000000
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 10,
       "nom": "WALMA",
-      "cote_live": 9.4,
+      "cote_live": 8.5,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797697000000
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 11,
       "nom": "KHELONYX",
-      "cote_live": 22.0,
+      "cote_live": 21.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797697000000
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 12,
       "nom": "KING OF EYLAU",
-      "cote_live": 34.0,
+      "cote_live": 43.0,
       "cote_reference": 43.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797697000000
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 13,
       "nom": "ROOFTOP",
-      "cote_live": 50.0,
+      "cote_live": 52.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797697000000
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 14,
       "nom": "IL GRANDE BLACK",
-      "cote_live": 68.0,
+      "cote_live": 85.0,
       "cote_reference": 44.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797697000000
+      "timestamp_cote": 1797697160000
     },
     {
       "numPmu": 15,
       "nom": "SIR WALTER",
-      "cote_live": 9.6,
+      "cote_live": 8.2,
       "cote_reference": 9.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797697000000
+      "timestamp_cote": 1797697160000
     }
   ],
   "hippodrome": "LYON LA SOIE",
@@ -437,6 +437,90 @@
         "13": 50.0,
         "14": 68.0,
         "15": 9.6
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T17:17:34.088314+01:00",
+      "minutes_avant_depart": 0.43716463333333333,
+      "cotes": {
+        "1": 13.0,
+        "2": 5.8,
+        "3": 22.0,
+        "4": 5.3,
+        "5": 24.0,
+        "6": 9.3,
+        "7": 15.0,
+        "8": 13.0,
+        "9": 20.0,
+        "10": 8.9,
+        "11": 23.0,
+        "12": 36.0,
+        "13": 53.0,
+        "14": 70.0,
+        "15": 9.1
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T17:18:14.074876+01:00",
+      "minutes_avant_depart": -0.23235916666666664,
+      "cotes": {
+        "1": 13.0,
+        "2": 5.6,
+        "3": 24.0,
+        "4": 5.2,
+        "5": 26.0,
+        "6": 9.6,
+        "7": 15.0,
+        "8": 15.0,
+        "9": 21.0,
+        "10": 9.4,
+        "11": 21.0,
+        "12": 36.0,
+        "13": 57.0,
+        "14": 76.0,
+        "15": 8.3
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T17:18:53.900633+01:00",
+      "minutes_avant_depart": -0.8961737000000001,
+      "cotes": {
+        "1": 13.0,
+        "2": 5.4,
+        "3": 25.0,
+        "4": 5.2,
+        "5": 28.0,
+        "6": 9.8,
+        "7": 16.0,
+        "8": 15.0,
+        "9": 20.0,
+        "10": 8.7,
+        "11": 22.0,
+        "12": 41.0,
+        "13": 50.0,
+        "14": 83.0,
+        "15": 8.3
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T17:19:33.944748+01:00",
+      "minutes_avant_depart": -1.5628420666666665,
+      "cotes": {
+        "1": 13.0,
+        "2": 5.6,
+        "3": 25.0,
+        "4": 5.2,
+        "5": 29.0,
+        "6": 9.5,
+        "7": 15.0,
+        "8": 16.0,
+        "9": 20.0,
+        "10": 8.5,
+        "11": 21.0,
+        "12": 43.0,
+        "13": 52.0,
+        "14": 85.0,
+        "15": 8.2
       }
     }
   ]
