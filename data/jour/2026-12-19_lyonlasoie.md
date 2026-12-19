@@ -1,6 +1,6 @@
 # LYON LA SOIE — 19/12/2026
 
-8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -52,25 +52,25 @@
 
 ### 3. PRIX DU SIGNAL
 
-*17h17 · plat · 1800 m · 15 partants · cotes de l'extraction*
+*17h17 · plat · 1800 m · 15 partants · cotes à T−29:26*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 4 | OUT OF AFRICA | 5,5 | H.JOURNIAC | 41/47/406/170 |
-| 1 | DIVINE CHRISNAT | 7,4 | F.VERON | 25/86/703/1357 |
-| 2 | ZELMAN | 7,8 | H.BESNIER | 11/204/255/372 |
-| 6 | MEMPHIS TENNESSEE | 10 | D.PROVOST | 33/100/100/785 |
-| 10 | WALMA | 11 | T.TRULLIER | 24/52/323/554 |
-| 7 | IZASTEP | 13 | M.WALDHAUSER | 45/49/7/660 |
-| 8 | TERREDEGUERRE | 13 | D.SANTIAGO | 19/49/26/460 |
-| 11 | KHELONYX | 13 | M.FAVRIAUX | 54/49/4/559 |
-| 15 | SIR WALTER | 14 | A.ORANI 3e | 5/140/829/1231 |
-| 5 | I AM PARADOU | 16 | P.BAZIRE | 57/100/572/1616 |
-| 13 | ROOFTOP | 16 | J.CLAUDIC | 40/100/1076/294 |
-| 9 | AVANT NOUS | 27 | L.PLOMMEE | 36/163/1990/1134 |
-| 3 | NOCE DE RUBIS | 31 | A.HAMELIN | 23/56/28/1494 |
-| 14 | IL GRANDE BLACK | 55 | C.CARBONI | 111/440/3269/192 |
-| 12 | KING OF EYLAU | 77 | M.GRANDIN | 3/47/10/45 |
+| n° | cheval | cote | matin | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|:--|--:|
+| 4 | OUT OF AFRICA | 7,1 | 5,5 | H.JOURNIAC | 41/47/406/170 |
+| 2 | ZELMAN | 8 | 7,8 | H.BESNIER | 11/204/255/372 |
+| 10 | WALMA | 8,4 | 11 | T.TRULLIER | 24/52/323/554 |
+| 15 | SIR WALTER | 9 | 14 | A.ORANI 3e | 5/140/829/1231 |
+| 1 | DIVINE CHRISNAT | 9,2 | 7,4 | F.VERON | 25/86/703/1357 |
+| 6 | MEMPHIS TENNESSEE | 10 | 10 | D.PROVOST | 33/100/100/785 |
+| 7 | IZASTEP | 13 | 13 | M.WALDHAUSER | 45/49/7/660 |
+| 8 | TERREDEGUERRE | 13 | 13 | D.SANTIAGO | 19/49/26/460 |
+| 5 | I AM PARADOU | 14 | 16 | P.BAZIRE | 57/100/572/1616 |
+| 11 | KHELONYX | 17 | 13 | M.FAVRIAUX | 54/49/4/559 |
+| 13 | ROOFTOP | 17 | 16 | J.CLAUDIC | 40/100/1076/294 |
+| 3 | NOCE DE RUBIS | 30 | 31 | A.HAMELIN | 23/56/28/1494 |
+| 9 | AVANT NOUS | 33 | 27 | L.PLOMMEE | 36/163/1990/1134 |
+| 12 | KING OF EYLAU | 43 | 77 | M.GRANDIN | 3/47/10/45 |
+| 14 | IL GRANDE BLACK | 45 | 55 | C.CARBONI | 111/440/3269/192 |
 
 ### 4. PRIX DES CROCUS
 

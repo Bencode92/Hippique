@@ -4,143 +4,143 @@
   "reunion": 4,
   "heure_depart": 1797695100000,
   "distance": 2400,
-  "scraped_at": "2026-12-19T16:44:54.492740+01:00",
-  "minutes_avant_depart": 0,
+  "scraped_at": "2026-12-19T16:47:34.059017+01:00",
+  "minutes_avant_depart": -3,
   "participants": [
     {
       "numPmu": 1,
       "nom": "ANCTOT",
-      "cote_live": 7.2,
+      "cote_live": 8.6,
       "cote_reference": 9.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 2,
       "nom": "KING MOTIF",
-      "cote_live": 19.0,
+      "cote_live": 22.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 3,
       "nom": "LAMIRAL DARHAAN",
-      "cote_live": 24.0,
+      "cote_live": 20.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 4,
       "nom": "VIZINDI",
-      "cote_live": 14.0,
+      "cote_live": 17.0,
       "cote_reference": 31.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 5,
       "nom": "EXHIT",
-      "cote_live": 35.0,
+      "cote_live": 32.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 6,
       "nom": "HAVANA SIX",
-      "cote_live": 17.0,
+      "cote_live": 15.0,
       "cote_reference": 6.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 7,
       "nom": "HOWABOUTHATNOW",
-      "cote_live": 9.0,
+      "cote_live": 8.5,
       "cote_reference": 4.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 8,
       "nom": "SOGYNT",
-      "cote_live": 32.0,
+      "cote_live": 28.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 9,
       "nom": "STAR CREEK",
-      "cote_live": 5.7,
+      "cote_live": 5.8,
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 10,
       "nom": "LIO DE LA PLATA",
-      "cote_live": 13.0,
+      "cote_live": 8.7,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 11,
       "nom": "DSCHINGIS HEIGHTS",
-      "cote_live": 19.0,
+      "cote_live": 17.0,
       "cote_reference": 30.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 12,
       "nom": "PHIL THE FLUTER",
-      "cote_live": 30.0,
+      "cote_live": 29.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 13,
       "nom": "CASCADEO",
-      "cote_live": 4.9,
+      "cote_live": 5.5,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 14,
       "nom": "JAGDA",
-      "cote_live": 28.0,
+      "cote_live": 32.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     },
     {
       "numPmu": 16,
       "nom": "STARECTO",
-      "cote_live": 22.0,
+      "cote_live": 26.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695088000
+      "timestamp_cote": 1797695220000
     }
   ],
   "hippodrome": "LYON LA SOIE",
@@ -479,6 +479,90 @@
         "13": 4.9,
         "14": 28.0,
         "16": 22.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T16:45:33.915324+01:00",
+      "minutes_avant_depart": -0.5627108,
+      "cotes": {
+        "1": 7.2,
+        "2": 20.0,
+        "3": 21.0,
+        "4": 15.0,
+        "5": 29.0,
+        "6": 18.0,
+        "7": 8.8,
+        "8": 32.0,
+        "9": 6.0,
+        "10": 12.0,
+        "11": 20.0,
+        "12": 27.0,
+        "13": 5.2,
+        "14": 25.0,
+        "16": 23.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T16:46:13.992000+01:00",
+      "minutes_avant_depart": -1.2293794,
+      "cotes": {
+        "1": 8.1,
+        "2": 21.0,
+        "3": 22.0,
+        "4": 17.0,
+        "5": 30.0,
+        "6": 14.0,
+        "7": 8.4,
+        "8": 28.0,
+        "9": 6.3,
+        "10": 8.6,
+        "11": 20.0,
+        "12": 32.0,
+        "13": 5.5,
+        "14": 30.0,
+        "16": 26.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T16:46:54.011720+01:00",
+      "minutes_avant_depart": -1.8960477,
+      "cotes": {
+        "1": 8.6,
+        "2": 22.0,
+        "3": 20.0,
+        "4": 17.0,
+        "5": 32.0,
+        "6": 15.0,
+        "7": 8.5,
+        "8": 28.0,
+        "9": 5.8,
+        "10": 8.7,
+        "11": 17.0,
+        "12": 29.0,
+        "13": 5.5,
+        "14": 32.0,
+        "16": 26.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T16:47:34.059017+01:00",
+      "minutes_avant_depart": -2.5627161166666665,
+      "cotes": {
+        "1": 8.6,
+        "2": 22.0,
+        "3": 20.0,
+        "4": 17.0,
+        "5": 32.0,
+        "6": 15.0,
+        "7": 8.5,
+        "8": 28.0,
+        "9": 5.8,
+        "10": 8.7,
+        "11": 17.0,
+        "12": 29.0,
+        "13": 5.5,
+        "14": 32.0,
+        "16": 26.0
       }
     }
   ]
