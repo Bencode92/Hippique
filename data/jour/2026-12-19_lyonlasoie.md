@@ -1,6 +1,6 @@
 # LYON LA SOIE — 19/12/2026
 
-8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -8,47 +8,47 @@
 
 ### 1. PRIX DE CLOTURE
 
-*16h07 · plat · 2400 m · 15 partants · cotes à T−1:11*
+*16h07 · plat · 2400 m · 15 partants · cotes à T−0:31*
 
 | n° | cheval | cote | matin | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|:--|--:|
-| 3 | INSPIRADO | 5,6 | 10 | M.GRANDIN | 3/678/67/3095 |
-| 12 | VINO | 5,8 | 7,8 | M.VELON | 27/100/919/756 |
-| 14 | SUCCESS STORY | 6,4 | 7,2 | A.ORANI | 5/35/15/369 |
-| 2 | MAJESTIC HILL | 8,7 | 13 | D.SANTIAGO | 19/316/978/524 |
-| 7 | ESKANDANI | 9,6 | 13 | D.PROVOST 5e | 33/86/1337/133 |
-| 1 | GREAT PROMISE | 9,8 | 8 | M.WENDEL | 93/331/913/555 |
-| 10 | PARVA SCURRA | 11 | 5 | F.VALLE SKAR | 32/556/3230/1554 |
-| 5 | SYLVER SAMBA | 18 | 23 | B.LABATE | 106/88/212/355 |
-| 6 | VALKANA | 21 | 12 | M.ROMARY | 52/351/1754/1872 |
-| 8 | GALIMIX | 25 | 19 | F.VERON | 25/265/–/2881 |
-| 16 | CHONATA | 42 | 29 | C.CARBONI | 111/242/1416/2127 |
-| 11 | GIMANZOR | 43 | 44 | M.WALDHAUSER | 45/284/7/401 |
-| 4 | TOP DAAY | 66 | 33 | F.LEFEBVRE | 46/416/3948/4049 |
-| 15 | LIANE | 71 | 89 | J.CLAUDIC | 40/131/118/215 |
-| 13 | SAWAF | 78 | 26 | A.GIREL | 117/201/4109/308 |
+| 3 | INSPIRADO | 5,2 | 10 | M.GRANDIN | 3/678/67/3095 |
+| 2 | MAJESTIC HILL | 6,2 | 13 | D.SANTIAGO | 19/316/978/524 |
+| 12 | VINO | 6,2 | 7,8 | M.VELON | 27/100/919/756 |
+| 14 | SUCCESS STORY | 6,6 | 7,2 | A.ORANI | 5/35/15/369 |
+| 1 | GREAT PROMISE | 9,5 | 8 | M.WENDEL | 93/331/913/555 |
+| 7 | ESKANDANI | 10 | 13 | D.PROVOST 5e | 33/86/1337/133 |
+| 10 | PARVA SCURRA | 13 | 5 | F.VALLE SKAR | 32/556/3230/1554 |
+| 5 | SYLVER SAMBA | 20 | 23 | B.LABATE | 106/88/212/355 |
+| 6 | VALKANA | 24 | 12 | M.ROMARY | 52/351/1754/1872 |
+| 8 | GALIMIX | 27 | 19 | F.VERON | 25/265/–/2881 |
+| 16 | CHONATA | 52 | 29 | C.CARBONI | 111/242/1416/2127 |
+| 11 | GIMANZOR | 53 | 44 | M.WALDHAUSER | 45/284/7/401 |
+| 4 | TOP DAAY | 80 | 33 | F.LEFEBVRE | 46/416/3948/4049 |
+| 15 | LIANE | 87 | 89 | J.CLAUDIC | 40/131/118/215 |
+| 13 | SAWAF | 98 | 26 | A.GIREL | 117/201/4109/308 |
 
 ### 2. PRIX D'HIVER
 
-*16h42 · plat · 2400 m · 15 partants · cotes de l'extraction*
+*16h42 · plat · 2400 m · 15 partants · cotes à T−29:50*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 7 | HOWABOUTHATNOW | 3,7 | F.LEFEBVRE | 46/94/196/5549 |
-| 8 | SOGYNT | 8 | J.CLAUDIC | 40/86/922/2166 |
-| 13 | CASCADEO | 10 | A.ORANI | 5/299/1819/449 |
-| 16 | STARECTO | 10 | D.SANTIAGO | 19/316/227/524 |
-| 2 | KING MOTIF | 12 | A.BARON | 38/28/7/1524 |
-| 6 | HAVANA SIX | 12 | J.MOUTARD | 42/15/317/146 |
-| 1 | ANCTOT | 14 | M.VELON | 27/342/169/587 |
-| 10 | LIO DE LA PLATA | 16 | D.PROVOST 5e | 33/363/826/2242 |
-| 3 | LAMIRAL DARHAAN | 20 | A.LEMAITRE | 10/131/118/215 |
-| 9 | STAR CREEK | 21 | F.VERON | 25/265/551/2098 |
-| 14 | JAGDA | 22 | H.BESNIER | 11/345/9/590 |
-| 4 | VIZINDI | 26 | B.FLANDRIN | 103/224/101/816 |
-| 5 | EXHIT | 26 | C.GROSBOIS | 26/246/1/266 |
-| 12 | PHIL THE FLUTER | 43 | M.GRANDIN | 3/26/2549/398 |
-| 11 | DSCHINGIS HEIGHTS | 48 | T.TRULLIER | 24/247/76/830 |
+| n° | cheval | cote | matin | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|:--|--:|
+| 7 | HOWABOUTHATNOW | 4,7 | 3,7 | F.LEFEBVRE | 46/94/196/5549 |
+| 6 | HAVANA SIX | 6,9 | 12 | J.MOUTARD | 42/15/317/146 |
+| 1 | ANCTOT | 9,4 | 14 | M.VELON | 27/342/169/587 |
+| 13 | CASCADEO | 9,8 | 10 | A.ORANI | 5/299/1819/449 |
+| 10 | LIO DE LA PLATA | 10 | 16 | D.PROVOST 5e | 33/363/826/2242 |
+| 8 | SOGYNT | 11 | 8 | J.CLAUDIC | 40/86/922/2166 |
+| 16 | STARECTO | 11 | 10 | D.SANTIAGO | 19/316/227/524 |
+| 2 | KING MOTIF | 18 | 12 | A.BARON | 38/28/7/1524 |
+| 14 | JAGDA | 22 | 22 | H.BESNIER | 11/345/9/590 |
+| 3 | LAMIRAL DARHAAN | 24 | 20 | A.LEMAITRE | 10/131/118/215 |
+| 9 | STAR CREEK | 24 | 21 | F.VERON | 25/265/551/2098 |
+| 11 | DSCHINGIS HEIGHTS | 28 | 48 | T.TRULLIER | 24/247/76/830 |
+| 4 | VIZINDI | 30 | 26 | B.FLANDRIN | 103/224/101/816 |
+| 12 | PHIL THE FLUTER | 31 | 43 | M.GRANDIN | 3/26/2549/398 |
+| 5 | EXHIT | 42 | 26 | C.GROSBOIS | 26/246/1/266 |
 
 ### 3. PRIX DU SIGNAL
 
