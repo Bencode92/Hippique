@@ -4,62 +4,62 @@
   "reunion": 4,
   "heure_depart": 1797697020000,
   "distance": 1800,
-  "scraped_at": "2026-12-19T16:51:34.621776+01:00",
-  "minutes_avant_depart": 25,
+  "scraped_at": "2026-12-19T16:56:13.821239+01:00",
+  "minutes_avant_depart": 21,
   "participants": [
     {
       "numPmu": 1,
       "nom": "DIVINE CHRISNAT",
-      "cote_live": 9.5,
+      "cote_live": 10.0,
       "cote_reference": 9.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695486000
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 2,
       "nom": "ZELMAN",
-      "cote_live": 8.4,
+      "cote_live": 7.0,
       "cote_reference": 8.2,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797695486000
+      "favoris": true,
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 3,
       "nom": "NOCE DE RUBIS",
-      "cote_live": 27.0,
+      "cote_live": 28.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695486000
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 4,
       "nom": "OUT OF AFRICA",
-      "cote_live": 6.8,
+      "cote_live": 7.2,
       "cote_reference": 7.1,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1797695486000
+      "favoris": false,
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 5,
       "nom": "I AM PARADOU",
-      "cote_live": 15.0,
+      "cote_live": 17.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695486000
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 6,
       "nom": "MEMPHIS TENNESSEE",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695486000
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 7,
@@ -68,16 +68,16 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695486000
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 8,
       "nom": "TERREDEGUERRE",
-      "cote_live": 11.0,
+      "cote_live": 10.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695486000
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 9,
@@ -86,61 +86,61 @@
       "cote_reference": 33.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695486000
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 10,
       "nom": "WALMA",
-      "cote_live": 8.8,
+      "cote_live": 9.6,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695486000
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 11,
       "nom": "KHELONYX",
-      "cote_live": 18.0,
+      "cote_live": 19.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695486000
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 12,
       "nom": "KING OF EYLAU",
-      "cote_live": 45.0,
+      "cote_live": 30.0,
       "cote_reference": 43.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695486000
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 13,
       "nom": "ROOFTOP",
-      "cote_live": 18.0,
+      "cote_live": 21.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695486000
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 14,
       "nom": "IL GRANDE BLACK",
-      "cote_live": 47.0,
+      "cote_live": 44.0,
       "cote_reference": 44.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695486000
+      "timestamp_cote": 1797695750000
     },
     {
       "numPmu": 15,
       "nom": "SIR WALTER",
-      "cote_live": 9.1,
+      "cote_live": 8.7,
       "cote_reference": 9.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797695486000
+      "timestamp_cote": 1797695750000
     }
   ],
   "hippodrome": "LYON LA SOIE",
@@ -185,6 +185,27 @@
         "13": 18.0,
         "14": 47.0,
         "15": 9.1
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T16:56:13.821239+01:00",
+      "minutes_avant_depart": 20.77057795,
+      "cotes": {
+        "1": 10.0,
+        "2": 7.0,
+        "3": 28.0,
+        "4": 7.2,
+        "5": 17.0,
+        "6": 11.0,
+        "7": 13.0,
+        "8": 10.0,
+        "9": 30.0,
+        "10": 9.6,
+        "11": 19.0,
+        "12": 30.0,
+        "13": 21.0,
+        "14": 44.0,
+        "15": 8.7
       }
     }
   ]
