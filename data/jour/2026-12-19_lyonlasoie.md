@@ -1,6 +1,6 @@
 # LYON LA SOIE — 19/12/2026
 
-8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -74,19 +74,19 @@
 
 ### 4. PRIX DES CROCUS
 
-*17h52 · plat · 1800 m · 9 partants · cotes de l'extraction*
+*17h52 · plat · 1800 m · 9 partants · cotes à T−29:46*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 5 | LUCKING | 1,8 | H.JOURNIAC | 41/9/1/2 |
-| 6 | SARSARA | 6,4 | F.VALLE SKAR | 32/12/3683/504 |
-| 10 | ALLA COPPELLA | 6,6 | A.LEMAITRE | 10/46/–/259 |
-| 9 | DAYNIGHT | 7,7 | H.BESNIER | 11/4/22/10 |
-| 7 | FASTLADY | 15 | J.MOUTARD | 42/41/408/87 |
-| 3 | COMTE DE TREVILLE | 20 | M.GRANDIN | 3/177/477/1519 |
-| 1 | WAZEER | 26 | A.HAMELIN | 23/453/3201/5470 |
-| 2 | KHENI CHOP | 70 | C.CARBONI | 111/80/6/397 |
-| 4 | BOSCO | 175 | Y.BARILLE | 81/426/–/1459 |
+| n° | cheval | cote | matin | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|:--|--:|
+| 5 | LUCKING | 2,1 | 1,8 | H.JOURNIAC | 41/9/1/2 |
+| 10 | ALLA COPPELLA | 5,4 | 6,6 | A.LEMAITRE | 10/46/–/259 |
+| 9 | DAYNIGHT | 6,8 | 7,7 | H.BESNIER | 11/4/22/10 |
+| 6 | SARSARA | 7,5 | 6,4 | F.VALLE SKAR | 32/12/3683/504 |
+| 7 | FASTLADY | 10 | 15 | J.MOUTARD | 42/41/408/87 |
+| 1 | WAZEER | 23 | 26 | A.HAMELIN | 23/453/3201/5470 |
+| 3 | COMTE DE TREVILLE | 23 | 20 | M.GRANDIN | 3/177/477/1519 |
+| 2 | KHENI CHOP | 56 | 70 | C.CARBONI | 111/80/6/397 |
+| 4 | BOSCO | 169 | 175 | Y.BARILLE | 81/426/–/1459 |
 
 ### 5. PRIX ALAIN NEBON CARLE - CRITERIUM DE VILLEURBANNE
 
