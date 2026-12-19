@@ -74,19 +74,19 @@
 
 ### 4. PRIX DES CROCUS
 
-*17h52 · plat · 1800 m · 9 partants · cotes à T−25:06*
+*17h52 · plat · 1800 m · 9 partants · cotes à T−21:06*
 
 | n° | cheval | cote | matin | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|:--|--:|
-| 5 | LUCKING | 2,2 | 1,8 | H.JOURNIAC | 41/9/1/2 |
-| 10 | ALLA COPPELLA | 5,5 | 6,6 | A.LEMAITRE | 10/46/–/259 |
-| 9 | DAYNIGHT | 6,7 | 7,7 | H.BESNIER | 11/4/22/10 |
-| 6 | SARSARA | 8 | 6,4 | F.VALLE SKAR | 32/12/3683/504 |
+| 5 | LUCKING | 2,4 | 1,8 | H.JOURNIAC | 41/9/1/2 |
+| 10 | ALLA COPPELLA | 5,2 | 6,6 | A.LEMAITRE | 10/46/–/259 |
+| 9 | DAYNIGHT | 6,4 | 7,7 | H.BESNIER | 11/4/22/10 |
+| 6 | SARSARA | 7,8 | 6,4 | F.VALLE SKAR | 32/12/3683/504 |
 | 7 | FASTLADY | 11 | 15 | J.MOUTARD | 42/41/408/87 |
-| 1 | WAZEER | 15 | 26 | A.HAMELIN | 23/453/3201/5470 |
-| 3 | COMTE DE TREVILLE | 23 | 20 | M.GRANDIN | 3/177/477/1519 |
-| 2 | KHENI CHOP | 30 | 70 | C.CARBONI | 111/80/6/397 |
-| 4 | BOSCO | 194 | 175 | Y.BARILLE | 81/426/–/1459 |
+| 1 | WAZEER | 12 | 26 | A.HAMELIN | 23/453/3201/5470 |
+| 3 | COMTE DE TREVILLE | 20 | 20 | M.GRANDIN | 3/177/477/1519 |
+| 2 | KHENI CHOP | 34 | 70 | C.CARBONI | 111/80/6/397 |
+| 4 | BOSCO | 109 | 175 | Y.BARILLE | 81/426/–/1459 |
 
 ### 5. PRIX ALAIN NEBON CARLE - CRITERIUM DE VILLEURBANNE
 
