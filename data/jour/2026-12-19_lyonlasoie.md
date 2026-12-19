@@ -1,6 +1,6 @@
 # LYON LA SOIE — 19/12/2026
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -8,25 +8,25 @@
 
 ### 1. PRIX DE CLOTURE
 
-*16h07 · plat · 2400 m · 15 partants · cotes de l'extraction*
+*16h07 · plat · 2400 m · 15 partants · cotes à T−29:31*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 10 | PARVA SCURRA | 5 | F.VALLE SKAR | 32/556/3230/1554 |
-| 14 | SUCCESS STORY | 7,2 | A.ORANI | 5/35/15/369 |
-| 12 | VINO | 7,8 | M.VELON | 27/100/919/756 |
-| 1 | GREAT PROMISE | 8 | M.WENDEL | 93/331/913/555 |
-| 3 | INSPIRADO | 10 | M.GRANDIN | 3/678/67/3095 |
-| 6 | VALKANA | 12 | M.ROMARY | 52/351/1754/1872 |
-| 2 | MAJESTIC HILL | 13 | D.SANTIAGO | 19/316/978/524 |
-| 7 | ESKANDANI | 13 | D.PROVOST 5e | 33/86/1337/133 |
-| 8 | GALIMIX | 19 | F.VERON | 25/265/–/2881 |
-| 5 | SYLVER SAMBA | 23 | B.LABATE | 106/88/212/355 |
-| 13 | SAWAF | 26 | A.GIREL | 117/201/4109/308 |
-| 16 | CHONATA | 29 | C.CARBONI | 111/242/1416/2127 |
-| 4 | TOP DAAY | 33 | F.LEFEBVRE | 46/416/3948/4049 |
-| 11 | GIMANZOR | 44 | M.WALDHAUSER | 45/284/7/401 |
-| 15 | LIANE | 89 | J.CLAUDIC | 40/131/118/215 |
+| n° | cheval | cote | matin | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|:--|--:|
+| 10 | PARVA SCURRA | 5,8 | 5 | F.VALLE SKAR | 32/556/3230/1554 |
+| 12 | VINO | 6,8 | 7,8 | M.VELON | 27/100/919/756 |
+| 7 | ESKANDANI | 7,9 | 13 | D.PROVOST 5e | 33/86/1337/133 |
+| 14 | SUCCESS STORY | 9,3 | 7,2 | A.ORANI | 5/35/15/369 |
+| 1 | GREAT PROMISE | 9,6 | 8 | M.WENDEL | 93/331/913/555 |
+| 3 | INSPIRADO | 9,9 | 10 | M.GRANDIN | 3/678/67/3095 |
+| 8 | GALIMIX | 13 | 19 | F.VERON | 25/265/–/2881 |
+| 2 | MAJESTIC HILL | 14 | 13 | D.SANTIAGO | 19/316/978/524 |
+| 5 | SYLVER SAMBA | 16 | 23 | B.LABATE | 106/88/212/355 |
+| 6 | VALKANA | 16 | 12 | M.ROMARY | 52/351/1754/1872 |
+| 4 | TOP DAAY | 30 | 33 | F.LEFEBVRE | 46/416/3948/4049 |
+| 13 | SAWAF | 34 | 26 | A.GIREL | 117/201/4109/308 |
+| 16 | CHONATA | 34 | 29 | C.CARBONI | 111/242/1416/2127 |
+| 11 | GIMANZOR | 53 | 44 | M.WALDHAUSER | 45/284/7/401 |
+| 15 | LIANE | 107 | 89 | J.CLAUDIC | 40/131/118/215 |
 
 ### 2. PRIX D'HIVER
 
