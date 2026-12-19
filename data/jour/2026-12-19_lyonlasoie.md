@@ -90,17 +90,17 @@
 
 ### 5. PRIX ALAIN NEBON CARLE - CRITERIUM DE VILLEURBANNE
 
-*18h27 · plat · 1800 m · 7 partants · cotes à T−19:46*
+*18h27 · plat · 1800 m · 7 partants · cotes à T−15:46*
 
 | n° | cheval | cote | matin | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|:--|--:|
-| 5 | BAILA NAK | 3,4 | 4,8 | H.BESNIER | 11/4/5/– |
-| 2 | CORBUSIER | 4,5 | 5,2 | A.ORANI 3e | 5/4/20/10 |
-| 6 | BREIZH STORY | 5 | 4,2 | H.JOURNIAC | 41/47/1098/2784 |
-| 3 | JEMAA EL FNA | 7,3 | 5,3 | A.HAMELIN | 23/5/4/17 |
-| 1 | WATCHMAN | 8,1 | 18 | M.GRANDIN | 3/5/92/46 |
-| 4 | ASIMA | 8,3 | 6 | A.LEMAITRE | 10/26/16/2776 |
-| 7 | TECKABREATH | 20 | 10 | F.LEFEBVRE | 46/204/1026/– |
+| 5 | BAILA NAK | 3 | 4,8 | H.BESNIER | 11/4/5/– |
+| 2 | CORBUSIER | 4,7 | 5,2 | A.ORANI 3e | 5/4/20/10 |
+| 6 | BREIZH STORY | 4,9 | 4,2 | H.JOURNIAC | 41/47/1098/2784 |
+| 3 | JEMAA EL FNA | 7,8 | 5,3 | A.HAMELIN | 23/5/4/17 |
+| 1 | WATCHMAN | 9,1 | 18 | M.GRANDIN | 3/5/92/46 |
+| 4 | ASIMA | 9,4 | 6 | A.LEMAITRE | 10/26/16/2776 |
+| 7 | TECKABREATH | 22 | 10 | F.LEFEBVRE | 46/204/1026/– |
 
 ### 6. PRIX SIGMARINGEN
 
