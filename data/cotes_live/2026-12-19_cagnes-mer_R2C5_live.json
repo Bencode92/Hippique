@@ -4,71 +4,71 @@
   "reunion": 2,
   "heure_depart": 1797680940000,
   "distance": 2925,
-  "scraped_at": "2026-12-19T12:36:10.364454+01:00",
-  "minutes_avant_depart": 13,
+  "scraped_at": "2026-12-19T12:40:10.611473+01:00",
+  "minutes_avant_depart": 9,
   "participants": [
     {
       "numPmu": 1,
       "nom": "IPALIO",
-      "cote_live": 121.0,
+      "cote_live": 44.0,
       "cote_reference": 120.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 2,
       "nom": "KISS ME HONEY",
-      "cote_live": 4.8,
+      "cote_live": 5.5,
       "cote_reference": 5.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 3,
       "nom": "HIGH FIRE DAIRPET",
-      "cote_live": 39.0,
+      "cote_live": 28.0,
       "cote_reference": 36.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 4,
       "nom": "IRIS FROM",
-      "cote_live": 92.0,
+      "cote_live": 44.0,
       "cote_reference": 94.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 5,
       "nom": "HORS BORD",
-      "cote_live": 55.0,
+      "cote_live": 35.0,
       "cote_reference": 50.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 6,
       "nom": "GREAT DANCER",
-      "cote_live": 34.0,
+      "cote_live": 28.0,
       "cote_reference": 41.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 7,
       "nom": "JOJOBA DE QUERAY",
-      "cote_live": 8.6,
+      "cote_live": 9.8,
       "cote_reference": 7.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 8,
@@ -77,25 +77,25 @@
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 9,
       "nom": "HESCORT LOVE",
-      "cote_live": 18.0,
+      "cote_live": 16.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 10,
       "nom": "KELLE BEAUTE",
-      "cote_live": 8.6,
+      "cote_live": 8.7,
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 11,
@@ -104,43 +104,43 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 12,
       "nom": "JASON",
-      "cote_live": 3.7,
+      "cote_live": 4.3,
       "cote_reference": 3.6,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 13,
       "nom": "IRON MESLOIS",
-      "cote_live": 48.0,
+      "cote_live": 31.0,
       "cote_reference": 44.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 14,
       "nom": "JOUR DE FETE",
-      "cote_live": 9.6,
+      "cote_live": 9.3,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     },
     {
       "numPmu": 15,
       "nom": "HELIOS SI",
-      "cote_live": 63.0,
+      "cote_live": 36.0,
       "cote_reference": 59.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797680153000
+      "timestamp_cote": 1797680395000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -206,6 +206,27 @@
         "13": 48.0,
         "14": 9.6,
         "15": 63.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T12:40:10.611473+01:00",
+      "minutes_avant_depart": 8.830038616666666,
+      "cotes": {
+        "1": 44.0,
+        "2": 5.5,
+        "3": 28.0,
+        "4": 44.0,
+        "5": 35.0,
+        "6": 28.0,
+        "7": 9.8,
+        "8": 15.0,
+        "9": 16.0,
+        "10": 8.7,
+        "11": 13.0,
+        "12": 4.3,
+        "13": 31.0,
+        "14": 9.3,
+        "15": 36.0
       }
     }
   ]

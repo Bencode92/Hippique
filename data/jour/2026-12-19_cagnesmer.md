@@ -80,25 +80,25 @@
 
 ### 5. PRIX OURASI
 
-*12h47 · attelé · 2925 m · 15 partants · cotes à T−12:50*
+*12h47 · attelé · 2925 m · 15 partants · cotes à T−8:49*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 12 | JASON | 3,7 | N. ENSCH |
-| 2 | KISS ME HONEY | 4,8 | TH. BRIAND |
-| 7 | JOJOBA DE QUERAY | 8,6 | F. CORBINEAU |
-| 10 | KELLE BEAUTE | 8,6 | LEO ABRIVARD |
-| 14 | JOUR DE FETE | 9,6 | D. BEKAERT |
+| 12 | JASON | 4,3 | N. ENSCH |
+| 2 | KISS ME HONEY | 5,5 | TH. BRIAND |
+| 10 | KELLE BEAUTE | 8,7 | LEO ABRIVARD |
+| 14 | JOUR DE FETE | 9,3 | D. BEKAERT |
+| 7 | JOJOBA DE QUERAY | 9,8 | F. CORBINEAU |
 | 11 | KHAL'S FELLA | 13 | A. MERIEL |
 | 8 | INSTINCT SAINT BAR | 15 | L. GOETZ |
-| 9 | HESCORT LOVE | 18 | M. GRASSET |
-| 6 | GREAT DANCER | 34 | N. PACHA |
-| 3 | HIGH FIRE DAIRPET | 39 | B. MARIE |
-| 13 | IRON MESLOIS | 48 | J.CH. SOREL |
-| 5 | HORS BORD | 55 | T. LE BELLER |
-| 15 | HELIOS SI | 63 | D. BROUWER |
-| 4 | IRIS FROM | 92 | J.CH. FERON |
-| 1 | IPALIO | 121 | P. VERCRUYSSE |
+| 9 | HESCORT LOVE | 16 | M. GRASSET |
+| 3 | HIGH FIRE DAIRPET | 28 | B. MARIE |
+| 6 | GREAT DANCER | 28 | N. PACHA |
+| 13 | IRON MESLOIS | 31 | J.CH. SOREL |
+| 5 | HORS BORD | 35 | T. LE BELLER |
+| 15 | HELIOS SI | 36 | D. BROUWER |
+| 1 | IPALIO | 44 | P. VERCRUYSSE |
+| 4 | IRIS FROM | 44 | J.CH. FERON |
 
 ### 6. PRIX VENUS (LA VALLEE DES MERVEILLES)
 
