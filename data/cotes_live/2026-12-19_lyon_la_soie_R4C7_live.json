@@ -4,35 +4,35 @@
   "reunion": 4,
   "heure_depart": 1797705240000,
   "distance": 3200,
-  "scraped_at": "2026-12-19T19:32:00.688074+01:00",
-  "minutes_avant_depart": 2,
+  "scraped_at": "2026-12-19T19:33:20.908802+01:00",
+  "minutes_avant_depart": 1,
   "participants": [
     {
       "numPmu": 1,
       "nom": "LILI BALL",
-      "cote_live": 4.5,
+      "cote_live": 4.7,
       "cote_reference": 4.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797705111000
+      "timestamp_cote": 1797705191000
     },
     {
       "numPmu": 2,
       "nom": "LATO KALEO",
-      "cote_live": 3.8,
+      "cote_live": 3.7,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797705111000
+      "timestamp_cote": 1797705191000
     },
     {
       "numPmu": 3,
       "nom": "LUCKY PRINCE",
-      "cote_live": 20.0,
+      "cote_live": 19.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797705111000
+      "timestamp_cote": 1797705191000
     },
     {
       "numPmu": 4,
@@ -41,43 +41,43 @@
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797705111000
+      "timestamp_cote": 1797705191000
     },
     {
       "numPmu": 5,
       "nom": "LONG JUMP",
-      "cote_live": 30.0,
+      "cote_live": 24.0,
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797705111000
+      "timestamp_cote": 1797705191000
     },
     {
       "numPmu": 6,
       "nom": "MYSTERE DU REPAS",
-      "cote_live": 7.2,
+      "cote_live": 7.4,
       "cote_reference": 7.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797705111000
+      "timestamp_cote": 1797705191000
     },
     {
       "numPmu": 7,
       "nom": "MET LA GOMME",
-      "cote_live": 38.0,
+      "cote_live": 39.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797705111000
+      "timestamp_cote": 1797705191000
     },
     {
       "numPmu": 8,
       "nom": "MARJO",
-      "cote_live": 16.0,
+      "cote_live": 15.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797705111000
+      "timestamp_cote": 1797705191000
     },
     {
       "numPmu": 9,
@@ -86,25 +86,25 @@
       "cote_reference": 38.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797705111000
+      "timestamp_cote": 1797705191000
     },
     {
       "numPmu": 10,
       "nom": "MILASBIE DE PAIX",
-      "cote_live": 15.0,
+      "cote_live": 16.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797705111000
+      "timestamp_cote": 1797705191000
     },
     {
       "numPmu": 11,
       "nom": "LARMES DE JOIE",
-      "cote_live": 12.0,
+      "cote_live": 11.0,
       "cote_reference": 8.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797705111000
+      "timestamp_cote": 1797705191000
     },
     {
       "numPmu": 12,
@@ -113,7 +113,7 @@
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797705111000
+      "timestamp_cote": 1797705191000
     }
   ],
   "hippodrome": "LYON LA SOIE",
@@ -349,6 +349,42 @@
         "9": 70.0,
         "10": 15.0,
         "11": 12.0,
+        "12": 11.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T19:32:40.469755+01:00",
+      "minutes_avant_depart": 1.3284968,
+      "cotes": {
+        "1": 4.6,
+        "2": 3.8,
+        "3": 19.0,
+        "4": 10.0,
+        "5": 23.0,
+        "6": 7.3,
+        "7": 38.0,
+        "8": 16.0,
+        "9": 73.0,
+        "10": 16.0,
+        "11": 11.0,
+        "12": 11.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T19:33:20.908802+01:00",
+      "minutes_avant_depart": 0.6618275333333333,
+      "cotes": {
+        "1": 4.7,
+        "2": 3.7,
+        "3": 19.0,
+        "4": 10.0,
+        "5": 24.0,
+        "6": 7.4,
+        "7": 39.0,
+        "8": 15.0,
+        "9": 70.0,
+        "10": 16.0,
+        "11": 11.0,
         "12": 11.0
       }
     }
