@@ -4,71 +4,71 @@
   "reunion": 4,
   "heure_depart": 1797701400000,
   "distance": 1800,
-  "scraped_at": "2026-12-19T18:28:53.837221+01:00",
-  "minutes_avant_depart": 1,
+  "scraped_at": "2026-12-19T18:31:34.214184+01:00",
+  "minutes_avant_depart": -2,
   "participants": [
     {
       "numPmu": 1,
       "nom": "WATCHMAN",
-      "cote_live": 6.4,
+      "cote_live": 5.1,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797701316000
+      "timestamp_cote": 1797701476000
     },
     {
       "numPmu": 2,
       "nom": "CORBUSIER",
-      "cote_live": 4.1,
+      "cote_live": 4.2,
       "cote_reference": 3.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797701316000
+      "timestamp_cote": 1797701476000
     },
     {
       "numPmu": 3,
       "nom": "JEMAA EL FNA",
-      "cote_live": 8.7,
+      "cote_live": 8.4,
       "cote_reference": 9.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797701316000
+      "timestamp_cote": 1797701476000
     },
     {
       "numPmu": 4,
       "nom": "ASIMA",
-      "cote_live": 15.0,
+      "cote_live": 11.0,
       "cote_reference": 9.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797701316000
+      "timestamp_cote": 1797701476000
     },
     {
       "numPmu": 5,
       "nom": "BAILA NAK",
-      "cote_live": 2.5,
+      "cote_live": 2.7,
       "cote_reference": 4.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797701316000
+      "timestamp_cote": 1797701476000
     },
     {
       "numPmu": 6,
       "nom": "BREIZH STORY",
-      "cote_live": 7.0,
+      "cote_live": 8.8,
       "cote_reference": 3.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797701316000
+      "timestamp_cote": 1797701476000
     },
     {
       "numPmu": 7,
       "nom": "TECKABREATH",
-      "cote_live": 33.0,
+      "cote_live": 49.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797701316000
+      "timestamp_cote": 1797701476000
     }
   ],
   "hippodrome": "LYON LA SOIE",
@@ -266,6 +266,58 @@
         "5": 2.5,
         "6": 7.0,
         "7": 33.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T18:29:33.912797+01:00",
+      "minutes_avant_depart": 0.43689811666666667,
+      "cotes": {
+        "1": 5.8,
+        "2": 4.2,
+        "3": 7.9,
+        "4": 10.0,
+        "5": 2.9,
+        "6": 7.2,
+        "7": 34.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T18:30:13.826187+01:00",
+      "minutes_avant_depart": -0.2297703,
+      "cotes": {
+        "1": 5.8,
+        "2": 4.2,
+        "3": 7.9,
+        "4": 10.0,
+        "5": 2.9,
+        "6": 6.9,
+        "7": 38.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T18:30:54.301256+01:00",
+      "minutes_avant_depart": -0.8964392,
+      "cotes": {
+        "1": 4.8,
+        "2": 4.3,
+        "3": 7.7,
+        "4": 10.0,
+        "5": 3.0,
+        "6": 8.0,
+        "7": 45.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T18:31:34.214184+01:00",
+      "minutes_avant_depart": -1.5692895,
+      "cotes": {
+        "1": 5.1,
+        "2": 4.2,
+        "3": 8.4,
+        "4": 11.0,
+        "5": 2.7,
+        "6": 8.8,
+        "7": 49.0
       }
     }
   ]
