@@ -4,116 +4,116 @@
   "reunion": 4,
   "heure_depart": 1797705240000,
   "distance": 3200,
-  "scraped_at": "2026-12-19T19:16:40.498732+01:00",
-  "minutes_avant_depart": 17,
+  "scraped_at": "2026-12-19T19:20:40.575203+01:00",
+  "minutes_avant_depart": 13,
   "participants": [
     {
       "numPmu": 1,
       "nom": "LILI BALL",
-      "cote_live": 3.8,
+      "cote_live": 3.5,
       "cote_reference": 4.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797704187000
+      "timestamp_cote": 1797704429000
     },
     {
       "numPmu": 2,
       "nom": "LATO KALEO",
-      "cote_live": 22.0,
+      "cote_live": 16.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797704187000
+      "timestamp_cote": 1797704429000
     },
     {
       "numPmu": 3,
       "nom": "LUCKY PRINCE",
-      "cote_live": 19.0,
+      "cote_live": 18.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797704187000
+      "timestamp_cote": 1797704429000
     },
     {
       "numPmu": 4,
       "nom": "MALISSA MANS",
-      "cote_live": 9.8,
+      "cote_live": 10.0,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797704187000
+      "timestamp_cote": 1797704429000
     },
     {
       "numPmu": 5,
       "nom": "LONG JUMP",
-      "cote_live": 25.0,
+      "cote_live": 23.0,
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797704187000
+      "timestamp_cote": 1797704429000
     },
     {
       "numPmu": 6,
       "nom": "MYSTERE DU REPAS",
-      "cote_live": 7.3,
+      "cote_live": 7.6,
       "cote_reference": 7.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797704187000
+      "timestamp_cote": 1797704429000
     },
     {
       "numPmu": 7,
       "nom": "MET LA GOMME",
-      "cote_live": 22.0,
+      "cote_live": 25.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797704187000
+      "timestamp_cote": 1797704429000
     },
     {
       "numPmu": 8,
       "nom": "MARJO",
-      "cote_live": 10.0,
+      "cote_live": 12.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797704187000
+      "timestamp_cote": 1797704429000
     },
     {
       "numPmu": 9,
       "nom": "LILI WAVE",
-      "cote_live": 49.0,
+      "cote_live": 56.0,
       "cote_reference": 38.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797704187000
+      "timestamp_cote": 1797704429000
     },
     {
       "numPmu": 10,
       "nom": "MILASBIE DE PAIX",
-      "cote_live": 13.0,
+      "cote_live": 16.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797704187000
+      "timestamp_cote": 1797704429000
     },
     {
       "numPmu": 11,
       "nom": "LARMES DE JOIE",
-      "cote_live": 8.6,
+      "cote_live": 9.5,
       "cote_reference": 8.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797704187000
+      "timestamp_cote": 1797704429000
     },
     {
       "numPmu": 12,
       "nom": "MY SAGA",
-      "cote_live": 6.6,
+      "cote_live": 6.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797704187000
+      "timestamp_cote": 1797704429000
     }
   ],
   "hippodrome": "LYON LA SOIE",
@@ -188,6 +188,24 @@
         "10": 13.0,
         "11": 8.6,
         "12": 6.6
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T19:20:40.575203+01:00",
+      "minutes_avant_depart": 13.32853185,
+      "cotes": {
+        "1": 3.5,
+        "2": 16.0,
+        "3": 18.0,
+        "4": 10.0,
+        "5": 23.0,
+        "6": 7.6,
+        "7": 25.0,
+        "8": 12.0,
+        "9": 56.0,
+        "10": 16.0,
+        "11": 9.5,
+        "12": 6.0
       }
     }
   ]
