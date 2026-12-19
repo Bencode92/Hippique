@@ -74,19 +74,19 @@
 
 ### 4. PRIX DES CROCUS
 
-*17h52 · plat · 1800 m · 9 partants · cotes à T−2:46*
+*17h52 · plat · 1800 m · 9 partants · cotes à T−0:06*
 
 | n° | cheval | cote | matin | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|:--|--:|
-| 5 | LUCKING | 3,1 | 1,8 | H.JOURNIAC | 41/9/1/2 |
-| 9 | DAYNIGHT | 5,5 | 7,7 | H.BESNIER | 11/4/22/10 |
-| 6 | SARSARA | 5,6 | 6,4 | F.VALLE SKAR | 32/12/3683/504 |
-| 1 | WAZEER | 7,5 | 26 | A.HAMELIN | 23/453/3201/5470 |
-| 10 | ALLA COPPELLA | 8,1 | 6,6 | A.LEMAITRE | 10/46/–/259 |
-| 7 | FASTLADY | 12 | 15 | J.MOUTARD | 42/41/408/87 |
-| 2 | KHENI CHOP | 18 | 70 | C.CARBONI | 111/80/6/397 |
-| 3 | COMTE DE TREVILLE | 18 | 20 | M.GRANDIN | 3/177/477/1519 |
-| 4 | BOSCO | 48 | 175 | Y.BARILLE | 81/426/–/1459 |
+| 5 | LUCKING | 3,6 | 1,8 | H.JOURNIAC | 41/9/1/2 |
+| 9 | DAYNIGHT | 4,3 | 7,7 | H.BESNIER | 11/4/22/10 |
+| 1 | WAZEER | 6,8 | 26 | A.HAMELIN | 23/453/3201/5470 |
+| 6 | SARSARA | 7,6 | 6,4 | F.VALLE SKAR | 32/12/3683/504 |
+| 10 | ALLA COPPELLA | 9 | 6,6 | A.LEMAITRE | 10/46/–/259 |
+| 3 | COMTE DE TREVILLE | 9,6 | 20 | M.GRANDIN | 3/177/477/1519 |
+| 7 | FASTLADY | 13 | 15 | J.MOUTARD | 42/41/408/87 |
+| 2 | KHENI CHOP | 21 | 70 | C.CARBONI | 111/80/6/397 |
+| 4 | BOSCO | 49 | 175 | Y.BARILLE | 81/426/–/1459 |
 
 ### 5. PRIX ALAIN NEBON CARLE - CRITERIUM DE VILLEURBANNE
 
