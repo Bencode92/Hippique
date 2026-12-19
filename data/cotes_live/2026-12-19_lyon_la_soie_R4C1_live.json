@@ -4,17 +4,17 @@
   "reunion": 4,
   "heure_depart": 1797693120000,
   "distance": 2400,
-  "scraped_at": "2026-12-19T15:54:49.658533+01:00",
-  "minutes_avant_depart": 17,
+  "scraped_at": "2026-12-19T15:58:49.511866+01:00",
+  "minutes_avant_depart": 13,
   "participants": [
     {
       "numPmu": 1,
       "nom": "GREAT PROMISE",
-      "cote_live": 11.0,
+      "cote_live": 12.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 2,
@@ -23,7 +23,7 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 3,
@@ -32,16 +32,16 @@
       "cote_reference": 7.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 4,
       "nom": "TOP DAAY",
-      "cote_live": 36.0,
+      "cote_live": 37.0,
       "cote_reference": 33.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 5,
@@ -50,7 +50,7 @@
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 6,
@@ -59,16 +59,16 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 7,
       "nom": "ESKANDANI",
-      "cote_live": 8.8,
+      "cote_live": 8.7,
       "cote_reference": 8.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 8,
@@ -77,25 +77,25 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 10,
       "nom": "PARVA SCURRA",
-      "cote_live": 8.8,
+      "cote_live": 8.9,
       "cote_reference": 6.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 11,
       "nom": "GIMANZOR",
-      "cote_live": 17.0,
+      "cote_live": 18.0,
       "cote_reference": 58.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 12,
@@ -104,43 +104,43 @@
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 13,
       "nom": "SAWAF",
-      "cote_live": 47.0,
+      "cote_live": 49.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 14,
       "nom": "SUCCESS STORY",
-      "cote_live": 8.3,
+      "cote_live": 8.1,
       "cote_reference": 9.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 15,
       "nom": "LIANE",
-      "cote_live": 58.0,
+      "cote_live": 55.0,
       "cote_reference": 92.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     },
     {
       "numPmu": 16,
       "nom": "CHONATA",
-      "cote_live": 18.0,
+      "cote_live": 17.0,
       "cote_reference": 37.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692072000
+      "timestamp_cote": 1797692314000
     }
   ],
   "hippodrome": "LYON LA SOIE",
@@ -227,6 +227,27 @@
         "14": 8.3,
         "15": 58.0,
         "16": 18.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T15:58:49.511866+01:00",
+      "minutes_avant_depart": 13.181782283333332,
+      "cotes": {
+        "1": 12.0,
+        "2": 17.0,
+        "3": 11.0,
+        "4": 37.0,
+        "5": 19.0,
+        "6": 16.0,
+        "7": 8.7,
+        "8": 16.0,
+        "10": 8.9,
+        "11": 18.0,
+        "12": 4.8,
+        "13": 49.0,
+        "14": 8.1,
+        "15": 55.0,
+        "16": 17.0
       }
     }
   ]
