@@ -1,6 +1,6 @@
 # LYON LA SOIE — 19/12/2026
 
-8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -104,22 +104,22 @@
 
 ### 6. PRIX SIGMARINGEN
 
-*19h02 · plat · 2150 m · 12 partants · cotes de l'extraction*
+*19h02 · plat · 2150 m · 12 partants · cotes à T−29:46*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 2 | CITOYEN | 3,4 | A.ORANI | 5/26/160/430 |
-| 7 | AGNESI | 4,3 | J.CLAUDIC | 40/26/87/3392 |
-| 4 | ARTOA | 7,1 | C.PACAUT | 44/12/918/1614 |
-| 1 | ANAHEIM | 13 | H.BESNIER | 11/268/5/185 |
-| 5 | SITULA | 13 | T.TRULLIER | 24/52/120/250 |
-| 10 | TO BE NICE | 13 | F.LEFEBVRE | 46/94/1497/4212 |
-| 6 | PULP FICTION | 14 | A.GIREL | 117/201/291/308 |
-| 8 | SECRET QUEEN | 17 | B.FLANDRIN | 103/242/596/3819 |
-| 9 | RODRIGUE | 20 | C.CARBONI | 111/440/1/5114 |
-| 12 | HONEYBLISS | 29 | A.LEMAITRE | 10/69/215/643 |
-| 3 | LINDEN BLOSSOM | 41 | X.BERGERON | 71/131/772/3450 |
-| 11 | PERD PAS L'NORD | 41 | F.VERON | 25/265/2076/2722 |
+| n° | cheval | cote | matin | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|:--|--:|
+| 2 | CITOYEN | 3,2 | 3,4 | A.ORANI | 5/26/160/430 |
+| 1 | ANAHEIM | 5,4 | 13 | H.BESNIER | 11/268/5/185 |
+| 7 | AGNESI | 7 | 4,3 | J.CLAUDIC | 40/26/87/3392 |
+| 4 | ARTOA | 7,5 | 7,1 | C.PACAUT | 44/12/918/1614 |
+| 5 | SITULA | 8,6 | 13 | T.TRULLIER | 24/52/120/250 |
+| 9 | RODRIGUE | 18 | 20 | C.CARBONI | 111/440/1/5114 |
+| 8 | SECRET QUEEN | 23 | 17 | B.FLANDRIN | 103/242/596/3819 |
+| 10 | TO BE NICE | 24 | 13 | F.LEFEBVRE | 46/94/1497/4212 |
+| 3 | LINDEN BLOSSOM | 29 | 41 | X.BERGERON | 71/131/772/3450 |
+| 12 | HONEYBLISS | 31 | 29 | A.LEMAITRE | 10/69/215/643 |
+| 6 | PULP FICTION | 41 | 14 | A.GIREL | 117/201/291/308 |
+| 11 | PERD PAS L'NORD | 44 | 41 | F.VERON | 25/265/2076/2722 |
 
 ### 7. PRIX DE L'ELEVAGE DU CENTRE
 
