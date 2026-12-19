@@ -4,71 +4,71 @@
   "reunion": 4,
   "heure_depart": 1797692820000,
   "distance": 2400,
-  "scraped_at": "2026-12-19T15:37:29.386813+01:00",
-  "minutes_avant_depart": 30,
+  "scraped_at": "2026-12-19T15:42:09.405817+01:00",
+  "minutes_avant_depart": 25,
   "participants": [
     {
       "numPmu": 1,
       "nom": "GREAT PROMISE",
-      "cote_live": 9.6,
+      "cote_live": 11.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797690626000
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 2,
       "nom": "MAJESTIC HILL",
-      "cote_live": 14.0,
+      "cote_live": 15.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797690626000
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 3,
       "nom": "INSPIRADO",
-      "cote_live": 9.9,
+      "cote_live": 8.9,
       "cote_reference": 7.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797690626000
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 4,
       "nom": "TOP DAAY",
-      "cote_live": 30.0,
+      "cote_live": 35.0,
       "cote_reference": 33.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797690626000
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 5,
       "nom": "SYLVER SAMBA",
-      "cote_live": 16.0,
+      "cote_live": 17.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797690626000
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 6,
       "nom": "VALKANA",
-      "cote_live": 16.0,
+      "cote_live": 19.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797690626000
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 7,
       "nom": "ESKANDANI",
-      "cote_live": 7.9,
+      "cote_live": 8.6,
       "cote_reference": 8.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797690626000
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 8,
@@ -77,25 +77,25 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797690626000
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 10,
       "nom": "PARVA SCURRA",
-      "cote_live": 5.8,
+      "cote_live": 7.0,
       "cote_reference": 6.2,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1797690626000
+      "favoris": false,
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 11,
       "nom": "GIMANZOR",
-      "cote_live": 53.0,
+      "cote_live": 15.0,
       "cote_reference": 58.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797690626000
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 12,
@@ -103,44 +103,44 @@
       "cote_live": 6.8,
       "cote_reference": 6.4,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797690626000
+      "favoris": true,
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 13,
       "nom": "SAWAF",
-      "cote_live": 34.0,
+      "cote_live": 41.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797690626000
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 14,
       "nom": "SUCCESS STORY",
-      "cote_live": 9.3,
+      "cote_live": 11.0,
       "cote_reference": 9.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797690626000
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 15,
       "nom": "LIANE",
-      "cote_live": 107.0,
+      "cote_live": 97.0,
       "cote_reference": 92.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797690626000
+      "timestamp_cote": 1797691310000
     },
     {
       "numPmu": 16,
       "nom": "CHONATA",
-      "cote_live": 34.0,
+      "cote_live": 14.0,
       "cote_reference": 37.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797690626000
+      "timestamp_cote": 1797691310000
     }
   ],
   "hippodrome": "LYON LA SOIE",
@@ -164,6 +164,27 @@
         "14": 9.3,
         "15": 107.0,
         "16": 34.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T15:42:09.405817+01:00",
+      "minutes_avant_depart": 24.848496766666663,
+      "cotes": {
+        "1": 11.0,
+        "2": 15.0,
+        "3": 8.9,
+        "4": 35.0,
+        "5": 17.0,
+        "6": 19.0,
+        "7": 8.6,
+        "8": 13.0,
+        "10": 7.0,
+        "11": 15.0,
+        "12": 6.8,
+        "13": 41.0,
+        "14": 11.0,
+        "15": 97.0,
+        "16": 14.0
       }
     }
   ]
