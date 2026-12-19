@@ -4,8 +4,8 @@
   "reunion": 4,
   "heure_depart": 1797693120000,
   "distance": 2400,
-  "scraped_at": "2026-12-19T16:02:50.187863+01:00",
-  "minutes_avant_depart": 9,
+  "scraped_at": "2026-12-19T16:08:09.348357+01:00",
+  "minutes_avant_depart": 4,
   "participants": [
     {
       "numPmu": 1,
@@ -14,133 +14,133 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 2,
       "nom": "MAJESTIC HILL",
-      "cote_live": 14.0,
+      "cote_live": 7.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 3,
       "nom": "INSPIRADO",
-      "cote_live": 11.0,
+      "cote_live": 9.9,
       "cote_reference": 7.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 4,
       "nom": "TOP DAAY",
-      "cote_live": 34.0,
+      "cote_live": 53.0,
       "cote_reference": 33.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 5,
       "nom": "SYLVER SAMBA",
-      "cote_live": 18.0,
+      "cote_live": 13.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 6,
       "nom": "VALKANA",
-      "cote_live": 17.0,
+      "cote_live": 16.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 7,
       "nom": "ESKANDANI",
-      "cote_live": 9.3,
+      "cote_live": 10.0,
       "cote_reference": 8.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 8,
       "nom": "GALIMIX",
-      "cote_live": 16.0,
+      "cote_live": 20.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 10,
       "nom": "PARVA SCURRA",
-      "cote_live": 9.3,
+      "cote_live": 11.0,
       "cote_reference": 6.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 11,
       "nom": "GIMANZOR",
-      "cote_live": 19.0,
+      "cote_live": 31.0,
       "cote_reference": 58.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 12,
       "nom": "VINO",
-      "cote_live": 5.0,
+      "cote_live": 5.2,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 13,
       "nom": "SAWAF",
-      "cote_live": 50.0,
+      "cote_live": 80.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 14,
       "nom": "SUCCESS STORY",
-      "cote_live": 7.1,
+      "cote_live": 7.2,
       "cote_reference": 9.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 15,
       "nom": "LIANE",
-      "cote_live": 53.0,
+      "cote_live": 58.0,
       "cote_reference": 92.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     },
     {
       "numPmu": 16,
       "nom": "CHONATA",
-      "cote_live": 18.0,
+      "cote_live": 32.0,
       "cote_reference": 37.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797692556000
+      "timestamp_cote": 1797692886000
     }
   ],
   "hippodrome": "LYON LA SOIE",
@@ -269,6 +269,90 @@
         "14": 7.1,
         "15": 53.0,
         "16": 18.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T16:06:09.342956+01:00",
+      "minutes_avant_depart": 5.845326966666667,
+      "cotes": {
+        "1": 11.0,
+        "2": 9.2,
+        "3": 10.0,
+        "4": 47.0,
+        "5": 19.0,
+        "6": 17.0,
+        "7": 10.0,
+        "8": 19.0,
+        "10": 11.0,
+        "11": 27.0,
+        "12": 4.4,
+        "13": 62.0,
+        "14": 7.2,
+        "15": 44.0,
+        "16": 27.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T16:06:49.198310+01:00",
+      "minutes_avant_depart": 5.1817584000000005,
+      "cotes": {
+        "1": 10.0,
+        "2": 8.4,
+        "3": 10.0,
+        "4": 43.0,
+        "5": 19.0,
+        "6": 17.0,
+        "7": 10.0,
+        "8": 21.0,
+        "10": 12.0,
+        "11": 30.0,
+        "12": 4.5,
+        "13": 68.0,
+        "14": 6.7,
+        "15": 47.0,
+        "16": 28.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T16:07:29.222640+01:00",
+      "minutes_avant_depart": 4.515089633333333,
+      "cotes": {
+        "1": 11.0,
+        "2": 7.2,
+        "3": 10.0,
+        "4": 46.0,
+        "5": 16.0,
+        "6": 15.0,
+        "7": 11.0,
+        "8": 21.0,
+        "10": 12.0,
+        "11": 28.0,
+        "12": 4.8,
+        "13": 77.0,
+        "14": 6.7,
+        "15": 53.0,
+        "16": 30.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T16:08:09.348357+01:00",
+      "minutes_avant_depart": 3.8484207500000003,
+      "cotes": {
+        "1": 12.0,
+        "2": 7.0,
+        "3": 9.9,
+        "4": 53.0,
+        "5": 13.0,
+        "6": 16.0,
+        "7": 10.0,
+        "8": 20.0,
+        "10": 11.0,
+        "11": 31.0,
+        "12": 5.2,
+        "13": 80.0,
+        "14": 7.2,
+        "15": 58.0,
+        "16": 32.0
       }
     }
   ]
