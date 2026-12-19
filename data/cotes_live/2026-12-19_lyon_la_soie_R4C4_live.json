@@ -2,91 +2,91 @@
   "course": "PRIX DES CROCUS",
   "numero": 4,
   "reunion": 4,
-  "heure_depart": 1797699120000,
+  "heure_depart": 1797699420000,
   "distance": 1800,
-  "scraped_at": "2026-12-19T17:39:33.941113+01:00",
-  "minutes_avant_depart": 12,
+  "scraped_at": "2026-12-19T17:47:33.959015+01:00",
+  "minutes_avant_depart": 9,
   "participants": [
     {
       "numPmu": 1,
       "nom": "WAZEER",
-      "cote_live": 9.0,
+      "cote_live": 9.6,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797698368000
+      "timestamp_cote": 1797698841000
     },
     {
       "numPmu": 2,
       "nom": "KHENI CHOP",
-      "cote_live": 27.0,
+      "cote_live": 19.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797698368000
+      "timestamp_cote": 1797698841000
     },
     {
       "numPmu": 3,
       "nom": "COMTE DE TREVILLE",
-      "cote_live": 24.0,
+      "cote_live": 15.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797698368000
+      "timestamp_cote": 1797698841000
     },
     {
       "numPmu": 4,
       "nom": "BOSCO",
-      "cote_live": 120.0,
+      "cote_live": 74.0,
       "cote_reference": 183.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797698368000
+      "timestamp_cote": 1797698841000
     },
     {
       "numPmu": 5,
       "nom": "LUCKING",
-      "cote_live": 2.8,
+      "cote_live": 2.6,
       "cote_reference": 2.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797698368000
+      "timestamp_cote": 1797698841000
     },
     {
       "numPmu": 6,
       "nom": "SARSARA",
-      "cote_live": 6.6,
+      "cote_live": 6.9,
       "cote_reference": 8.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797698368000
+      "timestamp_cote": 1797698841000
     },
     {
       "numPmu": 7,
       "nom": "FASTLADY",
-      "cote_live": 11.0,
+      "cote_live": 12.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797698368000
+      "timestamp_cote": 1797698841000
     },
     {
       "numPmu": 9,
       "nom": "DAYNIGHT",
-      "cote_live": 5.9,
+      "cote_live": 7.2,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797698368000
+      "timestamp_cote": 1797698841000
     },
     {
       "numPmu": 10,
       "nom": "ALLA COPPELLA",
-      "cote_live": 5.6,
+      "cote_live": 6.5,
       "cote_reference": 5.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797698368000
+      "timestamp_cote": 1797698841000
     }
   ],
   "hippodrome": "LYON LA SOIE",
@@ -164,6 +164,21 @@
         "7": 11.0,
         "9": 5.9,
         "10": 5.6
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T17:47:33.959015+01:00",
+      "minutes_avant_depart": 9.437047766666666,
+      "cotes": {
+        "1": 9.6,
+        "2": 19.0,
+        "3": 15.0,
+        "4": 74.0,
+        "5": 2.6,
+        "6": 6.9,
+        "7": 12.0,
+        "9": 7.2,
+        "10": 6.5
       }
     }
   ]
