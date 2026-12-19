@@ -1,6 +1,6 @@
 # LYON LA SOIE — 19/12/2026
 
-8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 7 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -123,22 +123,22 @@
 
 ### 7. PRIX DE L'ELEVAGE DU CENTRE
 
-*19h34 · plat · 3200 m · 12 partants · cotes de l'extraction*
+*19h34 · plat · 3200 m · 12 partants · cotes à T−29:59*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 6 | MYSTERE DU REPAS | 4,1 | C.GROSBOIS | 26/279/529/392 |
-| 1 | LILI BALL | 5,5 | P.BAZIRE | 57/243/1274/3863 |
-| 7 | MET LA GOMME | 9,5 | M.FAVRIAUX | 54/277/2408/1090 |
-| 8 | MARJO | 9,9 | J.MOUTARD | 42/202/1121/307 |
-| 11 | LARMES DE JOIE | 11 | F.VERON 5e | 25/76/1231/141 |
-| 2 | LATO KALEO | 13 | O.ANDIGNE | 77/76/251/141 |
-| 4 | MALISSA MANS | 13 | M.GERMAIN | 80/5/2283/29 |
-| 10 | MILASBIE DE PAIX | 13 | C.COLLET-VIDAL | 107/217/1973/3550 |
-| 3 | LUCKY PRINCE | 19 | M.GRANDIN | 3/351/1545/870 |
-| 9 | LILI WAVE | 19 | Y.BARILLE | 81/194/1470/2152 |
-| 5 | LONG JUMP | 20 | H.JOURNIAC | 41/577/1998/2162 |
-| 12 | MY SAGA | 20 | J.CLAUDIC | 40/265/1854/3388 |
+| n° | cheval | cote | matin | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|:--|--:|
+| 1 | LILI BALL | 4,1 | 5,5 | P.BAZIRE | 57/243/1274/3863 |
+| 4 | MALISSA MANS | 6,3 | 13 | M.GERMAIN | 80/5/2283/29 |
+| 6 | MYSTERE DU REPAS | 7,5 | 4,1 | C.GROSBOIS | 26/279/529/392 |
+| 11 | LARMES DE JOIE | 8,1 | 11 | F.VERON 5e | 25/76/1231/141 |
+| 8 | MARJO | 11 | 9,9 | J.MOUTARD | 42/202/1121/307 |
+| 2 | LATO KALEO | 14 | 13 | O.ANDIGNE | 77/76/251/141 |
+| 3 | LUCKY PRINCE | 14 | 19 | M.GRANDIN | 3/351/1545/870 |
+| 10 | MILASBIE DE PAIX | 15 | 13 | C.COLLET-VIDAL | 107/217/1973/3550 |
+| 12 | MY SAGA | 15 | 20 | J.CLAUDIC | 40/265/1854/3388 |
+| 7 | MET LA GOMME | 17 | 9,5 | M.FAVRIAUX | 54/277/2408/1090 |
+| 5 | LONG JUMP | 27 | 20 | H.JOURNIAC | 41/577/1998/2162 |
+| 9 | LILI WAVE | 38 | 19 | Y.BARILLE | 81/194/1470/2152 |
 
 ### 8. PRIX YVECRIQUE
 
