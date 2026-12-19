@@ -12,109 +12,108 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 6 | PROPER JACK | 2 | F PRAT | –/–/–/– |
-| 9 | DOUBLE NINE | 2,7 | J CASTELLANO | –/–/–/2925 |
-| 1 | STAR OF LIAM | 4,1 | L SAEZ | –/–/–/– |
-| 4 | LOVE AFICIONADO | 16 | P LOPEZ | –/–/–/– |
-| 3 | BELLA NAPOLI | – | C CEDENO | –/–/–/– |
-| 5 | FALLGUY | – | T GAFFALIONE | –/–/–/– |
-| 7 | GO FINNEGAN | – | Y TORRES | –/–/–/– |
-| 8 | STIR FLAY | – | J E MORELOS | –/–/–/– |
+| 6 | PROPER JACK | 1,9 | F PRAT | –/–/–/– |
+| 9 | DOUBLE NINE | 4,2 | J CASTELLANO | –/–/–/2925 |
+| 5 | FALLGUY | 7,7 | T GAFFALIONE | –/–/–/– |
+| 1 | STAR OF LIAM | 10 | L SAEZ | –/–/–/– |
+| 4 | LOVE AFICIONADO | 18 | P LOPEZ | –/–/–/– |
+| 3 | BELLA NAPOLI | 20 | C CEDENO | –/–/–/– |
+| 8 | STIR FLAY | 26 | J E MORELOS | –/–/–/– |
+| 7 | GO FINNEGAN | 35 | Y TORRES | –/–/–/– |
 
 ### 2. MAIDEN CLAIMING (2 YO - FILLIES - AWT)
 
-*18h52 · plat · 1000 m · 6 partants · cotes de l'extraction*
+*18h53 · plat · 1000 m · 6 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 2 | MAXYMISS | 1,9 | L REYES |
-| 6 | MOORINGS | 2,5 | J TORREALBA |
-| 3 | MISS CACCIATORE | 10 | C CEDENO |
-| 4 | DAMA DU SUCRE | 10 | P LOPEZ |
-| 5 | OSIRIS WHISPER | 20 | L SAEZ |
-| 1 | DIAMOND DEB | – | I VILLALOBOS |
+| 2 | MAXYMISS | 2 | L REYES |
+| 5 | OSIRIS WHISPER | 4,3 | L SAEZ |
+| 6 | MOORINGS | 5,4 | J TORREALBA |
+| 4 | DAMA DU SUCRE | 6,4 | P LOPEZ |
+| 1 | DIAMOND DEB | 25 | I VILLALOBOS |
+| 3 | MISS CACCIATORE | 25 | C CEDENO |
 
 ### 3. CLAIMING (3 YO & UP - FILLIES & MARES - TURF)
 
-*19h21 · plat · 1700 m · 4 partants · cotes de l'extraction*
+*19h23 · plat · 1700 m · 4 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 2 | TURKISH FLAME | 1,1 | M A VASQUEZ |
-| 7 | MELODY FACTOR | 4,6 | D A HERRERA |
-| 3 | LA ARTISTA | – | P LOPEZ |
-| 5 | LILMORECRAKEN | – | E PEREZ |
+| 7 | MELODY FACTOR | 1,5 | D A HERRERA |
+| 5 | LILMORECRAKEN | 4,4 | E PEREZ |
+| 3 | LA ARTISTA | 5 | P LOPEZ |
+| 2 | TURKISH FLAME | 14 | M A VASQUEZ |
 
 ### 4. CLAIMING (3YO & UP - FILLIES & MARES - AWT)
 
-*19h51 · plat · 1000 m · 7 partants · cotes de l'extraction*
+*19h55 · plat · 1000 m · 7 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | MO JAVA | 1,5 | D A HERRERA | –/–/–/– |
-| 6 | BOLTOUTTATHEBLUE | 4,1 | J E MORELOS | –/–/–/– |
-| 7 | VALIANT GIRL | 4,1 | J SANTOS | 245/–/–/– |
-| 1 | J J MONET | – | A THOMAS | –/690/–/– |
-| 3 | ENGLISH HARBOUR | – | P LOPEZ | –/–/–/– |
-| 4 | ROLE PLAY | – | H KARAMANOS | –/–/–/– |
-| 5 | CULTURE | – | M A VASQUEZ | –/–/–/– |
+| 2 | MO JAVA | 2,7 | D A HERRERA | –/–/–/– |
+| 3 | ENGLISH HARBOUR | 3,8 | P LOPEZ | –/–/–/– |
+| 6 | BOLTOUTTATHEBLUE | 3,8 | J E MORELOS | –/–/–/– |
+| 4 | ROLE PLAY | 9,1 | E PEREZ | –/–/–/– |
+| 5 | CULTURE | 13 | M A VASQUEZ | –/–/–/– |
+| 1 | J J MONET | 20 | A THOMAS | –/690/–/– |
+| 7 | VALIANT GIRL | 69 | J SANTOS | 245/–/–/– |
 
 ### 5. MAIDEN SPECIAL WEIGHT (2 YO - DIRT)
 
-*20h22 · plat · 1400 m · 9 partants · cotes de l'extraction*
+*20h24 · plat · 1400 m · 9 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | REAL RESTRAINT | 3,1 | T GAFFALIONE | –/–/–/– |
-| 4 | STUN | 3,3 | F PRAT | –/–/–/– |
-| 11 | LOUDEN | 3,3 | J ALVARADO | –/–/–/50 |
-| 3 | SOURCE CODE | 6,7 | J BRAVO | –/–/–/– |
-| 5 | LIVE LARGE | 13 | D A HERRERA | –/–/–/– |
-| 1 | LION'S SHARE | – | L SAEZ | –/–/–/– |
-| 6 | CARAQUENO | – | L REYES | –/–/–/– |
-| 7 | LOS MACHITOS | – | M A VASQUEZ | –/–/–/33 |
-| 12 | B. B.'S BIG BUDDY | – | J A TORRES | –/–/–/– |
+| 4 | STUN | 1,6 | F PRAT | –/–/–/– |
+| 1 | LION'S SHARE | 7,8 | L SAEZ | –/–/–/– |
+| 11 | LOUDEN | 9,4 | J ALVARADO | –/–/–/50 |
+| 7 | LOS MACHITOS | 12 | M A VASQUEZ | –/–/–/33 |
+| 3 | SOURCE CODE | 17 | J BRAVO | –/–/–/– |
+| 6 | CARAQUENO | 22 | L REYES | –/–/–/– |
+| 12 | B. B.'S BIG BUDDY | 24 | J A TORRES | –/–/–/– |
+| 2 | REAL RESTRAINT | 29 | T GAFFALIONE | –/–/–/– |
+| 5 | LIVE LARGE | 33 | D A HERRERA | –/–/–/– |
 
 ### 6. ALLOWANCE OPTIONAL CLAIMING (3 YO & UP - FILLIES & MARES - TURF)
 
-*20h51 · plat · 1000 m · 7 partants · cotes de l'extraction*
+*20h53 · plat · 1000 m · 7 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 3 | EPIC LADY LUCK | 1,4 | J CASTELLANO |
-| 1 | NEODERA | 6,6 | E PEREZ |
-| 5 | MS. JAY DEE EM | 6,6 | F PRAT |
-| 6 | BLOSSOMING ERUDITE | 6,6 | L SAEZ |
-| 4 | NOQUESTIONABOUTIT | – | P LOPEZ |
-| 7 | BLACK CHERRY | – | J ALVARADO |
-| 8 | MY PERFECT LADY | – | M MENESES |
+| 3 | EPIC LADY LUCK | 3,6 | J CASTELLANO |
+| 1 | NEODERA | 4,3 | E PEREZ |
+| 5 | MS. JAY DEE EM | 5,3 | F PRAT |
+| 8 | MY PERFECT LADY | 6 | M MENESES |
+| 4 | NOQUESTIONABOUTIT | 8,1 | P LOPEZ |
+| 7 | BLACK CHERRY | 12 | J ALVARADO |
+| 6 | BLOSSOMING ERUDITE | 13 | L SAEZ |
 
 ### 7. CLAIMING (3 YO & UP - FILLIES & MARES - AWT)
 
-*21h21 · plat · 1700 m · 6 partants · cotes de l'extraction*
+*21h23 · plat · 1700 m · 6 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | GEAUX AMY | 1,2 | D A HERRERA | –/–/–/– |
-| 6 | BIRDIE ROSE | 3,2 | J TORREALBA | –/–/–/1831 |
-| 1 | PRETTY GEISHA | – | C MARTINEZ | –/–/–/– |
-| 3 | OXAR | – | L REYES | –/–/–/– |
-| 4 | DAS IST ALLES ALLY | – | P LOPEZ | –/–/–/– |
-| 5 | TONGUE TWISTER | – | M A VASQUEZ | –/–/–/– |
+| 3 | OXAR | 2,8 | L REYES | –/–/–/– |
+| 2 | GEAUX AMY | 2,9 | D A HERRERA | –/–/–/– |
+| 4 | DAS IST ALLES ALLY | 7,3 | P LOPEZ | –/–/–/– |
+| 6 | BIRDIE ROSE | 7,4 | J TORREALBA | –/–/–/1831 |
+| 5 | TONGUE TWISTER | 9,3 | M A VASQUEZ | –/–/–/– |
+| 1 | PRETTY GEISHA | 14 | C MARTINEZ | –/–/–/– |
 
 ### 8. ALLOWANCE OPTIONAL CLAIMING (2 YO - FILLIES - TURF)
 
-*21h51 · plat · 1600 m · 7 partants · cotes de l'extraction*
+*21h53 · plat · 1600 m · 6 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 2 | CASABLANCA QUEEN | 1,2 | M A VASQUEZ |
-| 5 | YOLO TRAIN | 2,7 | T GAFFALIONE |
-| 1 | KISSED BY A ROSE | – | J TORREALBA |
-| 3 | KAROLINA PHAROAH | – | L REYES |
-| 4 | SOUPER SWEET WINNE | – | P LOPEZ |
-| 6 | TOUCH OF HONOR | – | L SAEZ |
-| 10 | DELIGHTFUL DIVA | – | J CASTELLANO |
+| 5 | YOLO TRAIN | 2,1 | T GAFFALIONE |
+| 2 | CASABLANCA QUEEN | 3,8 | M A VASQUEZ |
+| 10 | DELIGHTFUL DIVA | 5,4 | J CASTELLANO |
+| 6 | TOUCH OF HONOR | 11 | L SAEZ |
+| 4 | SOUPER SWEET WINNE | 11 | P LOPEZ |
+| 3 | KAROLINA PHAROAH | 24 | L REYES |
 
 ### 9. CLAIMING (3 YO & UP - AWT)
 
@@ -122,40 +121,40 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | ONE BID | 1,9 | E PEREZ | –/–/–/– |
-| 3 | SCIENCE ROCKETS | 2,7 | L SAEZ | –/–/–/– |
-| 6 | STAR OF THE GUN | 4,1 | J SANTOS | 245/–/–/– |
-| 1 | OPERATNTHUNDERBOLT | – | F VASQUEZ, JR. | –/–/–/– |
-| 4 | DERZ SMART | – | P LOPEZ | –/–/–/– |
-| 5 | ROCKINGHAM JOE | – | J E MORELOS | –/–/–/– |
-| 7 | PROJECT | – | T GAFFALIONE | –/–/–/– |
+| 3 | SCIENCE ROCKETS | 3,2 | L SAEZ | –/–/–/– |
+| 5 | ROCKINGHAM JOE | 3,9 | J E MORELOS | –/–/–/– |
+| 4 | DERZ SMART | 5,3 | P LOPEZ | –/–/–/– |
+| 1 | OPERATNTHUNDERBOLT | 6,6 | D A HERRERA | –/–/–/– |
+| 7 | PROJECT | 7,2 | T GAFFALIONE | –/–/–/– |
+| 6 | STAR OF THE GUN | 18 | J SANTOS | 245/–/–/– |
+| 2 | ONE BID | 22 | E PEREZ | –/–/–/– |
 
 ### 10. VIA BORGHESE S.
 
-*22h51 · plat · 2200 m · 8 partants · cotes de l'extraction*
+*22h55 · plat · 2200 m · 8 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | SNIPSNIPPITYSNIP | 1,9 | L SAEZ | –/–/–/– |
-| 5 | STELLIFY | 4,1 | F PRAT | –/–/–/– |
-| 6 | COMPETITIVE MARKET | 4,1 | L REYES | –/–/–/– |
-| 4 | AMIE'S SYMPHONY | 8,2 | J CASTELLANO | –/–/–/– |
-| 1 | GHOSTS LIL SECRET | – | J E FELIX | –/–/–/– |
-| 3 | UNWAVERING MONARCH | – | J A TORRES | –/–/–/898 |
-| 7 | FANTASY PERFORMER | – | J BRAVO | –/–/–/– |
-| 8 | STORM MIAMI | – | J ALVARADO | –/–/–/– |
+| 5 | STELLIFY | 1,9 | F PRAT | –/–/–/– |
+| 2 | SNIPSNIPPITYSNIP | 5,3 | L SAEZ | –/–/–/– |
+| 3 | UNWAVERING MONARCH | 9,1 | J A TORRES | –/–/–/898 |
+| 6 | COMPETITIVE MARKET | 12 | L REYES | –/–/–/– |
+| 4 | AMIE'S SYMPHONY | 12 | J CASTELLANO | –/–/–/– |
+| 8 | STORM MIAMI | 12 | J ALVARADO | –/–/–/– |
+| 7 | FANTASY PERFORMER | 18 | J BRAVO | –/–/–/– |
+| 1 | GHOSTS LIL SECRET | 32 | J E FELIX | –/–/–/– |
 
 ### 11. MAIDEN SPECIAL WEIGHT (2 YO - DIRT)
 
-*23h21 · plat · 1700 m · 8 partants · cotes de l'extraction*
+*23h24 · plat · 1700 m · 8 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 2 | RESILIENT BOB | 2,3 | J A TORRES |
-| 3 | FAIR CHASE | 2,4 | T GAFFALIONE |
-| 8 | TORCELLO | 4,9 | F PRAT |
-| 1 | MANSOUR | 9,9 | D A HERRERA |
-| 4 | SCONSET BLUFF | – | J ALVARADO |
-| 5 | OYAKATA | – | M A VASQUEZ |
-| 7 | DREAM MORE | – | L SAEZ |
-| 9 | IRON CHARGER | – | J CASTELLANO |
+| 8 | TORCELLO | 2,4 | F PRAT |
+| 3 | FAIR CHASE | 5,6 | T GAFFALIONE |
+| 4 | SCONSET BLUFF | 6,2 | J ALVARADO |
+| 2 | RESILIENT BOB | 7,5 | J A TORRES |
+| 7 | DREAM MORE | 12 | L SAEZ |
+| 1 | MANSOUR | 13 | D A HERRERA |
+| 9 | IRON CHARGER | 18 | J CASTELLANO |
+| 5 | OYAKATA | 22 | M A VASQUEZ |
