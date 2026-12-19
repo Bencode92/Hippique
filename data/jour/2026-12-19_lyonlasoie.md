@@ -90,17 +90,17 @@
 
 ### 5. PRIX ALAIN NEBON CARLE - CRITERIUM DE VILLEURBANNE
 
-*18h27 · plat · 1800 m · 7 partants · cotes à T−3:46*
+*18h27 · plat · 1800 m · 7 partants · cotes à T−1:06*
 
 | n° | cheval | cote | matin | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|:--|--:|
-| 5 | BAILA NAK | 2,7 | 4,8 | H.BESNIER | 11/4/5/– |
-| 2 | CORBUSIER | 4,2 | 5,2 | A.ORANI 3e | 5/4/20/10 |
-| 1 | WATCHMAN | 6,2 | 18 | M.GRANDIN | 3/5/92/46 |
-| 6 | BREIZH STORY | 7,1 | 4,2 | H.JOURNIAC | 41/47/1098/2784 |
-| 3 | JEMAA EL FNA | 7,6 | 5,3 | A.HAMELIN | 23/5/4/17 |
-| 4 | ASIMA | 14 | 6 | A.LEMAITRE | 10/26/16/2776 |
-| 7 | TECKABREATH | 28 | 10 | F.LEFEBVRE | 46/204/1026/– |
+| 5 | BAILA NAK | 2,5 | 4,8 | H.BESNIER | 11/4/5/– |
+| 2 | CORBUSIER | 4,1 | 5,2 | A.ORANI 3e | 5/4/20/10 |
+| 1 | WATCHMAN | 6,4 | 18 | M.GRANDIN | 3/5/92/46 |
+| 6 | BREIZH STORY | 7 | 4,2 | H.JOURNIAC | 41/47/1098/2784 |
+| 3 | JEMAA EL FNA | 8,7 | 5,3 | A.HAMELIN | 23/5/4/17 |
+| 4 | ASIMA | 15 | 6 | A.LEMAITRE | 10/26/16/2776 |
+| 7 | TECKABREATH | 33 | 10 | F.LEFEBVRE | 46/204/1026/– |
 
 ### 6. PRIX SIGMARINGEN
 
