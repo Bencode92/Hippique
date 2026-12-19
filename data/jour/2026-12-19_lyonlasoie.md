@@ -1,6 +1,6 @@
 # LYON LA SOIE — 19/12/2026
 
-8 courses. 7 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 8 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -142,13 +142,13 @@
 
 ### 8. PRIX YVECRIQUE
 
-*20h06 · plat · 2400 m · 6 partants · cotes de l'extraction*
+*20h06 · plat · 2400 m · 6 partants · cotes à T−29:59*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 3 | HOTTOT | 3,1 | M.GRANDIN | 3/10/11/5 |
-| 6 | ASTRAL DREAM | 4,7 | M.FAVRIAUX | 54/3/3341/11 |
-| 5 | EXXPERT | 5,8 | F.VALLE SKAR | 32/12/47/671 |
-| 2 | MAPAQUITA | 6,4 | A.LEMAITRE | 10/46/611/1126 |
-| 4 | MODELE ABSOLU | 6,4 | L.PLOMMEE | 36/222/121/197 |
-| 1 | LILY DES ROSES | 8 | B.FLANDRIN | 103/464/928/2655 |
+| n° | cheval | cote | matin | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|:--|--:|
+| 3 | HOTTOT | 2,8 | 3,1 | M.GRANDIN | 3/10/11/5 |
+| 6 | ASTRAL DREAM | 4,1 | 4,7 | M.FAVRIAUX | 54/3/3341/11 |
+| 5 | EXXPERT | 4,6 | 5,8 | F.VALLE SKAR | 32/12/47/671 |
+| 1 | LILY DES ROSES | 6,8 | 8 | B.FLANDRIN | 103/464/928/2655 |
+| 2 | MAPAQUITA | 10 | 6,4 | A.LEMAITRE | 10/46/611/1126 |
+| 4 | MODELE ABSOLU | 11 | 6,4 | L.PLOMMEE | 36/222/121/197 |
