@@ -4,26 +4,26 @@
   "reunion": 4,
   "heure_depart": 1797703320000,
   "distance": 2150,
-  "scraped_at": "2026-12-19T18:40:54.170700+01:00",
-  "minutes_avant_depart": 21,
+  "scraped_at": "2026-12-19T18:44:54.425245+01:00",
+  "minutes_avant_depart": 17,
   "participants": [
     {
       "numPmu": 1,
       "nom": "ANAHEIM",
-      "cote_live": 5.3,
+      "cote_live": 4.7,
       "cote_reference": 5.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797702044000
+      "timestamp_cote": 1797702286000
     },
     {
       "numPmu": 2,
       "nom": "CITOYEN",
-      "cote_live": 3.8,
+      "cote_live": 3.3,
       "cote_reference": 3.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797702044000
+      "timestamp_cote": 1797702286000
     },
     {
       "numPmu": 3,
@@ -32,61 +32,61 @@
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797702044000
+      "timestamp_cote": 1797702286000
     },
     {
       "numPmu": 4,
       "nom": "ARTOA",
-      "cote_live": 6.2,
+      "cote_live": 7.2,
       "cote_reference": 7.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797702044000
+      "timestamp_cote": 1797702286000
     },
     {
       "numPmu": 5,
       "nom": "SITULA",
-      "cote_live": 7.7,
+      "cote_live": 8.3,
       "cote_reference": 8.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797702044000
+      "timestamp_cote": 1797702286000
     },
     {
       "numPmu": 6,
       "nom": "PULP FICTION",
-      "cote_live": 52.0,
+      "cote_live": 57.0,
       "cote_reference": 43.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797702044000
+      "timestamp_cote": 1797702286000
     },
     {
       "numPmu": 7,
       "nom": "AGNESI",
-      "cote_live": 6.3,
+      "cote_live": 7.3,
       "cote_reference": 6.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797702044000
+      "timestamp_cote": 1797702286000
     },
     {
       "numPmu": 8,
       "nom": "SECRET QUEEN",
-      "cote_live": 28.0,
+      "cote_live": 33.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797702044000
+      "timestamp_cote": 1797702286000
     },
     {
       "numPmu": 9,
       "nom": "RODRIGUE",
-      "cote_live": 19.0,
+      "cote_live": 16.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797702044000
+      "timestamp_cote": 1797702286000
     },
     {
       "numPmu": 10,
@@ -95,25 +95,25 @@
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797702044000
+      "timestamp_cote": 1797702286000
     },
     {
       "numPmu": 11,
       "nom": "PERD PAS L'NORD",
-      "cote_live": 47.0,
+      "cote_live": 56.0,
       "cote_reference": 44.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797702044000
+      "timestamp_cote": 1797702286000
     },
     {
       "numPmu": 12,
       "nom": "HONEYBLISS",
-      "cote_live": 27.0,
+      "cote_live": 30.0,
       "cote_reference": 31.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797702044000
+      "timestamp_cote": 1797702286000
     }
   ],
   "hippodrome": "LYON LA SOIE",
@@ -170,6 +170,24 @@
         "10": 20.0,
         "11": 47.0,
         "12": 27.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T18:44:54.425245+01:00",
+      "minutes_avant_depart": 17.094995416666666,
+      "cotes": {
+        "1": 4.7,
+        "2": 3.3,
+        "3": 35.0,
+        "4": 7.2,
+        "5": 8.3,
+        "6": 57.0,
+        "7": 7.3,
+        "8": 33.0,
+        "9": 16.0,
+        "10": 20.0,
+        "11": 56.0,
+        "12": 30.0
       }
     }
   ]
