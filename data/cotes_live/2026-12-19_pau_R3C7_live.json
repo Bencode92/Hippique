@@ -1,0 +1,202 @@
+{
+  "course": "PRIX DE BAUDREIX",
+  "numero": 7,
+  "reunion": 3,
+  "heure_depart": 1797688440000,
+  "distance": 3500,
+  "scraped_at": "2026-12-19T14:48:09.340906+01:00",
+  "minutes_avant_depart": 6,
+  "participants": [
+    {
+      "numPmu": 1,
+      "nom": "MARQUIS MARINE",
+      "cote_live": 6.3,
+      "cote_reference": 7.3,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 2,
+      "nom": "LESTER NOLIMIT",
+      "cote_live": 21.0,
+      "cote_reference": 10.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 3,
+      "nom": "MEKNES",
+      "cote_live": 4.3,
+      "cote_reference": 5.7,
+      "tendance": "",
+      "favoris": true,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 4,
+      "nom": "MASTER DU LARGE",
+      "cote_live": 46.0,
+      "cote_reference": 42.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 5,
+      "nom": "EDITEUR SPECIAL",
+      "cote_live": 55.0,
+      "cote_reference": 22.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 6,
+      "nom": "RAFFLES FLYER",
+      "cote_live": 6.1,
+      "cote_reference": 10.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 7,
+      "nom": "GINO DE MAINE",
+      "cote_live": 36.0,
+      "cote_reference": 14.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 8,
+      "nom": "SANGRE DE DRAGO",
+      "cote_live": 12.0,
+      "cote_reference": 6.1,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 9,
+      "nom": "MAGIQUE MIRAGE",
+      "cote_live": 9.7,
+      "cote_reference": 21.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 10,
+      "nom": "MODUS VIVENDI",
+      "cote_live": 18.0,
+      "cote_reference": 21.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 11,
+      "nom": "EMSIJUDE",
+      "cote_live": 68.0,
+      "cote_reference": 42.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 12,
+      "nom": "MIKARITON",
+      "cote_live": 34.0,
+      "cote_reference": 19.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 13,
+      "nom": "SPRING BANK",
+      "cote_live": 31.0,
+      "cote_reference": 24.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 14,
+      "nom": "WOOCHAPATONE",
+      "cote_live": 68.0,
+      "cote_reference": 34.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 15,
+      "nom": "BELLE VENDANGE",
+      "cote_live": 7.7,
+      "cote_reference": 11.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    },
+    {
+      "numPmu": 16,
+      "nom": "SOMMERMILADY",
+      "cote_live": 73.0,
+      "cote_reference": 65.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1797688080000
+    }
+  ],
+  "hippodrome": "PAU",
+  "releves": [
+    {
+      "scraped_at": "2026-12-19T14:46:10.263548+01:00",
+      "minutes_avant_depart": 7.8368102,
+      "cotes": {
+        "1": 6.1,
+        "2": 17.0,
+        "3": 4.7,
+        "4": 47.0,
+        "5": 43.0,
+        "6": 5.8,
+        "7": 32.0,
+        "8": 12.0,
+        "9": 8.6,
+        "10": 24.0,
+        "11": 64.0,
+        "12": 33.0,
+        "13": 37.0,
+        "14": 69.0,
+        "15": 8.4,
+        "16": 71.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T14:48:09.340906+01:00",
+      "minutes_avant_depart": 5.848648866666666,
+      "cotes": {
+        "1": 6.3,
+        "2": 21.0,
+        "3": 4.3,
+        "4": 46.0,
+        "5": 55.0,
+        "6": 6.1,
+        "7": 36.0,
+        "8": 12.0,
+        "9": 9.7,
+        "10": 18.0,
+        "11": 68.0,
+        "12": 34.0,
+        "13": 31.0,
+        "14": 68.0,
+        "15": 7.7,
+        "16": 73.0
+      }
+    }
+  ]
+}
