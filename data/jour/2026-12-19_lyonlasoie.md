@@ -142,13 +142,13 @@
 
 ### 8. PRIX YVECRIQUE
 
-*20h06 · plat · 2400 m · 6 partants · cotes à T−25:19*
+*20h06 · plat · 2400 m · 6 partants · cotes à T−21:19*
 
 | n° | cheval | cote | matin | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|:--|--:|
-| 3 | HOTTOT | 2,8 | 3,1 | M.GRANDIN | 3/10/11/5 |
-| 6 | ASTRAL DREAM | 4,3 | 4,7 | M.FAVRIAUX | 54/3/3341/11 |
-| 5 | EXXPERT | 4,9 | 5,8 | F.VALLE SKAR | 32/12/47/671 |
-| 1 | LILY DES ROSES | 6,6 | 8 | B.FLANDRIN | 103/464/928/2655 |
-| 4 | MODELE ABSOLU | 9 | 6,4 | L.PLOMMEE | 36/222/121/197 |
-| 2 | MAPAQUITA | 10 | 6,4 | A.LEMAITRE | 10/46/611/1126 |
+| 3 | HOTTOT | 3,3 | 3,1 | M.GRANDIN | 3/10/11/5 |
+| 6 | ASTRAL DREAM | 3,6 | 4,7 | M.FAVRIAUX | 54/3/3341/11 |
+| 5 | EXXPERT | 5,6 | 5,8 | F.VALLE SKAR | 32/12/47/671 |
+| 1 | LILY DES ROSES | 6,9 | 8 | B.FLANDRIN | 103/464/928/2655 |
+| 4 | MODELE ABSOLU | 7,6 | 6,4 | L.PLOMMEE | 36/222/121/197 |
+| 2 | MAPAQUITA | 8,8 | 6,4 | A.LEMAITRE | 10/46/611/1126 |
