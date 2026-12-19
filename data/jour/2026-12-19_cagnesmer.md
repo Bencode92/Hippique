@@ -83,55 +83,54 @@
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 12 | JASON | 4,3 | 4,4 | N. ENSCH |
-| 2 | KISS ME HONEY | 5,5 | 5,5 | TH. BRIAND |
-| 10 | KELLE BEAUTE | 8,7 | 8,5 | LEO ABRIVARD |
-| 14 | JOUR DE FETE | 9,3 | 9,4 | D. BEKAERT |
-| 7 | JOJOBA DE QUERAY | 9,8 | 9,7 | F. CORBINEAU |
-| 11 | KHAL'S FELLA | 13 | 14 | A. MERIEL |
-| 8 | INSTINCT SAINT BAR | 15 | 15 | L. GOETZ |
-| 9 | HESCORT LOVE | 16 | 16 | M. GRASSET |
-| 3 | HIGH FIRE DAIRPET | 28 | 28 | B. MARIE |
-| 6 | GREAT DANCER | 28 | 27 | N. PACHA |
-| 13 | IRON MESLOIS | 31 | 31 | J.CH. SOREL |
-| 5 | HORS BORD | 35 | 34 | T. LE BELLER |
-| 15 | HELIOS SI | 36 | 37 | D. BROUWER |
-| 1 | IPALIO | 44 | 44 | P. VERCRUYSSE |
-| 4 | IRIS FROM | 44 | 42 | J.CH. FERON |
+| 12 | JASON | 4,3 | 4,6 | N. ENSCH |
+| 2 | KISS ME HONEY | 5,5 | 4,2 | TH. BRIAND |
+| 10 | KELLE BEAUTE | 8,7 | 6,6 | LEO ABRIVARD |
+| 14 | JOUR DE FETE | 9,3 | 10 | D. BEKAERT |
+| 7 | JOJOBA DE QUERAY | 9,8 | 8,4 | F. CORBINEAU |
+| 11 | KHAL'S FELLA | 13 | 17 | A. MERIEL |
+| 8 | INSTINCT SAINT BAR | 15 | 11 | L. GOETZ |
+| 9 | HESCORT LOVE | 16 | 13 | M. GRASSET |
+| 6 | GREAT DANCER | 28 | 37 | N. PACHA |
+| 3 | HIGH FIRE DAIRPET | 28 | 51 | B. MARIE |
+| 13 | IRON MESLOIS | 31 | 78 | J.CH. SOREL |
+| 5 | HORS BORD | 35 | 73 | T. LE BELLER |
+| 15 | HELIOS SI | 36 | 57 | D. BROUWER |
+| 4 | IRIS FROM | 44 | 121 | J.CH. FERON |
+| 1 | IPALIO | 44 | 111 | P. VERCRUYSSE |
 
 ### 6. PRIX VENUS (LA VALLEE DES MERVEILLES)
 
-*13h19 · attelé · 2925 m · 9 partants · cotes de l'extraction*
+*13h23 · attelé · 2925 m · 9 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 9 | NALA DE SMARVES | 2,5 | LEO ABRIVARD |
-| 6 | NOUS QUATRE | 6,1 | T. LE BELLER |
-| 7 | NORMAND VILLETOT | 7,4 | TH. BRIAND |
-| 4 | NEPTUNA | 8,2 | N. ENSCH |
-| 3 | NECTAR DU BOCAGE | 9,3 | N. PACHA |
-| 8 | NALISMA | 10 | D. BEKAERT |
+| 9 | NALA DE SMARVES | 2,8 | LEO ABRIVARD |
+| 7 | NORMAND VILLETOT | 5,2 | TH. BRIAND |
+| 4 | NEPTUNA | 6,5 | N. ENSCH |
+| 8 | NALISMA | 6,7 | D. BEKAERT |
+| 3 | NECTAR DU BOCAGE | 9,8 | N. PACHA |
+| 6 | NOUS QUATRE | 10 | T. LE BELLER |
 | 5 | NIGHT FASHION | 15 | F. TUGEND |
-| 2 | NEPTUNE DES ARRIS | 32 | N. CORMY |
-| 1 | NINA ERA | 41 | M. CINIER |
+| 2 | NEPTUNE DES ARRIS | 58 | N. CORMY |
+| 1 | NINA ERA | 117 | M. CINIER |
 
 ### 7. PRIX DE LA VALLEE DE LA VESUBIE
 
-*13h51 · monté · 2925 m · 11 partants · cotes de l'extraction*
+*13h51 · monté · 2925 m · 10 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 11 | MARC AURELE | 3,4 | CH. BOUTEILLER |
-| 9 | MYSTIC BOND | 4 | J. FERRON |
-| 6 | KING SIZE RENKA | 7,1 | Mme H. HUYGENS |
-| 2 | MOLLY FLIGNY | 9,6 | Q. SEGUIN |
-| 10 | KING MAKER | 9,6 | Mme N. ALEXANDRE |
-| 7 | LONELY RIDER | 11 | R. THONNERIEUX |
-| 5 | MENTEUSE PAN | 13 | Mme LAETITIA GOUT |
-| 1 | LASCO DE LOU | 17 | Mlle E. CALLIER |
-| 4 | LEZIRA SPORT | 79 | J.J. BELLEVEAUX |
-| 8 | KING GIORGIO | 79 | Mme M.K. DUVAL |
-| 3 | LIBERO DE LOU | 158 | Mlle F. MOULIN |
+| 11 | MARC AURELE | 2,6 | CH. BOUTEILLER |
+| 2 | MOLLY FLIGNY | 4,4 | Q. SEGUIN |
+| 6 | KING SIZE RENKA | 8 | Mme H. HUYGENS |
+| 9 | MYSTIC BOND | 8 | J. FERRON |
+| 10 | KING MAKER | 11 | Mme N. ALEXANDRE |
+| 5 | MENTEUSE PAN | 16 | Mme LAETITIA GOUT |
+| 7 | LONELY RIDER | 17 | R. THONNERIEUX |
+| 1 | LASCO DE LOU | 22 | Mlle E. CALLIER |
+| 8 | KING GIORGIO | 45 | Mme M.K. DUVAL |
+| 3 | LIBERO DE LOU | 182 | Mlle F. MOULIN |
 
 ### 8. PRIX DE LA VALLEE DE LA TINEE
 
@@ -139,13 +138,13 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | JADA MOKO | 3,9 | L. GUELPA |
-| 4 | KLIMT MERITE | 6 | Mme V. BOUDIER-CORMY |
-| 5 | KEL PRESTANCE | 6,2 | S. TRIOMPHE |
-| 10 | KOBALT APPLE | 7,8 | Mlle B. GRIFT |
-| 2 | INO PURPLE | 7,9 | Mlle K. FRESNEAU |
-| 3 | KANSAS QUICK | 9 | J.M. FREYSSENGE |
-| 6 | KITKO TEJY | 9,6 | H. LAKHRISSI |
-| 8 | KANTOR DU VIVIER | 18 | F. DUBAILLAY |
-| 7 | HYAK DES FONTAINES | 67 | A. OLOFSSON |
-| 9 | KEEP TIME | 67 | Mlle V. BRAUN |
+| 10 | KOBALT APPLE | 3,6 | Mlle B. GRIFT |
+| 5 | KEL PRESTANCE | 3,7 | S. TRIOMPHE |
+| 4 | KLIMT MERITE | 4,9 | Mme V. BOUDIER-CORMY |
+| 2 | INO PURPLE | 9,5 | Mlle K. FRESNEAU |
+| 1 | JADA MOKO | 9,8 | L. GUELPA |
+| 3 | KANSAS QUICK | 13 | J.M. FREYSSENGE |
+| 7 | HYAK DES FONTAINES | 22 | A. OLOFSSON |
+| 6 | KITKO TEJY | 32 | H. LAKHRISSI |
+| 8 | KANTOR DU VIVIER | 54 | F. DUBAILLAY |
+| 9 | KEEP TIME | 56 | Mlle V. BRAUN |

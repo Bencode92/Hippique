@@ -57,13 +57,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | MO JAVA | 1,2 | D A HERRERA | –/–/–/– |
-| 6 | BOLTOUTTATHEBLUE | 3,2 | J E MORELOS | –/–/–/– |
+| 2 | MO JAVA | 1,5 | D A HERRERA | –/–/–/– |
+| 6 | BOLTOUTTATHEBLUE | 4,1 | J E MORELOS | –/–/–/– |
+| 7 | VALIANT GIRL | 4,1 | J SANTOS | 245/–/–/– |
 | 1 | J J MONET | – | A THOMAS | –/690/–/– |
 | 3 | ENGLISH HARBOUR | – | P LOPEZ | –/–/–/– |
 | 4 | ROLE PLAY | – | H KARAMANOS | –/–/–/– |
 | 5 | CULTURE | – | M A VASQUEZ | –/–/–/– |
-| 7 | VALIANT GIRL | – | J SANTOS | 245/–/–/– |
 
 ### 5. MAIDEN SPECIAL WEIGHT (2 YO - DIRT)
 
