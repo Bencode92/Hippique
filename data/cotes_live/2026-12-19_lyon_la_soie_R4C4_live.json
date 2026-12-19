@@ -4,89 +4,89 @@
   "reunion": 4,
   "heure_depart": 1797699420000,
   "distance": 1800,
-  "scraped_at": "2026-12-19T17:56:53.908682+01:00",
-  "minutes_avant_depart": 0,
+  "scraped_at": "2026-12-19T17:59:34.025972+01:00",
+  "minutes_avant_depart": -3,
   "participants": [
     {
       "numPmu": 1,
       "nom": "WAZEER",
-      "cote_live": 6.8,
+      "cote_live": 5.3,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797699409000
+      "timestamp_cote": 1797699530000
     },
     {
       "numPmu": 2,
       "nom": "KHENI CHOP",
-      "cote_live": 21.0,
+      "cote_live": 18.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797699409000
+      "timestamp_cote": 1797699530000
     },
     {
       "numPmu": 3,
       "nom": "COMTE DE TREVILLE",
-      "cote_live": 9.6,
+      "cote_live": 7.9,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797699409000
+      "timestamp_cote": 1797699530000
     },
     {
       "numPmu": 4,
       "nom": "BOSCO",
-      "cote_live": 49.0,
+      "cote_live": 58.0,
       "cote_reference": 183.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797699409000
+      "timestamp_cote": 1797699530000
     },
     {
       "numPmu": 5,
       "nom": "LUCKING",
-      "cote_live": 3.6,
+      "cote_live": 3.5,
       "cote_reference": 2.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797699409000
+      "timestamp_cote": 1797699530000
     },
     {
       "numPmu": 6,
       "nom": "SARSARA",
-      "cote_live": 7.6,
+      "cote_live": 9.9,
       "cote_reference": 8.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797699409000
+      "timestamp_cote": 1797699530000
     },
     {
       "numPmu": 7,
       "nom": "FASTLADY",
-      "cote_live": 13.0,
+      "cote_live": 15.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797699409000
+      "timestamp_cote": 1797699530000
     },
     {
       "numPmu": 9,
       "nom": "DAYNIGHT",
-      "cote_live": 4.3,
+      "cote_live": 4.7,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797699409000
+      "timestamp_cote": 1797699530000
     },
     {
       "numPmu": 10,
       "nom": "ALLA COPPELLA",
-      "cote_live": 9.0,
+      "cote_live": 10.0,
       "cote_reference": 5.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797699409000
+      "timestamp_cote": 1797699530000
     }
   ],
   "hippodrome": "LYON LA SOIE",
@@ -314,6 +314,66 @@
         "7": 13.0,
         "9": 4.3,
         "10": 9.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T17:57:33.898207+01:00",
+      "minutes_avant_depart": -0.5629874833333334,
+      "cotes": {
+        "1": 6.6,
+        "2": 22.0,
+        "3": 9.5,
+        "4": 48.0,
+        "5": 3.5,
+        "6": 8.6,
+        "7": 12.0,
+        "9": 4.4,
+        "10": 8.5
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T17:58:14.459522+01:00",
+      "minutes_avant_depart": -1.2382622499999998,
+      "cotes": {
+        "1": 6.6,
+        "2": 20.0,
+        "3": 8.3,
+        "4": 53.0,
+        "5": 3.3,
+        "6": 9.4,
+        "7": 14.0,
+        "9": 4.4,
+        "10": 9.7
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T17:58:53.901208+01:00",
+      "minutes_avant_depart": -1.8963272833333333,
+      "cotes": {
+        "1": 5.3,
+        "2": 18.0,
+        "3": 7.9,
+        "4": 58.0,
+        "5": 3.5,
+        "6": 9.9,
+        "7": 15.0,
+        "9": 4.7,
+        "10": 10.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-19T17:59:34.025972+01:00",
+      "minutes_avant_depart": -2.5629985,
+      "cotes": {
+        "1": 5.3,
+        "2": 18.0,
+        "3": 7.9,
+        "4": 58.0,
+        "5": 3.5,
+        "6": 9.9,
+        "7": 15.0,
+        "9": 4.7,
+        "10": 10.0
       }
     }
   ]

@@ -1,6 +1,6 @@
 # LYON LA SOIE — 19/12/2026
 
-8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -90,17 +90,17 @@
 
 ### 5. PRIX ALAIN NEBON CARLE - CRITERIUM DE VILLEURBANNE
 
-*18h27 · plat · 1800 m · 7 partants · cotes de l'extraction*
+*18h27 · plat · 1800 m · 7 partants · cotes à T−29:26*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 6 | BREIZH STORY | 4,2 | H.JOURNIAC | 41/47/1098/2784 |
-| 5 | BAILA NAK | 4,8 | H.BESNIER | 11/4/5/– |
-| 2 | CORBUSIER | 5,2 | A.ORANI 3e | 5/4/20/10 |
-| 3 | JEMAA EL FNA | 5,3 | A.HAMELIN | 23/5/4/17 |
-| 4 | ASIMA | 6 | A.LEMAITRE | 10/26/16/2776 |
-| 7 | TECKABREATH | 10 | F.LEFEBVRE | 46/204/1026/– |
-| 1 | WATCHMAN | 18 | M.GRANDIN | 3/5/92/46 |
+| n° | cheval | cote | matin | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|:--|--:|
+| 6 | BREIZH STORY | 3,5 | 4,2 | H.JOURNIAC | 41/47/1098/2784 |
+| 5 | BAILA NAK | 4 | 4,8 | H.BESNIER | 11/4/5/– |
+| 2 | CORBUSIER | 5,2 | 5,2 | A.ORANI 3e | 5/4/20/10 |
+| 4 | ASIMA | 7,6 | 6 | A.LEMAITRE | 10/26/16/2776 |
+| 3 | JEMAA EL FNA | 7,9 | 5,3 | A.HAMELIN | 23/5/4/17 |
+| 1 | WATCHMAN | 10 | 18 | M.GRANDIN | 3/5/92/46 |
+| 7 | TECKABREATH | 16 | 10 | F.LEFEBVRE | 46/204/1026/– |
 
 ### 6. PRIX SIGMARINGEN
 
