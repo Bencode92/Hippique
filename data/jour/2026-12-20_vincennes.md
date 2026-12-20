@@ -1,8 +1,8 @@
 # VINCENNES — 20/12/2026
 
-9 courses.
+9 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,18 +12,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | OLIVIA DE MER | – | M. ABRIVARD |
-| 2 | OLYMPE DE BELINE | – | B. ROBIN |
-| 3 | OLA VALLIERE | – | N. BAZIRE |
-| 4 | ON THE BEACH | – | A. COLLETTE |
-| 5 | OLGAYA | – | THEO DUVALDESTIN |
-| 6 | OH FAMILY | – | M. MOTTIER |
-| 7 | OMBRE DU CHOQUEL | – | P.PH. PLOQUIN |
-| 8 | OASIS DU CHOQUEL | – | F. LAGADEUC |
-| 9 | OBJECTION AR | – | A. BARRIER |
-| 10 | OLYMPIC JOY | – | D. THOMAIN |
-| 11 | ORIGINE CASTELLE | – | CL. DUVALDESTIN |
-| 12 | OLDHAM | – | B. ROCHARD |
+| 12 | OLDHAM | 2 | B. ROCHARD |
+| 11 | ORIGINE CASTELLE | 5,3 | CL. DUVALDESTIN |
+| 5 | OLGAYA | 8,2 | THEO DUVALDESTIN |
+| 9 | OBJECTION AR | 11 | A. BARRIER |
+| 6 | OH FAMILY | 12 | M. MOTTIER |
+| 7 | OMBRE DU CHOQUEL | 22 | P.PH. PLOQUIN |
+| 8 | OASIS DU CHOQUEL | 22 | F. LAGADEUC |
+| 10 | OLYMPIC JOY | 27 | D. THOMAIN |
+| 1 | OLIVIA DE MER | 56 | M. ABRIVARD |
+| 4 | ON THE BEACH | 65 | A. COLLETTE |
+| 3 | OLA VALLIERE | 161 | N. BAZIRE |
+| 2 | OLYMPE DE BELINE | 233 | B. ROBIN |
 
 ### 2. PRIX RFM (PRIX ALBERT RAYON)
 
@@ -31,62 +31,60 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NOIRE INTENSE | – | M. ABRIVARD |
-| 2 | NOTE REBELLE | – | D. THOMAIN |
-| 3 | NAFI DE REVE D'OR | – | A. BARRIER |
-| 4 | NAYA PIYA | – | B. ROCHARD |
-| 5 | NEW WAVE | – | J.PH. DUBOIS |
-| 6 | NINA TIME | – | F. NIVARD |
-| 7 | IDRA PAL BAR | – | G. GELORMINI |
-| 8 | INTESA EK | – | E. RAFFIN |
-| 9 | NYMPHE D'ELLE | – | A. COLLETTE |
-| 10 | UNDER PRESSURE | – | A. PRAT |
-| 11 | ICE KILLER GAR | – | A. ABRIVARD |
-| 12 | NEUILLY | – | R. LAMY |
+| 4 | NAYA PIYA | 3,8 | B. ROCHARD |
+| 8 | INTESA EK | 5,1 | E. RAFFIN |
+| 6 | NINA TIME | 5,8 | F. NIVARD |
+| 1 | NOIRE INTENSE | 6,3 | M. ABRIVARD |
+| 3 | NAFI DE REVE D'OR | 7,9 | A. BARRIER |
+| 2 | NOTE REBELLE | 9,3 | D. THOMAIN |
+| 11 | ICE KILLER GAR | 22 | A. ABRIVARD |
+| 7 | IDRA PAL BAR | 26 | G. GELORMINI |
+| 9 | NYMPHE D'ELLE | 60 | A. COLLETTE |
+| 5 | NEW WAVE | 105 | J.PH. DUBOIS |
+| 10 | UNDER PRESSURE | 133 | A. PRAT |
+| 12 | NEUILLY | 264 | R. LAMY |
 
 ### 3. PRIX DE VINCENNES
 
-*14h33 · monté · 2700 m · 13 partants · cotes de l'extraction*
+*14h33 · monté · 2700 m · 12 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NIGHT FOR YOU | – | Mme C. LEVESQUE |
-| 2 | NEMESIS DU METZ | – | S.E. PASQUIER |
-| 3 | NESTINA | – | G. LENAIN |
-| 4 | NEWTON ELLIS | – | A. GENDROT |
-| 5 | NATIVITY QUICK | – | B. ROCHARD |
-| 6 | NINA JAVO | – | M. LELIEVRE |
-| 7 | NELSON DU PONT | – | A. ABRIVARD |
-| 8 | NYX DE VAL | – | W. DERSOIR-HABIB |
-| 9 | NEW MONEY | – | E. RAFFIN |
-| 10 | NOVA JENILOU | – | A. LAMY |
-| 11 | NIKITA DES CHARMES | – | P.PH. PLOQUIN |
-| 12 | NUEVO CASH | – | V. SAUSSAYE |
-| 13 | NINJA DE L'ENVOL | – | GUILLAUME MARTIN |
+| 11 | NIKITA DES CHARMES | 3,1 | P.PH. PLOQUIN |
+| 12 | NUEVO CASH | 3,3 | V. SAUSSAYE |
+| 7 | NELSON DU PONT | 6,3 | A. ABRIVARD |
+| 10 | NOVA JENILOU | 8,6 | A. LAMY |
+| 13 | NINJA DE L'ENVOL | 12 | GUILLAUME MARTIN |
+| 5 | NATIVITY QUICK | 16 | B. ROCHARD |
+| 9 | NEW MONEY | 17 | E. RAFFIN |
+| 8 | NYX DE VAL | 60 | W. DERSOIR-HABIB |
+| 3 | NESTINA | 72 | G. LENAIN |
+| 2 | NEMESIS DU METZ | 139 | S.E. PASQUIER |
+| 4 | NEWTON ELLIS | 142 | A. GENDROT |
+| 6 | NINA JAVO | 174 | M. LELIEVRE |
 
 ### 4. PRIX DE BRIARE
 
-*15h15 · attelé · 2700 m · 17 partants · cotes de l'extraction*
+*15h15 · attelé · 2700 m · 16 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | SAVASTANO | – | F. LAGADEUC |
-| 2 | DOMENIK JET | – | A. COLLETTE |
-| 3 | MAX OCCAGNES | – | B. ROCHARD |
-| 4 | EXPRESS D'ARC | – | D. BONNE |
-| 5 | KINGEN MEARAS | – | CH. MARTENS |
-| 6 | KAXIG IN | – | F. OUVRIE |
-| 7 | KHEO VIVANCIERE | – | M. MOTTIER |
-| 8 | KRYSTAL PIYA | – | D. THOMAIN |
-| 9 | CAMERON | – | G. GELORMINI |
-| 10 | KOALA BLUE | – | A. ABRIVARD |
-| 11 | ZOOM DIAMANT | – | B. GOOP |
-| 12 | KISS ME AGAIN | – | P.Y. VERVA |
-| 14 | KARMA POWER | – | E. RAFFIN |
-| 15 | KEVIN PRINCE | – | M. ABRIVARD |
-| 16 | CALL ME GLEIPNER | – | P.PH. PLOQUIN |
-| 17 | KAISER | – | F. NIVARD |
-| 18 | KNOCKONWOOD | – | R. LAMY |
+| 14 | KARMA POWER | 3,6 | E. RAFFIN |
+| 12 | KISS ME AGAIN | 7,6 | P.Y. VERVA |
+| 7 | KHEO VIVANCIERE | 7,7 | M. MOTTIER |
+| 3 | MAX OCCAGNES | 9,1 | B. ROCHARD |
+| 15 | KEVIN PRINCE | 12 | M. ABRIVARD |
+| 16 | CALL ME GLEIPNER | 14 | P.PH. PLOQUIN |
+| 8 | KRYSTAL PIYA | 17 | D. THOMAIN |
+| 17 | KAISER | 19 | F. NIVARD |
+| 5 | KINGEN MEARAS | 30 | CH. MARTENS |
+| 11 | ZOOM DIAMANT | 31 | B. GOOP |
+| 10 | KOALA BLUE | 34 | A. ABRIVARD |
+| 18 | KNOCKONWOOD | 44 | R. LAMY |
+| 9 | CAMERON | 49 | G. GELORMINI |
+| 4 | EXPRESS D'ARC | 50 | D. BONNE |
+| 1 | SAVASTANO | 55 | F. LAGADEUC |
+| 6 | KAXIG IN | 78 | F. OUVRIE |
 
 ### 5. PRIX JAG DE BELLOUET-CORNULIER RACES Q1
 
@@ -94,18 +92,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MARQUISE DE MAGNY | – | AURELIEN DESMARRES |
-| 2 | MELODY DE VIVOIN | – | G. LENAIN |
-| 3 | MADEMOISELLE JANE | – | A. LAMY |
-| 4 | MALICE CAILLERIE | – | M. MOTTIER |
-| 5 | MELLOW SPEED | – | A. ABRIVARD |
-| 6 | MOLLY MADRIK | – | A. BARRIER |
-| 7 | MATIGNON | – | B. ROCHARD |
-| 8 | MANITAS DE TRUCHON | – | M. CHAMPENOIS |
-| 9 | MHUM FLYNG | – | E. RAFFIN |
-| 10 | MOUSTIK LA GOVELLE | – | D. BONNE |
-| 11 | MUNHOA VEDAQUAISE | – | P.PH. PLOQUIN |
-| 12 | MISS DES BESACES | – | A. GENDROT |
+| 10 | MOUSTIK LA GOVELLE | 2,4 | D. BONNE |
+| 11 | MUNHOA VEDAQUAISE | 4,6 | P.PH. PLOQUIN |
+| 5 | MELLOW SPEED | 7,1 | A. ABRIVARD |
+| 12 | MISS DES BESACES | 8,3 | A. GENDROT |
+| 9 | MHUM FLYNG | 15 | E. RAFFIN |
+| 4 | MALICE CAILLERIE | 21 | M. MOTTIER |
+| 8 | MANITAS DE TRUCHON | 21 | M. CHAMPENOIS |
+| 7 | MATIGNON | 28 | B. ROCHARD |
+| 6 | MOLLY MADRIK | 30 | A. BARRIER |
+| 1 | MARQUISE DE MAGNY | 93 | AURELIEN DESMARRES |
+| 3 | MADEMOISELLE JANE | 122 | A. LAMY |
+| 2 | MELODY DE VIVOIN | 429 | G. LENAIN |
 
 ### 6. PRIX GENERAL DU POMMEAU
 
@@ -113,24 +111,24 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | FLORIDA BI | – | E. RAFFIN |
-| 2 | FLY TOP | – | V. CIOTOLA |
-| 3 | LIMONCELLO BOKO | – | F. LAGADEUC |
-| 4 | FERAHAN AS | – | G. GELORMINI |
-| 5 | LOUVE DE DAIDOU | – | MAXENCE DUVEAU |
-| 6 | FREYR DI VENERE | – | F. NIVARD |
-| 7 | LAGNU MAG | – | N. BAZIRE |
-| 8 | MONSIEUR CHOCOLAT | – | B. GOOP |
-| 9 | LORD DE LOIRON | – | F. OUVRIE |
-| 10 | LOCO FLIGNY | – | A. COLLETTE |
-| 11 | LADY BIRD JENILAT | – | P.PH. PLOQUIN |
-| 12 | ALADIN | – | M. ABRIVARD |
-| 13 | LAMONT DU DOUET | – | R. LAMY |
-| 14 | LE BILLET VERT | – | CL. DUVALDESTIN |
-| 15 | LOTUS GRIFF | – | A. ABRIVARD |
-| 16 | LEI E BELLA | – | L. LAMAZIERE |
-| 17 | FIRST TIME ROC | – | B. ROCHARD |
-| 18 | FAWAZ MIL | – | M. MOTTIER |
+| 14 | LE BILLET VERT | 3,4 | CL. DUVALDESTIN |
+| 18 | FAWAZ MIL | 6,1 | M. MOTTIER |
+| 1 | FLORIDA BI | 7,2 | E. RAFFIN |
+| 17 | FIRST TIME ROC | 10 | B. ROCHARD |
+| 8 | MONSIEUR CHOCOLAT | 13 | B. GOOP |
+| 10 | LOCO FLIGNY | 13 | A. COLLETTE |
+| 11 | LADY BIRD JENILAT | 14 | P.PH. PLOQUIN |
+| 16 | LEI E BELLA | 15 | L. LAMAZIERE |
+| 13 | LAMONT DU DOUET | 16 | R. LAMY |
+| 12 | ALADIN | 40 | M. ABRIVARD |
+| 15 | LOTUS GRIFF | 48 | A. ABRIVARD |
+| 7 | LAGNU MAG | 57 | N. BAZIRE |
+| 3 | LIMONCELLO BOKO | 86 | F. LAGADEUC |
+| 9 | LORD DE LOIRON | 102 | F. OUVRIE |
+| 6 | FREYR DI VENERE | 107 | F. NIVARD |
+| 4 | FERAHAN AS | 172 | G. GELORMINI |
+| 5 | LOUVE DE DAIDOU | 187 | MAXENCE DUVEAU |
+| 2 | FLY TOP | 374 | V. CIOTOLA |
 
 ### 7. PRIX BILIBILI-CORNULIER RACES Q2
 
@@ -138,17 +136,17 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | KOOGOO GAAGAA | – | D. BONNE |
-| 2 | LADY DU CHATELET | – | A. LAMY |
-| 3 | LOUVE DE REVE D'OR | – | B. ROCHARD |
-| 4 | LEMON FLEURY | – | A. COLLETTE |
-| 5 | LAMBADA DU GOUTIER | – | F. DESMIGNEUX |
-| 6 | LAKANA DE FELLIERE | – | GUILLAUME MARTIN |
-| 7 | L'ECRIN D'OR | – | A. ABRIVARD |
-| 8 | LONDON | – | M. MOTTIER |
-| 9 | LIBERTE DU GOUTIER | – | V. SAUSSAYE |
-| 10 | LISBONNE DRY | – | P.PH. PLOQUIN |
-| 11 | LIONHEART | – | E. RAFFIN |
+| 11 | LIONHEART | 3,2 | E. RAFFIN |
+| 7 | L'ECRIN D'OR | 5,1 | A. ABRIVARD |
+| 9 | LIBERTE DU GOUTIER | 5,5 | V. SAUSSAYE |
+| 10 | LISBONNE DRY | 7 | P.PH. PLOQUIN |
+| 8 | LONDON | 7,4 | M. MOTTIER |
+| 3 | LOUVE DE REVE D'OR | 19 | B. ROCHARD |
+| 4 | LEMON FLEURY | 25 | A. COLLETTE |
+| 5 | LAMBADA DU GOUTIER | 32 | F. DESMIGNEUX |
+| 6 | LAKANA DE FELLIERE | 35 | GUILLAUME MARTIN |
+| 1 | KOOGOO GAAGAA | 68 | D. BONNE |
+| 2 | LADY DU CHATELET | 68 | A. LAMY |
 
 ### 8. PRIX JEAN DUMOUCH
 
@@ -156,19 +154,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | JACKPOT MEARAS | – | M. MOTTIER |
-| 2 | GOLD DU RABUTIN | – | D. THOMAIN |
-| 3 | RIKITA JP | – | M. ABRIVARD |
-| 4 | KARAMBAR | – | A. ABRIVARD |
-| 5 | INDY ROCK | – | B. GOOP |
-| 6 | ISOFOU DU CHENE | – | P.PH. PLOQUIN |
-| 7 | JILORD VIVA | – | E. RAFFIN |
-| 8 | JACK TONIC | – | TH. LEVESQUE |
-| 9 | J'AIME LE FOOT | – | A. LHERETE |
-| 10 | INATO PIERJI | – | A. COLLETTE |
-| 11 | HUBBLE DU VIVIER | – | N. BAZIRE |
-| 12 | HE AND ME | – | J. DUBOIS |
-| 13 | JUSTIN BOLD | – | P.Y. VERVA |
+| 1 | JACKPOT MEARAS | 3,7 | M. MOTTIER |
+| 6 | ISOFOU DU CHENE | 5,5 | P.PH. PLOQUIN |
+| 7 | JILORD VIVA | 6,2 | E. RAFFIN |
+| 4 | KARAMBAR | 7,1 | A. ABRIVARD |
+| 3 | RIKITA JP | 8,4 | M. ABRIVARD |
+| 5 | INDY ROCK | 13 | B. GOOP |
+| 9 | J'AIME LE FOOT | 20 | A. LHERETE |
+| 13 | JUSTIN BOLD | 22 | P.Y. VERVA |
+| 10 | INATO PIERJI | 32 | A. COLLETTE |
+| 8 | JACK TONIC | 37 | TH. LEVESQUE |
+| 12 | HE AND ME | 49 | J. DUBOIS |
+| 11 | HUBBLE DU VIVIER | 56 | N. BAZIRE |
+| 2 | GOLD DU RABUTIN | 142 | D. THOMAIN |
 
 ### 9. PRIX JULES LEPENNETIER
 
@@ -176,19 +174,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MON PLAISIR | – | A. REBECHE |
-| 2 | MIRAKALU MANAZIF | – | P.PH. PLOQUIN |
-| 3 | MARQUETY DE BAILLY | – | N. BAZIRE |
-| 4 | MOHAWK | – | M. MOTTIER |
-| 5 | MARDOUK DE GODREL | – | E. ALLARD |
-| 6 | MAYA DU SURF | – | F. DESMIGNEUX |
-| 7 | MOONWALK D'HERIPRE | – | B. ROCHARD |
-| 8 | MARILOU | – | B. GOOP |
-| 9 | MUST ATOUT | – | E. RAFFIN |
-| 10 | MANASLU | – | D. THOMAIN |
-| 11 | MYSTERY QUEEN | – | M. ABRIVARD |
-| 12 | MOSTRA DE BANVILLE | – | CL. DUVALDESTIN |
-| 13 | MISTRAL DU GOUTIER | – | F. NIVARD |
-| 14 | MOUFFETARD | – | G. GELORMINI |
-| 15 | MEPHISTO DU CLOS | – | M. BARRE |
-| 16 | MALIUM | – | A. COLLETTE |
+| 16 | MALIUM | 2,3 | A. COLLETTE |
+| 7 | MOONWALK D'HERIPRE | 5,7 | B. ROCHARD |
+| 1 | MON PLAISIR | 11 | A. REBECHE |
+| 11 | MYSTERY QUEEN | 14 | M. ABRIVARD |
+| 9 | MUST ATOUT | 15 | E. RAFFIN |
+| 14 | MOUFFETARD | 17 | G. GELORMINI |
+| 12 | MOSTRA DE BANVILLE | 20 | CL. DUVALDESTIN |
+| 10 | MANASLU | 22 | D. THOMAIN |
+| 8 | MARILOU | 25 | B. GOOP |
+| 2 | MIRAKALU MANAZIF | 27 | P.PH. PLOQUIN |
+| 4 | MOHAWK | 32 | M. MOTTIER |
+| 13 | MISTRAL DU GOUTIER | 36 | F. NIVARD |
+| 15 | MEPHISTO DU CLOS | 49 | M. BARRE |
+| 3 | MARQUETY DE BAILLY | 139 | N. BAZIRE |
+| 5 | MARDOUK DE GODREL | 139 | E. ALLARD |
+| 6 | MAYA DU SURF | 278 | F. DESMIGNEUX |
