@@ -1,6 +1,6 @@
 # CAGNES/MER — 21/12/2026
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -92,24 +92,24 @@
 
 ### 5. PRIX ELEAZAR
 
-*18h55 · attelé · 2925 m · 14 partants · cotes de l'extraction*
+*18h55 · attelé · 2925 m · 14 partants · cotes à T−26:06*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 13 | NELEA MIP | 2,3 | M. ABRIVARD |
-| 12 | NOUMIA D'EM | 6,7 | TH. BRIAND |
-| 3 | NAAMA BAY | 7,4 | R. DERIEUX |
-| 14 | NANUCHKA | 10 | D. BEKAERT |
-| 10 | NILDA LAND | 12 | P. VERCRUYSSE |
-| 5 | NYCIA RED | 20 | PIERRICK LE MOEL |
-| 6 | NORGAFLORE | 20 | P. BUHIGNE |
-| 11 | NOVA DE VISAIS | 30 | LAURENT GOUT |
-| 8 | NADA MAS HILLPERON | 34 | J.CH. FERON |
-| 4 | NIGHT DE LA COUR | 38 | J. GUELPA |
-| 9 | NORA D'ELCE | 39 | LEO ABRIVARD |
-| 1 | NEED YOU AGAIN | 50 | N. ENSCH |
-| 2 | NOUNASSIMA | 66 | M. GRASSET |
-| 7 | NICE FLASH SEMILLY | 157 | N. PACHA |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 13 | NELEA MIP | 2,1 | 2,3 | M. ABRIVARD |
+| 3 | NAAMA BAY | 7,2 | 7,4 | R. DERIEUX |
+| 12 | NOUMIA D'EM | 7,3 | 6,7 | TH. BRIAND |
+| 14 | NANUCHKA | 12 | 10 | D. BEKAERT |
+| 10 | NILDA LAND | 13 | 12 | P. VERCRUYSSE |
+| 5 | NYCIA RED | 22 | 20 | PIERRICK LE MOEL |
+| 6 | NORGAFLORE | 25 | 20 | P. BUHIGNE |
+| 4 | NIGHT DE LA COUR | 31 | 38 | J. GUELPA |
+| 11 | NOVA DE VISAIS | 35 | 30 | LAURENT GOUT |
+| 8 | NADA MAS HILLPERON | 36 | 34 | J.CH. FERON |
+| 9 | NORA D'ELCE | 47 | 39 | LEO ABRIVARD |
+| 1 | NEED YOU AGAIN | 54 | 50 | N. ENSCH |
+| 2 | NOUNASSIMA | 67 | 66 | M. GRASSET |
+| 7 | NICE FLASH SEMILLY | 67 | 157 | N. PACHA |
 
 ### 6. PRIX DE RIMPLAS
 

@@ -1,6 +1,6 @@
 # DEAUVILLE — 21/12/2026
 
-9 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+9 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -176,20 +176,20 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 9. PRIX DU CHATEAU DE BLANC-BUISSON
 
-*18h37 · plat · 1500 m · 13 partants · cotes de l'extraction*
+*18h37 · plat · 1500 m · 13 partants · cotes à T−8:06*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 11 | PLACEHOLDER | 6,4 | 6,27 | **+2,0 %** | A.MADAMET | 12/66/4308/2297 |
-| 4 | TRUE VALUE | 6,5 | 6,76 | -3,9 % | F.VALLE SKAR | 32/95/805/72 |
-| 1 | AZ ZEIVA | 8,4 | 9,44 | -11,0 % | T.TRULLIER | 24/150/666/5 |
-| 8 | OUT OF THE BLUE | 9,1 | 12,08 | -24,7 % | H.BOUTIN | 17/21/19/43 |
-| 3 | SWIFT FLIGHT | 10 | 11,55 | -13,4 % | S.PASQUIER | 20/96/30/361 |
-| 10 | ZENBATI | 12 | 15,64 | -23,3 % | E.CRUBLET | 137/215/674/343 |
-| 9 | PAINT IT BLACK | 14 | 18,75 | -25,3 % | A.HAMELIN | 23/550/2221/1970 |
-| 6 | ANTICIPATION ZERO | 16 | 20,01 | -20,0 % | K.SHOEMARK | 279/306/7/468 |
-| 7 | AURORA BOREALIS | 16 | 20,94 | -23,6 % | M.FAVRIAUX | 54/112/10/2240 |
-| 13 | MA MOME | 16 | 19,20 | -16,7 % | D.SANTIAGO | 19/86/297/42 |
-| 2 | OCEAN | 17 | 25,27 | -32,7 % | T.MORISSON | –/207/327/855 |
-| 5 | LILAS TREZY | 17 | 23,54 | -27,8 % | A.MOLINS | 28/137/132/598 |
-| 12 | ECLAIRE LA VIE | 17 | 20,60 | -17,5 % | F.VERON | 25/43/1496/2201 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 1 | AZ ZEIVA | 6,2 | 8,4 | 5,89 | **+5,2 %** | T.TRULLIER | 24/150/666/5 |
+| 4 | TRUE VALUE | 6,4 | 6,5 | 6,63 | -3,4 % | F.VALLE SKAR | 32/95/805/72 |
+| 11 | PLACEHOLDER | 7,1 | 6,4 | 7,95 | -10,7 % | A.MADAMET | 12/66/4308/2297 |
+| 8 | OUT OF THE BLUE | 9,1 | 9,1 | 12,04 | -24,4 % | H.BOUTIN | 17/21/19/43 |
+| 3 | SWIFT FLIGHT | 11 | 10 | 12,88 | -14,6 % | S.PASQUIER | 20/96/30/361 |
+| 5 | LILAS TREZY | 14 | 17 | 17,09 | -18,1 % | A.MOLINS | 28/137/132/598 |
+| 9 | PAINT IT BLACK | 14 | 14 | 18,69 | -25,1 % | A.HAMELIN | 23/550/2221/1970 |
+| 10 | ZENBATI | 14 | 12 | 18,69 | -25,1 % | E.CRUBLET | 137/215/674/343 |
+| 7 | AURORA BOREALIS | 17 | 16 | 22,41 | -24,2 % | M.FAVRIAUX | 54/112/10/2240 |
+| 12 | ECLAIRE LA VIE | 17 | 17 | 20,54 | -17,2 % | F.VERON | 25/43/1496/2201 |
+| 6 | ANTICIPATION ZERO | 18 | 16 | 21,85 | -17,6 % | K.SHOEMARK | 279/306/7/468 |
+| 13 | MA MOME | 18 | 16 | 21,94 | -18,0 % | D.SANTIAGO | 19/86/297/42 |
+| 2 | OCEAN | 19 | 17 | 28,69 | -33,8 % | T.MORISSON | –/207/327/855 |
