@@ -92,24 +92,24 @@
 
 ### 5. PRIX ELEAZAR
 
-*18h55 · attelé · 2925 m · 14 partants · cotes à T−2:47*
+*18h55 · attelé · 2925 m · 14 partants · cotes à T−0:07*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 13 | NELEA MIP | 2,1 | 2,3 | M. ABRIVARD |
-| 12 | NOUMIA D'EM | 5,7 | 6,7 | TH. BRIAND |
-| 3 | NAAMA BAY | 6,2 | 7,4 | R. DERIEUX |
-| 10 | NILDA LAND | 11 | 12 | P. VERCRUYSSE |
-| 14 | NANUCHKA | 15 | 10 | D. BEKAERT |
-| 9 | NORA D'ELCE | 21 | 39 | LEO ABRIVARD |
-| 11 | NOVA DE VISAIS | 40 | 30 | LAURENT GOUT |
-| 5 | NYCIA RED | 46 | 20 | PIERRICK LE MOEL |
-| 6 | NORGAFLORE | 53 | 20 | P. BUHIGNE |
-| 4 | NIGHT DE LA COUR | 54 | 38 | J. GUELPA |
-| 8 | NADA MAS HILLPERON | 71 | 34 | J.CH. FERON |
-| 1 | NEED YOU AGAIN | 77 | 50 | N. ENSCH |
-| 7 | NICE FLASH SEMILLY | 99 | 157 | N. PACHA |
-| 2 | NOUNASSIMA | 119 | 66 | M. GRASSET |
+| 13 | NELEA MIP | 1,9 | 2,3 | M. ABRIVARD |
+| 12 | NOUMIA D'EM | 5,5 | 6,7 | TH. BRIAND |
+| 3 | NAAMA BAY | 7,6 | 7,4 | R. DERIEUX |
+| 10 | NILDA LAND | 12 | 12 | P. VERCRUYSSE |
+| 14 | NANUCHKA | 14 | 10 | D. BEKAERT |
+| 9 | NORA D'ELCE | 17 | 39 | LEO ABRIVARD |
+| 11 | NOVA DE VISAIS | 45 | 30 | LAURENT GOUT |
+| 5 | NYCIA RED | 53 | 20 | PIERRICK LE MOEL |
+| 4 | NIGHT DE LA COUR | 61 | 38 | J. GUELPA |
+| 6 | NORGAFLORE | 67 | 20 | P. BUHIGNE |
+| 8 | NADA MAS HILLPERON | 67 | 34 | J.CH. FERON |
+| 1 | NEED YOU AGAIN | 86 | 50 | N. ENSCH |
+| 7 | NICE FLASH SEMILLY | 106 | 157 | N. PACHA |
+| 2 | NOUNASSIMA | 146 | 66 | M. GRASSET |
 
 ### 6. PRIX DE RIMPLAS
 
