@@ -92,24 +92,24 @@
 
 ### 5. PRIX ELEAZAR
 
-*18h55 · attelé · 2925 m · 14 partants · cotes à T−12:46*
+*18h55 · attelé · 2925 m · 14 partants · cotes à T−8:07*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
 | 13 | NELEA MIP | 1,8 | 2,3 | M. ABRIVARD |
-| 12 | NOUMIA D'EM | 7,2 | 6,7 | TH. BRIAND |
-| 3 | NAAMA BAY | 7,3 | 7,4 | R. DERIEUX |
-| 10 | NILDA LAND | 14 | 12 | P. VERCRUYSSE |
+| 12 | NOUMIA D'EM | 6,5 | 6,7 | TH. BRIAND |
+| 3 | NAAMA BAY | 8,6 | 7,4 | R. DERIEUX |
+| 10 | NILDA LAND | 12 | 12 | P. VERCRUYSSE |
 | 14 | NANUCHKA | 14 | 10 | D. BEKAERT |
-| 9 | NORA D'ELCE | 31 | 39 | LEO ABRIVARD |
-| 5 | NYCIA RED | 36 | 20 | PIERRICK LE MOEL |
-| 6 | NORGAFLORE | 41 | 20 | P. BUHIGNE |
-| 11 | NOVA DE VISAIS | 41 | 30 | LAURENT GOUT |
-| 4 | NIGHT DE LA COUR | 52 | 38 | J. GUELPA |
-| 8 | NADA MAS HILLPERON | 57 | 34 | J.CH. FERON |
-| 1 | NEED YOU AGAIN | 82 | 50 | N. ENSCH |
-| 2 | NOUNASSIMA | 115 | 66 | M. GRASSET |
-| 7 | NICE FLASH SEMILLY | 115 | 157 | N. PACHA |
+| 9 | NORA D'ELCE | 25 | 39 | LEO ABRIVARD |
+| 11 | NOVA DE VISAIS | 39 | 30 | LAURENT GOUT |
+| 5 | NYCIA RED | 40 | 20 | PIERRICK LE MOEL |
+| 6 | NORGAFLORE | 42 | 20 | P. BUHIGNE |
+| 4 | NIGHT DE LA COUR | 49 | 38 | J. GUELPA |
+| 8 | NADA MAS HILLPERON | 58 | 34 | J.CH. FERON |
+| 2 | NOUNASSIMA | 83 | 66 | M. GRASSET |
+| 1 | NEED YOU AGAIN | 88 | 50 | N. ENSCH |
+| 7 | NICE FLASH SEMILLY | 98 | 157 | N. PACHA |
 
 ### 6. PRIX DE RIMPLAS
 
