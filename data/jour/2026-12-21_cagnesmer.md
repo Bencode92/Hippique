@@ -132,21 +132,21 @@
 
 ### 7. PRIX DE MANDELIEU
 
-*19h59 · monté · 2925 m · 11 partants · cotes à T−20:47*
+*19h59 · monté · 2925 m · 11 partants · cotes à T−16:46*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 11 | KOALA | 2,4 | 2,5 | E. RAFFIN |
-| 2 | SAMMY BOY | 5,1 | 5 | ALEXANDRE BODIN |
-| 10 | LOTUS ZEN | 7,4 | 6,8 | Mme T. MATHIAS-MAISONNETTE |
-| 9 | LOUVE ANGEL | 12 | 11 | Mme N. ALEXANDRE |
-| 1 | NOBBY STILES BOKO | 13 | 9,2 | Mlle E. CALLIER |
-| 6 | KISS D'EREVAN | 13 | 14 | Q. SEGUIN |
-| 3 | GREENHILL'S DANCER | 18 | 31 | CH. BOUTEILLER |
-| 4 | JACK TEJY | 18 | 20 | ANDREA ROUSSEL |
-| 7 | ICE SCOTT | 34 | 37 | R. THONNERIEUX |
-| 8 | HARIBELLE DANOVER | 37 | 87 | Mme M.K. DUVAL |
-| 5 | SOUNDTRACK | 114 | 112 | Mme LAETITIA GOUT |
+| 11 | KOALA | 2,2 | 2,5 | E. RAFFIN |
+| 2 | SAMMY BOY | 5,2 | 5 | ALEXANDRE BODIN |
+| 10 | LOTUS ZEN | 8,3 | 6,8 | Mme T. MATHIAS-MAISONNETTE |
+| 6 | KISS D'EREVAN | 11 | 14 | Q. SEGUIN |
+| 9 | LOUVE ANGEL | 13 | 11 | Mme N. ALEXANDRE |
+| 1 | NOBBY STILES BOKO | 16 | 9,2 | Mlle E. CALLIER |
+| 4 | JACK TEJY | 17 | 20 | ANDREA ROUSSEL |
+| 3 | GREENHILL'S DANCER | 20 | 31 | CH. BOUTEILLER |
+| 8 | HARIBELLE DANOVER | 34 | 87 | Mme M.K. DUVAL |
+| 7 | ICE SCOTT | 38 | 37 | R. THONNERIEUX |
+| 5 | SOUNDTRACK | 127 | 112 | Mme LAETITIA GOUT |
 
 ### 8. PRIX DE LA VALLEE DE L'ESTERON
 
