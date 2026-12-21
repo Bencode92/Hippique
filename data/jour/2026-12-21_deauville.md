@@ -176,20 +176,20 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 9. PRIX DU CHATEAU DE BLANC-BUISSON
 
-*18h37 · plat · 1500 m · 13 partants · cotes à T−0:47*
+*18h37 · plat · 1500 m · 13 partants · cotes à T−0:07*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 11 | PLACEHOLDER | 5,8 | 6,4 | 6,97 | -16,7 % | A.MADAMET | 12/66/4308/2297 |
-| 1 | AZ ZEIVA | 6,3 | 8,4 | 6,73 | -6,4 % | T.TRULLIER | 24/150/666/5 |
-| 4 | TRUE VALUE | 8,2 | 6,5 | 8,39 | -2,3 % | F.VALLE SKAR | 32/95/805/72 |
-| 5 | LILAS TREZY | 8,4 | 17 | 9,37 | -10,3 % | A.MOLINS | 28/137/132/598 |
-| 8 | OUT OF THE BLUE | 8,6 | 9,1 | 11,21 | -23,3 % | H.BOUTIN | 17/21/19/43 |
-| 3 | SWIFT FLIGHT | 12 | 10 | 14,19 | -15,4 % | S.PASQUIER | 20/96/30/361 |
-| 7 | AURORA BOREALIS | 13 | 16 | 17,05 | -23,8 % | M.FAVRIAUX | 54/112/10/2240 |
-| 9 | PAINT IT BLACK | 14 | 14 | 18,61 | -24,8 % | A.HAMELIN | 23/550/2221/1970 |
-| 10 | ZENBATI | 17 | 12 | 22,31 | -23,8 % | E.CRUBLET | 137/215/674/343 |
-| 6 | ANTICIPATION ZERO | 21 | 16 | 25,99 | -19,2 % | K.SHOEMARK | 279/306/7/468 |
-| 12 | ECLAIRE LA VIE | 21 | 17 | 24,92 | -15,7 % | F.VERON | 25/43/1496/2201 |
-| 13 | MA MOME | 24 | 16 | 29,04 | -17,3 % | D.SANTIAGO | 19/86/297/42 |
-| 2 | OCEAN | 29 | 17 | 44,33 | -34,6 % | T.MORISSON | –/207/327/855 |
+| 1 | AZ ZEIVA | 5,5 | 8,4 | 6,46 | -14,9 % | T.TRULLIER | 24/150/666/5 |
+| 11 | PLACEHOLDER | 6,2 | 6,4 | 6,85 | -9,5 % | A.MADAMET | 12/66/4308/2297 |
+| 8 | OUT OF THE BLUE | 8 | 9,1 | 10,41 | -23,2 % | H.BOUTIN | 17/21/19/43 |
+| 5 | LILAS TREZY | 8,5 | 17 | 9,60 | -11,5 % | A.MOLINS | 28/137/132/598 |
+| 4 | TRUE VALUE | 8,6 | 6,5 | 8,96 | -4,0 % | F.VALLE SKAR | 32/95/805/72 |
+| 7 | AURORA BOREALIS | 11 | 16 | 14,16 | -22,3 % | M.FAVRIAUX | 54/112/10/2240 |
+| 3 | SWIFT FLIGHT | 13 | 10 | 15,06 | -13,7 % | S.PASQUIER | 20/96/30/361 |
+| 9 | PAINT IT BLACK | 13 | 14 | 17,24 | -24,6 % | A.HAMELIN | 23/550/2221/1970 |
+| 10 | ZENBATI | 18 | 12 | 24,11 | -25,3 % | E.CRUBLET | 137/215/674/343 |
+| 6 | ANTICIPATION ZERO | 22 | 16 | 27,72 | -20,6 % | K.SHOEMARK | 279/306/7/468 |
+| 12 | ECLAIRE LA VIE | 22 | 17 | 26,57 | -17,2 % | F.VERON | 25/43/1496/2201 |
+| 13 | MA MOME | 26 | 16 | 32,15 | -19,1 % | D.SANTIAGO | 19/86/297/42 |
+| 2 | OCEAN | 34 | 17 | 53,60 | -36,6 % | T.MORISSON | –/207/327/855 |
