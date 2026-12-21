@@ -150,19 +150,19 @@
 
 ### 8. PRIX DE LA VALLEE DE L'ESTERON
 
-*20h31 · attelé · 2150 m · 12 partants · cotes à T−12:47*
+*20h31 · attelé · 2150 m · 12 partants · cotes à T−8:46*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 6 | KEROZEN | 2,9 | 3,1 | Mme V. BOUDIER-CORMY |
-| 5 | JIMMYZ | 4,1 | 7,9 | TH. CLAIRET |
-| 12 | KADO DES MOLLES | 7,6 | 8,2 | Mlle B. GRIFT |
-| 8 | JARNAC DE L'ITON | 8,3 | 8,3 | Mme M. ROUBAUD |
-| 11 | KANTISSIME WINNER | 13 | 20 | J. MOUCHARD |
-| 2 | JEWELKIM | 19 | 8,5 | Mlle S. BLANCHETIERE |
+| 6 | KEROZEN | 2,3 | 3,1 | Mme V. BOUDIER-CORMY |
+| 5 | JIMMYZ | 4,7 | 7,9 | TH. CLAIRET |
+| 8 | JARNAC DE L'ITON | 8,5 | 8,3 | Mme M. ROUBAUD |
+| 12 | KADO DES MOLLES | 8,8 | 8,2 | Mlle B. GRIFT |
+| 11 | KANTISSIME WINNER | 14 | 20 | J. MOUCHARD |
+| 2 | JEWELKIM | 22 | 8,5 | Mlle S. BLANCHETIERE |
 | 1 | JACK FLAC | 23 | 8,5 | L. DE GROOTE |
-| 9 | JOLI CHARMEUR | 25 | 55 | L. GUELPA |
-| 3 | ICARE DE MONTFORT | 38 | 29 | J.PH. GRIMALDI |
-| 4 | KING KONG SMILE | 38 | 23 | Mlle K. FRESNEAU |
-| 10 | KORALIE D'ISQUES | 38 | 20 | J. ARNAUD |
-| 7 | KANSAS DE LA COUR | 92 | 63 | S. TRIOMPHE |
+| 9 | JOLI CHARMEUR | 28 | 55 | L. GUELPA |
+| 3 | ICARE DE MONTFORT | 40 | 29 | J.PH. GRIMALDI |
+| 10 | KORALIE D'ISQUES | 40 | 20 | J. ARNAUD |
+| 4 | KING KONG SMILE | 44 | 23 | Mlle K. FRESNEAU |
+| 7 | KANSAS DE LA COUR | 109 | 63 | S. TRIOMPHE |
