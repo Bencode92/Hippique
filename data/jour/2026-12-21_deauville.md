@@ -73,24 +73,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE LA MAISON DE LA TRUIE QUI FILE
 
-*15h40 · plat · 2500 m · 15 partants · cotes à T−11:59*
+*15h40 · plat · 2500 m · 15 partants · cotes à T−8:00*
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 4 | KING KARA | 5,9 | 7,24 | -18,5 % | H.LEBOUC | 22/116/1666/1891 |
-| 2 | LOFSONGUR ISLANDE | 6 | 6,12 | -2,0 % | M.VELON | 27/28/73/1103 |
-| 1 | FEELINGNUIT | 6,6 | 7,08 | -6,7 % | J.MOUTARD | 42/107/1077/115 |
-| 12 | PAPILLE D'ARGENT | 8,1 | 10,43 | -22,3 % | E.GAY LE BRETON | 383/170/–/1974 |
-| 3 | SPLENDINO | 9,7 | 10,61 | -8,6 % | L.GALLO | 47/21/7/229 |
-| 5 | LOLLIPOP DES PINS | 16 | 17,36 | -7,8 % | H.BOUTIN | 17/102/673/897 |
+| 2 | LOFSONGUR ISLANDE | 4,8 | 5,11 | -6,0 % | M.VELON | 27/28/73/1103 |
+| 4 | KING KARA | 6,1 | 7,02 | -13,1 % | H.LEBOUC | 22/116/1666/1891 |
+| 1 | FEELINGNUIT | 6,3 | 6,71 | -6,1 % | J.MOUTARD | 42/107/1077/115 |
+| 12 | PAPILLE D'ARGENT | 7 | 8,78 | -20,3 % | E.GAY LE BRETON | 383/170/–/1974 |
+| 3 | SPLENDINO | 9,8 | 10,74 | -8,7 % | L.GALLO | 47/21/7/229 |
+| 5 | LOLLIPOP DES PINS | 17 | 18,62 | -8,7 % | H.BOUTIN | 17/102/673/897 |
 | 13 | GREYMARA | 17 | 23,31 | -27,1 % | F.LEFEBVRE | 46/28/4/1377 |
-| 8 | NAYIL | 18 | 26,06 | -30,9 % | E.CRUBLET | 137/–/390/5087 |
-| 11 | CANATIYANN | 19 | 23,20 | -18,1 % | L.ROUSSEL | 18/28/–/803 |
-| 10 | ALMACADO GREE | 21 | 29,80 | -29,5 % | E.MUNTWYLER | 186/87/369/– |
-| 7 | NOUSDEUX | 23 | 31,05 | -25,9 % | L.PLOMMEE | 36/103/28/73 |
-| 9 | OVER THE CLOUDS | 24 | 31,67 | -24,2 % | A.BARON | 38/98/45/811 |
-| 14 | MISTER POWER | 24 | 30,35 | -20,9 % | D.SANTIAGO | 19/428/437/1010 |
-| 15 | LADY ACHILLIA | 33 | 45,43 | -27,4 % | C.BELMONT | 146/81/1082/211 |
+| 8 | NAYIL | 24 | 36,37 | -34,0 % | E.CRUBLET | 137/–/390/5087 |
+| 11 | CANATIYANN | 24 | 30,36 | -20,9 % | L.ROUSSEL | 18/28/–/803 |
+| 9 | OVER THE CLOUDS | 25 | 33,18 | -24,7 % | A.BARON | 38/98/45/811 |
+| 10 | ALMACADO GREE | 27 | 39,77 | -32,1 % | E.MUNTWYLER | 186/87/369/– |
+| 14 | MISTER POWER | 28 | 36,18 | -22,6 % | D.SANTIAGO | 19/428/437/1010 |
+| 7 | NOUSDEUX | 29 | 40,45 | -28,3 % | L.PLOMMEE | 36/103/28/73 |
+| 15 | LADY ACHILLIA | 41 | 57,84 | -29,1 % | C.BELMONT | 146/81/1082/211 |
 | 6 | MAYAMAR | – | – |  | C.LECOEUVRE | 13/142/658/997 |
 
 ### 5. PRIX DE LA MAISON DE L'ARTICHAUT
