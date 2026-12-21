@@ -22,7 +22,7 @@
 | 9 | ZAHYANA | – | C.LECOEUVRE | 13/121/488/2771 |
 | 10 | SPANISH BREEZE CEN | – | A.LEMAITRE | 10/61/23/23 |
 | 11 | CARDINAL POINT | – | M.FAVRIAUX | 54/54/–/169 |
-| 12 | ROULETTE | – | D.PROVOST 4e | 33/75/86/485 |
+| 12 | ROULETTE | – | D.PROVOST 5e | 33/75/86/485 |
 | 13 | AGADOR | – | M.VELON | 27/50/128/2378 |
 | 14 | TAMYZ | – | A.MADAMET | 12/17/16/5 |
 | 16 | STARAC | – | F.VERON | 25/50/403/643 |
@@ -97,7 +97,7 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | KHAMEPHIS GAME | – | D.PROVOST 4e | 33/41/326/472 |
+| 1 | KHAMEPHIS GAME | – | D.PROVOST 5e | 33/41/326/472 |
 | 2 | GOT MAN | – | J.MOUTARD | 42/107/69/115 |
 | 3 | AVANT L'ORAGE | – | E.CRUBLET | 137/215/54/343 |
 | 4 | BELLA MEMORIA | – | L.BOISSEAU | 37/353/87/558 |
@@ -121,7 +121,7 @@
 |--:|:--|--:|:--|--:|
 | 1 | HASAPIKO | – | A.VILCHIEN | 98/17/39/536 |
 | 2 | GOLDEN BELLE | – | M.VELON | 27/28/62/122 |
-| 3 | DERNI CHOP | – | D.PROVOST 4e | 33/79/6/876 |
+| 3 | DERNI CHOP | – | D.PROVOST 5e | 33/79/6/876 |
 | 4 | FERDINAND PREMIER | – | R.MANGIONE | 86/23/14/5513 |
 | 5 | FEARLESS CHEETAH | – | J.CLAUDIC | 40/92/464/426 |
 | 6 | DEMPY | – | C.GROSBOIS | 26/119/78/540 |
