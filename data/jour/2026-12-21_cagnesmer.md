@@ -1,6 +1,6 @@
 # CAGNES/MER — 21/12/2026
 
-8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -132,21 +132,21 @@
 
 ### 7. PRIX DE MANDELIEU
 
-*19h59 · monté · 2925 m · 11 partants · cotes de l'extraction*
+*19h59 · monté · 2925 m · 11 partants · cotes à T−29:27*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 11 | KOALA | 2,5 | E. RAFFIN |
-| 2 | SAMMY BOY | 5 | ALEXANDRE BODIN |
-| 10 | LOTUS ZEN | 6,8 | Mme T. MATHIAS-MAISONNETTE |
-| 1 | NOBBY STILES BOKO | 9,2 | Mlle E. CALLIER |
-| 9 | LOUVE ANGEL | 11 | Mme N. ALEXANDRE |
-| 6 | KISS D'EREVAN | 14 | Q. SEGUIN |
-| 4 | JACK TEJY | 20 | ANDREA ROUSSEL |
-| 3 | GREENHILL'S DANCER | 31 | CH. BOUTEILLER |
-| 7 | ICE SCOTT | 37 | R. THONNERIEUX |
-| 8 | HARIBELLE DANOVER | 87 | Mme M.K. DUVAL |
-| 5 | SOUNDTRACK | 112 | Mme LAETITIA GOUT |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 11 | KOALA | 2,5 | 2,5 | E. RAFFIN |
+| 2 | SAMMY BOY | 5 | 5 | ALEXANDRE BODIN |
+| 10 | LOTUS ZEN | 7,8 | 6,8 | Mme T. MATHIAS-MAISONNETTE |
+| 9 | LOUVE ANGEL | 8,2 | 11 | Mme N. ALEXANDRE |
+| 1 | NOBBY STILES BOKO | 11 | 9,2 | Mlle E. CALLIER |
+| 6 | KISS D'EREVAN | 11 | 14 | Q. SEGUIN |
+| 4 | JACK TEJY | 17 | 20 | ANDREA ROUSSEL |
+| 3 | GREENHILL'S DANCER | 40 | 31 | CH. BOUTEILLER |
+| 8 | HARIBELLE DANOVER | 58 | 87 | Mme M.K. DUVAL |
+| 7 | ICE SCOTT | 60 | 37 | R. THONNERIEUX |
+| 5 | SOUNDTRACK | 125 | 112 | Mme LAETITIA GOUT |
 
 ### 8. PRIX DE LA VALLEE DE L'ESTERON
 
