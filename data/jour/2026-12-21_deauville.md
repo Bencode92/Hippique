@@ -78,41 +78,41 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
 | 2 | LOFSONGUR ISLANDE | 4,8 | 5,1 | 5,11 | -6,0 % | M.VELON | 27/28/73/1103 |
-| 4 | KING KARA | 6,1 | 7,3 | 7,02 | -13,1 % | H.LEBOUC | 22/116/1666/1891 |
-| 1 | FEELINGNUIT | 6,3 | 6,9 | 6,71 | -6,1 % | J.MOUTARD | 42/107/1077/115 |
-| 12 | PAPILLE D'ARGENT | 7 | 8 | 8,78 | -20,3 % | E.GAY LE BRETON | 383/170/–/1974 |
-| 3 | SPLENDINO | 9,8 | 9,1 | 10,74 | -8,7 % | L.GALLO | 47/21/7/229 |
-| 5 | LOLLIPOP DES PINS | 17 | 16 | 18,62 | -8,7 % | H.BOUTIN | 17/102/673/897 |
-| 13 | GREYMARA | 17 | 12 | 23,31 | -27,1 % | F.LEFEBVRE | 46/28/4/1377 |
-| 8 | NAYIL | 24 | 19 | 36,37 | -34,0 % | E.CRUBLET | 137/–/390/5087 |
-| 11 | CANATIYANN | 24 | 25 | 30,36 | -20,9 % | L.ROUSSEL | 18/28/–/803 |
-| 9 | OVER THE CLOUDS | 25 | 25 | 33,18 | -24,7 % | A.BARON | 38/98/45/811 |
-| 10 | ALMACADO GREE | 27 | 31 | 39,77 | -32,1 % | E.MUNTWYLER | 186/87/369/– |
-| 14 | MISTER POWER | 28 | 29 | 34,52 | -18,9 % | D.SANTIAGO | 19/428/437/1010 |
-| 7 | NOUSDEUX | 29 | 16 | 38,59 | -24,9 % | L.PLOMMEE | 36/103/28/73 |
-| 15 | LADY ACHILLIA | 41 | 37 | 55,17 | -25,7 % | C.BELMONT | 146/81/1082/211 |
+| 4 | KING KARA | 6,1 | 9,7 | 7,02 | -13,1 % | H.LEBOUC | 22/116/1666/1891 |
+| 1 | FEELINGNUIT | 6,3 | 3,5 | 6,71 | -6,1 % | J.MOUTARD | 42/107/1077/115 |
+| 12 | PAPILLE D'ARGENT | 7 | 8,2 | 8,78 | -20,3 % | E.GAY LE BRETON | 383/170/–/1974 |
+| 3 | SPLENDINO | 9,8 | 10 | 10,74 | -8,7 % | L.GALLO | 47/21/7/229 |
+| 5 | LOLLIPOP DES PINS | 17 | 20 | 18,62 | -8,7 % | H.BOUTIN | 17/102/673/897 |
+| 13 | GREYMARA | 17 | 17 | 23,31 | -27,1 % | F.LEFEBVRE | 46/28/4/1377 |
+| 11 | CANATIYANN | 24 | 33 | 30,36 | -20,9 % | L.ROUSSEL | 18/28/–/803 |
+| 8 | NAYIL | 24 | 13 | 36,37 | -34,0 % | E.CRUBLET | 137/–/390/5087 |
+| 9 | OVER THE CLOUDS | 25 | 39 | 33,18 | -24,7 % | A.BARON | 38/98/45/811 |
+| 10 | ALMACADO GREE | 27 | 35 | 39,77 | -32,1 % | E.MUNTWYLER | 186/87/369/– |
+| 14 | MISTER POWER | 28 | 34 | 34,52 | -18,9 % | D.SANTIAGO | 19/428/437/1010 |
+| 7 | NOUSDEUX | 29 | 34 | 38,59 | -24,9 % | L.PLOMMEE | 36/103/28/73 |
+| 15 | LADY ACHILLIA | 41 | 42 | 55,17 | -25,7 % | C.BELMONT | 146/81/1082/211 |
 
 ### 5. PRIX DE LA MAISON DE L'ARTICHAUT
 
-*16h15 · plat · 2500 m · 15 partants · cotes de l'extraction*
+*16h17 · plat · 2500 m · 15 partants · cotes de l'extraction*
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 12 | ADLAN SENORA | 4,8 | 5,15 | -6,8 % | C.LECOEUVRE | 13/153/63/95 |
-| 11 | LARLIB | 5,5 | 6,30 | -12,7 % | T.BACHELOT | 16/24/655/1256 |
-| 13 | JAGUARE PRECIEUSE | 9,5 | 11,87 | -20,0 % | F.VALLE SKAR | 32/212/263/227 |
-| 3 | AVANT L'ORAGE | 9,7 | 12,16 | -20,3 % | E.CRUBLET | 137/215/54/343 |
-| 10 | HAPPY LADY | 10 | 11,55 | -13,4 % | A.MADAMET | 12/62/15/25 |
-| 14 | RECOLETTY | 12 | 12,57 | -4,5 % | S.PASQUIER | 20/96/171/265 |
-| 2 | GOT MAN | 17 | 24,11 | -29,5 % | J.MOUTARD | 42/107/69/115 |
-| 4 | BELLA MEMORIA | 18 | 22,95 | -21,6 % | L.BOISSEAU | 37/353/87/558 |
-| 1 | KHAMEPHIS GAME | 21 | 28,22 | -25,6 % | D.PROVOST 5e | 33/41/326/472 |
-| 6 | CARLSTON | 22 | 29,77 | -26,1 % | H.BESNIER | 11/129/17/544 |
-| 9 | GOOD TO SEE YOU | 24 | 31,95 | -24,9 % | H.LEBOUC | 22/112/81/330 |
-| 15 | RAW ENERGY | 24 | 31,95 | -24,9 % | T.TRULLIER | 24/100/68/1030 |
-| 7 | ONE EYE JACK | 26 | 35,04 | -25,8 % | F.VERON | 25/42/8/141 |
-| 5 | STARGATOR | 28 | 40,72 | -31,2 % | G.TROLLEY DE PREVAUX | 43/73/3290/168 |
-| 8 | GALAGHER | 91 | 118,63 | -23,3 % | J.CLAUDIC | 40/23/4/1211 |
+| 12 | ADLAN SENORA | 5,3 | 5,75 | -7,8 % | C.LECOEUVRE | 13/153/63/95 |
+| 10 | HAPPY LADY | 6,5 | 6,47 | **+0,4 %** | A.MADAMET | 12/62/15/25 |
+| 11 | LARLIB | 7,6 | 9,14 | -16,9 % | T.BACHELOT | 16/24/655/1256 |
+| 2 | GOT MAN | 11 | 13,84 | -20,5 % | J.MOUTARD | 42/107/69/115 |
+| 7 | ONE EYE JACK | 12 | 14,31 | -16,1 % | F.VERON | 25/42/8/141 |
+| 13 | JAGUARE PRECIEUSE | 13 | 16,42 | -20,8 % | F.VALLE SKAR | 32/212/263/227 |
+| 1 | KHAMEPHIS GAME | 13 | 14,77 | -12,0 % | D.PROVOST 5e | 33/41/326/472 |
+| 9 | GOOD TO SEE YOU | 14 | 15,66 | -10,6 % | H.LEBOUC | 22/112/81/330 |
+| 6 | CARLSTON | 18 | 22,55 | -20,2 % | H.BESNIER | 11/129/17/544 |
+| 15 | RAW ENERGY | 19 | 24,43 | -22,2 % | T.TRULLIER | 24/100/68/1030 |
+| 3 | AVANT L'ORAGE | 19 | 25,58 | -25,7 % | E.CRUBLET | 137/215/54/343 |
+| 14 | RECOLETTY | 22 | 26,48 | -16,9 % | S.PASQUIER | 20/96/171/265 |
+| 4 | BELLA MEMORIA | 36 | 52,96 | -32,0 % | L.BOISSEAU | 37/353/87/558 |
+| 5 | STARGATOR | 39 | 56,36 | -30,8 % | G.TROLLEY DE PREVAUX | 43/73/3290/168 |
+| 8 | GALAGHER | 40 | 45,11 | -11,3 % | J.CLAUDIC | 40/23/4/1211 |
 
 ### 6. PRIX DE LA STATUE DE L'ARCHANGE
 
@@ -120,21 +120,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 1 | HASAPIKO | 3,5 | 3,56 | -1,7 % | A.VILCHIEN | 98/17/39/536 |
-| 6 | DEMPY | 6 | 6,13 | -2,2 % | C.GROSBOIS | 26/119/78/540 |
-| 5 | FEARLESS CHEETAH | 6,8 | 7,53 | -9,7 % | J.CLAUDIC | 40/92/464/426 |
-| 13 | SAPRISTI | 9,7 | 10,63 | -8,8 % | C.LECOEUVRE | 13/23/948/459 |
-| 15 | SONNAZ | 10 | 11,47 | -12,8 % | T.BACHELOT | 16/54/685/1033 |
-| 11 | JANAH | 16 | 20,78 | -23,0 % | S.PASQUIER | 20/40/618/213 |
-| 14 | KAPANI | 19 | 28,55 | -33,5 % | A.ORANI | 5/26/209/1017 |
-| 7 | ZILYA | 22 | 26,20 | -16,0 % | L.PLOMMEE | 36/79/99/692 |
-| 3 | DERNI CHOP | 24 | 33,92 | -29,2 % | D.PROVOST 5e | 33/79/6/876 |
-| 12 | BELLA D'ANJOU | 28 | 41,53 | -32,6 % | H.BESNIER | 11/170/1096/359 |
-| 9 | IKKO | 32 | 43,98 | -27,2 % | R.THOMAS | 68/15/653/1753 |
-| 4 | FERDINAND PREMIER | 38 | 62,95 | -39,6 % | R.MANGIONE | 86/23/14/5513 |
-| 2 | GOLDEN BELLE | 41 | 52,94 | -22,6 % | M.VELON | 27/28/62/122 |
-| 8 | RINASCERO | 43 | 55,61 | -22,7 % | F.VALLE SKAR | 32/55/9/1640 |
-| 10 | NAGIKHTAAL | 198 | 270,05 | -26,7 % | X.BERGERON | 71/212/901/1386 |
+| 1 | HASAPIKO | 4,3 | 4,42 | -2,8 % | A.VILCHIEN | 98/17/39/536 |
+| 5 | FEARLESS CHEETAH | 7,1 | 8,01 | -11,3 % | J.CLAUDIC | 40/92/464/426 |
+| 6 | DEMPY | 7,2 | 7,63 | -5,6 % | C.GROSBOIS | 26/119/78/540 |
+| 15 | SONNAZ | 7,3 | 8,06 | -9,4 % | T.BACHELOT | 16/54/685/1033 |
+| 3 | DERNI CHOP | 10 | 11,33 | -11,7 % | D.PROVOST 5e | 33/79/6/876 |
+| 11 | JANAH | 10 | 11,61 | -13,9 % | S.PASQUIER | 20/40/618/213 |
+| 2 | GOLDEN BELLE | 13 | 13,85 | -6,2 % | M.VELON | 27/28/62/122 |
+| 9 | IKKO | 21 | 27,54 | -23,8 % | R.THOMAS | 68/15/653/1753 |
+| 13 | SAPRISTI | 25 | 30,77 | -18,8 % | C.LECOEUVRE | 13/23/948/459 |
+| 12 | BELLA D'ANJOU | 28 | 40,09 | -30,2 % | H.BESNIER | 11/170/1096/359 |
+| 8 | RINASCERO | 34 | 47,61 | -28,6 % | F.VALLE SKAR | 32/55/9/1640 |
+| 7 | ZILYA | 37 | 49,90 | -25,9 % | L.PLOMMEE | 36/79/99/692 |
+| 4 | FERDINAND PREMIER | 47 | 76,74 | -38,8 % | R.MANGIONE | 86/23/14/5513 |
+| 14 | KAPANI | 49 | 80,30 | -39,0 % | A.ORANI | 5/26/209/1017 |
+| 10 | NAGIKHTAAL | 67 | 88,19 | -24,0 % | X.BERGERON | 71/212/901/1386 |
 
 ### 7. PRIX DE CUIGNY
 
@@ -142,17 +142,17 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 1 | SEVENSIX | 1,8 | 1,93 | -6,9 % | L.PLOMMEE | 36/52/3260/431 |
-| 3 | PINK PALACE | 8,4 | 10,80 | -22,2 % | F.VALLE SKAR | 32/21/53/155 |
-| 6 | DICIAMO | 8,8 | 10,47 | -15,9 % | T.MORISSON | –/46/3950/– |
-| 8 | TINY DANCER | 9,5 | 11,17 | -15,0 % | H.LEBOUC | 22/47/20/10 |
-| 4 | SUGAR MAGNOLIA | 9,8 | 11,10 | -11,7 % | T.BACHELOT | 16/36/24/213 |
-| 10 | HERMES DU HAUT | 20 | 26,69 | -25,1 % | D.PROVOST | 33/41/2065/2156 |
-| 5 | ETOILE D ARMOR | 24 | 31,47 | -23,7 % | E.SOLINAS | 129/23/35/91 |
-| 12 | OLYMPIC FILLY | 62 | 96,85 | -36,0 % | L.ROUSSEL | 18/426/1731/1459 |
-| 9 | THE BROTHER | 69 | 110,81 | -37,7 % | R.MANGIONE | 86/341/287/578 |
-| 2 | OSTACOLI DAB | 78 | 126,02 | -38,1 % | A.NICCO | 158/213/2999/2414 |
-| 11 | FETE DE TROP | 104 | 146,77 | -29,1 % | M.PIEN | 155/21/19/43 |
+| 1 | SEVENSIX | 2,5 | 2,92 | -14,4 % | L.PLOMMEE | 36/52/3260/431 |
+| 4 | SUGAR MAGNOLIA | 4,3 | 4,45 | -3,3 % | T.BACHELOT | 16/36/24/213 |
+| 6 | DICIAMO | 9,1 | 12,07 | -24,6 % | T.MORISSON | –/46/3950/– |
+| 3 | PINK PALACE | 10 | 13,49 | -25,9 % | F.VALLE SKAR | 32/21/53/155 |
+| 5 | ETOILE D ARMOR | 10 | 12,60 | -20,7 % | E.SOLINAS | 129/23/35/91 |
+| 8 | TINY DANCER | 11 | 13,49 | -18,4 % | H.LEBOUC | 22/47/20/10 |
+| 12 | OLYMPIC FILLY | 32 | 47,62 | -32,8 % | L.ROUSSEL | 18/426/1731/1459 |
+| 9 | THE BROTHER | 35 | 48,98 | -28,5 % | R.MANGIONE | 86/341/287/578 |
+| 10 | HERMES DU HAUT | 42 | 62,78 | -33,1 % | D.PROVOST | 33/41/2065/2156 |
+| 11 | FETE DE TROP | 47 | 67,75 | -30,6 % | M.PIEN | 155/21/19/43 |
+| 2 | OSTACOLI DAB | 56 | 90,04 | -37,8 % | A.NICCO | 158/213/2999/2414 |
 
 ### 8. PRIX PETITE ETOILE
 
@@ -160,19 +160,19 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 12 | FASHION CITY | 5,2 | 5,83 | -10,8 % | A.HAMELIN | 23/24/518/3020 |
-| 1 | MORROPHORE | 7,3 | 7,78 | -6,2 % | T.BACHELOT | 16/11/329/550 |
-| 11 | ENCHANTED QUEEN | 7,7 | 8,93 | -13,8 % | H. CROUCH | 231/450/–/– |
-| 8 | ECIJA | 8,2 | 10,27 | -20,2 % | S.PASQUIER | 20/40/27/244 |
-| 14 | AMIE AMOUR | 9,5 | 10,47 | -9,3 % | C.LECOEUVRE | 13/22/1963/28 |
-| 6 | CARCAGNY | 13 | 15,78 | -17,6 % | H.BESNIER | 11/4/11/5 |
-| 15 | FELICITAS | 13 | 16,51 | -21,2 % | K.SHOEMARK | 279/114/3426/56 |
-| 3 | NEVER LET GO | 14 | 16,88 | -17,0 % | M.VELON | 27/239/3267/1327 |
-| 4 | YMEEELIH | 14 | 18,01 | -22,3 % | A.LEMAITRE | 10/122/238/107 |
-| 13 | ALWAYS HAPPY | 14 | 17,21 | -18,6 % | S.D .BOWEN | –/449/3200/433 |
-| 5 | AL RATEEL | 23 | 27,91 | -17,6 % | A.ORANI | 5/11/3298/428 |
-| 10 | ROCCAMARE | 43 | 53,80 | -20,1 % | T.TRULLIER | 24/40/209/547 |
-| 2 | PYRAMIDE | 45 | 63,78 | -29,4 % | A.MADAMET | 12/66/26/– |
+| 11 | ENCHANTED QUEEN | 3,6 | 3,82 | -5,8 % | H. CROUCH | 231/450/–/– |
+| 15 | FELICITAS | 5,5 | 5,64 | -2,5 % | K.SHOEMARK | 279/114/3426/56 |
+| 13 | ALWAYS HAPPY | 6,6 | 6,92 | -4,7 % | S.D .BOWEN | –/449/3200/433 |
+| 1 | MORROPHORE | 8,2 | 9,34 | -12,2 % | T.BACHELOT | 16/11/329/550 |
+| 8 | ECIJA | 11 | 13,97 | -21,3 % | S.PASQUIER | 20/40/27/244 |
+| 12 | FASHION CITY | 14 | 17,31 | -19,1 % | A.HAMELIN | 23/24/518/3020 |
+| 14 | AMIE AMOUR | 15 | 18,76 | -20,1 % | C.LECOEUVRE | 13/22/1963/28 |
+| 3 | NEVER LET GO | 18 | 22,75 | -20,9 % | M.VELON | 27/239/3267/1327 |
+| 6 | CARCAGNY | 25 | 33,89 | -26,2 % | H.BESNIER | 11/4/11/5 |
+| 4 | YMEEELIH | 27 | 36,99 | -27,0 % | A.LEMAITRE | 10/122/238/107 |
+| 5 | AL RATEEL | 43 | 56,65 | -24,1 % | A.ORANI | 5/11/3298/428 |
+| 10 | ROCCAMARE | 59 | 79,79 | -26,1 % | T.TRULLIER | 24/40/209/547 |
+| 2 | PYRAMIDE | 70 | 98,25 | -28,8 % | A.MADAMET | 12/66/26/– |
 
 ### 9. PRIX DU CHATEAU DE BLANC-BUISSON
 
@@ -180,16 +180,16 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 4 | TRUE VALUE | 4,5 | 4,64 | -3,1 % | F.VALLE SKAR | 32/95/805/72 |
-| 11 | PLACEHOLDER | 5 | 5,41 | -7,6 % | A.MADAMET | 12/66/4308/2297 |
-| 5 | LILAS TREZY | 9,2 | 11,05 | -16,7 % | A.MOLINS | 28/137/132/598 |
-| 8 | OUT OF THE BLUE | 10 | 13,64 | -26,7 % | H.BOUTIN | 17/21/19/43 |
-| 10 | ZENBATI | 11 | 13,05 | -15,7 % | E.CRUBLET | 137/215/674/343 |
-| 9 | PAINT IT BLACK | 12 | 14,45 | -16,9 % | A.HAMELIN | 23/550/2221/1970 |
-| 1 | AZ ZEIVA | 13 | 16,58 | -21,6 % | T.TRULLIER | 24/150/666/5 |
-| 3 | SWIFT FLIGHT | 15 | 18,74 | -20,0 % | S.PASQUIER | 20/96/30/361 |
-| 7 | AURORA BOREALIS | 15 | 19,61 | -23,5 % | M.FAVRIAUX | 54/112/10/2240 |
-| 13 | MA MOME | 19 | 22,59 | -15,9 % | D.SANTIAGO | 19/86/297/42 |
-| 2 | OCEAN | 22 | 31,40 | -29,9 % | T.MORISSON | –/207/327/855 |
-| 12 | ECLAIRE LA VIE | 29 | 38,35 | -24,4 % | F.VERON | 25/43/1496/2201 |
-| 6 | ANTICIPATION ZERO | 52 | 69,49 | -25,2 % | K.SHOEMARK | 279/306/7/468 |
+| 11 | PLACEHOLDER | 6,4 | 6,27 | **+2,0 %** | A.MADAMET | 12/66/4308/2297 |
+| 4 | TRUE VALUE | 6,5 | 6,76 | -3,9 % | F.VALLE SKAR | 32/95/805/72 |
+| 1 | AZ ZEIVA | 8,4 | 9,44 | -11,0 % | T.TRULLIER | 24/150/666/5 |
+| 8 | OUT OF THE BLUE | 9,1 | 12,08 | -24,7 % | H.BOUTIN | 17/21/19/43 |
+| 3 | SWIFT FLIGHT | 10 | 11,55 | -13,4 % | S.PASQUIER | 20/96/30/361 |
+| 10 | ZENBATI | 12 | 15,64 | -23,3 % | E.CRUBLET | 137/215/674/343 |
+| 9 | PAINT IT BLACK | 14 | 18,75 | -25,3 % | A.HAMELIN | 23/550/2221/1970 |
+| 6 | ANTICIPATION ZERO | 16 | 20,01 | -20,0 % | K.SHOEMARK | 279/306/7/468 |
+| 7 | AURORA BOREALIS | 16 | 20,94 | -23,6 % | M.FAVRIAUX | 54/112/10/2240 |
+| 13 | MA MOME | 16 | 19,20 | -16,7 % | D.SANTIAGO | 19/86/297/42 |
+| 2 | OCEAN | 17 | 25,27 | -32,7 % | T.MORISSON | –/207/327/855 |
+| 5 | LILAS TREZY | 17 | 23,54 | -27,8 % | A.MOLINS | 28/137/132/598 |
+| 12 | ECLAIRE LA VIE | 17 | 20,60 | -17,5 % | F.VERON | 25/43/1496/2201 |

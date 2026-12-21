@@ -1,7 +1,7 @@
 {
   "hippodrome": "PALERMO",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-21T15:35:37.408811",
+  "date_extraction": "2026-12-21T18:23:34.417772",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/21122026/R6",
   "courses": [
     {
@@ -30,7 +30,9 @@
           "equipement(s)": "",
           "nb_courses": 4,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 5.1,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -51,7 +53,7 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 2.3,
+          "cote": 4.7,
           "cote_tendance": "",
           "cote_reference": 1.1
         },
@@ -73,7 +75,9 @@
           "equipement(s)": "",
           "nb_courses": 4,
           "nb_victoires": 0,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 10.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -114,7 +118,7 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 9.9,
+          "cote": 20.0,
           "cote_tendance": "",
           "cote_reference": 4.6
         },
@@ -157,7 +161,7 @@
           "nb_courses": 9,
           "nb_victoires": 0,
           "nb_places": 9,
-          "cote": 4.9,
+          "cote": 3.4,
           "cote_tendance": ""
         },
         {
@@ -179,7 +183,7 @@
           "nb_courses": 13,
           "nb_victoires": 0,
           "nb_places": 8,
-          "cote": 4.9,
+          "cote": 10.0,
           "cote_tendance": ""
         },
         {
@@ -221,7 +225,7 @@
           "nb_courses": 4,
           "nb_victoires": 0,
           "nb_places": 4,
-          "cote": 4.9,
+          "cote": 10.0,
           "cote_tendance": ""
         },
         {
@@ -242,10 +246,14 @@
           "equipement(s)": "",
           "nb_courses": 14,
           "nb_victoires": 0,
-          "nb_places": 9
+          "nb_places": 9,
+          "cote": 10.0,
+          "cote_tendance": ""
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -275,7 +283,7 @@
           "nb_courses": 9,
           "nb_victoires": 2,
           "nb_places": 4,
-          "cote": 7.6,
+          "cote": 9.3,
           "cote_tendance": "",
           "cote_reference": 4.9
         },
@@ -298,7 +306,7 @@
           "nb_courses": 7,
           "nb_victoires": 1,
           "nb_places": 5,
-          "cote": 2.4,
+          "cote": 2.2,
           "cote_tendance": "",
           "cote_reference": 1.5
         },
@@ -341,7 +349,7 @@
           "nb_courses": 10,
           "nb_victoires": 1,
           "nb_places": 8,
-          "cote": 7.6,
+          "cote": 9.3,
           "cote_tendance": ""
         },
         {
@@ -363,7 +371,7 @@
           "nb_courses": 24,
           "nb_victoires": 1,
           "nb_places": 17,
-          "cote": 5.0,
+          "cote": 3.7,
           "cote_tendance": "",
           "cote_reference": 9.9
         },
@@ -408,26 +416,6 @@
           "nb_places": 13
         },
         {
-          "n°": "8",
-          "cheval": "RITA CANDY F.PU. 7 a.",
-          "cheval_url": "",
-          "père_mère": "Par: SENOR CANDY et RITA FOR SALE (NOT FOR SALE)",
-          "corde": "(Corde:08)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/PMO/2/20261221-PMO-2-8.png",
-          "propriétaire": "LOS WUE (AZL)",
-          "entraineur": "RUBEN OSCAR LAZZARO",
-          "éleveurs": "",
-          "jockey": "CARLOS SAUL PEREZ GULLO",
-          "poids": "54 kg",
-          "gains": "1372000000",
-          "musique": "7p7p6p7p9p",
-          "valeur": "54.0",
-          "equipement(s)": "",
-          "nb_courses": 17,
-          "nb_victoires": 0,
-          "nb_places": 14
-        },
-        {
           "n°": "9",
           "cheval": "LUNFARDIA F.PU. 6 a.",
           "cheval_url": "",
@@ -446,32 +434,14 @@
           "nb_courses": 36,
           "nb_victoires": 2,
           "nb_places": 29,
-          "cote": 3.8,
+          "cote": 4.6,
           "cote_tendance": "",
           "cote_reference": 4.9
-        },
-        {
-          "n°": "10",
-          "cheval": "ASIRIZ F.PU. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: SEAHENGE et ATENCION PUBLICA (NAMID)",
-          "corde": "(Corde:10)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/PMO/2/20261221-PMO-2-10.png",
-          "propriétaire": "22 DE AGOSTO",
-          "entraineur": "EDGAR GERARDO CHIAPPERO",
-          "éleveurs": "",
-          "jockey": "FRANCISCO JESUS LAVIGNA",
-          "poids": "54 kg",
-          "gains": "1167740000",
-          "musique": "4p5p8p3p9p",
-          "valeur": "54.0",
-          "equipement(s)": "",
-          "nb_courses": 20,
-          "nb_victoires": 1,
-          "nb_places": 19
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -500,7 +470,9 @@
           "equipement(s)": "",
           "nb_courses": 12,
           "nb_victoires": 2,
-          "nb_places": 10
+          "nb_places": 10,
+          "cote": 8.5,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -521,7 +493,7 @@
           "nb_courses": 12,
           "nb_victoires": 2,
           "nb_places": 9,
-          "cote": 1.5,
+          "cote": 2.0,
           "cote_tendance": "",
           "cote_reference": 1.5
         },
@@ -584,7 +556,7 @@
           "nb_courses": 17,
           "nb_victoires": 2,
           "nb_places": 8,
-          "cote": 3.3,
+          "cote": 5.6,
           "cote_tendance": "",
           "cote_reference": 3.3
         },
@@ -607,7 +579,7 @@
           "nb_courses": 21,
           "nb_victoires": 2,
           "nb_places": 18,
-          "cote": 4.9,
+          "cote": 2.8,
           "cote_tendance": "",
           "cote_reference": 4.9
         },
@@ -713,6 +685,8 @@
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -741,7 +715,9 @@
           "equipement(s)": "",
           "nb_courses": 12,
           "nb_victoires": 4,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 6.7,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -762,7 +738,7 @@
           "nb_courses": 36,
           "nb_victoires": 8,
           "nb_places": 26,
-          "cote": 1.5,
+          "cote": 2.1,
           "cote_tendance": "",
           "cote_reference": 1.4
         },
@@ -784,7 +760,9 @@
           "equipement(s)": "",
           "nb_courses": 14,
           "nb_victoires": 4,
-          "nb_places": 10
+          "nb_places": 10,
+          "cote": 6.7,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -825,7 +803,7 @@
           "nb_courses": 19,
           "nb_victoires": 4,
           "nb_places": 15,
-          "cote": 9.9,
+          "cote": 13.0,
           "cote_tendance": "",
           "cote_reference": 6.4
         },
@@ -848,12 +826,14 @@
           "nb_courses": 6,
           "nb_victoires": 2,
           "nb_places": 3,
-          "cote": 2.4,
+          "cote": 3.3,
           "cote_tendance": "",
           "cote_reference": 3.2
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -903,7 +883,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 1.5,
+          "cote": 1.8,
           "cote_tendance": "",
           "cote_reference": 1.5
         },
@@ -945,7 +925,9 @@
           "equipement(s)": "",
           "nb_courses": 16,
           "nb_victoires": 0,
-          "nb_places": 16
+          "nb_places": 16,
+          "cote": 5.8,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -966,7 +948,7 @@
           "nb_courses": 4,
           "nb_victoires": 0,
           "nb_places": 3,
-          "cote": 9.9,
+          "cote": 11.0,
           "cote_tendance": "",
           "cote_reference": 9.9
         },
@@ -1049,7 +1031,7 @@
           "nb_courses": 27,
           "nb_victoires": 0,
           "nb_places": 23,
-          "cote": 4.9,
+          "cote": 5.8,
           "cote_tendance": "",
           "cote_reference": 4.9
         },
@@ -1072,7 +1054,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 4.9,
+          "cote": 5.8,
           "cote_tendance": "",
           "cote_reference": 4.9
         },
@@ -1098,6 +1080,8 @@
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1147,9 +1131,9 @@
           "nb_courses": 2,
           "nb_victoires": 1,
           "nb_places": 1,
-          "cote": 3.1,
+          "cote": 1.7,
           "cote_tendance": "",
-          "cote_reference": 2.7
+          "cote_reference": 2.1
         },
         {
           "n°": "3",
@@ -1170,52 +1154,9 @@
           "nb_courses": 7,
           "nb_victoires": 1,
           "nb_places": 6,
-          "cote": 3.3,
+          "cote": 3.5,
           "cote_tendance": "",
-          "cote_reference": 2.9
-        },
-        {
-          "n°": "4",
-          "cheval": "ES STROYANO M.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: STRATEGOS et LUNA ETERNA (ROMAN RULER)",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/PMO/6/20261221-PMO-6-4.png",
-          "propriétaire": "LAS CHOLAS",
-          "entraineur": "ELVIO RAMON BORTULE",
-          "éleveurs": "",
-          "jockey": "OSVALDO ADRIAN ALDERETE",
-          "poids": "56 kg",
-          "gains": "1620080000",
-          "musique": "1p2p",
-          "valeur": "56.0",
-          "equipement(s)": "",
-          "nb_courses": 2,
-          "nb_victoires": 1,
-          "nb_places": 1
-        },
-        {
-          "n°": "5",
-          "cheval": "THOMAS SHELBY M.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: UNCLE CHUCK et TARABELA (KING'S BEST)",
-          "corde": "(Corde:05)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/PMO/6/20261221-PMO-6-5.png",
-          "propriétaire": "PIPILO (LP)",
-          "entraineur": "CESAR MARIO PERALTA",
-          "éleveurs": "",
-          "jockey": "MAURICIO E VILLARUEL",
-          "poids": "56 kg",
-          "gains": "2310700000",
-          "musique": "2p2p3p6p1p",
-          "valeur": "56.0",
-          "equipement(s)": "",
-          "nb_courses": 8,
-          "nb_victoires": 1,
-          "nb_places": 7,
-          "cote": 2.6,
-          "cote_tendance": "",
-          "cote_reference": 3.9
+          "cote_reference": 2.2
         },
         {
           "n°": "6",
@@ -1236,12 +1177,14 @@
           "nb_courses": 3,
           "nb_victoires": 1,
           "nb_places": 2,
-          "cote": 6.7,
+          "cote": 3.5,
           "cote_tendance": "",
-          "cote_reference": 5.8
+          "cote_reference": 4.5
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF LENTE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     }
   ]
