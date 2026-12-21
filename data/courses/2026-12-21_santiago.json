@@ -1,62 +1,40 @@
 {
   "hippodrome": "SANTIAGO",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-21T18:23:26.130412",
+  "date_extraction": "2026-12-21T20:39:32.246439",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/21122026/R5",
   "courses": [
     {
       "nom": "UP VALLEY (T) H.",
-      "horaire": "18h37",
+      "horaire": "18h42",
       "numero": "1",
       "type": "Plat",
       "distance": "1800m",
       "url": "",
       "participants": [
         {
-          "n°": "1",
-          "cheval": "SORRENTO H.PU. 4 a.",
+          "n°": "7",
+          "cheval": "SOBERANO REY M.PU. 5 a.",
           "cheval_url": "",
-          "père_mère": "Par: FLAMEAWAY et WIRASACHA (DUSHYANTOR)",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/1/20261221-S88-1-1.png",
-          "propriétaire": "LOS PATOS",
-          "entraineur": "PATRICIO BAEZA ALAMOS",
+          "père_mère": "Par: MIDSHIPMAN et SUITE FRANCESA (SCAT DADDY)",
+          "corde": "(Corde:07)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/1/20261221-S88-1-7.png",
+          "propriétaire": "STUD DROPE",
+          "entraineur": "JULIO CESAR ORELLANA RODRIGUEZ",
           "éleveurs": "",
-          "jockey": "ROBERTO JOSE PEREZ SEPULVEDA",
-          "poids": "52 kg",
-          "gains": "1505250000",
-          "musique": "6p7p1p5p5p",
-          "valeur": "52.0",
+          "jockey": "JAVIER IGNACIO GUAJARDO ARAYA",
+          "poids": "58 kg",
+          "gains": "3142890000",
+          "musique": "2p4p3p1p1p",
+          "valeur": "58.0",
           "equipement(s)": "",
-          "nb_courses": 22,
-          "nb_victoires": 4,
-          "nb_places": 9,
-          "cote": 8.0,
-          "cote_tendance": "",
-          "cote_reference": 9.9
-        },
-        {
-          "n°": "2",
-          "cheval": "CELTIC LEGEND M.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: LOOKIN AT LUCKY et LLUVIA DE PLATA (HOLY ROMAN EMPEROR)",
-          "corde": "(Corde:02)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/1/20261221-S88-1-2.png",
-          "propriétaire": "SCOTLAND",
-          "entraineur": "PATRICIO BAEZA ALAMOS",
-          "éleveurs": "",
-          "jockey": "OSCAR ALEJANDRO ULLOA PEREZ",
-          "poids": "57 kg",
-          "gains": "2976660000",
-          "musique": "3p1p5p4p1p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 20,
+          "nb_courses": 23,
           "nb_victoires": 5,
-          "nb_places": 9,
-          "cote": 10.0,
+          "nb_places": 11,
+          "cote": 3.9,
           "cote_tendance": "",
-          "cote_reference": 21.0
+          "cote_reference": 7.8,
+          "arrivee": 1
         },
         {
           "n°": "3",
@@ -77,32 +55,10 @@
           "nb_courses": 31,
           "nb_victoires": 6,
           "nb_places": 15,
-          "cote": 11.0,
+          "cote": 4.2,
           "cote_tendance": "",
-          "cote_reference": 10.0
-        },
-        {
-          "n°": "4",
-          "cheval": "JANNIK M.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: LOOKIN AT LUCKY et JOY VANITY (FORTIFY)",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/1/20261221-S88-1-4.png",
-          "propriétaire": "TOBE",
-          "entraineur": "JULIO CESAR ORELLANA RODRIGUEZ",
-          "éleveurs": "",
-          "jockey": "NICOLAS SANTIBANEZ CHAVEZ",
-          "poids": "55 kg",
-          "gains": "2096460000",
-          "musique": "5p6p2p4p2p",
-          "valeur": "55.0",
-          "equipement(s)": "",
-          "nb_courses": 19,
-          "nb_victoires": 4,
-          "nb_places": 10,
-          "cote": 3.2,
-          "cote_tendance": "",
-          "cote_reference": 2.5
+          "cote_reference": 10.0,
+          "arrivee": 2
         },
         {
           "n°": "5",
@@ -123,9 +79,10 @@
           "nb_courses": 11,
           "nb_victoires": 1,
           "nb_places": 8,
-          "cote": 8.4,
+          "cote": 6.2,
           "cote_tendance": "",
-          "cote_reference": 15.0
+          "cote_reference": 15.0,
+          "arrivee": 3
         },
         {
           "n°": "6",
@@ -146,32 +103,58 @@
           "nb_courses": 27,
           "nb_victoires": 3,
           "nb_places": 20,
-          "cote": 5.8,
+          "cote": 7.4,
           "cote_tendance": "",
-          "cote_reference": 4.5
+          "cote_reference": 4.5,
+          "arrivee": 4
         },
         {
-          "n°": "7",
-          "cheval": "SOBERANO REY M.PU. 5 a.",
+          "n°": "4",
+          "cheval": "JANNIK M.PU. 4 a.",
           "cheval_url": "",
-          "père_mère": "Par: MIDSHIPMAN et SUITE FRANCESA (SCAT DADDY)",
-          "corde": "(Corde:07)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/1/20261221-S88-1-7.png",
-          "propriétaire": "STUD DROPE",
+          "père_mère": "Par: LOOKIN AT LUCKY et JOY VANITY (FORTIFY)",
+          "corde": "(Corde:04)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/1/20261221-S88-1-4.png",
+          "propriétaire": "TOBE",
           "entraineur": "JULIO CESAR ORELLANA RODRIGUEZ",
           "éleveurs": "",
-          "jockey": "JAVIER IGNACIO GUAJARDO ARAYA",
-          "poids": "58 kg",
-          "gains": "3142890000",
-          "musique": "2p4p3p1p1p",
-          "valeur": "58.0",
+          "jockey": "MANUEL AVELINO MARTINEZ GUAJARDO",
+          "poids": "55 kg",
+          "gains": "2096460000",
+          "musique": "5p6p2p4p2p",
+          "valeur": "55.0",
           "equipement(s)": "",
-          "nb_courses": 23,
-          "nb_victoires": 5,
-          "nb_places": 11,
-          "cote": 6.1,
+          "nb_courses": 19,
+          "nb_victoires": 4,
+          "nb_places": 10,
+          "cote": 7.9,
           "cote_tendance": "",
-          "cote_reference": 7.8
+          "cote_reference": 2.5,
+          "arrivee": 5
+        },
+        {
+          "n°": "2",
+          "cheval": "CELTIC LEGEND M.PU. 4 a.",
+          "cheval_url": "",
+          "père_mère": "Par: LOOKIN AT LUCKY et LLUVIA DE PLATA (HOLY ROMAN EMPEROR)",
+          "corde": "(Corde:02)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/1/20261221-S88-1-2.png",
+          "propriétaire": "SCOTLAND",
+          "entraineur": "PATRICIO BAEZA ALAMOS",
+          "éleveurs": "",
+          "jockey": "OSCAR ALEJANDRO ULLOA PEREZ",
+          "poids": "57 kg",
+          "gains": "2976660000",
+          "musique": "3p1p5p4p1p",
+          "valeur": "57.0",
+          "equipement(s)": "",
+          "nb_courses": 20,
+          "nb_victoires": 5,
+          "nb_places": 9,
+          "cote": 6.3,
+          "cote_tendance": "",
+          "cote_reference": 21.0,
+          "arrivee": 6
         },
         {
           "n°": "8",
@@ -192,15 +175,41 @@
           "nb_courses": 34,
           "nb_victoires": 6,
           "nb_places": 14,
-          "cote": 13.0,
+          "cote": 37.0,
           "cote_tendance": "",
-          "cote_reference": 10.0
+          "cote_reference": 10.0,
+          "arrivee": 7
+        },
+        {
+          "n°": "1",
+          "cheval": "SORRENTO H.PU. 4 a.",
+          "cheval_url": "",
+          "père_mère": "Par: FLAMEAWAY et WIRASACHA (DUSHYANTOR)",
+          "corde": "(Corde:01)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/1/20261221-S88-1-1.png",
+          "propriétaire": "LOS PATOS",
+          "entraineur": "PATRICIO BAEZA ALAMOS",
+          "éleveurs": "",
+          "jockey": "ROBERTO JOSE PEREZ SEPULVEDA",
+          "poids": "52 kg",
+          "gains": "1505250000",
+          "musique": "6p7p1p5p5p",
+          "valeur": "52.0",
+          "equipement(s)": "",
+          "nb_courses": 22,
+          "nb_victoires": 4,
+          "nb_places": 9,
+          "cote": 22.0,
+          "cote_tendance": "",
+          "cote_reference": 9.9,
+          "arrivee": 8
         }
       ],
       "typePiste": "HERBE",
       "terrain": "Léger",
       "penetrometre": "2,3",
-      "cordeCourse": "CORDE_DROITE"
+      "cordeCourse": "CORDE_DROITE",
+      "arrivee_definitive": true
     },
     {
       "nom": "VIEJO QUERIDO",
@@ -210,6 +219,53 @@
       "distance": "1000m",
       "url": "",
       "participants": [
+        {
+          "n°": "9",
+          "cheval": "MORANTE M.PU. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: SEEKING THE DIA et EN LA LUNA (IVAN DENISOVICH)",
+          "corde": "(Corde:09)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/2/20261221-S88-2-9.png",
+          "propriétaire": "TONLEMO",
+          "entraineur": "PATRICIO BAEZA ALAMOS",
+          "éleveurs": "",
+          "jockey": "ROBERTO JOSE PEREZ SEPULVEDA",
+          "poids": "57 kg",
+          "gains": "97560000",
+          "musique": "6p6p6p6p6p",
+          "valeur": "57.0",
+          "equipement(s)": "",
+          "nb_courses": 13,
+          "nb_victoires": 0,
+          "nb_places": 3,
+          "cote": 6.5,
+          "cote_tendance": "",
+          "cote_reference": 13.0,
+          "arrivee": 1
+        },
+        {
+          "n°": "7",
+          "cheval": "BENJA ALBO M.PU. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: KATMAI et LOLAS (STAY THIRSTY)",
+          "corde": "(Corde:07)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/2/20261221-S88-2-7.png",
+          "propriétaire": "DON TEOWALDO",
+          "entraineur": "JOSE ARAYA BAHAMONDES",
+          "éleveurs": "",
+          "jockey": "RONALD FABIANO FOURNET",
+          "poids": "57 kg",
+          "gains": "9990000",
+          "musique": "5p4p0p8p7p",
+          "valeur": "57.0",
+          "equipement(s)": "",
+          "nb_courses": 8,
+          "nb_victoires": 0,
+          "nb_places": 1,
+          "cote": 20.0,
+          "cote_tendance": "",
+          "arrivee": 2
+        },
         {
           "n°": "2",
           "cheval": "CAYO MARIO H.PU. 3 a.",
@@ -229,52 +285,10 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 14.0,
-          "cote_tendance": ""
-        },
-        {
-          "n°": "3",
-          "cheval": "GOLEADOR BETO A H.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: MUSTAAQEEM et DELFI'S TOUCH (MIDAS TOUCH)",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/2/20261221-S88-2-3.png",
-          "propriétaire": "DONA CONSUELO",
-          "entraineur": "PATRICIO GUSTAVO LOPEZ",
-          "éleveurs": "",
-          "jockey": "BENJAMIN  SANCHO",
-          "poids": "57 kg",
-          "gains": "39960000",
-          "musique": "0p2p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 2,
-          "nb_victoires": 0,
-          "nb_places": 1,
-          "cote": 9.4,
-          "cote_tendance": ""
-        },
-        {
-          "n°": "4",
-          "cheval": "CONSULADO H.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: GRAN GRECO et CELTIC SECRET (DYLAN THOMAS)",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/2/20261221-S88-2-4.png",
-          "propriétaire": "EL GANCHITO",
-          "entraineur": "OSCAR FELIPE GONZALEZ SOBARZO",
-          "éleveurs": "",
-          "jockey": "NICOLAS ALEJANDRO RAMIREZ MUNOZ",
-          "poids": "57 kg",
-          "gains": "",
-          "musique": "7p6p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 2,
-          "nb_victoires": 0,
-          "nb_places": 0,
-          "cote": 1.4,
-          "cote_tendance": ""
+          "cote": 4.0,
+          "cote_tendance": "",
+          "cote_reference": 8.1,
+          "arrivee": 3
         },
         {
           "n°": "5",
@@ -286,7 +300,7 @@
           "propriétaire": "LOS BRUJOS",
           "entraineur": "ALEJANDRO PATRICIO PADOVANI ESTA",
           "éleveurs": "",
-          "jockey": "GUSTAVO ADRIAN AROS",
+          "jockey": "MANUEL AVELINO MARTINEZ GUAJARDO",
           "poids": "57 kg",
           "gains": "59940000",
           "musique": "7p2p9p3p0p",
@@ -294,7 +308,11 @@
           "equipement(s)": "",
           "nb_courses": 7,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 4.9,
+          "cote_tendance": "",
+          "cote_reference": 16.0,
+          "arrivee": 4
         },
         {
           "n°": "6",
@@ -315,28 +333,34 @@
           "nb_courses": 6,
           "nb_victoires": 0,
           "nb_places": 4,
-          "cote": 7.0,
-          "cote_tendance": ""
+          "cote": 4.3,
+          "cote_tendance": "",
+          "cote_reference": 2.4,
+          "arrivee": 5
         },
         {
-          "n°": "7",
-          "cheval": "BENJA ALBO M.PU. 3 a.",
+          "n°": "3",
+          "cheval": "GOLEADOR BETO A H.PU. 3 a.",
           "cheval_url": "",
-          "père_mère": "Par: KATMAI et LOLAS (STAY THIRSTY)",
-          "corde": "(Corde:07)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/2/20261221-S88-2-7.png",
-          "propriétaire": "DON TEOWALDO",
-          "entraineur": "JOSE ARAYA BAHAMONDES",
+          "père_mère": "Par: MUSTAAQEEM et DELFI'S TOUCH (MIDAS TOUCH)",
+          "corde": "(Corde:03)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/2/20261221-S88-2-3.png",
+          "propriétaire": "DONA CONSUELO",
+          "entraineur": "PATRICIO GUSTAVO LOPEZ",
           "éleveurs": "",
-          "jockey": "RONALD FABIANO FOURNET",
+          "jockey": "BENJAMIN  SANCHO",
           "poids": "57 kg",
-          "gains": "9990000",
-          "musique": "5p4p0p8p7p",
+          "gains": "39960000",
+          "musique": "0p2p",
           "valeur": "57.0",
           "equipement(s)": "",
-          "nb_courses": 8,
+          "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 7.0,
+          "cote_tendance": "",
+          "cote_reference": 8.1,
+          "arrivee": 6
         },
         {
           "n°": "8",
@@ -357,108 +381,73 @@
           "nb_courses": 18,
           "nb_victoires": 0,
           "nb_places": 3,
-          "cote": 9.4,
-          "cote_tendance": ""
+          "cote": 16.0,
+          "cote_tendance": "",
+          "cote_reference": 21.0,
+          "arrivee": 7
         },
         {
-          "n°": "9",
-          "cheval": "MORANTE M.PU. 3 a.",
+          "n°": "4",
+          "cheval": "CONSULADO H.PU. 3 a.",
           "cheval_url": "",
-          "père_mère": "Par: SEEKING THE DIA et EN LA LUNA (IVAN DENISOVICH)",
-          "corde": "(Corde:09)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/2/20261221-S88-2-9.png",
-          "propriétaire": "TONLEMO",
-          "entraineur": "PATRICIO BAEZA ALAMOS",
+          "père_mère": "Par: GRAN GRECO et CELTIC SECRET (DYLAN THOMAS)",
+          "corde": "(Corde:04)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/2/20261221-S88-2-4.png",
+          "propriétaire": "EL GANCHITO",
+          "entraineur": "OSCAR FELIPE GONZALEZ SOBARZO",
           "éleveurs": "",
-          "jockey": "HUGO ALEJANDRO OCHOA OLMOS",
+          "jockey": "NICOLAS ALEJANDRO RAMIREZ MUNOZ",
           "poids": "57 kg",
-          "gains": "97560000",
-          "musique": "6p6p6p6p6p",
+          "gains": "",
+          "musique": "7p6p",
           "valeur": "57.0",
           "equipement(s)": "",
-          "nb_courses": 13,
+          "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 3,
-          "cote": 28.0,
-          "cote_tendance": ""
-        },
-        {
-          "n°": "11",
-          "cheval": "MORO DE VENECIA H.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: RYDILLUC et POR SIEMPRE COSA (FOREVER THING)",
-          "corde": "(Corde:11)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/2/20261221-S88-2-11.png",
-          "propriétaire": "ROBLEDO'S",
-          "entraineur": "THEODORE CACHELY",
-          "éleveurs": "",
-          "jockey": "FABIAN ANDRES MEDINA",
-          "poids": "53 kg",
-          "gains": "",
-          "musique": "0p0p0p0p0p",
-          "valeur": "53.0",
-          "equipement(s)": "",
-          "nb_courses": 10,
-          "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 19.0,
+          "cote_tendance": "",
+          "cote_reference": 3.4,
+          "arrivee": 8
         }
       ],
       "typePiste": "GAZON",
       "terrain": "PSF RAPIDE",
       "penetrometre": "",
-      "cordeCourse": "CORDE_DROITE"
+      "cordeCourse": "CORDE_DROITE",
+      "arrivee_definitive": true
     },
     {
       "nom": "VAMO A GALUPIAR H.",
-      "horaire": "19h43",
+      "horaire": "19h45",
       "numero": "3",
       "type": "Plat",
       "distance": "1200m",
       "url": "",
       "participants": [
         {
-          "n°": "1",
-          "cheval": "YO Y DIEZ MAS M.PU. 4 a.",
+          "n°": "10",
+          "cheval": "LA CURURA F.PU. 4 a.",
           "cheval_url": "",
-          "père_mère": "Par: PALM SPRINGS et VAS A VOLVER (MILWAUKEE BREW)",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/3/20261221-S88-3-1.png",
-          "propriétaire": "VIEJO YOU",
-          "entraineur": "FRANCISCO JAVIER FAUNDEZ LLOP",
+          "père_mère": "Par: PALM SPRINGS et PAMPA DEL SALAR (IVAN DENISOVICH)",
+          "corde": "(Corde:10)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/3/20261221-S88-3-10.png",
+          "propriétaire": "LUIS HERNAN",
+          "entraineur": "JOSE ARAYA BAHAMONDES",
           "éleveurs": "",
-          "jockey": "LUIS DIEGO MENGHINI YANEZ",
-          "poids": "56 kg",
-          "gains": "768150000",
-          "musique": "3p9p4p5p0p",
-          "valeur": "56.0",
+          "jockey": "JAVIER IGNACIO GUAJARDO ARAYA",
+          "poids": "58 kg",
+          "gains": "1293120000",
+          "musique": "5p0p2p6p7p",
+          "valeur": "58.0",
           "equipement(s)": "",
-          "nb_courses": 21,
+          "nb_courses": 33,
           "nb_victoires": 3,
-          "nb_places": 6,
-          "cote": 7.2,
-          "cote_tendance": ""
-        },
-        {
-          "n°": "3",
-          "cheval": "SABIO MENTOR M.PU. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: IMPERIA II et NEON MOON (MALIBU MOON)",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/3/20261221-S88-3-3.png",
-          "propriétaire": "MILLAR M PATRICIO",
-          "entraineur": "JOHN RICARDO PINOCHET PONCE",
-          "éleveurs": "",
-          "jockey": "JOAQUIN ALEJANDRO HERRERA OLIVAR",
-          "poids": "55 kg",
-          "gains": "971370000",
-          "musique": "5p1p1p5p0p",
-          "valeur": "55.0",
-          "equipement(s)": "",
-          "nb_courses": 25,
-          "nb_victoires": 5,
-          "nb_places": 6,
-          "cote": 14.0,
-          "cote_tendance": ""
+          "nb_places": 10,
+          "cote": 5.7,
+          "cote_tendance": "",
+          "cote_reference": 16.0,
+          "arrivee": 1
         },
         {
           "n°": "4",
@@ -479,31 +468,10 @@
           "nb_courses": 14,
           "nb_victoires": 3,
           "nb_places": 2,
-          "cote": 2.0,
+          "cote": 8.8,
           "cote_tendance": "",
-          "cote_reference": 1.1
-        },
-        {
-          "n°": "5",
-          "cheval": "DRAKKAR M.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: LOOKIN AT LUCKY et ESCAPE ACT (MEDAGLIA D'ORO)",
-          "corde": "(Corde:05)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/3/20261221-S88-3-5.png",
-          "propriétaire": "EL ARCANGEL",
-          "entraineur": "PATRICIO BAEZA ALAMOS",
-          "éleveurs": "",
-          "jockey": "HUGO ALEJANDRO OCHOA OLMOS",
-          "poids": "55 kg",
-          "gains": "250020000",
-          "musique": "9p1p",
-          "valeur": "55.0",
-          "equipement(s)": "",
-          "nb_courses": 2,
-          "nb_victoires": 1,
-          "nb_places": 0,
-          "cote": 7.2,
-          "cote_tendance": ""
+          "cote_reference": 5.2,
+          "arrivee": 2
         },
         {
           "n°": "6",
@@ -523,7 +491,81 @@
           "equipement(s)": "",
           "nb_courses": 21,
           "nb_victoires": 3,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 6.8,
+          "cote_tendance": "",
+          "cote_reference": 7.1,
+          "arrivee": 3
+        },
+        {
+          "n°": "1",
+          "cheval": "YO Y DIEZ MAS M.PU. 4 a.",
+          "cheval_url": "",
+          "père_mère": "Par: PALM SPRINGS et VAS A VOLVER (MILWAUKEE BREW)",
+          "corde": "(Corde:01)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/3/20261221-S88-3-1.png",
+          "propriétaire": "VIEJO YOU",
+          "entraineur": "FRANCISCO JAVIER FAUNDEZ LLOP",
+          "éleveurs": "",
+          "jockey": "LUIS DIEGO MENGHINI YANEZ",
+          "poids": "56 kg",
+          "gains": "768150000",
+          "musique": "3p9p4p5p0p",
+          "valeur": "56.0",
+          "equipement(s)": "",
+          "nb_courses": 21,
+          "nb_victoires": 3,
+          "nb_places": 6,
+          "cote": 11.0,
+          "cote_tendance": "",
+          "cote_reference": 14.0,
+          "arrivee": 4
+        },
+        {
+          "n°": "3",
+          "cheval": "SABIO MENTOR M.PU. 5 a.",
+          "cheval_url": "",
+          "père_mère": "Par: IMPERIA II et NEON MOON (MALIBU MOON)",
+          "corde": "(Corde:03)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/3/20261221-S88-3-3.png",
+          "propriétaire": "MILLAR M PATRICIO",
+          "entraineur": "JOHN RICARDO PINOCHET PONCE",
+          "éleveurs": "",
+          "jockey": "JOAQUIN ALEJANDRO HERRERA OLIVAR",
+          "poids": "55 kg",
+          "gains": "971370000",
+          "musique": "5p1p1p5p0p",
+          "valeur": "55.0",
+          "equipement(s)": "",
+          "nb_courses": 25,
+          "nb_victoires": 5,
+          "nb_places": 6,
+          "cote": 10.0,
+          "cote_tendance": "",
+          "cote_reference": 4.7
+        },
+        {
+          "n°": "5",
+          "cheval": "DRAKKAR M.PU. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: LOOKIN AT LUCKY et ESCAPE ACT (MEDAGLIA D'ORO)",
+          "corde": "(Corde:05)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/3/20261221-S88-3-5.png",
+          "propriétaire": "EL ARCANGEL",
+          "entraineur": "PATRICIO BAEZA ALAMOS",
+          "éleveurs": "",
+          "jockey": "MANUEL AVELINO MARTINEZ GUAJARDO",
+          "poids": "55 kg",
+          "gains": "250020000",
+          "musique": "9p1p",
+          "valeur": "55.0",
+          "equipement(s)": "",
+          "nb_courses": 2,
+          "nb_victoires": 1,
+          "nb_places": 0,
+          "cote": 2.7,
+          "cote_tendance": "",
+          "cote_reference": 12.0
         },
         {
           "n°": "7",
@@ -544,8 +586,9 @@
           "nb_courses": 47,
           "nb_victoires": 3,
           "nb_places": 16,
-          "cote": 4.8,
-          "cote_tendance": ""
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 10.0
         },
         {
           "n°": "8",
@@ -566,8 +609,9 @@
           "nb_courses": 74,
           "nb_victoires": 9,
           "nb_places": 11,
-          "cote": 29.0,
-          "cote_tendance": ""
+          "cote": 23.0,
+          "cote_tendance": "",
+          "cote_reference": 7.7
         },
         {
           "n°": "9",
@@ -588,36 +632,16 @@
           "nb_courses": 29,
           "nb_victoires": 3,
           "nb_places": 6,
-          "cote": 29.0,
-          "cote_tendance": ""
-        },
-        {
-          "n°": "10",
-          "cheval": "LA CURURA F.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: PALM SPRINGS et PAMPA DEL SALAR (IVAN DENISOVICH)",
-          "corde": "(Corde:10)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/3/20261221-S88-3-10.png",
-          "propriétaire": "LUIS HERNAN",
-          "entraineur": "JOSE ARAYA BAHAMONDES",
-          "éleveurs": "",
-          "jockey": "JAVIER IGNACIO GUAJARDO ARAYA",
-          "poids": "58 kg",
-          "gains": "1293120000",
-          "musique": "5p0p2p6p7p",
-          "valeur": "58.0",
-          "equipement(s)": "",
-          "nb_courses": 33,
-          "nb_victoires": 3,
-          "nb_places": 10,
-          "cote": 29.0,
-          "cote_tendance": ""
+          "cote": 32.0,
+          "cote_tendance": "",
+          "cote_reference": 6.2
         }
       ],
       "typePiste": "GAZON",
       "terrain": "PSF RAPIDE",
       "penetrometre": "",
-      "cordeCourse": "CORDE_DROITE"
+      "cordeCourse": "CORDE_DROITE",
+      "arrivee_definitive": true
     },
     {
       "nom": "EL DEBUT POTRILLOS S.",
@@ -627,48 +651,6 @@
       "distance": "1000m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "KOUNDE M.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: BOMBARDERO DADDY et MOONOVERTHENILE (PIONEEROF THE NILE)",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/4/20261221-S88-4-1.png",
-          "propriétaire": "MATRIARCA",
-          "entraineur": "RODRIGO ANDRES SANCHEZ QUINTEROS",
-          "éleveurs": "",
-          "jockey": "SEBASTIAN EDUARDO GONZALEZ BARRI",
-          "poids": "57 kg",
-          "gains": "",
-          "musique": "",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0,
-          "cote": 2.4,
-          "cote_tendance": ""
-        },
-        {
-          "n°": "2",
-          "cheval": "BESALU M.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: BROWN STORM et DONA COCKETA (DON CAVALLO)",
-          "corde": "(Corde:02)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/4/20261221-S88-4-2.png",
-          "propriétaire": "FERNANDEZ L ALVARO",
-          "entraineur": "ALVARO ALEJANDRO FERNANDEZ LOZAN",
-          "éleveurs": "",
-          "jockey": "CARLOS ALEJANDRO ORTEGA TAPIA",
-          "poids": "57 kg",
-          "gains": "",
-          "musique": "",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0
-        },
         {
           "n°": "3",
           "cheval": "SIEMPRE USTED M.PU. 2 a.",
@@ -688,20 +670,22 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 7.2,
-          "cote_tendance": ""
+          "cote": 7.0,
+          "cote_tendance": "",
+          "cote_reference": 6.8,
+          "arrivee": 1
         },
         {
-          "n°": "4",
-          "cheval": "GRAND TOFFEE M.PU. 2 a.",
+          "n°": "7",
+          "cheval": "AMERICANO STAR M.PU. 2 a.",
           "cheval_url": "",
-          "père_mère": "Par: KATMAI et IS THIS LOVE (DANEHILL DANCER)",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/4/20261221-S88-4-4.png",
-          "propriétaire": "FRANCHI",
-          "entraineur": "CARLOS ALBERTO GARCIA VIGOUROUX",
+          "père_mère": "Par: INTERNATIONAL STAR et ES LINDA (DANGEROUS MIDGE)",
+          "corde": "(Corde:07)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/4/20261221-S88-4-7.png",
+          "propriétaire": "VDT",
+          "entraineur": "JOSE ARAYA BAHAMONDES",
           "éleveurs": "",
-          "jockey": "WLADIMIR EMILIANO QUINTEROS GONZ",
+          "jockey": "NICOLAS ALEJANDRO RAMIREZ MUNOZ",
           "poids": "57 kg",
           "gains": "",
           "musique": "",
@@ -710,20 +694,22 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 4.8,
-          "cote_tendance": ""
+          "cote": 6.4,
+          "cote_tendance": "",
+          "cote_reference": 6.3,
+          "arrivee": 2
         },
         {
-          "n°": "5",
-          "cheval": "MANOLO CAMINA SOLO M.PU. 2 a.",
+          "n°": "1",
+          "cheval": "KOUNDE M.PU. 2 a.",
           "cheval_url": "",
-          "père_mère": "Par: TACITUS et NO TE VAYAS DE MI (LOOKIN AT LUCKY)",
-          "corde": "(Corde:05)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/4/20261221-S88-4-5.png",
-          "propriétaire": "FRANCISCO ALEXANDRA",
-          "entraineur": "JOSE ARAYA BAHAMONDES",
+          "père_mère": "Par: BOMBARDERO DADDY et MOONOVERTHENILE (PIONEEROF THE NILE)",
+          "corde": "(Corde:01)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/4/20261221-S88-4-1.png",
+          "propriétaire": "MATRIARCA",
+          "entraineur": "RODRIGO ANDRES SANCHEZ QUINTEROS",
           "éleveurs": "",
-          "jockey": "JOAQUIN ALEJANDRO HERRERA OLIVAR",
+          "jockey": "SEBASTIAN EDUARDO GONZALEZ BARRI",
           "poids": "57 kg",
           "gains": "",
           "musique": "",
@@ -731,7 +717,11 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 5.0,
+          "cote_tendance": "",
+          "cote_reference": 4.6,
+          "arrivee": 3
         },
         {
           "n°": "6",
@@ -752,21 +742,22 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 3.6,
+          "cote": 2.8,
           "cote_tendance": "",
-          "cote_reference": 1.1
+          "cote_reference": 2.6,
+          "arrivee": 4
         },
         {
-          "n°": "7",
-          "cheval": "AMERICANO STAR M.PU. 2 a.",
+          "n°": "5",
+          "cheval": "MANOLO CAMINA SOLO M.PU. 2 a.",
           "cheval_url": "",
-          "père_mère": "Par: INTERNATIONAL STAR et ES LINDA (DANGEROUS MIDGE)",
-          "corde": "(Corde:07)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/4/20261221-S88-4-7.png",
-          "propriétaire": "VDT",
+          "père_mère": "Par: TACITUS et NO TE VAYAS DE MI (LOOKIN AT LUCKY)",
+          "corde": "(Corde:05)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/4/20261221-S88-4-5.png",
+          "propriétaire": "FRANCISCO ALEXANDRA",
           "entraineur": "JOSE ARAYA BAHAMONDES",
           "éleveurs": "",
-          "jockey": "VICTOR MANUEL CIFUENTES PEDRAZA",
+          "jockey": "JOAQUIN ALEJANDRO HERRERA OLIVAR",
           "poids": "57 kg",
           "gains": "",
           "musique": "",
@@ -775,14 +766,65 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 9.7,
-          "cote_tendance": ""
+          "cote": 5.2,
+          "cote_tendance": "",
+          "cote_reference": 9.8,
+          "arrivee": 5
+        },
+        {
+          "n°": "2",
+          "cheval": "BESALU M.PU. 2 a.",
+          "cheval_url": "",
+          "père_mère": "Par: BROWN STORM et DONA COCKETA (DON CAVALLO)",
+          "corde": "(Corde:02)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/4/20261221-S88-4-2.png",
+          "propriétaire": "FERNANDEZ L ALVARO",
+          "entraineur": "ALVARO ALEJANDRO FERNANDEZ LOZAN",
+          "éleveurs": "",
+          "jockey": "CARLOS ALEJANDRO ORTEGA TAPIA",
+          "poids": "57 kg",
+          "gains": "",
+          "musique": "",
+          "valeur": "57.0",
+          "equipement(s)": "",
+          "nb_courses": 0,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 26.0,
+          "cote_tendance": "",
+          "cote_reference": 22.0,
+          "arrivee": 6
+        },
+        {
+          "n°": "4",
+          "cheval": "GRAND TOFFEE M.PU. 2 a.",
+          "cheval_url": "",
+          "père_mère": "Par: KATMAI et IS THIS LOVE (DANEHILL DANCER)",
+          "corde": "(Corde:04)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/S88/4/20261221-S88-4-4.png",
+          "propriétaire": "FRANCHI",
+          "entraineur": "CARLOS ALBERTO GARCIA VIGOUROUX",
+          "éleveurs": "",
+          "jockey": "WLADIMIR EMILIANO QUINTEROS GONZ",
+          "poids": "57 kg",
+          "gains": "",
+          "musique": "",
+          "valeur": "57.0",
+          "equipement(s)": "",
+          "nb_courses": 0,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 15.0,
+          "cote_tendance": "",
+          "cote_reference": 11.0,
+          "arrivee": 7
         }
       ],
       "typePiste": "HERBE",
       "terrain": "Léger",
       "penetrometre": "2,3",
-      "cordeCourse": "CORDE_DROITE"
+      "cordeCourse": "CORDE_DROITE",
+      "arrivee_definitive": true
     },
     {
       "nom": "VIVIANA JAZMIN H.",
@@ -810,7 +852,10 @@
           "equipement(s)": "",
           "nb_courses": 5,
           "nb_victoires": 1,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 44.0,
+          "cote_tendance": "",
+          "cote_reference": 28.0
         },
         {
           "n°": "2",
@@ -831,9 +876,9 @@
           "nb_courses": 16,
           "nb_victoires": 2,
           "nb_places": 6,
-          "cote": 7.9,
+          "cote": 10.0,
           "cote_tendance": "",
-          "cote_reference": 1.1
+          "cote_reference": 8.4
         },
         {
           "n°": "3",
@@ -845,7 +890,7 @@
           "propriétaire": "MAXIMO SILVA D.",
           "entraineur": "LUIS ALBERTO MACHULAS GACHON",
           "éleveurs": "",
-          "jockey": "JOHAN AGUSTIN GONZALEZ",
+          "jockey": "DARIEN ALEXANDER CHEUQUE ROJAS",
           "poids": "54 kg",
           "gains": "739350000",
           "musique": "5p7p1p9p0p",
@@ -853,7 +898,10 @@
           "equipement(s)": "",
           "nb_courses": 57,
           "nb_victoires": 3,
-          "nb_places": 11
+          "nb_places": 11,
+          "cote": 8.7,
+          "cote_tendance": "",
+          "cote_reference": 23.0
         },
         {
           "n°": "4",
@@ -874,8 +922,9 @@
           "nb_courses": 9,
           "nb_victoires": 2,
           "nb_places": 2,
-          "cote": 7.9,
-          "cote_tendance": ""
+          "cote": 14.0,
+          "cote_tendance": "",
+          "cote_reference": 7.9
         },
         {
           "n°": "5",
@@ -896,8 +945,9 @@
           "nb_courses": 81,
           "nb_victoires": 5,
           "nb_places": 17,
-          "cote": 7.9,
-          "cote_tendance": ""
+          "cote": 2.3,
+          "cote_tendance": "",
+          "cote_reference": 5.9
         },
         {
           "n°": "6",
@@ -918,8 +968,9 @@
           "nb_courses": 11,
           "nb_victoires": 1,
           "nb_places": 9,
-          "cote": 2.6,
-          "cote_tendance": ""
+          "cote": 9.5,
+          "cote_tendance": "",
+          "cote_reference": 8.4
         },
         {
           "n°": "7",
@@ -940,8 +991,9 @@
           "nb_courses": 9,
           "nb_victoires": 1,
           "nb_places": 2,
-          "cote": 7.9,
-          "cote_tendance": ""
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 28.0
         },
         {
           "n°": "8",
@@ -961,7 +1013,10 @@
           "equipement(s)": "",
           "nb_courses": 52,
           "nb_victoires": 5,
-          "nb_places": 17
+          "nb_places": 17,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 14.0
         },
         {
           "n°": "9",
@@ -982,8 +1037,9 @@
           "nb_courses": 40,
           "nb_victoires": 2,
           "nb_places": 11,
-          "cote": 7.9,
-          "cote_tendance": ""
+          "cote": 47.0,
+          "cote_tendance": "",
+          "cote_reference": 47.0
         },
         {
           "n°": "10",
@@ -995,7 +1051,7 @@
           "propriétaire": "EL MERO MERO",
           "entraineur": "JOSE ARAYA BAHAMONDES",
           "éleveurs": "",
-          "jockey": "VICTOR MANUEL CIFUENTES PEDRAZA",
+          "jockey": "CARLOS ALEJANDRO ORTEGA TAPIA",
           "poids": "58 kg",
           "gains": "2082780000",
           "musique": "8p0p2p5p7p",
@@ -1003,7 +1059,10 @@
           "equipement(s)": "",
           "nb_courses": 39,
           "nb_victoires": 4,
-          "nb_places": 13
+          "nb_places": 13,
+          "cote": 29.0,
+          "cote_tendance": "",
+          "cote_reference": 10.0
         },
         {
           "n°": "11",
@@ -1015,7 +1074,7 @@
           "propriétaire": "MININO",
           "entraineur": "SERGIO EDUARDO MORALES",
           "éleveurs": "",
-          "jockey": "NICOLAS SANTIBANEZ CHAVEZ",
+          "jockey": "FERNANDO MORENO LANDEROS",
           "poids": "54 kg",
           "gains": "1054440000",
           "musique": "6p3p6p2p3p",
@@ -1024,8 +1083,9 @@
           "nb_courses": 77,
           "nb_victoires": 2,
           "nb_places": 23,
-          "cote": 7.9,
-          "cote_tendance": ""
+          "cote": 9.5,
+          "cote_tendance": "",
+          "cote_reference": 3.2
         }
       ],
       "typePiste": "HERBE",
@@ -1060,7 +1120,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 19.0,
+          "cote": 17.0,
           "cote_tendance": "",
           "cote_reference": 4.5
         },
@@ -1083,7 +1143,7 @@
           "nb_courses": 6,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 1.1,
+          "cote": 2.3,
           "cote_tendance": "",
           "cote_reference": 2.1
         },
@@ -1106,7 +1166,7 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 23.0,
+          "cote": 35.0,
           "cote_tendance": "",
           "cote_reference": 9.0
         },
@@ -1129,7 +1189,7 @@
           "nb_courses": 7,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 29.0,
+          "cote": 20.0,
           "cote_tendance": ""
         },
         {
@@ -1151,7 +1211,7 @@
           "nb_courses": 14,
           "nb_victoires": 0,
           "nb_places": 9,
-          "cote": 23.0,
+          "cote": 22.0,
           "cote_tendance": "",
           "cote_reference": 3.0
         },
@@ -1174,7 +1234,7 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 59.0,
+          "cote": 30.0,
           "cote_tendance": ""
         },
         {
@@ -1196,7 +1256,7 @@
           "nb_courses": 11,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 59.0,
+          "cote": 41.0,
           "cote_tendance": ""
         },
         {
@@ -1218,7 +1278,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 59.0,
+          "cote": 6.2,
           "cote_tendance": ""
         },
         {
@@ -1240,7 +1300,7 @@
           "nb_courses": 8,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 59.0,
+          "cote": 3.8,
           "cote_tendance": ""
         },
         {
@@ -1261,7 +1321,9 @@
           "equipement(s)": "",
           "nb_courses": 14,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 17.0,
+          "cote_tendance": ""
         }
       ],
       "typePiste": "HERBE",
@@ -1316,7 +1378,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 2.3,
+          "cote": 3.0,
           "cote_tendance": "",
           "cote_reference": 2.0
         },
@@ -1359,7 +1421,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 45.0,
+          "cote": 29.0,
           "cote_tendance": ""
         },
         {
@@ -1381,7 +1443,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 30.0,
+          "cote": 16.0,
           "cote_tendance": "",
           "cote_reference": 24.0
         },
@@ -1404,7 +1466,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 2.5,
+          "cote": 3.2,
           "cote_tendance": "",
           "cote_reference": 2.2
         },
@@ -1426,7 +1488,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 29.0,
+          "cote_tendance": ""
         },
         {
           "n°": "8",
@@ -1447,7 +1511,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 45.0,
+          "cote": 6.5,
           "cote_tendance": ""
         },
         {
@@ -1469,7 +1533,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 4.5,
+          "cote": 5.3,
           "cote_tendance": "",
           "cote_reference": 6.1
         },
@@ -1512,7 +1576,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 45.0,
+          "cote": 29.0,
           "cote_tendance": ""
         }
       ],
@@ -1548,7 +1612,7 @@
           "nb_courses": 46,
           "nb_victoires": 5,
           "nb_places": 9,
-          "cote": 1.8,
+          "cote": 8.0,
           "cote_tendance": "",
           "cote_reference": 1.5
         },
@@ -1570,7 +1634,9 @@
           "equipement(s)": "",
           "nb_courses": 86,
           "nb_victoires": 4,
-          "nb_places": 30
+          "nb_places": 30,
+          "cote": 25.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -1591,7 +1657,7 @@
           "nb_courses": 18,
           "nb_victoires": 1,
           "nb_places": 5,
-          "cote": 5.8,
+          "cote": 25.0,
           "cote_tendance": "",
           "cote_reference": 4.9
         },
@@ -1614,7 +1680,7 @@
           "nb_courses": 32,
           "nb_victoires": 3,
           "nb_places": 10,
-          "cote": 11.0,
+          "cote": 7.2,
           "cote_tendance": "",
           "cote_reference": 9.9
         },
@@ -1636,7 +1702,9 @@
           "equipement(s)": "",
           "nb_courses": 80,
           "nb_victoires": 8,
-          "nb_places": 13
+          "nb_places": 13,
+          "cote": 25.0,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -1697,7 +1765,7 @@
           "nb_courses": 162,
           "nb_victoires": 12,
           "nb_places": 55,
-          "cote": 5.8,
+          "cote": 1.8,
           "cote_tendance": ""
         },
         {
@@ -1718,7 +1786,9 @@
           "equipement(s)": "",
           "nb_courses": 18,
           "nb_victoires": 1,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 25.0,
+          "cote_tendance": ""
         },
         {
           "n°": "11",
@@ -1738,7 +1808,9 @@
           "equipement(s)": "",
           "nb_courses": 95,
           "nb_victoires": 7,
-          "nb_places": 12
+          "nb_places": 12,
+          "cote": 12.0,
+          "cote_tendance": ""
         },
         {
           "n°": "12",
@@ -1759,7 +1831,7 @@
           "nb_courses": 48,
           "nb_victoires": 5,
           "nb_places": 8,
-          "cote": 5.8,
+          "cote": 12.0,
           "cote_tendance": "",
           "cote_reference": 4.9
         }
@@ -1795,7 +1867,9 @@
           "equipement(s)": "",
           "nb_courses": 54,
           "nb_victoires": 4,
-          "nb_places": 16
+          "nb_places": 16,
+          "cote": 15.0,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -1816,7 +1890,7 @@
           "nb_courses": 59,
           "nb_victoires": 4,
           "nb_places": 21,
-          "cote": 1.1,
+          "cote": 1.2,
           "cote_tendance": "",
           "cote_reference": 2.3
         },
@@ -1839,7 +1913,7 @@
           "nb_courses": 47,
           "nb_victoires": 5,
           "nb_places": 3,
-          "cote": 51.0,
+          "cote": 31.0,
           "cote_tendance": ""
         },
         {
@@ -1881,7 +1955,7 @@
           "nb_courses": 73,
           "nb_victoires": 8,
           "nb_places": 19,
-          "cote": 34.0,
+          "cote": 42.0,
           "cote_tendance": "",
           "cote_reference": 3.3
         },
@@ -1903,7 +1977,9 @@
           "equipement(s)": "",
           "nb_courses": 50,
           "nb_victoires": 6,
-          "nb_places": 10
+          "nb_places": 10,
+          "cote": 31.0,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -1924,7 +2000,7 @@
           "nb_courses": 3,
           "nb_victoires": 1,
           "nb_places": 1,
-          "cote": 51.0,
+          "cote": 63.0,
           "cote_tendance": ""
         },
         {
@@ -1965,7 +2041,9 @@
           "equipement(s)": "",
           "nb_courses": 213,
           "nb_victoires": 16,
-          "nb_places": 48
+          "nb_places": 48,
+          "cote": 63.0,
+          "cote_tendance": ""
         },
         {
           "n°": "10",
@@ -1985,7 +2063,9 @@
           "equipement(s)": "",
           "nb_courses": 126,
           "nb_victoires": 8,
-          "nb_places": 36
+          "nb_places": 36,
+          "cote": 63.0,
+          "cote_tendance": ""
         },
         {
           "n°": "11",
@@ -2006,7 +2086,7 @@
           "nb_courses": 114,
           "nb_victoires": 11,
           "nb_places": 41,
-          "cote": 51.0,
+          "cote": 15.0,
           "cote_tendance": "",
           "cote_reference": 4.9
         },
@@ -2029,7 +2109,7 @@
           "nb_courses": 33,
           "nb_victoires": 2,
           "nb_places": 13,
-          "cote": 25.0,
+          "cote": 21.0,
           "cote_tendance": "",
           "cote_reference": 4.9
         }
@@ -2065,7 +2145,9 @@
           "equipement(s)": "",
           "nb_courses": 50,
           "nb_victoires": 3,
-          "nb_places": 27
+          "nb_places": 27,
+          "cote": 8.9,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -2086,7 +2168,7 @@
           "nb_courses": 67,
           "nb_victoires": 9,
           "nb_places": 36,
-          "cote": 2.7,
+          "cote": 6.9,
           "cote_tendance": "",
           "cote_reference": 2.7
         },
@@ -2108,7 +2190,9 @@
           "equipement(s)": "",
           "nb_courses": 28,
           "nb_victoires": 5,
-          "nb_places": 15
+          "nb_places": 15,
+          "cote": 11.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -2128,7 +2212,9 @@
           "equipement(s)": "",
           "nb_courses": 47,
           "nb_victoires": 7,
-          "nb_places": 24
+          "nb_places": 24,
+          "cote": 17.0,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -2149,7 +2235,7 @@
           "nb_courses": 64,
           "nb_victoires": 6,
           "nb_places": 26,
-          "cote": 3.4,
+          "cote": 6.5,
           "cote_tendance": "",
           "cote_reference": 3.9
         },
@@ -2172,7 +2258,7 @@
           "nb_courses": 70,
           "nb_victoires": 11,
           "nb_places": 17,
-          "cote": 4.2,
+          "cote": 7.1,
           "cote_tendance": "",
           "cote_reference": 5.8
         },
@@ -2195,7 +2281,7 @@
           "nb_courses": 17,
           "nb_victoires": 7,
           "nb_places": 9,
-          "cote": 8.5,
+          "cote": 2.7,
           "cote_tendance": "",
           "cote_reference": 5.8
         },
@@ -2218,7 +2304,7 @@
           "nb_courses": 21,
           "nb_victoires": 4,
           "nb_places": 5,
-          "cote": 8.5,
+          "cote": 11.0,
           "cote_tendance": "",
           "cote_reference": 5.8
         }

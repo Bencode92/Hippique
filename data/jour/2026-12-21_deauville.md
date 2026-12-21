@@ -180,16 +180,16 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | AZ ZEIVA | 5,5 | 8,4 | 6,46 | -14,9 % | T.TRULLIER | 24/150/666/5 |
-| 11 | PLACEHOLDER | 6,2 | 6,4 | 6,85 | -9,5 % | A.MADAMET | 12/66/4308/2297 |
-| 8 | OUT OF THE BLUE | 8 | 9,1 | 10,41 | -23,2 % | H.BOUTIN | 17/21/19/43 |
-| 5 | LILAS TREZY | 8,5 | 17 | 9,60 | -11,5 % | A.MOLINS | 28/137/132/598 |
-| 4 | TRUE VALUE | 8,6 | 6,5 | 8,96 | -4,0 % | F.VALLE SKAR | 32/95/805/72 |
-| 7 | AURORA BOREALIS | 11 | 16 | 14,16 | -22,3 % | M.FAVRIAUX | 54/112/10/2240 |
-| 3 | SWIFT FLIGHT | 13 | 10 | 15,06 | -13,7 % | S.PASQUIER | 20/96/30/361 |
-| 9 | PAINT IT BLACK | 13 | 14 | 17,24 | -24,6 % | A.HAMELIN | 23/550/2221/1970 |
-| 10 | ZENBATI | 18 | 12 | 24,11 | -25,3 % | E.CRUBLET | 137/215/674/343 |
-| 6 | ANTICIPATION ZERO | 22 | 16 | 27,72 | -20,6 % | K.SHOEMARK | 279/306/7/468 |
-| 12 | ECLAIRE LA VIE | 22 | 17 | 26,57 | -17,2 % | F.VERON | 25/43/1496/2201 |
-| 13 | MA MOME | 26 | 16 | 32,15 | -19,1 % | D.SANTIAGO | 19/86/297/42 |
-| 2 | OCEAN | 34 | 17 | 53,60 | -36,6 % | T.MORISSON | –/207/327/855 |
+| 1 | AZ ZEIVA | 5,5 | 5,5 | 6,46 | -14,9 % | T.TRULLIER | 24/150/666/5 |
+| 11 | PLACEHOLDER | 6,2 | 5,7 | 6,85 | -9,5 % | A.MADAMET | 12/66/4308/2297 |
+| 8 | OUT OF THE BLUE | 8 | 8,1 | 10,41 | -23,2 % | H.BOUTIN | 17/21/19/43 |
+| 5 | LILAS TREZY | 8,5 | 7,6 | 9,60 | -11,5 % | A.MOLINS | 28/137/132/598 |
+| 4 | TRUE VALUE | 8,6 | 10 | 8,96 | -4,0 % | F.VALLE SKAR | 32/95/805/72 |
+| 7 | AURORA BOREALIS | 11 | 12 | 14,16 | -22,3 % | M.FAVRIAUX | 54/112/10/2240 |
+| 9 | PAINT IT BLACK | 13 | 12 | 17,24 | -24,6 % | A.HAMELIN | 23/550/2221/1970 |
+| 3 | SWIFT FLIGHT | 13 | 14 | 15,06 | -13,7 % | S.PASQUIER | 20/96/30/361 |
+| 10 | ZENBATI | 18 | 17 | 24,11 | -25,3 % | E.CRUBLET | 137/215/674/343 |
+| 6 | ANTICIPATION ZERO | 22 | 23 | 27,72 | -20,6 % | K.SHOEMARK | 279/306/7/468 |
+| 12 | ECLAIRE LA VIE | 22 | 25 | 26,57 | -17,2 % | F.VERON | 25/43/1496/2201 |
+| 13 | MA MOME | 26 | 34 | 32,15 | -19,1 % | D.SANTIAGO | 19/86/297/42 |
+| 2 | OCEAN | 34 | 41 | 53,60 | -36,6 % | T.MORISSON | –/207/327/855 |
