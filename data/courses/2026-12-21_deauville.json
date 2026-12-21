@@ -1,7 +1,7 @@
 {
   "hippodrome": "DEAUVILLE",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-21T01:02:01.405270",
+  "date_extraction": "2026-12-21T15:34:55.605370",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/21122026/R1",
   "courses": [
     {
@@ -12,46 +12,6 @@
       "distance": "2500m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "KLIFF BERE H.PU. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: WHITECLIFFSOFDOVER et BLACK WHIP (WHIPPER)",
-          "corde": "(Corde:08)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-1.png",
-          "propriétaire": "L.MOUTARD",
-          "entraineur": "B.AUDOUIN (S)",
-          "éleveurs": "HARAS DE LA HAIE NEUVE EARL",
-          "jockey": "J.MOUTARD",
-          "poids": "61 kg",
-          "gains": "20969300",
-          "musique": "4p6p7p6p1p4p4p1p8p",
-          "valeur": "61.0",
-          "equipement(s)": "A",
-          "nb_courses": 38,
-          "nb_victoires": 7,
-          "nb_places": 23
-        },
-        {
-          "n°": "2",
-          "cheval": "CASSIUS M.PU. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: TORONADO et CALCIA (ROCK OF GIBRALTAR)",
-          "corde": "(Corde:14)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-2.png",
-          "propriétaire": "TE.KJESETH",
-          "entraineur": "P&J.BRANDT (S)",
-          "éleveurs": "STALL EOS",
-          "jockey": "T.TRULLIER",
-          "poids": "60 kg",
-          "gains": "15445800",
-          "musique": "5p5p5p4p0p1p6p3p(25)3p",
-          "valeur": "60.0",
-          "equipement(s)": "",
-          "nb_courses": 32,
-          "nb_victoires": 5,
-          "nb_places": 16
-        },
         {
           "n°": "3",
           "cheval": "QUIET KING H.PU. 4 a.",
@@ -70,67 +30,11 @@
           "equipement(s)": "A",
           "nb_courses": 16,
           "nb_victoires": 2,
-          "nb_places": 12
-        },
-        {
-          "n°": "5",
-          "cheval": "LE LAVANDOU M.PU. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: HUNTER'S LIGHT et SHAHEEN ZAIN (OASIS DREAM)",
-          "corde": "(Corde:13)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-5.png",
-          "propriétaire": "SC THIERRY PIGEON",
-          "entraineur": "A.COUETIL (S)",
-          "éleveurs": "MME MARIE-LAURE BESNOUIN",
-          "jockey": "O.ANDIGNE",
-          "poids": "58 kg",
-          "gains": "6797200",
-          "musique": "7p3p8p9p7p8p6p(25)2p2p",
-          "valeur": "58.0",
-          "equipement(s)": "",
-          "nb_courses": 19,
-          "nb_victoires": 2,
-          "nb_places": 10
-        },
-        {
-          "n°": "6",
-          "cheval": "BONNIE MOON F.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: LE HAVRE et MOONRISE LANDING (DALAKHANI)",
-          "corde": "(Corde:11)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-6.png",
-          "propriétaire": "PD.SAVILL",
-          "entraineur": "S.WATTEL (S)",
-          "éleveurs": "MR PETER-DAVID SAVILL",
-          "jockey": "H.BESNIER",
-          "poids": "58 kg",
-          "gains": "3930000",
-          "musique": "3p0p6p(25)3p4p2p7p5p1p",
-          "valeur": "58.0",
-          "equipement(s)": "",
-          "nb_courses": 11,
-          "nb_victoires": 1,
-          "nb_places": 8
-        },
-        {
-          "n°": "7",
-          "cheval": "CENTRICAL H.PU. 8 a.",
-          "cheval_url": "",
-          "père_mère": "Par: GALILEO et CLADOCERA (OASIS DREAM)",
-          "corde": "(Corde:12)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-7.png",
-          "propriétaire": "MME U.KLEIN",
-          "entraineur": "K.KEREKES",
-          "éleveurs": "S.C.E.A. HARAS DE LA PERELLE",
-          "jockey": "E.CORALLO",
-          "poids": "57.5 kg",
-          "gains": "15126600",
-          "musique": "4p1p3p6p2p1p1p7p2p0p",
-          "valeur": "57.5",
-          "equipement(s)": "",
-          "nb_courses": 42,
-          "nb_victoires": 13,
-          "nb_places": 17
+          "nb_places": 12,
+          "cote": 5.1,
+          "cote_tendance": "",
+          "cote_reference": 4.7,
+          "arrivee": 1
         },
         {
           "n°": "8",
@@ -150,107 +54,35 @@
           "equipement(s)": "",
           "nb_courses": 24,
           "nb_victoires": 3,
-          "nb_places": 14
+          "nb_places": 14,
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 16.0,
+          "arrivee": 2
         },
         {
-          "n°": "9",
-          "cheval": "ZAHYANA F.PU. 6 a.",
+          "n°": "6",
+          "cheval": "BONNIE MOON F.PU. 4 a.",
           "cheval_url": "",
-          "père_mère": "Par: ZARAK et MONIKA JEM (REDBACK)",
-          "corde": "(Corde:16)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-9.png",
-          "propriétaire": "MME M.KOHAIZA",
-          "entraineur": "JESUS",
-          "éleveurs": "EARL DE LA BELLE AUMONE",
-          "jockey": "C.LECOEUVRE",
-          "poids": "56.5 kg",
-          "gains": "12152100",
-          "musique": "0p7p1p2p5p(25)1p4p7p8p",
-          "valeur": "56.5",
-          "equipement(s)": "A",
-          "nb_courses": 30,
-          "nb_victoires": 4,
-          "nb_places": 18
-        },
-        {
-          "n°": "10",
-          "cheval": "SPANISH BREEZE CEN M.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: TOO DARN HOT et INDIAN BREEZE (MONSUN)",
-          "corde": "(Corde:06)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-10.png",
-          "propriétaire": "YEGUADA CENTURION SLU",
-          "entraineur": "P.OLAVE VALDIVIELSO",
-          "éleveurs": "YEGUADA CENTURION SLU",
-          "jockey": "A.LEMAITRE",
-          "poids": "56 kg",
-          "gains": "5629300",
-          "musique": "2p6p3p7p3p(25)6p1p4p1p",
-          "valeur": "56.0",
+          "père_mère": "Par: LE HAVRE et MOONRISE LANDING (DALAKHANI)",
+          "corde": "(Corde:11)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-6.png",
+          "propriétaire": "PD.SAVILL",
+          "entraineur": "S.WATTEL (S)",
+          "éleveurs": "MR PETER-DAVID SAVILL",
+          "jockey": "H.BESNIER",
+          "poids": "58 kg",
+          "gains": "3930000",
+          "musique": "3p0p6p(25)3p4p2p7p5p1p",
+          "valeur": "58.0",
           "equipement(s)": "",
-          "nb_courses": 12,
-          "nb_victoires": 2,
-          "nb_places": 8
-        },
-        {
-          "n°": "11",
-          "cheval": "CARDINAL POINT F.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: DUBAWI et RIGHT DIRECTION (CAPE CROSS)",
-          "corde": "(Corde:10)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-11.png",
-          "propriétaire": "MJ RACING",
-          "entraineur": "P.DECOUZ (S)",
-          "éleveurs": "GODOLPHIN MANAGEMENT CIE LTD",
-          "jockey": "M.FAVRIAUX",
-          "poids": "55.5 kg",
-          "gains": "3715200",
-          "musique": "5p0p2p0p9p1p2p2p(25)2p",
-          "valeur": "55.5",
-          "equipement(s)": "A",
-          "nb_courses": 24,
-          "nb_victoires": 3,
-          "nb_places": 12
-        },
-        {
-          "n°": "12",
-          "cheval": "ROULETTE H.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: GALIWAY et FEATHER DOLL (KENDARGENT)",
-          "corde": "(Corde:09)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-12.png",
-          "propriétaire": "T.JONES/J.FINCH/N.GOFF",
-          "entraineur": "M.SEROR (S)",
-          "éleveurs": "MR ERIC PUERARI",
-          "jockey": "D.PROVOST",
-          "poids": "55 kg",
-          "gains": "7467900",
-          "musique": "1p7p1p3p1p1p5p6p9p0p",
-          "valeur": "55.0",
-          "equipement(s)": "",
-          "nb_courses": 22,
-          "nb_victoires": 6,
-          "nb_places": 8
-        },
-        {
-          "n°": "13",
-          "cheval": "AGADOR M.PU. 7 a.",
-          "cheval_url": "",
-          "père_mère": "Par: CARAVAGGIO et MARUNOUCHI (PEINTRE CELEBRE)",
-          "corde": "(Corde:02)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-13.png",
-          "propriétaire": "K.Moysset/T.Charnelet",
-          "entraineur": "F.CHAPPET (S)",
-          "éleveurs": "WHITE BIRCH FARM",
-          "jockey": "M.VELON",
-          "poids": "55 kg",
-          "gains": "23081600",
-          "musique": "6p2p0p5p6p6p4p1p0p8p",
-          "valeur": "55.0",
-          "equipement(s)": "",
-          "nb_courses": 31,
-          "nb_victoires": 12,
-          "nb_places": 13
+          "nb_courses": 11,
+          "nb_victoires": 1,
+          "nb_places": 8,
+          "cote": 27.0,
+          "cote_tendance": "",
+          "cote_reference": 21.0,
+          "arrivee": 3
         },
         {
           "n°": "14",
@@ -270,7 +102,59 @@
           "equipement(s)": "",
           "nb_courses": 23,
           "nb_victoires": 3,
-          "nb_places": 17
+          "nb_places": 17,
+          "cote": 4.6,
+          "cote_tendance": "",
+          "cote_reference": 5.0,
+          "arrivee": 4
+        },
+        {
+          "n°": "1",
+          "cheval": "KLIFF BERE H.PU. 6 a.",
+          "cheval_url": "",
+          "père_mère": "Par: WHITECLIFFSOFDOVER et BLACK WHIP (WHIPPER)",
+          "corde": "(Corde:08)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-1.png",
+          "propriétaire": "L.MOUTARD",
+          "entraineur": "B.AUDOUIN (S)",
+          "éleveurs": "HARAS DE LA HAIE NEUVE EARL",
+          "jockey": "J.MOUTARD",
+          "poids": "61 kg",
+          "gains": "20969300",
+          "musique": "4p6p7p6p1p4p4p1p8p",
+          "valeur": "61.0",
+          "equipement(s)": "A",
+          "nb_courses": 38,
+          "nb_victoires": 7,
+          "nb_places": 23,
+          "cote": 19.0,
+          "cote_tendance": "",
+          "cote_reference": 14.0,
+          "arrivee": 5
+        },
+        {
+          "n°": "12",
+          "cheval": "ROULETTE H.PU. 4 a.",
+          "cheval_url": "",
+          "père_mère": "Par: GALIWAY et FEATHER DOLL (KENDARGENT)",
+          "corde": "(Corde:09)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-12.png",
+          "propriétaire": "T.JONES/J.FINCH/N.GOFF",
+          "entraineur": "M.SEROR (S)",
+          "éleveurs": "MR ERIC PUERARI",
+          "jockey": "D.PROVOST",
+          "poids": "55 kg",
+          "gains": "7467900",
+          "musique": "1p7p1p3p1p1p5p6p9p0p",
+          "valeur": "55.0",
+          "equipement(s)": "",
+          "nb_courses": 22,
+          "nb_victoires": 6,
+          "nb_places": 8,
+          "cote": 17.0,
+          "cote_tendance": "",
+          "cote_reference": 16.0,
+          "arrivee": 6
         },
         {
           "n°": "16",
@@ -290,16 +174,190 @@
           "equipement(s)": "",
           "nb_courses": 19,
           "nb_victoires": 4,
-          "nb_places": 10
+          "nb_places": 10,
+          "cote": 8.4,
+          "cote_tendance": "",
+          "cote_reference": 11.0,
+          "arrivee": 7
+        },
+        {
+          "n°": "2",
+          "cheval": "CASSIUS M.PU. 6 a.",
+          "cheval_url": "",
+          "père_mère": "Par: TORONADO et CALCIA (ROCK OF GIBRALTAR)",
+          "corde": "(Corde:14)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-2.png",
+          "propriétaire": "TE.KJESETH",
+          "entraineur": "P&J.BRANDT (S)",
+          "éleveurs": "STALL EOS",
+          "jockey": "T.TRULLIER",
+          "poids": "60 kg",
+          "gains": "15445800",
+          "musique": "5p5p5p4p0p1p6p3p(25)3p",
+          "valeur": "60.0",
+          "equipement(s)": "",
+          "nb_courses": 32,
+          "nb_victoires": 5,
+          "nb_places": 16,
+          "cote": 20.0,
+          "cote_tendance": "",
+          "cote_reference": 12.0,
+          "arrivee": 8
+        },
+        {
+          "n°": "11",
+          "cheval": "CARDINAL POINT F.PU. 4 a.",
+          "cheval_url": "",
+          "père_mère": "Par: DUBAWI et RIGHT DIRECTION (CAPE CROSS)",
+          "corde": "(Corde:10)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-11.png",
+          "propriétaire": "MJ RACING",
+          "entraineur": "P.DECOUZ (S)",
+          "éleveurs": "GODOLPHIN MANAGEMENT CIE LTD",
+          "jockey": "M.FAVRIAUX",
+          "poids": "55.5 kg",
+          "gains": "3715200",
+          "musique": "5p0p2p0p9p1p2p2p(25)2p",
+          "valeur": "55.5",
+          "equipement(s)": "A",
+          "nb_courses": 24,
+          "nb_victoires": 3,
+          "nb_places": 12,
+          "cote": 62.0,
+          "cote_tendance": "",
+          "cote_reference": 43.0,
+          "arrivee": 9
+        },
+        {
+          "n°": "5",
+          "cheval": "LE LAVANDOU M.PU. 5 a.",
+          "cheval_url": "",
+          "père_mère": "Par: HUNTER'S LIGHT et SHAHEEN ZAIN (OASIS DREAM)",
+          "corde": "(Corde:13)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-5.png",
+          "propriétaire": "SC THIERRY PIGEON",
+          "entraineur": "A.COUETIL (S)",
+          "éleveurs": "MME MARIE-LAURE BESNOUIN",
+          "jockey": "O.ANDIGNE",
+          "poids": "58 kg",
+          "gains": "6797200",
+          "musique": "7p3p8p9p7p8p6p(25)2p2p",
+          "valeur": "58.0",
+          "equipement(s)": "",
+          "nb_courses": 19,
+          "nb_victoires": 2,
+          "nb_places": 10,
+          "cote": 35.0,
+          "cote_tendance": "",
+          "cote_reference": 24.0,
+          "arrivee": 10
+        },
+        {
+          "n°": "13",
+          "cheval": "AGADOR M.PU. 7 a.",
+          "cheval_url": "",
+          "père_mère": "Par: CARAVAGGIO et MARUNOUCHI (PEINTRE CELEBRE)",
+          "corde": "(Corde:02)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-13.png",
+          "propriétaire": "K.Moysset/T.Charnelet",
+          "entraineur": "F.CHAPPET (S)",
+          "éleveurs": "WHITE BIRCH FARM",
+          "jockey": "M.VELON",
+          "poids": "55 kg",
+          "gains": "23081600",
+          "musique": "6p2p0p5p6p6p4p1p0p8p",
+          "valeur": "55.0",
+          "equipement(s)": "",
+          "nb_courses": 31,
+          "nb_victoires": 12,
+          "nb_places": 13,
+          "cote": 38.0,
+          "cote_tendance": "",
+          "cote_reference": 28.0,
+          "arrivee": 11
+        },
+        {
+          "n°": "7",
+          "cheval": "CENTRICAL H.PU. 8 a.",
+          "cheval_url": "",
+          "père_mère": "Par: GALILEO et CLADOCERA (OASIS DREAM)",
+          "corde": "(Corde:12)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-7.png",
+          "propriétaire": "MME U.KLEIN",
+          "entraineur": "K.KEREKES",
+          "éleveurs": "S.C.E.A. HARAS DE LA PERELLE",
+          "jockey": "E.CORALLO",
+          "poids": "57.5 kg",
+          "gains": "15126600",
+          "musique": "4p1p3p6p2p1p1p7p2p0p",
+          "valeur": "57.5",
+          "equipement(s)": "",
+          "nb_courses": 42,
+          "nb_victoires": 13,
+          "nb_places": 17,
+          "cote": 44.0,
+          "cote_tendance": "",
+          "cote_reference": 32.0,
+          "arrivee": 12
+        },
+        {
+          "n°": "9",
+          "cheval": "ZAHYANA F.PU. 6 a.",
+          "cheval_url": "",
+          "père_mère": "Par: ZARAK et MONIKA JEM (REDBACK)",
+          "corde": "(Corde:16)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-9.png",
+          "propriétaire": "MME M.KOHAIZA",
+          "entraineur": "JESUS",
+          "éleveurs": "EARL DE LA BELLE AUMONE",
+          "jockey": "C.LECOEUVRE",
+          "poids": "56.5 kg",
+          "gains": "12152100",
+          "musique": "0p7p1p2p5p(25)1p4p7p8p",
+          "valeur": "56.5",
+          "equipement(s)": "A",
+          "nb_courses": 30,
+          "nb_victoires": 4,
+          "nb_places": 18,
+          "cote": 79.0,
+          "cote_tendance": "",
+          "cote_reference": 47.0,
+          "arrivee": 13
+        },
+        {
+          "n°": "10",
+          "cheval": "SPANISH BREEZE CEN M.PU. 4 a.",
+          "cheval_url": "",
+          "père_mère": "Par: TOO DARN HOT et INDIAN BREEZE (MONSUN)",
+          "corde": "(Corde:06)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/1/20261221-DEA-1-10.png",
+          "propriétaire": "YEGUADA CENTURION SLU",
+          "entraineur": "P.OLAVE VALDIVIELSO",
+          "éleveurs": "YEGUADA CENTURION SLU",
+          "jockey": "A.LEMAITRE",
+          "poids": "56 kg",
+          "gains": "5629300",
+          "musique": "2p6p3p7p3p(25)6p1p4p1p",
+          "valeur": "56.0",
+          "equipement(s)": "",
+          "nb_courses": 12,
+          "nb_victoires": 2,
+          "nb_places": 8,
+          "cote": 4.8,
+          "cote_tendance": "",
+          "cote_reference": 7.9,
+          "arrivee": 14
         }
       ],
-      "terrain": "PSF",
+      "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
       "penetrometre": "",
-      "cordeCourse": "CORDE_DROITE"
+      "cordeCourse": "CORDE_DROITE",
+      "arrivee_definitive": true
     },
     {
       "nom": "PRIX DE LA MAISON DU PIGEON BLANC",
-      "horaire": "14h30",
+      "horaire": "14h41",
       "numero": "2",
       "type": "Plat",
       "distance": "2500m",
@@ -323,187 +381,11 @@
           "equipement(s)": "",
           "nb_courses": 11,
           "nb_victoires": 1,
-          "nb_places": 5
-        },
-        {
-          "n°": "2",
-          "cheval": "MURANO H.PU. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: RECORDER et MILANAISE (MARIGNAN)",
-          "corde": "(Corde:11)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-2.png",
-          "propriétaire": "G.PAILLUSSON",
-          "entraineur": "B.LEGROS (S)",
-          "éleveurs": "S.C.E.A. ECURIE PLESSIS",
-          "jockey": "J.LACROIX",
-          "poids": "59.5 kg",
-          "gains": "9211100",
-          "musique": "2p9p0p0p0p0p5p5p1p3p",
-          "valeur": "59.5",
-          "equipement(s)": "",
-          "nb_courses": 70,
-          "nb_victoires": 6,
-          "nb_places": 26
-        },
-        {
-          "n°": "3",
-          "cheval": "JOHNNY DRIVE H.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: JOHNNY BARNES et FIRST DRIVE (STREET CRY)",
-          "corde": "(Corde:05)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-3.png",
-          "propriétaire": "M.DREAN",
-          "entraineur": "M.DREAN",
-          "éleveurs": "MR MATHIEU DAGUZAN-GARROS",
-          "jockey": "M.VELON",
-          "poids": "59 kg",
-          "gains": "2226700",
-          "musique": "7p9p0p0p5p5p9p6p6p0p",
-          "valeur": "59.0",
-          "equipement(s)": "",
-          "nb_courses": 21,
-          "nb_victoires": 2,
-          "nb_places": 11
-        },
-        {
-          "n°": "4",
-          "cheval": "BROMUS H.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: BORN TO SEA et DARMERA (DABIRSIM)",
-          "corde": "(Corde:10)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-4.png",
-          "propriétaire": "MME ML.VAN DEDEM/JC.PEUSET",
-          "entraineur": "M.BLANCPAIN (S)",
-          "éleveurs": "MR PIERRE JOYAUX",
-          "jockey": "R.THOMAS",
-          "poids": "59 kg",
-          "gains": "847800",
-          "musique": "6p7p9p3p4p3p7p8p0p8p",
-          "valeur": "59.0",
-          "equipement(s)": "",
-          "nb_courses": 13,
-          "nb_victoires": 0,
-          "nb_places": 7
-        },
-        {
-          "n°": "5",
-          "cheval": "MIA FAST F.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: ECTOT et VALKYRIES (LE HAVRE)",
-          "corde": "(Corde:12)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-5.png",
-          "propriétaire": "T.CATTAN",
-          "entraineur": "M.BLANCPAIN (S)",
-          "éleveurs": "MR DANIEL COLE",
-          "jockey": "S.PASQUIER",
-          "poids": "59 kg",
-          "gains": "1195700",
-          "musique": "0p0p8p6p3p8p0p5p9p8p",
-          "valeur": "59.0",
-          "equipement(s)": "",
-          "nb_courses": 25,
-          "nb_victoires": 0,
-          "nb_places": 14
-        },
-        {
-          "n°": "6",
-          "cheval": "SAINT PHONIE F.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: MOTIVATOR et TRADIGRAPHIE (MR SIDNEY)",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-6.png",
-          "propriétaire": "MME S.JAFFRELOT-BEDON",
-          "entraineur": "MME S.JAFFRELOT-BEDON",
-          "éleveurs": "MR THOMAS BEDON",
-          "jockey": "L.ROUSSEL",
-          "poids": "59 kg",
-          "gains": "526100",
-          "musique": "7p2p8p3p7p7p0p0p",
-          "valeur": "59.0",
-          "equipement(s)": "",
-          "nb_courses": 8,
-          "nb_victoires": 0,
-          "nb_places": 4
-        },
-        {
-          "n°": "7",
-          "cheval": "MORNING FIVE H.PU. 9 a.",
-          "cheval_url": "",
-          "père_mère": "Par: FRENCH FIFTEEN et MISS FIVE (DUBAWI)",
-          "corde": "(Corde:09)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-7.png",
-          "propriétaire": "GER .LECOMTE",
-          "entraineur": "GER .LECOMTE",
-          "éleveurs": "HARAS DU LOGIS SAINT GERMAIN",
-          "jockey": "H.LEBOUC",
-          "poids": "59 kg",
-          "gains": "6125300",
-          "musique": "7p7p9p5p5p3p5p(25)7p7p",
-          "valeur": "59.0",
-          "equipement(s)": "A",
-          "nb_courses": 44,
-          "nb_victoires": 4,
-          "nb_places": 27
-        },
-        {
-          "n°": "8",
-          "cheval": "SIXTINE BAAL M.PU. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: PANIS et SPRING BALLAD (SLEEPING CAR)",
-          "corde": "(Corde:14)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-8.png",
-          "propriétaire": "MME K.RICHARD",
-          "entraineur": "T.RICHARD (S)",
-          "éleveurs": "MR ALAIN CHOPARD",
-          "jockey": "Y.ROUSSET",
-          "poids": "58.5 kg",
-          "gains": "995700",
-          "musique": "4p9p(25)9p0p8p4p(24)4p8p",
-          "valeur": "58.5",
-          "equipement(s)": "",
-          "nb_courses": 23,
-          "nb_victoires": 0,
-          "nb_places": 8
-        },
-        {
-          "n°": "9",
-          "cheval": "DREAM IN NORMANDY H.PU. 10 a.",
-          "cheval_url": "",
-          "père_mère": "Par: OASIS DREAM et ANA LUNA (DREAM WELL)",
-          "corde": "(Corde:02)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-9.png",
-          "propriétaire": "LR.KAMBRUN-HERVE",
-          "entraineur": "CH.PLISSON (S)",
-          "éleveurs": "ECURIE LA VALLEE MARTIGNY EARL",
-          "jockey": "P.REMOUE",
-          "poids": "57.5 kg",
-          "gains": "12289500",
-          "musique": "0p4p6p0p0p1p2p4p2p3p",
-          "valeur": "57.5",
-          "equipement(s)": "",
-          "nb_courses": 89,
-          "nb_victoires": 10,
-          "nb_places": 29
-        },
-        {
-          "n°": "10",
-          "cheval": "ISTOUTIE F.PU. 7 a.",
-          "cheval_url": "",
-          "père_mère": "Par: WHITECLIFFSOFDOVER et SECOND LIFE (HIGH YIELD)",
-          "corde": "(Corde:13)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-10.png",
-          "propriétaire": "O.LE QUERE",
-          "entraineur": "O.LE QUERE",
-          "éleveurs": "MR OLIVIER LE QUERE",
-          "jockey": "F.VERON",
-          "poids": "57 kg",
-          "gains": "788300",
-          "musique": "4p(23)5p3p6p0p2p(22)3p6p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 10,
-          "nb_victoires": 0,
-          "nb_places": 6
+          "nb_places": 5,
+          "cote": 3.1,
+          "cote_tendance": "",
+          "cote_reference": 3.3,
+          "arrivee": 1
         },
         {
           "n°": "11",
@@ -523,47 +405,107 @@
           "equipement(s)": "",
           "nb_courses": 145,
           "nb_victoires": 5,
-          "nb_places": 68
+          "nb_places": 68,
+          "cote": 5.1,
+          "cote_tendance": "",
+          "cote_reference": 7.9,
+          "arrivee": 2
         },
         {
-          "n°": "12",
-          "cheval": "ECLAIR DE VATI H.PU. 8 a.",
+          "n°": "2",
+          "cheval": "MURANO H.PU. 6 a.",
           "cheval_url": "",
-          "père_mère": "Par: GEMIX et LOUNA DE VATI (SINNDAR)",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-12.png",
-          "propriétaire": "ECURIE J. KONJOVIC",
-          "entraineur": "T.POCHE",
-          "éleveurs": "MR GUY AMSALEG",
-          "jockey": "C.GROSBOIS",
-          "poids": "56 kg",
-          "gains": "4833000",
-          "musique": "3p0p5p3p5p9p7p4p6p7p",
-          "valeur": "56.0",
-          "equipement(s)": "A",
-          "nb_courses": 57,
-          "nb_victoires": 2,
-          "nb_places": 28
-        },
-        {
-          "n°": "13",
-          "cheval": "JOHNNY JANE H.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: VAN BEETHOVEN et IN LOVE KELTY (GREEN TUNE)",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-13.png",
-          "propriétaire": "T.POCHE",
-          "entraineur": "T.POCHE",
-          "éleveurs": "MR SAMUEL BLANCHARD",
-          "jockey": "S.JUST",
-          "poids": "56 kg",
-          "gains": "1651600",
-          "musique": "4p0p8pAh0p0p0p0p4p7p",
-          "valeur": "56.0",
+          "père_mère": "Par: RECORDER et MILANAISE (MARIGNAN)",
+          "corde": "(Corde:11)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-2.png",
+          "propriétaire": "G.PAILLUSSON",
+          "entraineur": "B.LEGROS (S)",
+          "éleveurs": "S.C.E.A. ECURIE PLESSIS",
+          "jockey": "J.LACROIX",
+          "poids": "59.5 kg",
+          "gains": "9211100",
+          "musique": "2p9p0p0p0p0p5p5p1p3p",
+          "valeur": "59.5",
           "equipement(s)": "",
-          "nb_courses": 27,
+          "nb_courses": 70,
+          "nb_victoires": 6,
+          "nb_places": 26,
+          "cote": 20.0,
+          "cote_tendance": "",
+          "cote_reference": 18.0,
+          "arrivee": 3
+        },
+        {
+          "n°": "4",
+          "cheval": "BROMUS H.PU. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: BORN TO SEA et DARMERA (DABIRSIM)",
+          "corde": "(Corde:10)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-4.png",
+          "propriétaire": "MME ML.VAN DEDEM/JC.PEUSET",
+          "entraineur": "M.BLANCPAIN (S)",
+          "éleveurs": "MR PIERRE JOYAUX",
+          "jockey": "R.THOMAS",
+          "poids": "59 kg",
+          "gains": "847800",
+          "musique": "6p7p9p3p4p3p7p8p0p8p",
+          "valeur": "59.0",
+          "equipement(s)": "",
+          "nb_courses": 13,
           "nb_victoires": 0,
-          "nb_places": 12
+          "nb_places": 7,
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 18.0,
+          "arrivee": 4
+        },
+        {
+          "n°": "7",
+          "cheval": "MORNING FIVE H.PU. 9 a.",
+          "cheval_url": "",
+          "père_mère": "Par: FRENCH FIFTEEN et MISS FIVE (DUBAWI)",
+          "corde": "(Corde:09)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-7.png",
+          "propriétaire": "GER .LECOMTE",
+          "entraineur": "GER .LECOMTE",
+          "éleveurs": "HARAS DU LOGIS SAINT GERMAIN",
+          "jockey": "H.LEBOUC",
+          "poids": "59 kg",
+          "gains": "6125300",
+          "musique": "7p7p9p5p5p3p5p(25)7p7p",
+          "valeur": "59.0",
+          "equipement(s)": "A",
+          "nb_courses": 44,
+          "nb_victoires": 4,
+          "nb_places": 27,
+          "cote": 43.0,
+          "cote_tendance": "",
+          "cote_reference": 26.0,
+          "arrivee": 5
+        },
+        {
+          "n°": "10",
+          "cheval": "ISTOUTIE F.PU. 7 a.",
+          "cheval_url": "",
+          "père_mère": "Par: WHITECLIFFSOFDOVER et SECOND LIFE (HIGH YIELD)",
+          "corde": "(Corde:13)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-10.png",
+          "propriétaire": "O.LE QUERE",
+          "entraineur": "O.LE QUERE",
+          "éleveurs": "MR OLIVIER LE QUERE",
+          "jockey": "F.VERON",
+          "poids": "57 kg",
+          "gains": "788300",
+          "musique": "4p(23)5p3p6p0p2p(22)3p6p",
+          "valeur": "57.0",
+          "equipement(s)": "",
+          "nb_courses": 10,
+          "nb_victoires": 0,
+          "nb_places": 6,
+          "cote": 14.0,
+          "cote_tendance": "",
+          "cote_reference": 45.0,
+          "arrivee": 6
         },
         {
           "n°": "14",
@@ -583,81 +525,195 @@
           "equipement(s)": "",
           "nb_courses": 101,
           "nb_victoires": 8,
-          "nb_places": 46
+          "nb_places": 46,
+          "cote": 54.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0,
+          "arrivee": 7
+        },
+        {
+          "n°": "5",
+          "cheval": "MIA FAST F.PU. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: ECTOT et VALKYRIES (LE HAVRE)",
+          "corde": "(Corde:12)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-5.png",
+          "propriétaire": "T.CATTAN",
+          "entraineur": "M.BLANCPAIN (S)",
+          "éleveurs": "MR DANIEL COLE",
+          "jockey": "S.PASQUIER",
+          "poids": "59 kg",
+          "gains": "1195700",
+          "musique": "0p0p8p6p3p8p0p5p9p8p",
+          "valeur": "59.0",
+          "equipement(s)": "",
+          "nb_courses": 25,
+          "nb_victoires": 0,
+          "nb_places": 14,
+          "cote": 19.0,
+          "cote_tendance": "",
+          "cote_reference": 12.0,
+          "arrivee": 8
+        },
+        {
+          "n°": "12",
+          "cheval": "ECLAIR DE VATI H.PU. 8 a.",
+          "cheval_url": "",
+          "père_mère": "Par: GEMIX et LOUNA DE VATI (SINNDAR)",
+          "corde": "(Corde:03)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-12.png",
+          "propriétaire": "ECURIE J. KONJOVIC",
+          "entraineur": "T.POCHE",
+          "éleveurs": "MR GUY AMSALEG",
+          "jockey": "C.GROSBOIS",
+          "poids": "56 kg",
+          "gains": "4833000",
+          "musique": "3p0p5p3p5p9p7p4p6p7p",
+          "valeur": "56.0",
+          "equipement(s)": "A",
+          "nb_courses": 57,
+          "nb_victoires": 2,
+          "nb_places": 28,
+          "cote": 7.3,
+          "cote_tendance": "",
+          "cote_reference": 10.0,
+          "arrivee": 9
+        },
+        {
+          "n°": "9",
+          "cheval": "DREAM IN NORMANDY H.PU. 10 a.",
+          "cheval_url": "",
+          "père_mère": "Par: OASIS DREAM et ANA LUNA (DREAM WELL)",
+          "corde": "(Corde:02)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-9.png",
+          "propriétaire": "LR.KAMBRUN-HERVE",
+          "entraineur": "CH.PLISSON (S)",
+          "éleveurs": "ECURIE LA VALLEE MARTIGNY EARL",
+          "jockey": "P.REMOUE",
+          "poids": "57.5 kg",
+          "gains": "12289500",
+          "musique": "0p4p6p0p0p1p2p4p2p3p",
+          "valeur": "57.5",
+          "equipement(s)": "",
+          "nb_courses": 89,
+          "nb_victoires": 10,
+          "nb_places": 29,
+          "cote": 37.0,
+          "cote_tendance": "",
+          "cote_reference": 18.0,
+          "arrivee": 10
+        },
+        {
+          "n°": "6",
+          "cheval": "SAINT PHONIE F.PU. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: MOTIVATOR et TRADIGRAPHIE (MR SIDNEY)",
+          "corde": "(Corde:01)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-6.png",
+          "propriétaire": "MME S.JAFFRELOT-BEDON",
+          "entraineur": "MME S.JAFFRELOT-BEDON",
+          "éleveurs": "MR THOMAS BEDON",
+          "jockey": "L.ROUSSEL",
+          "poids": "59 kg",
+          "gains": "526100",
+          "musique": "7p2p8p3p7p7p0p0p",
+          "valeur": "59.0",
+          "equipement(s)": "",
+          "nb_courses": 8,
+          "nb_victoires": 0,
+          "nb_places": 4,
+          "cote": 37.0,
+          "cote_tendance": "",
+          "cote_reference": 27.0,
+          "arrivee": 11
+        },
+        {
+          "n°": "13",
+          "cheval": "JOHNNY JANE H.PU. 4 a.",
+          "cheval_url": "",
+          "père_mère": "Par: VAN BEETHOVEN et IN LOVE KELTY (GREEN TUNE)",
+          "corde": "(Corde:04)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-13.png",
+          "propriétaire": "T.POCHE",
+          "entraineur": "T.POCHE",
+          "éleveurs": "MR SAMUEL BLANCHARD",
+          "jockey": "S.JUST",
+          "poids": "56 kg",
+          "gains": "1651600",
+          "musique": "4p0p8pAh0p0p0p0p4p7p",
+          "valeur": "56.0",
+          "equipement(s)": "",
+          "nb_courses": 27,
+          "nb_victoires": 0,
+          "nb_places": 12,
+          "cote": 30.0,
+          "cote_tendance": "",
+          "cote_reference": 19.0,
+          "arrivee": 12
+        },
+        {
+          "n°": "3",
+          "cheval": "JOHNNY DRIVE H.PU. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: JOHNNY BARNES et FIRST DRIVE (STREET CRY)",
+          "corde": "(Corde:05)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-3.png",
+          "propriétaire": "M.DREAN",
+          "entraineur": "M.DREAN",
+          "éleveurs": "MR MATHIEU DAGUZAN-GARROS",
+          "jockey": "M.VELON",
+          "poids": "59 kg",
+          "gains": "2226700",
+          "musique": "7p9p0p0p5p5p9p6p6p0p",
+          "valeur": "59.0",
+          "equipement(s)": "",
+          "nb_courses": 21,
+          "nb_victoires": 2,
+          "nb_places": 11,
+          "cote": 35.0,
+          "cote_tendance": "",
+          "cote_reference": 18.0,
+          "arrivee": 13
+        },
+        {
+          "n°": "8",
+          "cheval": "SIXTINE BAAL M.PU. 6 a.",
+          "cheval_url": "",
+          "père_mère": "Par: PANIS et SPRING BALLAD (SLEEPING CAR)",
+          "corde": "(Corde:14)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/2/20261221-DEA-2-8.png",
+          "propriétaire": "MME K.RICHARD",
+          "entraineur": "T.RICHARD (S)",
+          "éleveurs": "MR ALAIN CHOPARD",
+          "jockey": "Y.ROUSSET",
+          "poids": "58.5 kg",
+          "gains": "995700",
+          "musique": "4p9p(25)9p0p8p4p(24)4p8p",
+          "valeur": "58.5",
+          "equipement(s)": "",
+          "nb_courses": 23,
+          "nb_victoires": 0,
+          "nb_places": 8,
+          "cote": 9.2,
+          "cote_tendance": "",
+          "cote_reference": 10.0,
+          "arrivee": 14
         }
       ],
-      "terrain": "PSF",
+      "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
       "penetrometre": "",
-      "cordeCourse": "CORDE_DROITE"
+      "cordeCourse": "CORDE_DROITE",
+      "arrivee_definitive": true
     },
     {
       "nom": "PRIX DE LA MAISON DU POT DE CUIVRE",
-      "horaire": "15h05",
+      "horaire": "15h13",
       "numero": "3",
       "type": "Plat",
       "distance": "2500m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "NICK BOUTIQUE H.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: TORONADO et PERFECT CHARM (CHARM SPIRIT)",
-          "corde": "(Corde:07)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-1.png",
-          "propriétaire": "M.GUARNIERI",
-          "entraineur": "M.GUARNIERI",
-          "éleveurs": "MR MAURIZIO GUARNIERI",
-          "jockey": "M.VELON",
-          "poids": "60 kg",
-          "gains": "4652900",
-          "musique": "2p6p9p0p3p2p2p0p6p0p",
-          "valeur": "60.0",
-          "equipement(s)": "",
-          "nb_courses": 30,
-          "nb_victoires": 2,
-          "nb_places": 15
-        },
-        {
-          "n°": "2",
-          "cheval": "ZAKARIIA M.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: AWTAAD et SOVANA (DESERT KING)",
-          "corde": "(Corde:09)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-2.png",
-          "propriétaire": "M.ELDUBEBA",
-          "entraineur": "G.MOSSE (S)",
-          "éleveurs": "CORDUFF STUD",
-          "jockey": "A.SCAGLIA",
-          "poids": "60 kg",
-          "gains": "600500",
-          "musique": "0p5p9p4p4p6p8p0p4p",
-          "valeur": "60.0",
-          "equipement(s)": "",
-          "nb_courses": 10,
-          "nb_victoires": 0,
-          "nb_places": 6
-        },
-        {
-          "n°": "3",
-          "cheval": "STORM STAR F.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: STORM THE STARS et SHINY STAR (VISION D'ETAT)",
-          "corde": "(Corde:14)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-3.png",
-          "propriétaire": "D.GLEIZE",
-          "entraineur": "D.GLEIZE",
-          "éleveurs": "MR GILBERT NIHOTTE",
-          "jockey": "C.GROSBOIS",
-          "poids": "60 kg",
-          "gains": "3182800",
-          "musique": "7p3p5p8p0p5p0p9hJh",
-          "valeur": "60.0",
-          "equipement(s)": "A",
-          "nb_courses": 18,
-          "nb_victoires": 1,
-          "nb_places": 13
-        },
         {
           "n°": "4",
           "cheval": "ADVENTURA F.PU. 3 a.",
@@ -676,7 +732,11 @@
           "equipement(s)": "",
           "nb_courses": 19,
           "nb_victoires": 0,
-          "nb_places": 12
+          "nb_places": 12,
+          "cote": 8.5,
+          "cote_tendance": "",
+          "cote_reference": 10.0,
+          "arrivee": 1
         },
         {
           "n°": "5",
@@ -696,47 +756,35 @@
           "equipement(s)": "",
           "nb_courses": 12,
           "nb_victoires": 1,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 23.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0,
+          "arrivee": 2
         },
         {
-          "n°": "6",
-          "cheval": "PRINCESS KARA F.PU. 6 a.",
+          "n°": "1",
+          "cheval": "NICK BOUTIQUE H.PU. 4 a.",
           "cheval_url": "",
-          "père_mère": "Par: AGENT SECRET et SOLKARA (SOLON)",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-6.png",
-          "propriétaire": "JC.DATCHI/C.COHEN/EC.MOISE OHANA",
-          "entraineur": "T.POCHE",
-          "éleveurs": "MR JEAN-CLAUDE DATCHI",
-          "jockey": "H.LEBOUC",
-          "poids": "58 kg",
-          "gains": "4746400",
-          "musique": "4p0p6p5p8p5p1p7p8p0p",
-          "valeur": "58.0",
+          "père_mère": "Par: TORONADO et PERFECT CHARM (CHARM SPIRIT)",
+          "corde": "(Corde:07)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-1.png",
+          "propriétaire": "M.GUARNIERI",
+          "entraineur": "M.GUARNIERI",
+          "éleveurs": "MR MAURIZIO GUARNIERI",
+          "jockey": "M.VELON",
+          "poids": "60 kg",
+          "gains": "4652900",
+          "musique": "2p6p9p0p3p2p2p0p6p0p",
+          "valeur": "60.0",
           "equipement(s)": "",
-          "nb_courses": 34,
-          "nb_victoires": 3,
-          "nb_places": 14
-        },
-        {
-          "n°": "7",
-          "cheval": "CHERRY PIE F.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: DOCTOR DINO et COIFFURE (KING'S BEST)",
-          "corde": "(Corde:08)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-7.png",
-          "propriétaire": "PR.SPILLER",
-          "entraineur": "E.LIBAUD (S)",
-          "éleveurs": "MR PETER-ROBERT SPILLER",
-          "jockey": "A.MADAMET",
-          "poids": "57.5 kg",
-          "gains": "768800",
-          "musique": "3p5p8p2p0p7p0p5p",
-          "valeur": "57.5",
-          "equipement(s)": "A",
-          "nb_courses": 8,
-          "nb_victoires": 0,
-          "nb_places": 5
+          "nb_courses": 30,
+          "nb_victoires": 2,
+          "nb_places": 15,
+          "cote": 3.3,
+          "cote_tendance": "",
+          "cote_reference": 2.7,
+          "arrivee": 3
         },
         {
           "n°": "8",
@@ -756,87 +804,35 @@
           "equipement(s)": "",
           "nb_courses": 30,
           "nb_victoires": 1,
-          "nb_places": 17
+          "nb_places": 17,
+          "cote": 11.0,
+          "cote_tendance": "",
+          "cote_reference": 20.0,
+          "arrivee": 4
         },
         {
-          "n°": "9",
-          "cheval": "JOLIEPIERRE F.PU. 7 a.",
+          "n°": "3",
+          "cheval": "STORM STAR F.PU. 4 a.",
           "cheval_url": "",
-          "père_mère": "Par: BATHYRHON et SET ET MATCH (BARATHEA)",
-          "corde": "(Corde:13)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-9.png",
-          "propriétaire": "MME C.PRECY-BARONI",
-          "entraineur": "A.BARON",
-          "éleveurs": "MME CHRISTINE PRECY-BARONI",
-          "jockey": "A.BARON",
-          "poids": "57 kg",
-          "gains": "5217700",
-          "musique": "0p0p7p7p1p7p0p(25)0p7p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 34,
-          "nb_victoires": 4,
-          "nb_places": 16
-        },
-        {
-          "n°": "10",
-          "cheval": "COCO LIGHT H.PU. 8 a.",
-          "cheval_url": "",
-          "père_mère": "Par: ELASOS et SEA LIGHT (PROTEKTOR)",
-          "corde": "(Corde:02)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-10.png",
-          "propriétaire": "G.COLLARD",
-          "entraineur": "A.KAHN (S)",
-          "éleveurs": "MR GERALD COLLARD",
-          "jockey": "M.FLEURY",
-          "poids": "56.5 kg",
-          "gains": "5081000",
-          "musique": "3p1p2p3p8p2p2p5p0p2p",
-          "valeur": "56.5",
-          "equipement(s)": "",
-          "nb_courses": 54,
-          "nb_victoires": 4,
-          "nb_places": 17
-        },
-        {
-          "n°": "11",
-          "cheval": "PALAZZO H.PU. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: WAR FRONT et POLLARA (CAMELOT)",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-11.png",
-          "propriétaire": "J.VIOLET",
-          "entraineur": "FX.BELVISI",
-          "éleveurs": "ECURIE DES MONCEAUX",
-          "jockey": "J.CLAUDIC",
-          "poids": "55.5 kg",
-          "gains": "6009400",
-          "musique": "0p5p3p7p5p0p9p0p3p0p",
-          "valeur": "55.5",
-          "equipement(s)": "",
-          "nb_courses": 41,
+          "père_mère": "Par: STORM THE STARS et SHINY STAR (VISION D'ETAT)",
+          "corde": "(Corde:14)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-3.png",
+          "propriétaire": "D.GLEIZE",
+          "entraineur": "D.GLEIZE",
+          "éleveurs": "MR GILBERT NIHOTTE",
+          "jockey": "C.GROSBOIS",
+          "poids": "60 kg",
+          "gains": "3182800",
+          "musique": "7p3p5p8p0p5p0p9hJh",
+          "valeur": "60.0",
+          "equipement(s)": "A",
+          "nb_courses": 18,
           "nb_victoires": 1,
-          "nb_places": 21
-        },
-        {
-          "n°": "12",
-          "cheval": "ALREADY QUEEN F.PU. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: MAGICIAN et ALREADY FAMOUS (SLICKLY)",
-          "corde": "(Corde:05)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-12.png",
-          "propriétaire": "M.LOTOUT",
-          "entraineur": "A.LOTOUT",
-          "éleveurs": "MR MICHEL LOTOUT",
-          "jockey": "G.MEURY",
-          "poids": "55 kg",
-          "gains": "3521800",
-          "musique": "7p4p5p4p7p5p4p8p5p7p",
-          "valeur": "55.0",
-          "equipement(s)": "",
-          "nb_courses": 31,
-          "nb_victoires": 2,
-          "nb_places": 19
+          "nb_places": 13,
+          "cote": 16.0,
+          "cote_tendance": "",
+          "cote_reference": 22.0,
+          "arrivee": 5
         },
         {
           "n°": "13",
@@ -856,7 +852,131 @@
           "equipement(s)": "",
           "nb_courses": 70,
           "nb_victoires": 2,
-          "nb_places": 48
+          "nb_places": 48,
+          "cote": 15.0,
+          "cote_tendance": "",
+          "cote_reference": 15.0,
+          "arrivee": 6
+        },
+        {
+          "n°": "12",
+          "cheval": "ALREADY QUEEN F.PU. 5 a.",
+          "cheval_url": "",
+          "père_mère": "Par: MAGICIAN et ALREADY FAMOUS (SLICKLY)",
+          "corde": "(Corde:05)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-12.png",
+          "propriétaire": "M.LOTOUT",
+          "entraineur": "A.LOTOUT",
+          "éleveurs": "MR MICHEL LOTOUT",
+          "jockey": "G.MEURY",
+          "poids": "55 kg",
+          "gains": "3521800",
+          "musique": "7p4p5p4p7p5p4p8p5p7p",
+          "valeur": "55.0",
+          "equipement(s)": "",
+          "nb_courses": 31,
+          "nb_victoires": 2,
+          "nb_places": 19,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 44.0,
+          "arrivee": 7
+        },
+        {
+          "n°": "11",
+          "cheval": "PALAZZO H.PU. 5 a.",
+          "cheval_url": "",
+          "père_mère": "Par: WAR FRONT et POLLARA (CAMELOT)",
+          "corde": "(Corde:03)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-11.png",
+          "propriétaire": "J.VIOLET",
+          "entraineur": "FX.BELVISI",
+          "éleveurs": "ECURIE DES MONCEAUX",
+          "jockey": "J.CLAUDIC",
+          "poids": "55.5 kg",
+          "gains": "6009400",
+          "musique": "0p5p3p7p5p0p9p0p3p0p",
+          "valeur": "55.5",
+          "equipement(s)": "",
+          "nb_courses": 41,
+          "nb_victoires": 1,
+          "nb_places": 21,
+          "cote": 25.0,
+          "cote_tendance": "",
+          "cote_reference": 32.0,
+          "arrivee": 8
+        },
+        {
+          "n°": "10",
+          "cheval": "COCO LIGHT H.PU. 8 a.",
+          "cheval_url": "",
+          "père_mère": "Par: ELASOS et SEA LIGHT (PROTEKTOR)",
+          "corde": "(Corde:02)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-10.png",
+          "propriétaire": "G.COLLARD",
+          "entraineur": "A.KAHN (S)",
+          "éleveurs": "MR GERALD COLLARD",
+          "jockey": "M.FLEURY",
+          "poids": "56.5 kg",
+          "gains": "5081000",
+          "musique": "3p1p2p3p8p2p2p5p0p2p",
+          "valeur": "56.5",
+          "equipement(s)": "",
+          "nb_courses": 54,
+          "nb_victoires": 4,
+          "nb_places": 17,
+          "cote": 7.7,
+          "cote_tendance": "",
+          "cote_reference": 6.3,
+          "arrivee": 9
+        },
+        {
+          "n°": "6",
+          "cheval": "PRINCESS KARA F.PU. 6 a.",
+          "cheval_url": "",
+          "père_mère": "Par: AGENT SECRET et SOLKARA (SOLON)",
+          "corde": "(Corde:01)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-6.png",
+          "propriétaire": "JC.DATCHI/C.COHEN/EC.MOISE OHANA",
+          "entraineur": "T.POCHE",
+          "éleveurs": "MR JEAN-CLAUDE DATCHI",
+          "jockey": "H.LEBOUC",
+          "poids": "58 kg",
+          "gains": "4746400",
+          "musique": "4p0p6p5p8p5p1p7p8p0p",
+          "valeur": "58.0",
+          "equipement(s)": "",
+          "nb_courses": 34,
+          "nb_victoires": 3,
+          "nb_places": 14,
+          "cote": 24.0,
+          "cote_tendance": "",
+          "cote_reference": 11.0,
+          "arrivee": 10
+        },
+        {
+          "n°": "7",
+          "cheval": "CHERRY PIE F.PU. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: DOCTOR DINO et COIFFURE (KING'S BEST)",
+          "corde": "(Corde:08)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-7.png",
+          "propriétaire": "PR.SPILLER",
+          "entraineur": "E.LIBAUD (S)",
+          "éleveurs": "MR PETER-ROBERT SPILLER",
+          "jockey": "A.MADAMET",
+          "poids": "57.5 kg",
+          "gains": "768800",
+          "musique": "3p5p8p2p0p7p0p5p",
+          "valeur": "57.5",
+          "equipement(s)": "A",
+          "nb_courses": 8,
+          "nb_victoires": 0,
+          "nb_places": 5,
+          "cote": 6.9,
+          "cote_tendance": "",
+          "cote_reference": 7.1,
+          "arrivee": 11
         },
         {
           "n°": "14",
@@ -876,16 +996,70 @@
           "equipement(s)": "",
           "nb_courses": 7,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 134.0,
+          "cote_tendance": "",
+          "cote_reference": 70.0,
+          "arrivee": 12
+        },
+        {
+          "n°": "9",
+          "cheval": "JOLIEPIERRE F.PU. 7 a.",
+          "cheval_url": "",
+          "père_mère": "Par: BATHYRHON et SET ET MATCH (BARATHEA)",
+          "corde": "(Corde:13)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-9.png",
+          "propriétaire": "MME C.PRECY-BARONI",
+          "entraineur": "A.BARON",
+          "éleveurs": "MME CHRISTINE PRECY-BARONI",
+          "jockey": "A.BARON",
+          "poids": "57 kg",
+          "gains": "5217700",
+          "musique": "0p0p7p7p1p7p0p(25)0p7p",
+          "valeur": "57.0",
+          "equipement(s)": "",
+          "nb_courses": 34,
+          "nb_victoires": 4,
+          "nb_places": 16,
+          "cote": 131.0,
+          "cote_tendance": "",
+          "cote_reference": 81.0,
+          "arrivee": 13
+        },
+        {
+          "n°": "2",
+          "cheval": "ZAKARIIA M.PU. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: AWTAAD et SOVANA (DESERT KING)",
+          "corde": "(Corde:09)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/3/20261221-DEA-3-2.png",
+          "propriétaire": "M.ELDUBEBA",
+          "entraineur": "G.MOSSE (S)",
+          "éleveurs": "CORDUFF STUD",
+          "jockey": "A.SCAGLIA",
+          "poids": "60 kg",
+          "gains": "600500",
+          "musique": "0p5p9p4p4p6p8p0p4p",
+          "valeur": "60.0",
+          "equipement(s)": "",
+          "nb_courses": 10,
+          "nb_victoires": 0,
+          "nb_places": 6,
+          "cote": 71.0,
+          "cote_tendance": "",
+          "cote_reference": 73.0,
+          "arrivee": 14
         }
       ],
-      "terrain": "PSF",
+      "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
       "penetrometre": "",
-      "cordeCourse": "CORDE_DROITE"
+      "cordeCourse": "CORDE_DROITE",
+      "arrivee_definitive": true
     },
     {
       "nom": "PRIX DE LA MAISON DE LA TRUIE QUI FILE",
-      "horaire": "15h40",
+      "horaire": "15h45",
       "numero": "4",
       "type": "Plat",
       "distance": "2500m",
@@ -909,7 +1083,10 @@
           "equipement(s)": "A",
           "nb_courses": 10,
           "nb_victoires": 1,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 6.9,
+          "cote_tendance": "",
+          "cote_reference": 6.0
         },
         {
           "n°": "2",
@@ -929,7 +1106,10 @@
           "equipement(s)": "",
           "nb_courses": 45,
           "nb_victoires": 6,
-          "nb_places": 26
+          "nb_places": 26,
+          "cote": 5.1,
+          "cote_tendance": "",
+          "cote_reference": 5.9
         },
         {
           "n°": "3",
@@ -949,7 +1129,10 @@
           "equipement(s)": "",
           "nb_courses": 41,
           "nb_victoires": 6,
-          "nb_places": 22
+          "nb_places": 22,
+          "cote": 9.1,
+          "cote_tendance": "",
+          "cote_reference": 12.0
         },
         {
           "n°": "4",
@@ -969,7 +1152,10 @@
           "equipement(s)": "",
           "nb_courses": 32,
           "nb_victoires": 5,
-          "nb_places": 16
+          "nb_places": 16,
+          "cote": 7.3,
+          "cote_tendance": "",
+          "cote_reference": 6.0
         },
         {
           "n°": "5",
@@ -989,27 +1175,10 @@
           "equipement(s)": "A",
           "nb_courses": 26,
           "nb_victoires": 3,
-          "nb_places": 16
-        },
-        {
-          "n°": "6",
-          "cheval": "MAYAMAR H.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: ECTOT et NEKHBET (ZANZIBARI)",
-          "corde": "(Corde:05)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/4/20261221-DEA-4-6.png",
-          "propriétaire": "MME C.PHILIPPART",
-          "entraineur": "FX.BELVISI",
-          "éleveurs": "MME CATHERINE PHILIPPART",
-          "jockey": "C.LECOEUVRE",
-          "poids": "59 kg",
-          "gains": "3548800",
-          "musique": "6p5p1p2p4p6p0p5p7p7p",
-          "valeur": "59.0",
-          "equipement(s)": "",
-          "nb_courses": 23,
-          "nb_victoires": 2,
-          "nb_places": 14
+          "nb_places": 16,
+          "cote": 16.0,
+          "cote_tendance": "",
+          "cote_reference": 18.0
         },
         {
           "n°": "7",
@@ -1029,7 +1198,10 @@
           "equipement(s)": "A",
           "nb_courses": 50,
           "nb_victoires": 6,
-          "nb_places": 19
+          "nb_places": 19,
+          "cote": 16.0,
+          "cote_tendance": "",
+          "cote_reference": 18.0
         },
         {
           "n°": "8",
@@ -1049,7 +1221,10 @@
           "equipement(s)": "",
           "nb_courses": 3,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 19.0,
+          "cote_tendance": "",
+          "cote_reference": 21.0
         },
         {
           "n°": "9",
@@ -1069,7 +1244,10 @@
           "equipement(s)": "",
           "nb_courses": 22,
           "nb_victoires": 2,
-          "nb_places": 11
+          "nb_places": 11,
+          "cote": 25.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0
         },
         {
           "n°": "10",
@@ -1089,7 +1267,10 @@
           "equipement(s)": "",
           "nb_courses": 61,
           "nb_victoires": 13,
-          "nb_places": 29
+          "nb_places": 29,
+          "cote": 31.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0
         },
         {
           "n°": "11",
@@ -1109,7 +1290,10 @@
           "equipement(s)": "",
           "nb_courses": 8,
           "nb_victoires": 1,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 25.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0
         },
         {
           "n°": "12",
@@ -1129,7 +1313,10 @@
           "equipement(s)": "A",
           "nb_courses": 22,
           "nb_victoires": 2,
-          "nb_places": 14
+          "nb_places": 14,
+          "cote": 8.0,
+          "cote_tendance": "",
+          "cote_reference": 7.3
         },
         {
           "n°": "13",
@@ -1149,7 +1336,10 @@
           "equipement(s)": "",
           "nb_courses": 35,
           "nb_victoires": 4,
-          "nb_places": 18
+          "nb_places": 18,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 18.0
         },
         {
           "n°": "14",
@@ -1169,7 +1359,10 @@
           "equipement(s)": "",
           "nb_courses": 48,
           "nb_victoires": 5,
-          "nb_places": 23
+          "nb_places": 23,
+          "cote": 29.0,
+          "cote_tendance": "",
+          "cote_reference": 21.0
         },
         {
           "n°": "15",
@@ -1189,10 +1382,14 @@
           "equipement(s)": "",
           "nb_courses": 12,
           "nb_victoires": 0,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 37.0,
+          "cote_tendance": "",
+          "cote_reference": 26.0
         }
       ],
-      "terrain": "PSF",
+      "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
       "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     },
@@ -1222,7 +1419,10 @@
           "equipement(s)": "",
           "nb_courses": 30,
           "nb_victoires": 5,
-          "nb_places": 15
+          "nb_places": 15,
+          "cote": 21.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0
         },
         {
           "n°": "2",
@@ -1242,7 +1442,10 @@
           "equipement(s)": "",
           "nb_courses": 25,
           "nb_victoires": 3,
-          "nb_places": 14
+          "nb_places": 14,
+          "cote": 17.0,
+          "cote_tendance": "",
+          "cote_reference": 10.0
         },
         {
           "n°": "3",
@@ -1262,7 +1465,10 @@
           "equipement(s)": "",
           "nb_courses": 17,
           "nb_victoires": 2,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 9.7,
+          "cote_tendance": "",
+          "cote_reference": 9.5
         },
         {
           "n°": "4",
@@ -1282,7 +1488,10 @@
           "equipement(s)": "",
           "nb_courses": 18,
           "nb_victoires": 2,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 39.0
         },
         {
           "n°": "5",
@@ -1302,7 +1511,10 @@
           "equipement(s)": "A",
           "nb_courses": 8,
           "nb_victoires": 1,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 28.0,
+          "cote_tendance": "",
+          "cote_reference": 31.0
         },
         {
           "n°": "6",
@@ -1322,7 +1534,10 @@
           "equipement(s)": "",
           "nb_courses": 40,
           "nb_victoires": 5,
-          "nb_places": 11
+          "nb_places": 11,
+          "cote": 22.0,
+          "cote_tendance": "",
+          "cote_reference": 20.0
         },
         {
           "n°": "7",
@@ -1342,7 +1557,10 @@
           "equipement(s)": "",
           "nb_courses": 12,
           "nb_victoires": 1,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 26.0,
+          "cote_tendance": "",
+          "cote_reference": 36.0
         },
         {
           "n°": "8",
@@ -1362,7 +1580,10 @@
           "equipement(s)": "",
           "nb_courses": 3,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 91.0,
+          "cote_tendance": "",
+          "cote_reference": 95.0
         },
         {
           "n°": "9",
@@ -1382,7 +1603,10 @@
           "equipement(s)": "",
           "nb_courses": 12,
           "nb_victoires": 2,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 24.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0
         },
         {
           "n°": "10",
@@ -1402,7 +1626,10 @@
           "equipement(s)": "",
           "nb_courses": 17,
           "nb_victoires": 1,
-          "nb_places": 14
+          "nb_places": 14,
+          "cote": 10.0,
+          "cote_tendance": "",
+          "cote_reference": 11.0
         },
         {
           "n°": "11",
@@ -1422,7 +1649,10 @@
           "equipement(s)": "",
           "nb_courses": 19,
           "nb_victoires": 2,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 5.5,
+          "cote_tendance": "",
+          "cote_reference": 6.3
         },
         {
           "n°": "12",
@@ -1442,7 +1672,10 @@
           "equipement(s)": "",
           "nb_courses": 20,
           "nb_victoires": 3,
-          "nb_places": 11
+          "nb_places": 11,
+          "cote": 4.8,
+          "cote_tendance": "",
+          "cote_reference": 4.0
         },
         {
           "n°": "13",
@@ -1462,7 +1695,10 @@
           "equipement(s)": "",
           "nb_courses": 27,
           "nb_victoires": 5,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 9.5,
+          "cote_tendance": "",
+          "cote_reference": 8.2
         },
         {
           "n°": "14",
@@ -1482,7 +1718,10 @@
           "equipement(s)": "",
           "nb_courses": 36,
           "nb_victoires": 5,
-          "nb_places": 14
+          "nb_places": 14,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 19.0
         },
         {
           "n°": "15",
@@ -1502,10 +1741,14 @@
           "equipement(s)": "",
           "nb_courses": 15,
           "nb_victoires": 2,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 24.0,
+          "cote_tendance": "",
+          "cote_reference": 21.0
         }
       ],
-      "terrain": "PSF",
+      "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
       "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     },
@@ -1535,7 +1778,10 @@
           "equipement(s)": "A",
           "nb_courses": 24,
           "nb_victoires": 4,
-          "nb_places": 13
+          "nb_places": 13,
+          "cote": 3.5,
+          "cote_tendance": "",
+          "cote_reference": 3.2
         },
         {
           "n°": "2",
@@ -1555,7 +1801,10 @@
           "equipement(s)": "",
           "nb_courses": 18,
           "nb_victoires": 3,
-          "nb_places": 10
+          "nb_places": 10,
+          "cote": 41.0,
+          "cote_tendance": "",
+          "cote_reference": 31.0
         },
         {
           "n°": "3",
@@ -1575,7 +1824,10 @@
           "equipement(s)": "",
           "nb_courses": 14,
           "nb_victoires": 2,
-          "nb_places": 10
+          "nb_places": 10,
+          "cote": 24.0,
+          "cote_tendance": "",
+          "cote_reference": 25.0
         },
         {
           "n°": "4",
@@ -1595,7 +1847,10 @@
           "equipement(s)": "",
           "nb_courses": 20,
           "nb_victoires": 3,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 38.0,
+          "cote_tendance": "",
+          "cote_reference": 32.0
         },
         {
           "n°": "5",
@@ -1615,7 +1870,10 @@
           "equipement(s)": "",
           "nb_courses": 35,
           "nb_victoires": 6,
-          "nb_places": 15
+          "nb_places": 15,
+          "cote": 6.8,
+          "cote_tendance": "",
+          "cote_reference": 6.5
         },
         {
           "n°": "6",
@@ -1635,7 +1893,10 @@
           "equipement(s)": "",
           "nb_courses": 32,
           "nb_victoires": 3,
-          "nb_places": 25
+          "nb_places": 25,
+          "cote": 6.0,
+          "cote_tendance": "",
+          "cote_reference": 6.9
         },
         {
           "n°": "7",
@@ -1655,7 +1916,10 @@
           "equipement(s)": "",
           "nb_courses": 59,
           "nb_victoires": 11,
-          "nb_places": 28
+          "nb_places": 28,
+          "cote": 22.0,
+          "cote_tendance": "",
+          "cote_reference": 39.0
         },
         {
           "n°": "8",
@@ -1675,7 +1939,10 @@
           "equipement(s)": "",
           "nb_courses": 13,
           "nb_victoires": 2,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 43.0,
+          "cote_tendance": "",
+          "cote_reference": 55.0
         },
         {
           "n°": "9",
@@ -1695,7 +1962,10 @@
           "equipement(s)": "A",
           "nb_courses": 21,
           "nb_victoires": 2,
-          "nb_places": 15
+          "nb_places": 15,
+          "cote": 32.0,
+          "cote_tendance": "",
+          "cote_reference": 31.0
         },
         {
           "n°": "10",
@@ -1715,7 +1985,10 @@
           "equipement(s)": "",
           "nb_courses": 5,
           "nb_victoires": 0,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 198.0,
+          "cote_tendance": "",
+          "cote_reference": 111.0
         },
         {
           "n°": "11",
@@ -1735,7 +2008,10 @@
           "equipement(s)": "",
           "nb_courses": 10,
           "nb_victoires": 2,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 16.0,
+          "cote_tendance": "",
+          "cote_reference": 11.0
         },
         {
           "n°": "12",
@@ -1755,7 +2031,10 @@
           "equipement(s)": "",
           "nb_courses": 18,
           "nb_victoires": 1,
-          "nb_places": 11
+          "nb_places": 11,
+          "cote": 28.0,
+          "cote_tendance": "",
+          "cote_reference": 25.0
         },
         {
           "n°": "13",
@@ -1775,7 +2054,10 @@
           "equipement(s)": "",
           "nb_courses": 33,
           "nb_victoires": 6,
-          "nb_places": 12
+          "nb_places": 12,
+          "cote": 9.7,
+          "cote_tendance": "",
+          "cote_reference": 10.0
         },
         {
           "n°": "14",
@@ -1795,7 +2077,10 @@
           "equipement(s)": "A",
           "nb_courses": 49,
           "nb_victoires": 5,
-          "nb_places": 28
+          "nb_places": 28,
+          "cote": 19.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0
         },
         {
           "n°": "15",
@@ -1815,10 +2100,14 @@
           "equipement(s)": "",
           "nb_courses": 22,
           "nb_victoires": 2,
-          "nb_places": 13
+          "nb_places": 13,
+          "cote": 10.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0
         }
       ],
-      "terrain": "PSF",
+      "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
       "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     },
@@ -1848,7 +2137,10 @@
           "equipement(s)": "",
           "nb_courses": 7,
           "nb_victoires": 2,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 1.8,
+          "cote_tendance": "",
+          "cote_reference": 1.8
         },
         {
           "n°": "2",
@@ -1868,7 +2160,10 @@
           "equipement(s)": "",
           "nb_courses": 1,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 78.0,
+          "cote_tendance": "",
+          "cote_reference": 62.0
         },
         {
           "n°": "3",
@@ -1888,7 +2183,10 @@
           "equipement(s)": "",
           "nb_courses": 12,
           "nb_victoires": 0,
-          "nb_places": 10
+          "nb_places": 10,
+          "cote": 8.4,
+          "cote_tendance": "",
+          "cote_reference": 7.7
         },
         {
           "n°": "4",
@@ -1908,7 +2206,10 @@
           "equipement(s)": "",
           "nb_courses": 3,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 9.8,
+          "cote_tendance": "",
+          "cote_reference": 16.0
         },
         {
           "n°": "5",
@@ -1928,7 +2229,10 @@
           "equipement(s)": "",
           "nb_courses": 8,
           "nb_victoires": 0,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 24.0,
+          "cote_tendance": "",
+          "cote_reference": 35.0
         },
         {
           "n°": "6",
@@ -1948,27 +2252,10 @@
           "equipement(s)": "",
           "nb_courses": 6,
           "nb_victoires": 0,
-          "nb_places": 4
-        },
-        {
-          "n°": "7",
-          "cheval": "WOODY MAN M.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: WOODED et DIVA STAR (SIYOUNI)",
-          "corde": "(Corde:09)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/7/20261221-DEA-7-7.png",
-          "propriétaire": "SD.BAPTISTA PEREIRA",
-          "entraineur": "D.DA COSTA PEDROSA",
-          "éleveurs": "S.C.E.A. LA MOISSANDIERE",
-          "jockey": "D.SANTIAGO",
-          "poids": "56 kg",
-          "gains": "31500",
-          "musique": "8p7p9p",
-          "valeur": "56.0",
-          "equipement(s)": "",
-          "nb_courses": 3,
-          "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 4,
+          "cote": 8.8,
+          "cote_tendance": "",
+          "cote_reference": 15.0
         },
         {
           "n°": "8",
@@ -1988,7 +2275,10 @@
           "equipement(s)": "",
           "nb_courses": 4,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 9.5,
+          "cote_tendance": "",
+          "cote_reference": 5.6
         },
         {
           "n°": "9",
@@ -2008,7 +2298,10 @@
           "equipement(s)": "",
           "nb_courses": 9,
           "nb_victoires": 0,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 69.0,
+          "cote_tendance": "",
+          "cote_reference": 82.0
         },
         {
           "n°": "10",
@@ -2028,7 +2321,10 @@
           "equipement(s)": "",
           "nb_courses": 5,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 20.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0
         },
         {
           "n°": "11",
@@ -2048,7 +2344,10 @@
           "equipement(s)": "",
           "nb_courses": 8,
           "nb_victoires": 0,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 104.0,
+          "cote_tendance": "",
+          "cote_reference": 49.0
         },
         {
           "n°": "12",
@@ -2068,10 +2367,14 @@
           "equipement(s)": "",
           "nb_courses": 5,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 62.0,
+          "cote_tendance": "",
+          "cote_reference": 82.0
         }
       ],
-      "terrain": "PSF",
+      "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
       "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     },
@@ -2101,7 +2404,10 @@
           "equipement(s)": "",
           "nb_courses": 11,
           "nb_victoires": 4,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 7.3,
+          "cote_tendance": "",
+          "cote_reference": 5.1
         },
         {
           "n°": "2",
@@ -2121,7 +2427,10 @@
           "equipement(s)": "",
           "nb_courses": 13,
           "nb_victoires": 3,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 45.0,
+          "cote_tendance": "",
+          "cote_reference": 37.0
         },
         {
           "n°": "3",
@@ -2141,7 +2450,10 @@
           "equipement(s)": "",
           "nb_courses": 13,
           "nb_victoires": 2,
-          "nb_places": 9
+          "nb_places": 9,
+          "cote": 14.0,
+          "cote_tendance": "",
+          "cote_reference": 17.0
         },
         {
           "n°": "4",
@@ -2161,7 +2473,10 @@
           "equipement(s)": "",
           "nb_courses": 11,
           "nb_victoires": 1,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 14.0,
+          "cote_tendance": "",
+          "cote_reference": 15.0
         },
         {
           "n°": "5",
@@ -2181,7 +2496,10 @@
           "equipement(s)": "",
           "nb_courses": 7,
           "nb_victoires": 2,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 23.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0
         },
         {
           "n°": "6",
@@ -2201,27 +2519,10 @@
           "equipement(s)": "",
           "nb_courses": 12,
           "nb_victoires": 2,
-          "nb_places": 10
-        },
-        {
-          "n°": "7",
-          "cheval": "ALMA MATER F.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: ZELZAL et ANDIRA (ELUSIVE QUALITY)",
-          "corde": "(Corde:14)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/8/20261221-DEA-8-7.png",
-          "propriétaire": "BEAUMELLES RACING",
-          "entraineur": "G.MOSSE (S)",
-          "éleveurs": "PETRUS BREEDING INVESTMENTS LTD",
-          "jockey": "J.MOUTARD",
-          "poids": "56 kg",
-          "gains": "2573100",
-          "musique": "4p6p8p5p0p0p6p3p(25)1p",
-          "valeur": "56.0",
-          "equipement(s)": "",
-          "nb_courses": 12,
-          "nb_victoires": 1,
-          "nb_places": 6
+          "nb_places": 10,
+          "cote": 13.0,
+          "cote_tendance": "",
+          "cote_reference": 9.5
         },
         {
           "n°": "8",
@@ -2241,27 +2542,10 @@
           "equipement(s)": "",
           "nb_courses": 9,
           "nb_victoires": 1,
-          "nb_places": 8
-        },
-        {
-          "n°": "9",
-          "cheval": "BLACKCLOVER F.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: BATED BREATH et SUNDAZE (SHALAA)",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261221/DEA/8/20261221-DEA-8-9.png",
-          "propriétaire": "ECURIE GEORGINIO",
-          "entraineur": "X.BLANCHET (S)",
-          "éleveurs": "S.C.E.A. DES PRAIRIES",
-          "jockey": "P.BAZIRE",
-          "poids": "56 kg",
-          "gains": "4655000",
-          "musique": "2p9p7p1p1p0p5p4p(25)2p",
-          "valeur": "56.0",
-          "equipement(s)": "",
-          "nb_courses": 11,
-          "nb_victoires": 2,
-          "nb_places": 6
+          "nb_places": 8,
+          "cote": 8.2,
+          "cote_tendance": "",
+          "cote_reference": 10.0
         },
         {
           "n°": "10",
@@ -2281,7 +2565,10 @@
           "equipement(s)": "",
           "nb_courses": 6,
           "nb_victoires": 2,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 43.0,
+          "cote_tendance": "",
+          "cote_reference": 58.0
         },
         {
           "n°": "11",
@@ -2293,7 +2580,7 @@
           "propriétaire": "HIGHVIEW BLOODSTOCK LTD",
           "entraineur": "G.BOUGHEY",
           "éleveurs": "GODOLPHIN MANAGEMENT CIE LTD",
-          "jockey": "B.LOUGHNANE",
+          "jockey": "H. CROUCH",
           "poids": "56 kg",
           "gains": "2647500",
           "musique": "3p1p1p(25)2p3p2p",
@@ -2301,7 +2588,10 @@
           "equipement(s)": "",
           "nb_courses": 6,
           "nb_victoires": 2,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 7.7,
+          "cote_tendance": "",
+          "cote_reference": 7.8
         },
         {
           "n°": "12",
@@ -2321,7 +2611,10 @@
           "equipement(s)": "",
           "nb_courses": 10,
           "nb_victoires": 2,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 5.2,
+          "cote_tendance": "",
+          "cote_reference": 9.5
         },
         {
           "n°": "13",
@@ -2341,7 +2634,10 @@
           "equipement(s)": "",
           "nb_courses": 5,
           "nb_victoires": 2,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 14.0,
+          "cote_tendance": "",
+          "cote_reference": 10.0
         },
         {
           "n°": "14",
@@ -2361,7 +2657,10 @@
           "equipement(s)": "",
           "nb_courses": 9,
           "nb_victoires": 2,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 9.5,
+          "cote_tendance": "",
+          "cote_reference": 12.0
         },
         {
           "n°": "15",
@@ -2381,10 +2680,14 @@
           "equipement(s)": "",
           "nb_courses": 7,
           "nb_victoires": 2,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 13.0,
+          "cote_tendance": "",
+          "cote_reference": 11.0
         }
       ],
-      "terrain": "PSF",
+      "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
       "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     },
@@ -2414,7 +2717,10 @@
           "equipement(s)": "",
           "nb_courses": 15,
           "nb_victoires": 2,
-          "nb_places": 9
+          "nb_places": 9,
+          "cote": 13.0,
+          "cote_tendance": "",
+          "cote_reference": 9.0
         },
         {
           "n°": "2",
@@ -2434,7 +2740,10 @@
           "equipement(s)": "A",
           "nb_courses": 66,
           "nb_victoires": 10,
-          "nb_places": 25
+          "nb_places": 25,
+          "cote": 22.0,
+          "cote_tendance": "",
+          "cote_reference": 64.0
         },
         {
           "n°": "3",
@@ -2454,7 +2763,10 @@
           "equipement(s)": "",
           "nb_courses": 56,
           "nb_victoires": 6,
-          "nb_places": 30
+          "nb_places": 30,
+          "cote": 15.0,
+          "cote_tendance": "",
+          "cote_reference": 12.0
         },
         {
           "n°": "4",
@@ -2474,7 +2786,10 @@
           "equipement(s)": "",
           "nb_courses": 54,
           "nb_victoires": 9,
-          "nb_places": 15
+          "nb_places": 15,
+          "cote": 4.5,
+          "cote_tendance": "",
+          "cote_reference": 10.0
         },
         {
           "n°": "5",
@@ -2494,7 +2809,10 @@
           "equipement(s)": "",
           "nb_courses": 32,
           "nb_victoires": 4,
-          "nb_places": 15
+          "nb_places": 15,
+          "cote": 9.2,
+          "cote_tendance": "",
+          "cote_reference": 5.0
         },
         {
           "n°": "6",
@@ -2514,7 +2832,10 @@
           "equipement(s)": "",
           "nb_courses": 21,
           "nb_victoires": 5,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 52.0,
+          "cote_tendance": "",
+          "cote_reference": 324.0
         },
         {
           "n°": "7",
@@ -2534,7 +2855,10 @@
           "equipement(s)": "A",
           "nb_courses": 19,
           "nb_victoires": 0,
-          "nb_places": 11
+          "nb_places": 11,
+          "cote": 15.0,
+          "cote_tendance": "",
+          "cote_reference": 9.5
         },
         {
           "n°": "8",
@@ -2554,7 +2878,10 @@
           "equipement(s)": "",
           "nb_courses": 22,
           "nb_victoires": 3,
-          "nb_places": 12
+          "nb_places": 12,
+          "cote": 10.0,
+          "cote_tendance": "",
+          "cote_reference": 12.0
         },
         {
           "n°": "9",
@@ -2574,7 +2901,10 @@
           "equipement(s)": "",
           "nb_courses": 46,
           "nb_victoires": 5,
-          "nb_places": 18
+          "nb_places": 18,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 18.0
         },
         {
           "n°": "10",
@@ -2594,7 +2924,10 @@
           "equipement(s)": "A",
           "nb_courses": 12,
           "nb_victoires": 1,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 11.0,
+          "cote_tendance": "",
+          "cote_reference": 27.0
         },
         {
           "n°": "11",
@@ -2614,7 +2947,10 @@
           "equipement(s)": "",
           "nb_courses": 33,
           "nb_victoires": 5,
-          "nb_places": 17
+          "nb_places": 17,
+          "cote": 5.0,
+          "cote_tendance": "",
+          "cote_reference": 3.9
         },
         {
           "n°": "12",
@@ -2634,7 +2970,10 @@
           "equipement(s)": "A",
           "nb_courses": 45,
           "nb_victoires": 5,
-          "nb_places": 22
+          "nb_places": 22,
+          "cote": 29.0,
+          "cote_tendance": "",
+          "cote_reference": 32.0
         },
         {
           "n°": "13",
@@ -2654,10 +2993,14 @@
           "equipement(s)": "",
           "nb_courses": 58,
           "nb_victoires": 8,
-          "nb_places": 27
+          "nb_places": 27,
+          "cote": 19.0,
+          "cote_tendance": "",
+          "cote_reference": 14.0
         }
       ],
-      "terrain": "PSF",
+      "typePiste": "GAZON",
+      "terrain": "PSF STANDARD",
       "penetrometre": "",
       "cordeCourse": "CORDE_DROITE"
     }
