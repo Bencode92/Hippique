@@ -1,6 +1,6 @@
 # CAGNES/MER — 21/12/2026
 
-8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -113,22 +113,22 @@
 
 ### 6. PRIX DE RIMPLAS
 
-*19h27 · attelé · 2150 m · 12 partants · cotes de l'extraction*
+*19h27 · attelé · 2150 m · 12 partants · cotes à T−29:26*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 13 | ONE POWER | 2,5 | R. DERIEUX |
-| 6 | OLVERA BELLA | 6,6 | LEO ABRIVARD |
-| 5 | ONLY BUY FLAC | 6,7 | D. BROUWER |
-| 8 | OFFWEGO | 7,6 | G. TUGEND |
-| 9 | OBELLA DE MORTREE | 10 | A. MERIEL |
-| 12 | ONAMARIA | 24 | J.CH. SOREL |
-| 1 | ORNELA JOSSELYN | 27 | N. ENSCH |
-| 2 | OPTIMISTE MAJ | 31 | M. GRASSET |
-| 4 | OGIVE DAIRPET | 31 | N. PACHA |
-| 7 | ORNELLA ELEVEN | 36 | TH. BRIAND |
-| 3 | OMAGNIFICO DREAM | 47 | D. BEKAERT |
-| 11 | ONLYSTAR PAGERIE | 59 | B. MARIE |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 13 | ONE POWER | 2,8 | 2,5 | R. DERIEUX |
+| 5 | ONLY BUY FLAC | 5,6 | 6,7 | D. BROUWER |
+| 6 | OLVERA BELLA | 7,4 | 6,6 | LEO ABRIVARD |
+| 8 | OFFWEGO | 9,2 | 7,6 | G. TUGEND |
+| 9 | OBELLA DE MORTREE | 11 | 10 | A. MERIEL |
+| 4 | OGIVE DAIRPET | 17 | 31 | N. PACHA |
+| 1 | ORNELA JOSSELYN | 20 | 27 | N. ENSCH |
+| 12 | ONAMARIA | 20 | 24 | J.CH. SOREL |
+| 7 | ORNELLA ELEVEN | 22 | 36 | TH. BRIAND |
+| 2 | OPTIMISTE MAJ | 38 | 31 | M. GRASSET |
+| 3 | OMAGNIFICO DREAM | 38 | 47 | D. BEKAERT |
+| 11 | ONLYSTAR PAGERIE | 40 | 59 | B. MARIE |
 
 ### 7. PRIX DE MANDELIEU
 
