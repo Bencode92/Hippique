@@ -132,21 +132,21 @@
 
 ### 7. PRIX DE MANDELIEU
 
-*19h59 · monté · 2925 m · 11 partants · cotes à T−5:27*
+*19h59 · monté · 2925 m · 11 partants · cotes à T−2:47*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
 | 11 | KOALA | 2,1 | 2,5 | E. RAFFIN |
 | 2 | SAMMY BOY | 4,4 | 5 | ALEXANDRE BODIN |
-| 10 | LOTUS ZEN | 9,4 | 6,8 | Mme T. MATHIAS-MAISONNETTE |
+| 10 | LOTUS ZEN | 9,3 | 6,8 | Mme T. MATHIAS-MAISONNETTE |
 | 6 | KISS D'EREVAN | 10 | 14 | Q. SEGUIN |
-| 1 | NOBBY STILES BOKO | 17 | 9,2 | Mlle E. CALLIER |
-| 9 | LOUVE ANGEL | 17 | 11 | Mme N. ALEXANDRE |
-| 4 | JACK TEJY | 21 | 20 | ANDREA ROUSSEL |
-| 3 | GREENHILL'S DANCER | 24 | 31 | CH. BOUTEILLER |
-| 8 | HARIBELLE DANOVER | 52 | 87 | Mme M.K. DUVAL |
-| 7 | ICE SCOTT | 53 | 37 | R. THONNERIEUX |
-| 5 | SOUNDTRACK | 152 | 112 | Mme LAETITIA GOUT |
+| 1 | NOBBY STILES BOKO | 15 | 9,2 | Mlle E. CALLIER |
+| 9 | LOUVE ANGEL | 19 | 11 | Mme N. ALEXANDRE |
+| 3 | GREENHILL'S DANCER | 23 | 31 | CH. BOUTEILLER |
+| 4 | JACK TEJY | 23 | 20 | ANDREA ROUSSEL |
+| 8 | HARIBELLE DANOVER | 43 | 87 | Mme M.K. DUVAL |
+| 7 | ICE SCOTT | 64 | 37 | R. THONNERIEUX |
+| 5 | SOUNDTRACK | 133 | 112 | Mme LAETITIA GOUT |
 
 ### 8. PRIX DE LA VALLEE DE L'ESTERON
 
