@@ -113,22 +113,22 @@
 
 ### 6. PRIX DE RIMPLAS
 
-*19h27 · attelé · 2150 m · 12 partants · cotes à T−5:26*
+*19h27 · attelé · 2150 m · 12 partants · cotes à T−2:47*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 13 | ONE POWER | 2,6 | 2,5 | R. DERIEUX |
+| 13 | ONE POWER | 2,8 | 2,5 | R. DERIEUX |
 | 5 | ONLY BUY FLAC | 5 | 6,7 | D. BROUWER |
-| 6 | OLVERA BELLA | 5,7 | 6,6 | LEO ABRIVARD |
-| 8 | OFFWEGO | 8,4 | 7,6 | G. TUGEND |
-| 1 | ORNELA JOSSELYN | 20 | 27 | N. ENSCH |
-| 9 | OBELLA DE MORTREE | 20 | 10 | A. MERIEL |
-| 7 | ORNELLA ELEVEN | 21 | 36 | TH. BRIAND |
+| 6 | OLVERA BELLA | 5,6 | 6,6 | LEO ABRIVARD |
+| 8 | OFFWEGO | 6,9 | 7,6 | G. TUGEND |
+| 9 | OBELLA DE MORTREE | 19 | 10 | A. MERIEL |
+| 1 | ORNELA JOSSELYN | 21 | 27 | N. ENSCH |
+| 7 | ORNELLA ELEVEN | 22 | 36 | TH. BRIAND |
 | 4 | OGIVE DAIRPET | 26 | 31 | N. PACHA |
-| 11 | ONLYSTAR PAGERIE | 40 | 59 | B. MARIE |
-| 12 | ONAMARIA | 43 | 24 | J.CH. SOREL |
-| 3 | OMAGNIFICO DREAM | 44 | 47 | D. BEKAERT |
-| 2 | OPTIMISTE MAJ | 55 | 31 | M. GRASSET |
+| 12 | ONAMARIA | 39 | 24 | J.CH. SOREL |
+| 3 | OMAGNIFICO DREAM | 41 | 47 | D. BEKAERT |
+| 11 | ONLYSTAR PAGERIE | 43 | 59 | B. MARIE |
+| 2 | OPTIMISTE MAJ | 58 | 31 | M. GRASSET |
 
 ### 7. PRIX DE MANDELIEU
 
