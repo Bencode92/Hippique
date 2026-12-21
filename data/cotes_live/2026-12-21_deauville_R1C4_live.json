@@ -4,17 +4,17 @@
   "reunion": 1,
   "heure_depart": 1797864000000,
   "distance": 2500,
-  "scraped_at": "2026-12-21T15:19:20.809297+01:00",
-  "minutes_avant_depart": 21,
+  "scraped_at": "2026-12-21T15:24:00.035647+01:00",
+  "minutes_avant_depart": 16,
   "participants": [
     {
       "numPmu": 1,
       "nom": "FEELINGNUIT",
-      "cote_live": 6.6,
+      "cote_live": 6.7,
       "cote_reference": 6.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     },
     {
       "numPmu": 2,
@@ -23,16 +23,16 @@
       "cote_reference": 5.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     },
     {
       "numPmu": 3,
       "nom": "SPLENDINO",
-      "cote_live": 12.0,
+      "cote_live": 9.8,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     },
     {
       "numPmu": 4,
@@ -41,25 +41,25 @@
       "cote_reference": 6.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     },
     {
       "numPmu": 5,
       "nom": "LOLLIPOP DES PINS",
-      "cote_live": 16.0,
+      "cote_live": 14.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     },
     {
       "numPmu": 7,
       "nom": "NOUSDEUX",
-      "cote_live": 18.0,
+      "cote_live": 21.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     },
     {
       "numPmu": 8,
@@ -68,7 +68,7 @@
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     },
     {
       "numPmu": 9,
@@ -77,61 +77,61 @@
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     },
     {
       "numPmu": 10,
       "nom": "ALMACADO GREE",
-      "cote_live": 22.0,
+      "cote_live": 24.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     },
     {
       "numPmu": 11,
       "nom": "CANATIYANN",
-      "cote_live": 23.0,
+      "cote_live": 24.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     },
     {
       "numPmu": 12,
       "nom": "PAPILLE D'ARGENT",
-      "cote_live": 6.9,
+      "cote_live": 8.0,
       "cote_reference": 7.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     },
     {
       "numPmu": 13,
       "nom": "GREYMARA",
-      "cote_live": 18.0,
+      "cote_live": 17.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     },
     {
       "numPmu": 14,
       "nom": "MISTER POWER",
-      "cote_live": 24.0,
+      "cote_live": 22.0,
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     },
     {
       "numPmu": 15,
       "nom": "LADY ACHILLIA",
-      "cote_live": 27.0,
+      "cote_live": 32.0,
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797862740000
+      "timestamp_cote": 1797863026000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -194,6 +194,26 @@
         "13": 18.0,
         "14": 24.0,
         "15": 27.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-21T15:24:00.035647+01:00",
+      "minutes_avant_depart": 16.002909233333334,
+      "cotes": {
+        "1": 6.7,
+        "2": 6.2,
+        "3": 9.8,
+        "4": 5.2,
+        "5": 14.0,
+        "7": 21.0,
+        "8": 25.0,
+        "9": 25.0,
+        "10": 24.0,
+        "11": 24.0,
+        "12": 8.0,
+        "13": 17.0,
+        "14": 22.0,
+        "15": 32.0
       }
     }
   ]
