@@ -150,19 +150,19 @@
 
 ### 8. PRIX DE LA VALLEE DE L'ESTERON
 
-*20h31 · attelé · 2150 m · 12 partants · cotes à T−8:46*
+*20h31 · attelé · 2150 m · 12 partants · cotes à T−5:26*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 6 | KEROZEN | 2,3 | 3,1 | Mme V. BOUDIER-CORMY |
-| 5 | JIMMYZ | 4,7 | 7,9 | TH. CLAIRET |
-| 8 | JARNAC DE L'ITON | 8,5 | 8,3 | Mme M. ROUBAUD |
-| 12 | KADO DES MOLLES | 8,8 | 8,2 | Mlle B. GRIFT |
-| 11 | KANTISSIME WINNER | 14 | 20 | J. MOUCHARD |
-| 2 | JEWELKIM | 22 | 8,5 | Mlle S. BLANCHETIERE |
-| 1 | JACK FLAC | 23 | 8,5 | L. DE GROOTE |
-| 9 | JOLI CHARMEUR | 28 | 55 | L. GUELPA |
-| 3 | ICARE DE MONTFORT | 40 | 29 | J.PH. GRIMALDI |
-| 10 | KORALIE D'ISQUES | 40 | 20 | J. ARNAUD |
-| 4 | KING KONG SMILE | 44 | 23 | Mlle K. FRESNEAU |
-| 7 | KANSAS DE LA COUR | 109 | 63 | S. TRIOMPHE |
+| 6 | KEROZEN | 2,6 | 3,1 | Mme V. BOUDIER-CORMY |
+| 5 | JIMMYZ | 4,8 | 7,9 | TH. CLAIRET |
+| 12 | KADO DES MOLLES | 8,2 | 8,2 | Mlle B. GRIFT |
+| 8 | JARNAC DE L'ITON | 8,7 | 8,3 | Mme M. ROUBAUD |
+| 11 | KANTISSIME WINNER | 12 | 20 | J. MOUCHARD |
+| 1 | JACK FLAC | 16 | 8,5 | L. DE GROOTE |
+| 2 | JEWELKIM | 23 | 8,5 | Mlle S. BLANCHETIERE |
+| 9 | JOLI CHARMEUR | 30 | 55 | L. GUELPA |
+| 3 | ICARE DE MONTFORT | 39 | 29 | J.PH. GRIMALDI |
+| 10 | KORALIE D'ISQUES | 44 | 20 | J. ARNAUD |
+| 4 | KING KONG SMILE | 47 | 23 | Mlle K. FRESNEAU |
+| 7 | KANSAS DE LA COUR | 52 | 63 | S. TRIOMPHE |
