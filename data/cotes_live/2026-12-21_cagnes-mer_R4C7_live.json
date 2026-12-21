@@ -4,98 +4,98 @@
   "reunion": 4,
   "heure_depart": 1797879540000,
   "distance": 2925,
-  "scraped_at": "2026-12-21T19:56:13.089723+01:00",
-  "minutes_avant_depart": 3,
+  "scraped_at": "2026-12-21T19:58:53.578445+01:00",
+  "minutes_avant_depart": 0,
   "participants": [
     {
       "numPmu": 1,
       "nom": "NOBBY STILES BOKO",
-      "cote_live": 15.0,
+      "cote_live": 16.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797879359000
+      "timestamp_cote": 1797879527000
     },
     {
       "numPmu": 2,
       "nom": "SAMMY BOY (BEL)",
-      "cote_live": 4.4,
+      "cote_live": 3.9,
       "cote_reference": 5.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797879359000
+      "timestamp_cote": 1797879527000
     },
     {
       "numPmu": 3,
       "nom": "GREENHILL'S DANCER",
-      "cote_live": 23.0,
+      "cote_live": 27.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797879359000
+      "timestamp_cote": 1797879527000
     },
     {
       "numPmu": 4,
       "nom": "JACK TEJY",
-      "cote_live": 23.0,
+      "cote_live": 25.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797879359000
+      "timestamp_cote": 1797879527000
     },
     {
       "numPmu": 5,
       "nom": "SOUNDTRACK",
-      "cote_live": 133.0,
+      "cote_live": 166.0,
       "cote_reference": 117.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797879359000
+      "timestamp_cote": 1797879527000
     },
     {
       "numPmu": 6,
       "nom": "KISS D'EREVAN",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797879359000
+      "timestamp_cote": 1797879527000
     },
     {
       "numPmu": 7,
       "nom": "ICE SCOTT",
-      "cote_live": 64.0,
+      "cote_live": 57.0,
       "cote_reference": 33.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797879359000
+      "timestamp_cote": 1797879527000
     },
     {
       "numPmu": 8,
       "nom": "HARIBELLE DANOVER",
-      "cote_live": 43.0,
+      "cote_live": 61.0,
       "cote_reference": 54.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797879359000
+      "timestamp_cote": 1797879527000
     },
     {
       "numPmu": 9,
       "nom": "LOUVE ANGEL",
-      "cote_live": 19.0,
+      "cote_live": 21.0,
       "cote_reference": 8.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797879359000
+      "timestamp_cote": 1797879527000
     },
     {
       "numPmu": 10,
       "nom": "LOTUS ZEN",
-      "cote_live": 9.3,
+      "cote_live": 10.0,
       "cote_reference": 7.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797879359000
+      "timestamp_cote": 1797879527000
     },
     {
       "numPmu": 11,
@@ -104,7 +104,7 @@
       "cote_reference": 2.5,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797879359000
+      "timestamp_cote": 1797879527000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -293,6 +293,74 @@
         "8": 43.0,
         "9": 19.0,
         "10": 9.3,
+        "11": 2.1
+      }
+    },
+    {
+      "scraped_at": "2026-12-21T19:56:52.949635+01:00",
+      "minutes_avant_depart": 2.1181178166666665,
+      "cotes": {
+        "1": 16.0,
+        "2": 4.4,
+        "3": 23.0,
+        "4": 23.0,
+        "5": 133.0,
+        "6": 10.0,
+        "7": 66.0,
+        "8": 44.0,
+        "9": 19.0,
+        "10": 8.7,
+        "11": 2.2
+      }
+    },
+    {
+      "scraped_at": "2026-12-21T19:57:33.306729+01:00",
+      "minutes_avant_depart": 1.45144845,
+      "cotes": {
+        "1": 16.0,
+        "2": 4.2,
+        "3": 25.0,
+        "4": 21.0,
+        "5": 141.0,
+        "6": 9.8,
+        "7": 69.0,
+        "8": 47.0,
+        "9": 20.0,
+        "10": 8.5,
+        "11": 2.2
+      }
+    },
+    {
+      "scraped_at": "2026-12-21T19:58:12.994608+01:00",
+      "minutes_avant_depart": 0.78477995,
+      "cotes": {
+        "1": 17.0,
+        "2": 4.2,
+        "3": 25.0,
+        "4": 22.0,
+        "5": 145.0,
+        "6": 9.7,
+        "7": 71.0,
+        "8": 49.0,
+        "9": 20.0,
+        "10": 8.7,
+        "11": 2.2
+      }
+    },
+    {
+      "scraped_at": "2026-12-21T19:58:53.578445+01:00",
+      "minutes_avant_depart": 0.1101587,
+      "cotes": {
+        "1": 16.0,
+        "2": 3.9,
+        "3": 27.0,
+        "4": 25.0,
+        "5": 166.0,
+        "6": 11.0,
+        "7": 57.0,
+        "8": 61.0,
+        "9": 21.0,
+        "10": 10.0,
         "11": 2.1
       }
     }
