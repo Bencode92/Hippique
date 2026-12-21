@@ -2,7 +2,9 @@
 
 9 courses.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+**Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
+La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
+Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classements ci-dessus.
 
 ---
 
@@ -50,46 +52,46 @@
 
 ### 3. PRIX DE LA MAISON DU POT DE CUIVRE
 
-*15h05 · plat · 2500 m · 14 partants · cotes de l'extraction*
+*15h05 · plat · 2500 m · 14 partants · cotes à T−1:40*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 1 | NICK BOUTIQUE | – | M.VELON | 27/85/804/94 |
-| 2 | ZAKARIIA | – | A.SCAGLIA | 292/15/3335/57 |
-| 3 | STORM STAR | – | C.GROSBOIS | 26/719/2411/3554 |
-| 4 | ADVENTURA | – | L.BOISSEAU | 37/62/15/25 |
-| 5 | XTRAMOUR | – | A.LEMAITRE | 10/69/86/1879 |
-| 6 | PRINCESS KARA | – | H.LEBOUC | 22/116/1666/1891 |
-| 7 | CHERRY PIE | – | A.MADAMET | 12/63/1068/2083 |
-| 8 | CREEKATTEMPS | – | P.REMOUE | 35/217/703/1357 |
-| 9 | JOLIEPIERRE | – | A.BARON | 38/98/1113/1464 |
-| 10 | COCO LIGHT | – | M.FLEURY | 126/328/559/760 |
-| 11 | PALAZZO | – | J.CLAUDIC | 40/142/10/1852 |
-| 12 | ALREADY QUEEN | – | G.MEURY | 73/307/1259/3180 |
-| 13 | MY DARLING | – | D.SANTIAGO | 19/463/1990/1266 |
-| 14 | PEARL DE NUIT | – | F.VERON | 25/298/1077/– |
+| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|:--|--:|
+| 1 | NICK BOUTIQUE | 2,6 | 2,92 | -10,8 % | M.VELON | 27/85/804/94 |
+| 7 | CHERRY PIE | 6 | 6,69 | -10,4 % | A.MADAMET | 12/63/1068/2083 |
+| 10 | COCO LIGHT | 6,6 | 8,15 | -19,0 % | M.FLEURY | 126/328/559/760 |
+| 4 | ADVENTURA | 7,7 | 8,92 | -13,7 % | L.BOISSEAU | 37/62/15/25 |
+| 13 | MY DARLING | 16 | 21,59 | -25,9 % | D.SANTIAGO | 19/463/1990/1266 |
+| 6 | PRINCESS KARA | 20 | 26,28 | -23,9 % | H.LEBOUC | 22/116/1666/1891 |
+| 5 | XTRAMOUR | 22 | 30,45 | -27,8 % | A.LEMAITRE | 10/69/86/1879 |
+| 12 | ALREADY QUEEN | 27 | 34,52 | -21,8 % | G.MEURY | 73/307/1259/3180 |
+| 8 | CREEKATTEMPS | 31 | 36,75 | -15,6 % | P.REMOUE | 35/217/703/1357 |
+| 11 | PALAZZO | 31 | 43,36 | -28,5 % | J.CLAUDIC | 40/142/10/1852 |
+| 3 | STORM STAR | 49 | 69,92 | -29,9 % | C.GROSBOIS | 26/719/2411/3554 |
+| 2 | ZAKARIIA | 78 | 122,79 | -36,5 % | A.SCAGLIA | 292/15/3335/57 |
+| 9 | JOLIEPIERRE | 101 | 149,61 | -32,5 % | A.BARON | 38/98/1113/1464 |
+| 14 | PEARL DE NUIT | 135 | 214,14 | -37,0 % | F.VERON | 25/298/1077/– |
 
 ### 4. PRIX DE LA MAISON DE LA TRUIE QUI FILE
 
-*15h40 · plat · 2500 m · 15 partants · cotes de l'extraction*
+*15h40 · plat · 2500 m · 15 partants · cotes à T−29:20*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 1 | FEELINGNUIT | – | J.MOUTARD | 42/107/1077/115 |
-| 2 | LOFSONGUR ISLANDE | – | M.VELON | 27/28/73/1103 |
-| 3 | SPLENDINO | – | L.GALLO | 47/21/7/229 |
-| 4 | KING KARA | – | H.LEBOUC | 22/116/1666/1891 |
-| 5 | LOLLIPOP DES PINS | – | H.BOUTIN | 17/102/673/897 |
-| 6 | MAYAMAR | – | C.LECOEUVRE | 13/142/658/997 |
-| 7 | NOUSDEUX | – | L.PLOMMEE | 36/103/28/73 |
-| 8 | NAYIL | – | E.CRUBLET | 137/–/390/5087 |
-| 9 | OVER THE CLOUDS | – | A.BARON | 38/98/45/811 |
-| 10 | ALMACADO GREE | – | E.MUNTWYLER | 186/87/369/– |
-| 11 | CANATIYANN | – | L.ROUSSEL | 18/28/–/803 |
-| 12 | PAPILLE D'ARGENT | – | E.GAY LE BRETON | 383/170/–/1974 |
-| 13 | GREYMARA | – | F.LEFEBVRE | 46/28/4/1377 |
-| 14 | MISTER POWER | – | D.SANTIAGO | 19/428/437/1010 |
-| 15 | LADY ACHILLIA | – | C.BELMONT | 146/81/1082/211 |
+| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|:--|--:|
+| 2 | LOFSONGUR ISLANDE | 6 | 5,31 | **+13,0 %** | M.VELON | 27/28/73/1103 |
+| 4 | KING KARA | 6 | 5,96 | **+0,7 %** | H.LEBOUC | 22/116/1666/1891 |
+| 1 | FEELINGNUIT | 6,1 | 6,53 | -6,6 % | J.MOUTARD | 42/107/1077/115 |
+| 12 | PAPILLE D'ARGENT | 6,5 | 8,13 | -20,1 % | E.GAY LE BRETON | 383/170/–/1974 |
+| 3 | SPLENDINO | 12 | 13,72 | -12,6 % | L.GALLO | 47/21/7/229 |
+| 5 | LOLLIPOP DES PINS | 17 | 18,79 | -9,6 % | H.BOUTIN | 17/102/673/897 |
+| 13 | GREYMARA | 18 | 25,15 | -28,4 % | F.LEFEBVRE | 46/28/4/1377 |
+| 7 | NOUSDEUX | 19 | 25,14 | -24,4 % | L.PLOMMEE | 36/103/28/73 |
+| 8 | NAYIL | 22 | 33,20 | -33,7 % | E.CRUBLET | 137/–/390/5087 |
+| 14 | MISTER POWER | 22 | 27,73 | -20,7 % | D.SANTIAGO | 19/428/437/1010 |
+| 11 | CANATIYANN | 23 | 29,18 | -21,2 % | L.ROUSSEL | 18/28/–/803 |
+| 9 | OVER THE CLOUDS | 24 | 31,96 | -24,9 % | A.BARON | 38/98/45/811 |
+| 10 | ALMACADO GREE | 24 | 35,08 | -31,6 % | E.MUNTWYLER | 186/87/369/– |
+| 15 | LADY ACHILLIA | 26 | 35,02 | -25,7 % | C.BELMONT | 146/81/1082/211 |
+| 6 | MAYAMAR | – | – |  | C.LECOEUVRE | 13/142/658/997 |
 
 ### 5. PRIX DE LA MAISON DE L'ARTICHAUT
 
