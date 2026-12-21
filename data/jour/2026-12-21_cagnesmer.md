@@ -150,19 +150,19 @@
 
 ### 8. PRIX DE LA VALLEE DE L'ESTERON
 
-*20h31 · attelé · 2150 m · 12 partants · cotes à T−2:47*
+*20h31 · attelé · 2150 m · 12 partants · cotes à T−0:07*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 6 | KEROZEN | 2,7 | 3,1 | Mme V. BOUDIER-CORMY |
-| 5 | JIMMYZ | 4,8 | 7,9 | TH. CLAIRET |
-| 12 | KADO DES MOLLES | 7,5 | 8,2 | Mlle B. GRIFT |
-| 8 | JARNAC DE L'ITON | 9 | 8,3 | Mme M. ROUBAUD |
+| 6 | KEROZEN | 3 | 3,1 | Mme V. BOUDIER-CORMY |
+| 5 | JIMMYZ | 3,9 | 7,9 | TH. CLAIRET |
+| 12 | KADO DES MOLLES | 6,9 | 8,2 | Mlle B. GRIFT |
+| 8 | JARNAC DE L'ITON | 9,5 | 8,3 | Mme M. ROUBAUD |
 | 11 | KANTISSIME WINNER | 13 | 20 | J. MOUCHARD |
-| 1 | JACK FLAC | 16 | 8,5 | L. DE GROOTE |
-| 2 | JEWELKIM | 21 | 8,5 | Mlle S. BLANCHETIERE |
-| 3 | ICARE DE MONTFORT | 26 | 29 | J.PH. GRIMALDI |
-| 9 | JOLI CHARMEUR | 32 | 55 | L. GUELPA |
-| 10 | KORALIE D'ISQUES | 37 | 20 | J. ARNAUD |
-| 4 | KING KONG SMILE | 40 | 23 | Mlle K. FRESNEAU |
-| 7 | KANSAS DE LA COUR | 44 | 63 | S. TRIOMPHE |
+| 1 | JACK FLAC | 17 | 8,5 | L. DE GROOTE |
+| 2 | JEWELKIM | 22 | 8,5 | Mlle S. BLANCHETIERE |
+| 3 | ICARE DE MONTFORT | 31 | 29 | J.PH. GRIMALDI |
+| 9 | JOLI CHARMEUR | 40 | 55 | L. GUELPA |
+| 10 | KORALIE D'ISQUES | 42 | 20 | J. ARNAUD |
+| 4 | KING KONG SMILE | 43 | 23 | Mlle K. FRESNEAU |
+| 7 | KANSAS DE LA COUR | 45 | 63 | S. TRIOMPHE |
