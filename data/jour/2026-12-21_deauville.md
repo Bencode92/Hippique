@@ -52,24 +52,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX DE LA MAISON DU POT DE CUIVRE
 
-*15h05 · plat · 2500 m · 14 partants · cotes à T−1:40*
+*15h05 · plat · 2500 m · 14 partants · cotes à T−0:20*
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 1 | NICK BOUTIQUE | 2,6 | 2,92 | -10,8 % | M.VELON | 27/85/804/94 |
-| 7 | CHERRY PIE | 6 | 6,69 | -10,4 % | A.MADAMET | 12/63/1068/2083 |
-| 10 | COCO LIGHT | 6,6 | 8,15 | -19,0 % | M.FLEURY | 126/328/559/760 |
-| 4 | ADVENTURA | 7,7 | 8,92 | -13,7 % | L.BOISSEAU | 37/62/15/25 |
-| 13 | MY DARLING | 16 | 21,59 | -25,9 % | D.SANTIAGO | 19/463/1990/1266 |
-| 6 | PRINCESS KARA | 20 | 26,28 | -23,9 % | H.LEBOUC | 22/116/1666/1891 |
-| 5 | XTRAMOUR | 22 | 30,45 | -27,8 % | A.LEMAITRE | 10/69/86/1879 |
-| 12 | ALREADY QUEEN | 27 | 34,52 | -21,8 % | G.MEURY | 73/307/1259/3180 |
-| 8 | CREEKATTEMPS | 31 | 36,75 | -15,6 % | P.REMOUE | 35/217/703/1357 |
-| 11 | PALAZZO | 31 | 43,36 | -28,5 % | J.CLAUDIC | 40/142/10/1852 |
-| 3 | STORM STAR | 49 | 69,92 | -29,9 % | C.GROSBOIS | 26/719/2411/3554 |
-| 2 | ZAKARIIA | 78 | 122,79 | -36,5 % | A.SCAGLIA | 292/15/3335/57 |
-| 9 | JOLIEPIERRE | 101 | 149,61 | -32,5 % | A.BARON | 38/98/1113/1464 |
-| 14 | PEARL DE NUIT | 135 | 214,14 | -37,0 % | F.VERON | 25/298/1077/– |
+| 1 | NICK BOUTIQUE | 2,7 | 3,06 | -11,8 % | M.VELON | 27/85/804/94 |
+| 7 | CHERRY PIE | 5,8 | 6,54 | -11,3 % | A.MADAMET | 12/63/1068/2083 |
+| 10 | COCO LIGHT | 6,4 | 7,99 | -19,9 % | M.FLEURY | 126/328/559/760 |
+| 4 | ADVENTURA | 7,5 | 8,79 | -14,7 % | L.BOISSEAU | 37/62/15/25 |
+| 13 | MY DARLING | 14 | 18,75 | -25,3 % | D.SANTIAGO | 19/463/1990/1266 |
+| 6 | PRINCESS KARA | 19 | 25,15 | -24,5 % | H.LEBOUC | 22/116/1666/1891 |
+| 5 | XTRAMOUR | 22 | 30,93 | -28,9 % | A.LEMAITRE | 10/69/86/1879 |
+| 12 | ALREADY QUEEN | 24 | 30,65 | -21,7 % | G.MEURY | 73/307/1259/3180 |
+| 8 | CREEKATTEMPS | 30 | 35,96 | -16,6 % | P.REMOUE | 35/217/703/1357 |
+| 11 | PALAZZO | 31 | 44,03 | -29,6 % | J.CLAUDIC | 40/142/10/1852 |
+| 3 | STORM STAR | 47 | 67,81 | -30,7 % | C.GROSBOIS | 26/719/2411/3554 |
+| 2 | ZAKARIIA | 82 | 131,17 | -37,5 % | A.SCAGLIA | 292/15/3335/57 |
+| 9 | JOLIEPIERRE | 113 | 169,85 | -33,5 % | A.BARON | 38/98/1113/1464 |
+| 14 | PEARL DE NUIT | 147 | 235,88 | -37,7 % | F.VERON | 25/298/1077/– |
 
 ### 4. PRIX DE LA MAISON DE LA TRUIE QUI FILE
 
