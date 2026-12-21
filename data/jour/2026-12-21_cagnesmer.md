@@ -113,22 +113,22 @@
 
 ### 6. PRIX DE RIMPLAS
 
-*19h27 · attelé · 2150 m · 12 partants · cotes à T−12:07*
+*19h27 · attelé · 2150 m · 12 partants · cotes à T−8:06*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 13 | ONE POWER | 2,9 | 2,5 | R. DERIEUX |
-| 6 | OLVERA BELLA | 5 | 6,6 | LEO ABRIVARD |
-| 5 | ONLY BUY FLAC | 6,6 | 6,7 | D. BROUWER |
-| 8 | OFFWEGO | 7,9 | 7,6 | G. TUGEND |
-| 9 | OBELLA DE MORTREE | 17 | 10 | A. MERIEL |
-| 7 | ORNELLA ELEVEN | 19 | 36 | TH. BRIAND |
-| 1 | ORNELA JOSSELYN | 20 | 27 | N. ENSCH |
-| 4 | OGIVE DAIRPET | 24 | 31 | N. PACHA |
-| 12 | ONAMARIA | 27 | 24 | J.CH. SOREL |
-| 11 | ONLYSTAR PAGERIE | 34 | 59 | B. MARIE |
-| 3 | OMAGNIFICO DREAM | 35 | 47 | D. BEKAERT |
-| 2 | OPTIMISTE MAJ | 37 | 31 | M. GRASSET |
+| 13 | ONE POWER | 2,8 | 2,5 | R. DERIEUX |
+| 5 | ONLY BUY FLAC | 4,4 | 6,7 | D. BROUWER |
+| 6 | OLVERA BELLA | 6,2 | 6,6 | LEO ABRIVARD |
+| 8 | OFFWEGO | 8,1 | 7,6 | G. TUGEND |
+| 1 | ORNELA JOSSELYN | 19 | 27 | N. ENSCH |
+| 9 | OBELLA DE MORTREE | 19 | 10 | A. MERIEL |
+| 7 | ORNELLA ELEVEN | 22 | 36 | TH. BRIAND |
+| 4 | OGIVE DAIRPET | 25 | 31 | N. PACHA |
+| 12 | ONAMARIA | 35 | 24 | J.CH. SOREL |
+| 11 | ONLYSTAR PAGERIE | 38 | 59 | B. MARIE |
+| 3 | OMAGNIFICO DREAM | 43 | 47 | D. BEKAERT |
+| 2 | OPTIMISTE MAJ | 51 | 31 | M. GRASSET |
 
 ### 7. PRIX DE MANDELIEU
 
