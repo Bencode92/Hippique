@@ -4,26 +4,26 @@
   "reunion": 4,
   "heure_depart": 1797960000000,
   "distance": 1700,
-  "scraped_at": "2026-12-22T17:50:21.152720+01:00",
-  "minutes_avant_depart": 30,
+  "scraped_at": "2026-12-22T17:54:21.223477+01:00",
+  "minutes_avant_depart": 26,
   "participants": [
     {
       "numPmu": 1,
       "nom": "GRECIAN STAR",
-      "cote_live": 28.0,
+      "cote_live": 30.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     },
     {
       "numPmu": 2,
       "nom": "CICCIO BOY",
-      "cote_live": 7.1,
+      "cote_live": 8.2,
       "cote_reference": 7.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     },
     {
       "numPmu": 3,
@@ -32,52 +32,52 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     },
     {
       "numPmu": 4,
       "nom": "MY QUEEN",
-      "cote_live": 15.0,
+      "cote_live": 14.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     },
     {
       "numPmu": 5,
       "nom": "GREAT ART",
-      "cote_live": 10.0,
+      "cote_live": 9.1,
       "cote_reference": 9.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     },
     {
       "numPmu": 6,
       "nom": "NIPPE DE STAR",
-      "cote_live": 5.9,
+      "cote_live": 5.5,
       "cote_reference": 5.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     },
     {
       "numPmu": 7,
       "nom": "MYBOYFRIEND",
-      "cote_live": 33.0,
+      "cote_live": 27.0,
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     },
     {
       "numPmu": 8,
       "nom": "MARSIHO",
-      "cote_live": 12.0,
+      "cote_live": 13.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     },
     {
       "numPmu": 9,
@@ -86,34 +86,34 @@
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     },
     {
       "numPmu": 10,
       "nom": "MISS DAVIER",
-      "cote_live": 29.0,
+      "cote_live": 25.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     },
     {
       "numPmu": 11,
       "nom": "KIEVSKY",
-      "cote_live": 5.1,
+      "cote_live": 5.4,
       "cote_reference": 5.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     },
     {
       "numPmu": 12,
       "nom": "LAKES DANCER",
-      "cote_live": 35.0,
+      "cote_live": 28.0,
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     },
     {
       "numPmu": 13,
@@ -122,7 +122,7 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     },
     {
       "numPmu": 14,
@@ -131,7 +131,7 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797957951000
+      "timestamp_cote": 1797958449000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -152,6 +152,26 @@
         "10": 29.0,
         "11": 5.1,
         "12": 35.0,
+        "13": 16.0,
+        "14": 17.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-22T17:54:21.223477+01:00",
+      "minutes_avant_depart": 25.650468933333332,
+      "cotes": {
+        "1": 30.0,
+        "2": 8.2,
+        "3": 11.0,
+        "4": 14.0,
+        "5": 9.1,
+        "6": 5.5,
+        "7": 27.0,
+        "8": 13.0,
+        "9": 18.0,
+        "10": 25.0,
+        "11": 5.4,
+        "12": 28.0,
         "13": 16.0,
         "14": 17.0
       }
