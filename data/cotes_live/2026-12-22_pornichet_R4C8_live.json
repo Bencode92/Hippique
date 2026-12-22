@@ -4,89 +4,89 @@
   "reunion": 4,
   "heure_depart": 1797967860000,
   "distance": 2100,
-  "scraped_at": "2026-12-22T20:18:52.587829+01:00",
-  "minutes_avant_depart": 12,
+  "scraped_at": "2026-12-22T20:22:53.050125+01:00",
+  "minutes_avant_depart": 8,
   "participants": [
     {
       "numPmu": 1,
       "nom": "HUTTON",
-      "cote_live": 4.7,
+      "cote_live": 4.6,
       "cote_reference": 8.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967124000
+      "timestamp_cote": 1797967366000
     },
     {
       "numPmu": 2,
       "nom": "COEUR DE ROUME",
-      "cote_live": 6.4,
+      "cote_live": 7.6,
       "cote_reference": 9.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967124000
+      "timestamp_cote": 1797967366000
     },
     {
       "numPmu": 3,
       "nom": "CAZADERO",
-      "cote_live": 18.0,
+      "cote_live": 17.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967124000
+      "timestamp_cote": 1797967366000
     },
     {
       "numPmu": 4,
       "nom": "MY EDEN JAMES",
-      "cote_live": 13.0,
+      "cote_live": 10.0,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967124000
+      "timestamp_cote": 1797967366000
     },
     {
       "numPmu": 5,
       "nom": "SEE THE LIGHT",
-      "cote_live": 4.0,
+      "cote_live": 4.4,
       "cote_reference": 3.7,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797967124000
+      "timestamp_cote": 1797967366000
     },
     {
       "numPmu": 6,
       "nom": "LINTERPRETE",
-      "cote_live": 6.4,
+      "cote_live": 5.3,
       "cote_reference": 6.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967124000
+      "timestamp_cote": 1797967366000
     },
     {
       "numPmu": 7,
       "nom": "CANNELLO",
-      "cote_live": 18.0,
+      "cote_live": 17.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967124000
+      "timestamp_cote": 1797967366000
     },
     {
       "numPmu": 8,
       "nom": "BON ESPRIT",
-      "cote_live": 9.5,
+      "cote_live": 10.0,
       "cote_reference": 8.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967124000
+      "timestamp_cote": 1797967366000
     },
     {
       "numPmu": 9,
       "nom": "GRIS DE PERLES",
-      "cote_live": 12.0,
+      "cote_live": 13.0,
       "cote_reference": 7.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967124000
+      "timestamp_cote": 1797967366000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -164,6 +164,21 @@
         "7": 18.0,
         "8": 9.5,
         "9": 12.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-22T20:22:53.050125+01:00",
+      "minutes_avant_depart": 8.1281296,
+      "cotes": {
+        "1": 4.6,
+        "2": 7.6,
+        "3": 17.0,
+        "4": 10.0,
+        "5": 4.4,
+        "6": 5.3,
+        "7": 17.0,
+        "8": 10.0,
+        "9": 13.0
       }
     }
   ]
