@@ -1,6 +1,6 @@
 # PORNICHET — 22/12/2026
 
-8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -114,20 +114,20 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DES MARCHES DE NOEL
 
-*19h27 · plat · 1700 m · 10 partants · cotes de l'extraction*
+*19h27 · plat · 1700 m · 10 partants · cotes à T−29:27*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 10 | OBSCURE | 5,4 | 6,63 | -18,6 % | C.GROSBOIS | 26/31/1/2 |
-| 1 | GOLDEN RUN | 5,5 | 5,88 | -6,4 % | A.MADAMET | 12/82/177/21 |
-| 4 | LENDAS | 5,5 | 6,36 | -13,6 % | H.LEBOUC | 22/47/14/2601 |
-| 9 | KARLOVSKY | 6 | 7,49 | -19,9 % | A.MOLINS | 28/59/18/3312 |
-| 7 | RUN CLEAR | 10 | 13,65 | -26,8 % | M.MARQUETTE | 51/6/303/425 |
-| 3 | MAGIEL | 11 | 13,99 | -21,4 % | L.BOISSEAU | 37/92/21/2318 |
-| 5 | OZARK JAMES | 13 | 15,89 | -18,2 % | H.JOURNIAC | 41/204/576/1440 |
-| 2 | VALIANTUS | 16 | 21,18 | -24,5 % | E.VERHESTRAETEN | 50/13/3728/1466 |
-| 11 | FATHIYYA | 17 | 21,73 | -21,8 % | P.REMOUE | 35/43/260/1452 |
-| 8 | PEGSPACE FAL | 19 | 24,73 | -23,2 % | L.PLOMMEE | 36/298/31/35 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 4 | LENDAS | 5,4 | 5,5 | 6,92 | -21,9 % | H.LEBOUC | 22/47/14/2601 |
+| 9 | KARLOVSKY | 5,8 | 6 | 7,21 | -19,6 % | A.MOLINS | 28/59/18/3312 |
+| 1 | GOLDEN RUN | 5,9 | 5,5 | 6,37 | -7,3 % | A.MADAMET | 12/82/177/21 |
+| 10 | OBSCURE | 6,8 | 5,4 | 7,79 | -12,8 % | C.GROSBOIS | 26/31/1/2 |
+| 7 | RUN CLEAR | 10 | 10 | 13,67 | -26,9 % | M.MARQUETTE | 51/6/303/425 |
+| 2 | VALIANTUS | 11 | 16 | 14,29 | -23,0 % | E.VERHESTRAETEN | 50/13/3728/1466 |
+| 3 | MAGIEL | 12 | 11 | 15,52 | -22,7 % | L.BOISSEAU | 37/92/21/2318 |
+| 5 | OZARK JAMES | 12 | 13 | 14,49 | -17,2 % | H.JOURNIAC | 41/204/576/1440 |
+| 11 | FATHIYYA | 14 | 17 | 17,35 | -19,3 % | P.REMOUE | 35/43/260/1452 |
+| 8 | PEGSPACE FAL | 18 | 19 | 23,26 | -22,6 % | L.PLOMMEE | 36/298/31/35 |
 
 ### 7. PRIX DU SAPIN DE NOEL
 
