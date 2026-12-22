@@ -1,6 +1,6 @@
 # PORNICHET — 22/12/2026
 
-8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -31,24 +31,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 2. PRIX DE NOEL
 
-*17h07 · plat · 1700 m · 14 partants · cotes de l'extraction*
+*17h07 · plat · 1700 m · 14 partants · cotes à T−29:59*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 6 | LAGOA SANTA | 5,5 | 6,26 | -12,1 % | L.ROUSSEL | 18/149/982/1436 |
-| 1 | SANPEDRO | 5,8 | 6,61 | -12,3 % | J.CLAUDIC | 40/414/5/946 |
-| 7 | ATLANTA | 6,5 | 6,51 | -0,2 % | A.MADAMET | 12/409/238/2018 |
-| 5 | LADY PINK | 8,1 | 9,50 | -14,7 % | A.BARON | 38/303/69/1374 |
-| 13 | BLACK MAGIC WOMAN | 10 | 10,25 | -2,4 % | M.JUSTUM | 87/550/2221/1970 |
-| 11 | RECOLEROS | 14 | 17,74 | -21,1 % | Y.BARILLE | 81/116/13/124 |
-| 3 | ZAAHIR | 15 | 18,69 | -19,8 % | H.JOURNIAC | 41/349/64/604 |
-| 8 | BAHIA WARANA | 17 | 19,82 | -14,2 % | Y.ROUSSET | 56/442/19/1060 |
-| 10 | BOKRA FIL MISHMISH | 18 | 24,20 | -25,6 % | A.BERNARD | 95/614/266/2778 |
-| 14 | KARAWAN | 18 | 23,13 | -22,2 % | L.BOISSEAU | 37/413/37/2889 |
-| 9 | MADRAS | 19 | 23,50 | -19,1 % | C.GROSBOIS | 26/703/3229/3411 |
-| 4 | QUI EVIDAMENT QUI | 37 | 52,55 | -29,6 % | J.LACROIX | 97/271/237/313 |
-| 12 | THESIGER | 45 | 71,62 | -37,2 % | S.JUST | 153/614/37/2778 |
-| 2 | LEGENDE D OSVIN | 75 | 105,49 | -28,9 % | W.LEVESQUE | 88/296/3874/5085 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 6 | LAGOA SANTA | 4,9 | 5,5 | 5,51 | -11,1 % | L.ROUSSEL | 18/149/982/1436 |
+| 7 | ATLANTA | 5,4 | 6,5 | 5,32 | **+1,6 %** | A.MADAMET | 12/409/238/2018 |
+| 1 | SANPEDRO | 6,3 | 5,8 | 7,29 | -13,6 % | J.CLAUDIC | 40/414/5/946 |
+| 5 | LADY PINK | 9 | 8,1 | 10,77 | -16,4 % | A.BARON | 38/303/69/1374 |
+| 13 | BLACK MAGIC WOMAN | 10 | 10 | 10,28 | -2,7 % | M.JUSTUM | 87/550/2221/1970 |
+| 3 | ZAAHIR | 14 | 15 | 17,29 | -19,0 % | H.JOURNIAC | 41/349/64/604 |
+| 11 | RECOLEROS | 16 | 14 | 19,86 | -19,5 % | Y.BARILLE | 81/116/13/124 |
+| 9 | MADRAS | 19 | 19 | 23,56 | -19,4 % | C.GROSBOIS | 26/703/3229/3411 |
+| 10 | BOKRA FIL MISHMISH | 19 | 18 | 25,84 | -26,5 % | A.BERNARD | 95/614/266/2778 |
+| 8 | BAHIA WARANA | 20 | 17 | 23,97 | -16,6 % | Y.ROUSSET | 56/442/19/1060 |
+| 14 | KARAWAN | 23 | 18 | 33,76 | -31,9 % | L.BOISSEAU | 37/413/37/2889 |
+| 4 | QUI EVIDAMENT QUI | 32 | 37 | 44,80 | -28,6 % | J.LACROIX | 97/271/237/313 |
+| 12 | THESIGER | 50 | 45 | 76,80 | -34,9 % | S.JUST | 153/614/37/2778 |
+| 2 | LEGENDE D OSVIN | 69 | 75 | 96,90 | -28,8 % | W.LEVESQUE | 88/296/3874/5085 |
 
 ### 3. PRIX LE DAUPHIN (PRIX DE L'HIVER)
 
