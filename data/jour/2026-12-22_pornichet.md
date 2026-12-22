@@ -31,24 +31,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 2. PRIX DE NOEL
 
-*17h07 · plat · 1700 m · 14 partants · cotes à T−13:58*
+*17h07 · plat · 1700 m · 14 partants · cotes à T−9:19*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 7 | ATLANTA | 3,5 | 6,5 | 3,43 | **+2,0 %** | A.MADAMET | 12/409/238/2018 |
-| 1 | SANPEDRO | 6,6 | 5,8 | 7,57 | -12,8 % | J.CLAUDIC | 40/414/5/946 |
-| 6 | LAGOA SANTA | 7 | 5,5 | 8,25 | -15,2 % | L.ROUSSEL | 18/149/982/1436 |
-| 11 | RECOLEROS | 9,4 | 14 | 10,06 | -6,6 % | Y.BARILLE | 81/116/13/124 |
-| 3 | ZAAHIR | 10 | 15 | 10,52 | -5,0 % | H.JOURNIAC | 41/349/64/604 |
-| 5 | LADY PINK | 11 | 8,1 | 13,41 | -17,9 % | A.BARON | 38/303/69/1374 |
-| 13 | BLACK MAGIC WOMAN | 15 | 10 | 16,18 | -7,3 % | M.JUSTUM | 87/550/2221/1970 |
-| 8 | BAHIA WARANA | 24 | 17 | 29,08 | -17,5 % | Y.ROUSSET | 56/442/19/1060 |
-| 9 | MADRAS | 26 | 19 | 33,24 | -21,8 % | C.GROSBOIS | 26/703/3229/3411 |
-| 10 | BOKRA FIL MISHMISH | 35 | 18 | 51,05 | -31,4 % | A.BERNARD | 95/614/266/2778 |
-| 14 | KARAWAN | 38 | 18 | 55,95 | -32,1 % | L.BOISSEAU | 37/413/37/2889 |
-| 12 | THESIGER | 40 | 45 | 62,10 | -35,6 % | S.JUST | 153/614/37/2778 |
-| 4 | QUI EVIDAMENT QUI | 45 | 37 | 64,38 | -30,1 % | J.LACROIX | 97/271/237/313 |
-| 2 | LEGENDE D OSVIN | 66 | 75 | 91,11 | -27,6 % | W.LEVESQUE | 88/296/3874/5085 |
+| 7 | ATLANTA | 3,7 | 6,5 | 3,67 | **+0,7 %** | A.MADAMET | 12/409/238/2018 |
+| 6 | LAGOA SANTA | 4,8 | 5,5 | 5,04 | -4,8 % | L.ROUSSEL | 18/149/982/1436 |
+| 1 | SANPEDRO | 7,7 | 5,8 | 9,18 | -16,1 % | J.CLAUDIC | 40/414/5/946 |
+| 11 | RECOLEROS | 9,8 | 14 | 11,69 | -16,2 % | Y.BARILLE | 81/116/13/124 |
+| 3 | ZAAHIR | 12 | 15 | 13,20 | -9,1 % | H.JOURNIAC | 41/349/64/604 |
+| 5 | LADY PINK | 12 | 8,1 | 15,07 | -20,4 % | A.BARON | 38/303/69/1374 |
+| 13 | BLACK MAGIC WOMAN | 12 | 10 | 12,67 | -5,3 % | M.JUSTUM | 87/550/2221/1970 |
+| 8 | BAHIA WARANA | 24 | 17 | 29,50 | -18,7 % | Y.ROUSSET | 56/442/19/1060 |
+| 9 | MADRAS | 29 | 19 | 38,16 | -24,0 % | C.GROSBOIS | 26/703/3229/3411 |
+| 10 | BOKRA FIL MISHMISH | 31 | 18 | 45,19 | -31,4 % | A.BERNARD | 95/614/266/2778 |
+| 14 | KARAWAN | 37 | 18 | 55,09 | -32,8 % | L.BOISSEAU | 37/413/37/2889 |
+| 4 | QUI EVIDAMENT QUI | 38 | 37 | 54,19 | -29,9 % | J.LACROIX | 97/271/237/313 |
+| 12 | THESIGER | 49 | 45 | 78,69 | -37,7 % | S.JUST | 153/614/37/2778 |
+| 2 | LEGENDE D OSVIN | 75 | 75 | 105,61 | -29,0 % | W.LEVESQUE | 88/296/3874/5085 |
 
 ### 3. PRIX LE DAUPHIN (PRIX DE L'HIVER)
 
