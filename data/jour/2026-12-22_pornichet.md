@@ -1,6 +1,6 @@
 # PORNICHET — 22/12/2026
 
-8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -52,24 +52,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX LE DAUPHIN (PRIX DE L'HIVER)
 
-*17h42 · plat · 1700 m · 14 partants · cotes de l'extraction*
+*17h42 · plat · 1700 m · 14 partants · cotes à T−29:39*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 2 | DARIYANGEL | 4,2 | 5,01 | -16,2 % | L.PLOMMEE | 36/116/591/819 |
-| 9 | HARMATTAN | 5,4 | 5,12 | **+5,4 %** | C.GROSBOIS | 26/296/394/566 |
-| 3 | GOLDEN RIVER | 5,7 | 6,25 | -8,8 % | O.ANDIGNE | 77/116/662/2160 |
-| 12 | MISTER BRYAN | 15 | 22,00 | -31,8 % | L.POGGIONOVO | 75/86/237/42 |
-| 7 | ALPHA SPIRIT | 16 | 18,50 | -13,5 % | Y.ROUSSET | 56/149/530/1055 |
-| 5 | TOOCOOLFORSCHOOL | 17 | 20,69 | -17,8 % | M.JUSTUM | 87/130/353/745 |
-| 6 | MEARAS STYLE | 17 | 21,66 | -21,5 % | A.PIHERY | 327/144/379/– |
-| 10 | TOOGOODTOBEROOD | 19 | 24,66 | -23,0 % | J.CLAUDIC | 40/130/528/424 |
-| 14 | STEPASIDE BELL | 19 | 24,66 | -23,0 % | J.LACROIX | 97/229/419/623 |
-| 8 | KATHALINA | 21 | 28,97 | -27,5 % | C.POIRIER | 154/196/607/4520 |
-| 1 | BLACK STORM | 23 | 32,17 | -28,5 % | L.ROUSSEL | 18/378/3720/5061 |
-| 13 | PERFECTO | 23 | 33,02 | -30,3 % | R.JUTEAU | 144/414/77/946 |
-| 11 | YASHAN FAL | 26 | 37,02 | -29,8 % | H.LEBOUC | 22/47/27/– |
-| 4 | PENNYGRAPHIE | 31 | 39,30 | -21,1 % | P.REMOUE | 35/217/582/717 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 2 | DARIYANGEL | 5 | 4,2 | 6,09 | -17,9 % | L.PLOMMEE | 36/116/591/819 |
+| 9 | HARMATTAN | 5,3 | 5,4 | 5,02 | **+5,5 %** | C.GROSBOIS | 26/296/394/566 |
+| 3 | GOLDEN RIVER | 6,2 | 5,7 | 6,88 | -9,8 % | O.ANDIGNE | 77/116/662/2160 |
+| 7 | ALPHA SPIRIT | 13 | 16 | 14,53 | -10,5 % | Y.ROUSSET | 56/149/530/1055 |
+| 5 | TOOCOOLFORSCHOOL | 14 | 17 | 17,27 | -18,9 % | M.JUSTUM | 87/130/353/745 |
+| 11 | YASHAN FAL | 16 | 26 | 22,12 | -27,7 % | H.LEBOUC | 22/47/27/– |
+| 6 | MEARAS STYLE | 17 | 17 | 21,66 | -21,5 % | A.PIHERY | 327/144/379/– |
+| 8 | KATHALINA | 17 | 21 | 22,67 | -25,0 % | C.POIRIER | 154/196/607/4520 |
+| 12 | MISTER BRYAN | 17 | 15 | 25,48 | -33,3 % | L.POGGIONOVO | 75/86/237/42 |
+| 1 | BLACK STORM | 19 | 23 | 27,03 | -29,7 % | L.ROUSSEL | 18/378/3720/5061 |
+| 10 | TOOGOODTOBEROOD | 19 | 19 | 24,67 | -23,0 % | J.CLAUDIC | 40/130/528/424 |
+| 13 | PERFECTO | 22 | 23 | 31,38 | -29,9 % | R.JUTEAU | 144/414/77/946 |
+| 14 | STEPASIDE BELL | 22 | 19 | 29,21 | -24,7 % | J.LACROIX | 97/229/419/623 |
+| 4 | PENNYGRAPHIE | 44 | 31 | 57,97 | -24,1 % | P.REMOUE | 35/217/582/717 |
 
 ### 4. PRIX SOCIETE WEWRAP PORNICHET
 
