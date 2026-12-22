@@ -52,24 +52,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX LE DAUPHIN (PRIX DE L'HIVER)
 
-*17h42 · plat · 1700 m · 14 partants · cotes à T−29:39*
+*17h42 · plat · 1700 m · 14 partants · cotes à T−25:38*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | DARIYANGEL | 5 | 4,2 | 6,09 | -17,9 % | L.PLOMMEE | 36/116/591/819 |
-| 9 | HARMATTAN | 5,3 | 5,4 | 5,02 | **+5,5 %** | C.GROSBOIS | 26/296/394/566 |
-| 3 | GOLDEN RIVER | 6,2 | 5,7 | 6,88 | -9,8 % | O.ANDIGNE | 77/116/662/2160 |
-| 7 | ALPHA SPIRIT | 13 | 16 | 14,53 | -10,5 % | Y.ROUSSET | 56/149/530/1055 |
-| 5 | TOOCOOLFORSCHOOL | 14 | 17 | 17,27 | -18,9 % | M.JUSTUM | 87/130/353/745 |
-| 11 | YASHAN FAL | 16 | 26 | 22,12 | -27,7 % | H.LEBOUC | 22/47/27/– |
-| 6 | MEARAS STYLE | 17 | 17 | 21,66 | -21,5 % | A.PIHERY | 327/144/379/– |
-| 8 | KATHALINA | 17 | 21 | 22,67 | -25,0 % | C.POIRIER | 154/196/607/4520 |
-| 12 | MISTER BRYAN | 17 | 15 | 25,48 | -33,3 % | L.POGGIONOVO | 75/86/237/42 |
-| 1 | BLACK STORM | 19 | 23 | 27,03 | -29,7 % | L.ROUSSEL | 18/378/3720/5061 |
-| 10 | TOOGOODTOBEROOD | 19 | 19 | 24,67 | -23,0 % | J.CLAUDIC | 40/130/528/424 |
-| 13 | PERFECTO | 22 | 23 | 31,38 | -29,9 % | R.JUTEAU | 144/414/77/946 |
-| 14 | STEPASIDE BELL | 22 | 19 | 29,21 | -24,7 % | J.LACROIX | 97/229/419/623 |
-| 4 | PENNYGRAPHIE | 44 | 31 | 57,97 | -24,1 % | P.REMOUE | 35/217/582/717 |
+| 2 | DARIYANGEL | 4,6 | 4,2 | 5,57 | -17,5 % | L.PLOMMEE | 36/116/591/819 |
+| 9 | HARMATTAN | 5,3 | 5,4 | 5,04 | **+5,1 %** | C.GROSBOIS | 26/296/394/566 |
+| 3 | GOLDEN RIVER | 6,8 | 5,7 | 7,68 | -11,5 % | O.ANDIGNE | 77/116/662/2160 |
+| 7 | ALPHA SPIRIT | 11 | 16 | 12,02 | -8,5 % | Y.ROUSSET | 56/149/530/1055 |
+| 5 | TOOCOOLFORSCHOOL | 14 | 17 | 17,35 | -19,3 % | M.JUSTUM | 87/130/353/745 |
+| 10 | TOOGOODTOBEROOD | 16 | 19 | 20,30 | -21,2 % | J.CLAUDIC | 40/130/528/424 |
+| 6 | MEARAS STYLE | 17 | 17 | 21,77 | -21,9 % | A.PIHERY | 327/144/379/– |
+| 12 | MISTER BRYAN | 17 | 15 | 25,61 | -33,6 % | L.POGGIONOVO | 75/86/237/42 |
+| 1 | BLACK STORM | 18 | 23 | 25,50 | -29,4 % | L.ROUSSEL | 18/378/3720/5061 |
+| 8 | KATHALINA | 18 | 21 | 24,35 | -26,1 % | C.POIRIER | 154/196/607/4520 |
+| 11 | YASHAN FAL | 20 | 26 | 28,83 | -30,6 % | H.LEBOUC | 22/47/27/– |
+| 14 | STEPASIDE BELL | 22 | 19 | 29,35 | -25,1 % | J.LACROIX | 97/229/419/623 |
+| 13 | PERFECTO | 25 | 23 | 36,51 | -31,5 % | R.JUTEAU | 144/414/77/946 |
+| 4 | PENNYGRAPHIE | 53 | 31 | 71,27 | -25,6 % | P.REMOUE | 35/217/582/717 |
 
 ### 4. PRIX SOCIETE WEWRAP PORNICHET
 
