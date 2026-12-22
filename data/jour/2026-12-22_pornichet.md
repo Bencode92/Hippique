@@ -1,6 +1,6 @@
 # PORNICHET — 22/12/2026
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -10,24 +10,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX DES GUIRLANDES DE NOEL
 
-*16h32 · plat · 3100 m · 14 partants · cotes de l'extraction*
+*16h32 · plat · 3100 m · 14 partants · cotes à T−0:19*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 9 | CARAMEL | 2,4 | 2,47 | -2,7 % | A.MOLINS | 28/3/301/532 |
-| 1 | NUTALL | 6,3 | 7,23 | -12,8 % | A.MADAMET | 12/316/557/524 |
-| 5 | IRADA DES BAMBOUS | 8,6 | 10,37 | -17,1 % | P.REMOUE | 35/90/53/1383 |
-| 12 | MELODINE | 10 | 11,35 | -11,9 % | J.CLAUDIC | 40/496/3552/– |
-| 8 | MELANIA | 12 | 14,04 | -14,5 % | C.GROSBOIS | 26/666/1497/1100 |
-| 11 | WHAT A LOVE | 14 | 19,73 | -29,0 % | L.PLOMMEE | 36/116/1221/124 |
-| 14 | LIGHT MUST ON | 14 | 16,80 | -16,7 % | H.LEBOUC | 22/47/944/1900 |
-| 4 | MASTER EMERY | 27 | 39,38 | -31,4 % | L.ROUSSEL | 18/202/1878/307 |
-| 6 | UMMAGUMMA | 38 | 57,84 | -34,3 % | S.JUST | 153/116/489/3001 |
-| 10 | MILAAN LISES | 45 | 63,40 | -29,0 % | A.BARON | 38/351/2382/3963 |
-| 3 | BLACK WHITE EMERY | 54 | 70,35 | -23,2 % | L.BOISSEAU | 37/202/1878/307 |
-| 13 | NOBLESSE REBEL | 67 | 104,72 | -36,0 % | Y.ROUSSET | 56/279/117/5291 |
-| 2 | NELSON DU MESTIVEL | 99 | 152,84 | -35,2 % | A.SUBIAS | 102/335/2907/2199 |
-| 7 | NEIGE DE JED | 135 | 198,91 | -32,1 % | M.MARQUETTE | 51/609/4318/2530 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 9 | CARAMEL | 1,8 | 2,4 | 1,97 | -8,6 % | A.MOLINS | 28/3/301/532 |
+| 1 | NUTALL | 5,5 | 6,3 | 6,22 | -11,5 % | A.MADAMET | 12/316/557/524 |
+| 5 | IRADA DES BAMBOUS | 11 | 8,6 | 13,91 | -20,9 % | P.REMOUE | 35/90/53/1383 |
+| 8 | MELANIA | 15 | 12 | 18,30 | -18,0 % | C.GROSBOIS | 26/666/1497/1100 |
+| 14 | LIGHT MUST ON | 16 | 14 | 18,83 | -15,0 % | H.LEBOUC | 22/47/944/1900 |
+| 12 | MELODINE | 20 | 10 | 25,55 | -21,7 % | J.CLAUDIC | 40/496/3552/– |
+| 11 | WHAT A LOVE | 23 | 14 | 33,73 | -31,8 % | L.PLOMMEE | 36/116/1221/124 |
+| 6 | UMMAGUMMA | 31 | 38 | 42,12 | -26,4 % | S.JUST | 153/116/489/3001 |
+| 4 | MASTER EMERY | 52 | 27 | 78,07 | -33,4 % | L.ROUSSEL | 18/202/1878/307 |
+| 3 | BLACK WHITE EMERY | 58 | 54 | 83,74 | -30,7 % | L.BOISSEAU | 37/202/1878/307 |
+| 2 | NELSON DU MESTIVEL | 93 | 99 | 143,91 | -35,4 % | A.SUBIAS | 102/335/2907/2199 |
+| 10 | MILAAN LISES | 98 | 45 | 137,99 | -29,0 % | A.BARON | 38/351/2382/3963 |
+| 13 | NOBLESSE REBEL | 98 | 67 | 155,90 | -37,1 % | Y.ROUSSET | 56/279/117/5291 |
+| 7 | NEIGE DE JED | 133 | 135 | 196,67 | -32,4 % | M.MARQUETTE | 51/609/4318/2530 |
 
 ### 2. PRIX DE NOEL
 
