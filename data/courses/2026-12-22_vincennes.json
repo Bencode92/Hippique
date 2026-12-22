@@ -1,7 +1,7 @@
 {
   "hippodrome": "VINCENNES",
   "type_reunion": "ATTELE",
-  "date_extraction": "2026-12-22T03:12:01.650000",
+  "date_extraction": "2026-12-22T14:41:20.771002",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/22122026/R1",
   "courses": [
     {
@@ -13,27 +13,29 @@
       "url": "",
       "participants": [
         {
-          "n°": "1",
-          "cheval": "IN LOVE DE JIEL H.TR. 8 a.",
+          "n°": "14",
+          "cheval": "HOLD UP RANAIS H.TR. 9 a.",
           "cheval_url": "",
-          "père_mère": "Par: AL CAPONE JET et SWEET LOVE JIEL",
+          "père_mère": "Par: QUAKER JET et TE QUIERA RANAISE",
           "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-1.png",
-          "propriétaire": "Ecurie LUCK",
-          "entraineur": "J.L. DERSOIR",
-          "éleveurs": "Ecurie LUCK",
-          "jockey": "G. GELORMINI",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-14.png",
+          "propriétaire": "Mme M. BOVAY",
+          "entraineur": "M.A. BOVAY",
+          "éleveurs": "Mlle Hélène BESSON",
+          "jockey": "X. BOVAY",
           "poids": "",
-          "gains": "24034000",
-          "musique": "0a0a5a0a(25)8m0a7a1a7a",
+          "gains": "26001100",
+          "musique": "2a3aDa0a5a5a9m6a9a0a",
           "valeur": "",
           "equipement(s)": "",
-          "nb_courses": 72,
-          "nb_victoires": 11,
-          "nb_places": 32,
-          "cote": 179.0,
+          "nb_courses": 86,
+          "nb_victoires": 8,
+          "nb_places": 52,
+          "cote": 47.0,
           "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
+          "cote_reference": 39.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 1
         },
         {
           "n°": "2",
@@ -54,9 +56,11 @@
           "nb_courses": 54,
           "nb_victoires": 10,
           "nb_places": 28,
-          "cote": 4.8,
+          "cote": 3.8,
           "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
+          "cote_reference": 4.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 2
         },
         {
           "n°": "3",
@@ -79,97 +83,84 @@
           "nb_places": 39,
           "cote": 11.0,
           "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
+          "cote_reference": 14.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 3
         },
         {
-          "n°": "4",
-          "cheval": "JALIMEDE H.TR. 7 a.",
+          "n°": "9",
+          "cheval": "IMPERATRICE VITELA F.TR. 8 a.",
           "cheval_url": "",
-          "père_mère": "Par: UNICLOVE et OENIADES",
+          "père_mère": "Par: VITTEL DE BREVOL et ARMADA DREAM",
           "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-4.png",
-          "propriétaire": "A. HIET",
-          "entraineur": "CH. MIRANDEL",
-          "éleveurs": "Comte de BELLAIGUE",
-          "jockey": "M. VERVA",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-9.png",
+          "propriétaire": "Ecurie de ROUGEMONT",
+          "entraineur": "J.M. ROUBAUD",
+          "éleveurs": "Ecurie de ROUGEMONT",
+          "jockey": "E. RAFFIN",
           "poids": "",
-          "gains": "24854000",
-          "musique": "6aDa5a5a3aDa4aDa3a0a",
+          "gains": "25396000",
+          "musique": "0a0a4a7a4a1a6a3a6a2a",
           "valeur": "",
           "equipement(s)": "",
-          "nb_courses": 75,
+          "nb_courses": 72,
           "nb_victoires": 8,
-          "nb_places": 48,
+          "nb_places": 45,
+          "cote": 10.0,
+          "cote_tendance": "",
+          "cote_reference": 10.0,
+          "avis_entraineur": "POSITIF",
+          "arrivee": 4
+        },
+        {
+          "n°": "1",
+          "cheval": "IN LOVE DE JIEL H.TR. 8 a.",
+          "cheval_url": "",
+          "père_mère": "Par: AL CAPONE JET et SWEET LOVE JIEL",
+          "corde": "",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-1.png",
+          "propriétaire": "Ecurie LUCK",
+          "entraineur": "J.L. DERSOIR",
+          "éleveurs": "Ecurie LUCK",
+          "jockey": "G. GELORMINI",
+          "poids": "",
+          "gains": "24034000",
+          "musique": "0a0a5a0a(25)8m0a7a1a7a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 72,
+          "nb_victoires": 11,
+          "nb_places": 32,
+          "cote": 139.0,
+          "cote_tendance": "",
+          "cote_reference": 95.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 5
+        },
+        {
+          "n°": "13",
+          "cheval": "IMAGE D'ATALANTE F.TR. 8 a.",
+          "cheval_url": "",
+          "père_mère": "Par: VERY NICE MARCEAUX et VANDA DREAM",
+          "corde": "",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-13.png",
+          "propriétaire": "Y. FAUCHEUX",
+          "entraineur": "D. CHERBONNEL",
+          "éleveurs": "E.A.R.L. Haras d' ATALANTE",
+          "jockey": "A. COLLETTE",
+          "poids": "",
+          "gains": "25787500",
+          "musique": "0a5a6a4a6a2a3a2a2a8a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 82,
+          "nb_victoires": 7,
+          "nb_places": 44,
           "cote": 35.0,
           "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
-        },
-        {
-          "n°": "5",
-          "cheval": "IVOIRE DAIRPET H.TR. 8 a.",
-          "cheval_url": "",
-          "père_mère": "Par: UN CHARME FOU et CELEBRINA",
-          "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-5.png",
-          "propriétaire": "Patrick Lucien LEMOINE",
-          "entraineur": "Alexis POPOT",
-          "éleveurs": "M. Roger POJASEK",
-          "jockey": "P.Y. VERVA",
-          "poids": "",
-          "gains": "24856500",
-          "musique": "2a0aDa4a9a5a0aDa8a1a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 73,
-          "nb_victoires": 10,
-          "nb_places": 41,
-          "cote": 16.0,
-          "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
-        },
-        {
-          "n°": "6",
-          "cheval": "ISERIA GRIFF F.TR. 8 a.",
-          "cheval_url": "",
-          "père_mère": "Par: REAL DE LOU et USERIA GRIFF",
-          "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-6.png",
-          "propriétaire": "Ecurie GRIFF",
-          "entraineur": "Sté. Ent. R. et D. HUE",
-          "éleveurs": "Ecurie GRIFF",
-          "jockey": "R. HUE",
-          "poids": "",
-          "gains": "25192000",
-          "musique": "9a3a0a6a7a3a8a7a5a9a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 64,
-          "nb_victoires": 9,
-          "nb_places": 41,
-          "avis_entraineur": "NEUTRE"
-        },
-        {
-          "n°": "7",
-          "cheval": "IDOLE ELDE F.TR. 8 a.",
-          "cheval_url": "",
-          "père_mère": "Par: SEVERINO et OCLORANE",
-          "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-7.png",
-          "propriétaire": "D. LEMETAYER",
-          "entraineur": "N. LEMETAYER",
-          "éleveurs": "M. Dominique LEMETAYER",
-          "jockey": "M. MOTTIER",
-          "poids": "",
-          "gains": "25273500",
-          "musique": "4a2a4a9a2a1a1a3a4a1a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 59,
-          "nb_victoires": 12,
-          "nb_places": 31,
-          "cote": 19.0,
-          "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
+          "cote_reference": 34.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 6
         },
         {
           "n°": "8",
@@ -192,53 +183,59 @@
           "nb_places": 53,
           "cote": 11.0,
           "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
+          "cote_reference": 10.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 7
         },
         {
-          "n°": "9",
-          "cheval": "IMPERATRICE VITELA F.TR. 8 a.",
+          "n°": "4",
+          "cheval": "JALIMEDE H.TR. 7 a.",
           "cheval_url": "",
-          "père_mère": "Par: VITTEL DE BREVOL et ARMADA DREAM",
+          "père_mère": "Par: UNICLOVE et OENIADES",
           "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-9.png",
-          "propriétaire": "Ecurie de ROUGEMONT",
-          "entraineur": "J.M. ROUBAUD",
-          "éleveurs": "Ecurie de ROUGEMONT",
-          "jockey": "E. RAFFIN",
-          "poids": "",
-          "gains": "25396000",
-          "musique": "0a0a4a7a4a1a6a3a6a2a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 72,
-          "nb_victoires": 8,
-          "nb_places": 45,
-          "cote": 7.4,
-          "cote_tendance": "",
-          "avis_entraineur": "POSITIF"
-        },
-        {
-          "n°": "10",
-          "cheval": "IF I TELL YOU H.TR. 8 a.",
-          "cheval_url": "",
-          "père_mère": "Par: LOVE YOU et DON'T EXPLAIN",
-          "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-10.png",
-          "propriétaire": "M.F. FORT",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-4.png",
+          "propriétaire": "A. HIET",
           "entraineur": "CH. MIRANDEL",
-          "éleveurs": "M. Philippe ALLAIRE",
-          "jockey": "M. ABRIVARD",
+          "éleveurs": "Comte de BELLAIGUE",
+          "jockey": "M. VERVA",
           "poids": "",
-          "gains": "25481000",
-          "musique": "9a6a0a0a3a9a0a0m3a2a",
+          "gains": "24854000",
+          "musique": "6aDa5a5a3aDa4aDa3a0a",
           "valeur": "",
           "equipement(s)": "",
-          "nb_courses": 78,
+          "nb_courses": 75,
           "nb_victoires": 8,
-          "nb_places": 40,
-          "cote": 25.0,
+          "nb_places": 48,
+          "cote": 147.0,
           "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
+          "cote_reference": 109.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 8
+        },
+        {
+          "n°": "5",
+          "cheval": "IVOIRE DAIRPET H.TR. 8 a.",
+          "cheval_url": "",
+          "père_mère": "Par: UN CHARME FOU et CELEBRINA",
+          "corde": "",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-5.png",
+          "propriétaire": "Patrick Lucien LEMOINE",
+          "entraineur": "Alexis POPOT",
+          "éleveurs": "M. Roger POJASEK",
+          "jockey": "P.Y. VERVA",
+          "poids": "",
+          "gains": "24856500",
+          "musique": "2a0aDa4a9a5a0aDa8a1a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 73,
+          "nb_victoires": 10,
+          "nb_places": 41,
+          "cote": 6.9,
+          "cote_tendance": "",
+          "cote_reference": 14.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 9
         },
         {
           "n°": "11",
@@ -259,97 +256,61 @@
           "nb_courses": 72,
           "nb_victoires": 6,
           "nb_places": 40,
-          "cote": 179.0,
+          "cote": 155.0,
           "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
+          "cote_reference": 103.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 10
         },
         {
-          "n°": "12",
-          "cheval": "HERCULE DE LEAU H.TR. 9 a.",
+          "n°": "10",
+          "cheval": "IF I TELL YOU H.TR. 8 a.",
           "cheval_url": "",
-          "père_mère": "Par: AMSTRONG JET et SEPIA DU LOIR",
+          "père_mère": "Par: LOVE YOU et DON'T EXPLAIN",
           "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-12.png",
-          "propriétaire": "Mme FL. FRACAS",
-          "entraineur": "A. DE JESUS",
-          "éleveurs": "Mme Florence FRACAS",
-          "jockey": "R. CONGARD",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-10.png",
+          "propriétaire": "M.F. FORT",
+          "entraineur": "CH. MIRANDEL",
+          "éleveurs": "M. Philippe ALLAIRE",
+          "jockey": "M. ABRIVARD",
           "poids": "",
-          "gains": "25697000",
-          "musique": "0a0a0a0a8a3a9a0a(25)0a",
+          "gains": "25481000",
+          "musique": "9a6a0a0a3a9a0a0m3a2a",
           "valeur": "",
           "equipement(s)": "",
-          "nb_courses": 67,
-          "nb_victoires": 9,
-          "nb_places": 35,
-          "avis_entraineur": "NEUTRE"
-        },
-        {
-          "n°": "13",
-          "cheval": "IMAGE D'ATALANTE F.TR. 8 a.",
-          "cheval_url": "",
-          "père_mère": "Par: VERY NICE MARCEAUX et VANDA DREAM",
-          "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-13.png",
-          "propriétaire": "Y. FAUCHEUX",
-          "entraineur": "D. CHERBONNEL",
-          "éleveurs": "E.A.R.L. Haras d' ATALANTE",
-          "jockey": "A. COLLETTE",
-          "poids": "",
-          "gains": "25787500",
-          "musique": "0a5a6a4a6a2a3a2a2a8a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 82,
-          "nb_victoires": 7,
-          "nb_places": 44,
-          "cote": 89.0,
-          "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
-        },
-        {
-          "n°": "14",
-          "cheval": "HOLD UP RANAIS H.TR. 9 a.",
-          "cheval_url": "",
-          "père_mère": "Par: QUAKER JET et TE QUIERA RANAISE",
-          "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-14.png",
-          "propriétaire": "Mme M. BOVAY",
-          "entraineur": "M.A. BOVAY",
-          "éleveurs": "Mlle Hélène BESSON",
-          "jockey": "X. BOVAY",
-          "poids": "",
-          "gains": "26001100",
-          "musique": "2a3aDa0a5a5a9m6a9a0a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 86,
+          "nb_courses": 78,
           "nb_victoires": 8,
-          "nb_places": 52,
-          "cote": 89.0,
+          "nb_places": 40,
+          "cote": 125.0,
           "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
+          "cote_reference": 91.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 11
         },
         {
-          "n°": "15",
-          "cheval": "GENERAL DU NORD H.TR. 10 a.",
+          "n°": "6",
+          "cheval": "ISERIA GRIFF F.TR. 8 a.",
           "cheval_url": "",
-          "père_mère": "Par: UN MEC D'HERIPRE et ODYSSEE DES BORDES",
+          "père_mère": "Par: REAL DE LOU et USERIA GRIFF",
           "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-15.png",
-          "propriétaire": "Stall ESCAPADE AB",
-          "entraineur": "R. KUIPER",
-          "éleveurs": "Stall ESCAPADE AB",
-          "jockey": "D. BONNE",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-6.png",
+          "propriétaire": "Ecurie GRIFF",
+          "entraineur": "Sté. Ent. R. et D. HUE",
+          "éleveurs": "Ecurie GRIFF",
+          "jockey": "R. HUE",
           "poids": "",
-          "gains": "26192000",
-          "musique": "0a0a4a7a0a7a6a2a0a0a",
+          "gains": "25192000",
+          "musique": "9a3a0a6a7a3a8a7a5a9a",
           "valeur": "",
           "equipement(s)": "",
-          "nb_courses": 93,
-          "nb_victoires": 12,
-          "nb_places": 59,
-          "avis_entraineur": "NEUTRE"
+          "nb_courses": 64,
+          "nb_victoires": 9,
+          "nb_places": 41,
+          "cote": 219.0,
+          "cote_tendance": "",
+          "cote_reference": 150.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 12
         },
         {
           "n°": "16",
@@ -370,9 +331,61 @@
           "nb_courses": 54,
           "nb_victoires": 12,
           "nb_places": 30,
-          "cote": 2.9,
+          "cote": 4.3,
           "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
+          "cote_reference": 3.5,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 13
+        },
+        {
+          "n°": "12",
+          "cheval": "HERCULE DE LEAU H.TR. 9 a.",
+          "cheval_url": "",
+          "père_mère": "Par: AMSTRONG JET et SEPIA DU LOIR",
+          "corde": "",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-12.png",
+          "propriétaire": "Mme FL. FRACAS",
+          "entraineur": "A. DE JESUS",
+          "éleveurs": "Mme Florence FRACAS",
+          "jockey": "R. CONGARD",
+          "poids": "",
+          "gains": "25697000",
+          "musique": "0a0a0a0a8a3a9a0a(25)0a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 67,
+          "nb_victoires": 9,
+          "nb_places": 35,
+          "cote": 249.0,
+          "cote_tendance": "",
+          "cote_reference": 127.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 14
+        },
+        {
+          "n°": "7",
+          "cheval": "IDOLE ELDE F.TR. 8 a.",
+          "cheval_url": "",
+          "père_mère": "Par: SEVERINO et OCLORANE",
+          "corde": "",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-7.png",
+          "propriétaire": "D. LEMETAYER",
+          "entraineur": "N. LEMETAYER",
+          "éleveurs": "M. Dominique LEMETAYER",
+          "jockey": "M. MOTTIER",
+          "poids": "",
+          "gains": "25273500",
+          "musique": "4a2a4a9a2a1a1a3a4a1a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 59,
+          "nb_victoires": 12,
+          "nb_places": 31,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 9.9,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 15
         },
         {
           "n°": "17",
@@ -393,12 +406,40 @@
           "nb_courses": 115,
           "nb_victoires": 7,
           "nb_places": 61,
-          "cote": 44.0,
+          "cote": 109.0,
           "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
+          "cote_reference": 64.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 16
+        },
+        {
+          "n°": "15",
+          "cheval": "GENERAL DU NORD H.TR. 10 a.",
+          "cheval_url": "",
+          "père_mère": "Par: UN MEC D'HERIPRE et ODYSSEE DES BORDES",
+          "corde": "",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/1/20261222-VIN-1-15.png",
+          "propriétaire": "Stall ESCAPADE AB",
+          "entraineur": "R. KUIPER",
+          "éleveurs": "Stall ESCAPADE AB",
+          "jockey": "D. BONNE",
+          "poids": "",
+          "gains": "26192000",
+          "musique": "0a0a4a7a0a7a6a2a0a0a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 93,
+          "nb_victoires": 12,
+          "nb_places": 59,
+          "cote": 279.0,
+          "cote_tendance": "",
+          "cote_reference": 219.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 17
         }
       ],
-      "cordeCourse": "CORDE_GAUCHE"
+      "cordeCourse": "CORDE_GAUCHE",
+      "arrivee_definitive": true
     },
     {
       "nom": "PRIX DE GRIMAULT",
@@ -409,27 +450,54 @@
       "url": "",
       "participants": [
         {
-          "n°": "1",
-          "cheval": "NOUBA DU SAPHIR F.TR. 3 a.",
+          "n°": "7",
+          "cheval": "NAZLA GIRL F.TR. 3 a.",
           "cheval_url": "",
-          "père_mère": "Par: BRETIGNY et ESTELLE DU SAPHIR",
+          "père_mère": "Par: SEDUISANT FOUTEAU et EVA GIRL",
           "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/2/20261222-VIN-2-1.png",
-          "propriétaire": "Ecurie Marc SASSIER",
-          "entraineur": "M. SASSIER",
-          "éleveurs": "M. Xavier FORGET",
-          "jockey": "A. GENDROT",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/2/20261222-VIN-2-7.png",
+          "propriétaire": "Y. DREUX",
+          "entraineur": "Y. DREUX",
+          "éleveurs": "M. Yves DREUX",
+          "jockey": "L. CHEVROLLIER",
+          "poids": "56 kg",
+          "gains": "1837000",
+          "musique": "2m3m2a4aDa5a",
+          "valeur": "56.0",
+          "equipement(s)": "",
+          "nb_courses": 6,
+          "nb_victoires": 0,
+          "nb_places": 5,
+          "cote": 3.1,
+          "cote_tendance": "",
+          "cote_reference": 2.6,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 1
+        },
+        {
+          "n°": "6",
+          "cheval": "NEIVA DU ROY F.TR. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: CHARLY DU NOYER et ISLAND DELO",
+          "corde": "",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/2/20261222-VIN-2-6.png",
+          "propriétaire": "Ecurie ELEVAGE DU ROY",
+          "entraineur": "J.PH. RAFFEGEAU",
+          "éleveurs": "Ecurie J.Y. et J.P. RAFFEGEAU",
+          "jockey": "J.Y. RICART",
           "poids": "58 kg",
-          "gains": "140000",
-          "musique": "6m6mDmDm",
+          "gains": "1813000",
+          "musique": "2m6m8aDm3m2aDaDa6a",
           "valeur": "58.0",
           "equipement(s)": "",
-          "nb_courses": 4,
+          "nb_courses": 9,
           "nb_victoires": 0,
-          "nb_places": 2,
-          "cote": 14.0,
+          "nb_places": 5,
+          "cote": 13.0,
           "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
+          "cote_reference": 13.0,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 2
         },
         {
           "n°": "2",
@@ -450,7 +518,60 @@
           "nb_courses": 9,
           "nb_victoires": 0,
           "nb_places": 2,
-          "avis_entraineur": "POSITIF"
+          "cote": 6.7,
+          "cote_tendance": "",
+          "cote_reference": 8.4,
+          "avis_entraineur": "POSITIF",
+          "arrivee": 3
+        },
+        {
+          "n°": "9",
+          "cheval": "NORMA FIRST F.TR. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: CERENZO TURBO et BRENDA DU CHATELET",
+          "corde": "",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/2/20261222-VIN-2-9.png",
+          "propriétaire": "PH. DAVERGNE",
+          "entraineur": "A. MUIDEBLED",
+          "éleveurs": "M. Emmanuel LEBOURG",
+          "jockey": "A. COLLETTE",
+          "poids": "58 kg",
+          "gains": "2086000",
+          "musique": "0a2m8aDmDmDm0a4mDm9a",
+          "valeur": "58.0",
+          "equipement(s)": "",
+          "nb_courses": 16,
+          "nb_victoires": 1,
+          "nb_places": 4,
+          "cote": 5.0,
+          "cote_tendance": "",
+          "cote_reference": 7.5,
+          "avis_entraineur": "NEUTRE",
+          "arrivee": 4
+        },
+        {
+          "n°": "1",
+          "cheval": "NOUBA DU SAPHIR F.TR. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: BRETIGNY et ESTELLE DU SAPHIR",
+          "corde": "",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/2/20261222-VIN-2-1.png",
+          "propriétaire": "Ecurie Marc SASSIER",
+          "entraineur": "M. SASSIER",
+          "éleveurs": "M. Xavier FORGET",
+          "jockey": "A. GENDROT",
+          "poids": "58 kg",
+          "gains": "140000",
+          "musique": "6m6mDmDm",
+          "valeur": "58.0",
+          "equipement(s)": "",
+          "nb_courses": 4,
+          "nb_victoires": 0,
+          "nb_places": 2,
+          "cote": 48.0,
+          "cote_tendance": "",
+          "cote_reference": 25.0,
+          "avis_entraineur": "NEUTRE"
         },
         {
           "n°": "3",
@@ -471,8 +592,9 @@
           "nb_courses": 6,
           "nb_victoires": 0,
           "nb_places": 3,
-          "cote": 9.9,
+          "cote": 26.0,
           "cote_tendance": "",
+          "cote_reference": 23.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -494,8 +616,9 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 4.9,
+          "cote": 6.2,
           "cote_tendance": "",
+          "cote_reference": 5.8,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -517,54 +640,9 @@
           "nb_courses": 8,
           "nb_victoires": 1,
           "nb_places": 2,
-          "cote": 29.0,
+          "cote": 7.6,
           "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
-        },
-        {
-          "n°": "6",
-          "cheval": "NEIVA DU ROY F.TR. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: CHARLY DU NOYER et ISLAND DELO",
-          "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/2/20261222-VIN-2-6.png",
-          "propriétaire": "Ecurie ELEVAGE DU ROY",
-          "entraineur": "J.PH. RAFFEGEAU",
-          "éleveurs": "Ecurie J.Y. et J.P. RAFFEGEAU",
-          "jockey": "J.Y. RICART",
-          "poids": "58 kg",
-          "gains": "1813000",
-          "musique": "2m6m8aDm3m2aDaDa6a",
-          "valeur": "58.0",
-          "equipement(s)": "",
-          "nb_courses": 9,
-          "nb_victoires": 0,
-          "nb_places": 5,
-          "cote": 29.0,
-          "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
-        },
-        {
-          "n°": "7",
-          "cheval": "NAZLA GIRL F.TR. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: SEDUISANT FOUTEAU et EVA GIRL",
-          "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/2/20261222-VIN-2-7.png",
-          "propriétaire": "Y. DREUX",
-          "entraineur": "Y. DREUX",
-          "éleveurs": "M. Yves DREUX",
-          "jockey": "L. CHEVROLLIER",
-          "poids": "56 kg",
-          "gains": "1837000",
-          "musique": "2m3m2a4aDa5a",
-          "valeur": "56.0",
-          "equipement(s)": "",
-          "nb_courses": 6,
-          "nb_victoires": 0,
-          "nb_places": 5,
-          "cote": 1.5,
-          "cote_tendance": "",
+          "cote_reference": 8.4,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -586,33 +664,14 @@
           "nb_courses": 8,
           "nb_victoires": 0,
           "nb_places": 8,
-          "cote": 14.0,
+          "cote": 21.0,
           "cote_tendance": "",
-          "avis_entraineur": "NEUTRE"
-        },
-        {
-          "n°": "9",
-          "cheval": "NORMA FIRST F.TR. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: CERENZO TURBO et BRENDA DU CHATELET",
-          "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/2/20261222-VIN-2-9.png",
-          "propriétaire": "PH. DAVERGNE",
-          "entraineur": "A. MUIDEBLED",
-          "éleveurs": "M. Emmanuel LEBOURG",
-          "jockey": "A. COLLETTE",
-          "poids": "58 kg",
-          "gains": "2086000",
-          "musique": "0a2m8aDmDmDm0a4mDm9a",
-          "valeur": "58.0",
-          "equipement(s)": "",
-          "nb_courses": 16,
-          "nb_victoires": 1,
-          "nb_places": 4,
+          "cote_reference": 15.0,
           "avis_entraineur": "NEUTRE"
         }
       ],
-      "cordeCourse": "CORDE_GAUCHE"
+      "cordeCourse": "CORDE_GAUCHE",
+      "arrivee_definitive": false
     },
     {
       "nom": "PRIX DE LAGUIOLE",
@@ -641,8 +700,9 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 8.3,
+          "cote": 54.0,
           "cote_tendance": "",
+          "cote_reference": 42.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -664,6 +724,9 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
+          "cote": 63.0,
+          "cote_tendance": "",
+          "cote_reference": 54.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -685,6 +748,9 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 1,
+          "cote": 163.0,
+          "cote_tendance": "",
+          "cote_reference": 168.0,
           "avis_entraineur": "NEGATIF"
         },
         {
@@ -706,8 +772,9 @@
           "nb_courses": 5,
           "nb_victoires": 0,
           "nb_places": 4,
-          "cote": 5.5,
+          "cote": 10.0,
           "cote_tendance": "",
+          "cote_reference": 10.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -729,8 +796,9 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 8.3,
+          "cote": 8.9,
           "cote_tendance": "",
+          "cote_reference": 8.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -752,6 +820,9 @@
           "nb_courses": 4,
           "nb_victoires": 0,
           "nb_places": 3,
+          "cote": 45.0,
+          "cote_tendance": "",
+          "cote_reference": 36.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -773,6 +844,9 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 2,
+          "cote": 7.2,
+          "cote_tendance": "",
+          "cote_reference": 8.5,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -794,6 +868,9 @@
           "nb_courses": 12,
           "nb_victoires": 0,
           "nb_places": 5,
+          "cote": 26.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -815,6 +892,9 @@
           "nb_courses": 10,
           "nb_victoires": 0,
           "nb_places": 4,
+          "cote": 22.0,
+          "cote_tendance": "",
+          "cote_reference": 22.0,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -838,6 +918,7 @@
           "nb_places": 2,
           "cote": 1.6,
           "cote_tendance": "",
+          "cote_reference": 1.6,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -859,8 +940,9 @@
           "nb_courses": 6,
           "nb_victoires": 0,
           "nb_places": 5,
-          "cote": 8.3,
+          "cote": 26.0,
           "cote_tendance": "",
+          "cote_reference": 25.0,
           "avis_entraineur": "NEUTRE"
         }
       ],
@@ -893,8 +975,9 @@
           "nb_courses": 8,
           "nb_victoires": 2,
           "nb_places": 3,
-          "cote": 22.0,
+          "cote": 7.5,
           "cote_tendance": "",
+          "cote_reference": 6.6,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -916,6 +999,9 @@
           "nb_courses": 10,
           "nb_victoires": 1,
           "nb_places": 8,
+          "cote": 9.9,
+          "cote_tendance": "",
+          "cote_reference": 10.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -937,8 +1023,9 @@
           "nb_courses": 8,
           "nb_victoires": 3,
           "nb_places": 2,
-          "cote": 7.6,
+          "cote": 6.6,
           "cote_tendance": "",
+          "cote_reference": 6.8,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -960,6 +1047,9 @@
           "nb_courses": 13,
           "nb_victoires": 0,
           "nb_places": 12,
+          "cote": 40.0,
+          "cote_tendance": "",
+          "cote_reference": 80.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -981,6 +1071,9 @@
           "nb_courses": 5,
           "nb_victoires": 2,
           "nb_places": 2,
+          "cote": 9.1,
+          "cote_tendance": "",
+          "cote_reference": 11.0,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -1002,8 +1095,9 @@
           "nb_courses": 8,
           "nb_victoires": 2,
           "nb_places": 4,
-          "cote": 22.0,
+          "cote": 29.0,
           "cote_tendance": "",
+          "cote_reference": 31.0,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -1025,6 +1119,9 @@
           "nb_courses": 15,
           "nb_victoires": 2,
           "nb_places": 4,
+          "cote": 17.0,
+          "cote_tendance": "",
+          "cote_reference": 15.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1046,8 +1143,9 @@
           "nb_courses": 5,
           "nb_victoires": 3,
           "nb_places": 2,
-          "cote": 11.0,
+          "cote": 39.0,
           "cote_tendance": "",
+          "cote_reference": 28.0,
           "avis_entraineur": "NEGATIF"
         },
         {
@@ -1069,8 +1167,9 @@
           "nb_courses": 13,
           "nb_victoires": 3,
           "nb_places": 5,
-          "cote": 4.5,
+          "cote": 19.0,
           "cote_tendance": "",
+          "cote_reference": 14.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1092,8 +1191,9 @@
           "nb_courses": 10,
           "nb_victoires": 2,
           "nb_places": 5,
-          "cote": 11.0,
+          "cote": 9.4,
           "cote_tendance": "",
+          "cote_reference": 16.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1115,8 +1215,9 @@
           "nb_courses": 25,
           "nb_victoires": 0,
           "nb_places": 17,
-          "cote": 3.2,
+          "cote": 97.0,
           "cote_tendance": "",
+          "cote_reference": 70.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1138,8 +1239,9 @@
           "nb_courses": 8,
           "nb_victoires": 2,
           "nb_places": 3,
-          "cote": 11.0,
+          "cote": 8.3,
           "cote_tendance": "",
+          "cote_reference": 6.4,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -1161,6 +1263,9 @@
           "nb_courses": 17,
           "nb_victoires": 1,
           "nb_places": 6,
+          "cote": 390.0,
+          "cote_tendance": "",
+          "cote_reference": 281.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1182,6 +1287,9 @@
           "nb_courses": 9,
           "nb_victoires": 3,
           "nb_places": 3,
+          "cote": 25.0,
+          "cote_tendance": "",
+          "cote_reference": 25.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1203,8 +1311,9 @@
           "nb_courses": 7,
           "nb_victoires": 3,
           "nb_places": 2,
-          "cote": 7.6,
+          "cote": 5.7,
           "cote_tendance": "",
+          "cote_reference": 5.8,
           "avis_entraineur": "NEUTRE"
         }
       ],
@@ -1237,6 +1346,9 @@
           "nb_courses": 33,
           "nb_victoires": 5,
           "nb_places": 16,
+          "cote": 331.0,
+          "cote_tendance": "",
+          "cote_reference": 449.0,
           "avis_entraineur": "NEGATIF"
         },
         {
@@ -1258,8 +1370,9 @@
           "nb_courses": 25,
           "nb_victoires": 6,
           "nb_places": 12,
-          "cote": 25.0,
+          "cote": 10.0,
           "cote_tendance": "",
+          "cote_reference": 33.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1281,8 +1394,9 @@
           "nb_courses": 49,
           "nb_victoires": 5,
           "nb_places": 26,
-          "cote": 50.0,
+          "cote": 9.9,
           "cote_tendance": "",
+          "cote_reference": 12.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1304,6 +1418,9 @@
           "nb_courses": 34,
           "nb_victoires": 5,
           "nb_places": 20,
+          "cote": 13.0,
+          "cote_tendance": "",
+          "cote_reference": 12.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1325,6 +1442,9 @@
           "nb_courses": 59,
           "nb_victoires": 5,
           "nb_places": 32,
+          "cote": 27.0,
+          "cote_tendance": "",
+          "cote_reference": 25.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1346,8 +1466,9 @@
           "nb_courses": 42,
           "nb_victoires": 11,
           "nb_places": 15,
-          "cote": 2.2,
+          "cote": 5.1,
           "cote_tendance": "",
+          "cote_reference": 6.7,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1369,8 +1490,9 @@
           "nb_courses": 32,
           "nb_victoires": 5,
           "nb_places": 11,
-          "cote": 50.0,
+          "cote": 5.9,
           "cote_tendance": "",
+          "cote_reference": 5.5,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1392,8 +1514,9 @@
           "nb_courses": 34,
           "nb_victoires": 6,
           "nb_places": 22,
-          "cote": 10.0,
+          "cote": 7.6,
           "cote_tendance": "",
+          "cote_reference": 5.9,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1415,8 +1538,9 @@
           "nb_courses": 48,
           "nb_victoires": 4,
           "nb_places": 28,
-          "cote": 5.0,
+          "cote": 24.0,
           "cote_tendance": "",
+          "cote_reference": 25.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1438,8 +1562,9 @@
           "nb_courses": 34,
           "nb_victoires": 5,
           "nb_places": 24,
-          "cote": 25.0,
+          "cote": 18.0,
           "cote_tendance": "",
+          "cote_reference": 15.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1461,8 +1586,9 @@
           "nb_courses": 49,
           "nb_victoires": 3,
           "nb_places": 32,
-          "cote": 25.0,
+          "cote": 6.0,
           "cote_tendance": "",
+          "cote_reference": 4.7,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1484,8 +1610,9 @@
           "nb_courses": 61,
           "nb_victoires": 5,
           "nb_places": 32,
-          "cote": 4.1,
+          "cote": 13.0,
           "cote_tendance": "",
+          "cote_reference": 10.0,
           "avis_entraineur": "POSITIF"
         }
       ],
@@ -1518,8 +1645,9 @@
           "nb_courses": 10,
           "nb_victoires": 2,
           "nb_places": 4,
-          "cote": 5.7,
+          "cote": 125.0,
           "cote_tendance": "",
+          "cote_reference": 120.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1541,6 +1669,9 @@
           "nb_courses": 18,
           "nb_victoires": 2,
           "nb_places": 10,
+          "cote": 8.9,
+          "cote_tendance": "",
+          "cote_reference": 8.5,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1562,8 +1693,9 @@
           "nb_courses": 20,
           "nb_victoires": 1,
           "nb_places": 12,
-          "cote": 5.7,
+          "cote": 22.0,
           "cote_tendance": "",
+          "cote_reference": 18.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1585,8 +1717,9 @@
           "nb_courses": 17,
           "nb_victoires": 3,
           "nb_places": 7,
-          "cote": 11.0,
+          "cote": 12.0,
           "cote_tendance": "",
+          "cote_reference": 9.3,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1608,6 +1741,9 @@
           "nb_courses": 16,
           "nb_victoires": 2,
           "nb_places": 7,
+          "cote": 14.0,
+          "cote_tendance": "",
+          "cote_reference": 17.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1629,6 +1765,9 @@
           "nb_courses": 26,
           "nb_victoires": 1,
           "nb_places": 16,
+          "cote": 22.0,
+          "cote_tendance": "",
+          "cote_reference": 25.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1650,6 +1789,9 @@
           "nb_courses": 23,
           "nb_victoires": 1,
           "nb_places": 16,
+          "cote": 50.0,
+          "cote_tendance": "",
+          "cote_reference": 51.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1671,6 +1813,9 @@
           "nb_courses": 20,
           "nb_victoires": 2,
           "nb_places": 13,
+          "cote": 20.0,
+          "cote_tendance": "",
+          "cote_reference": 21.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1692,8 +1837,9 @@
           "nb_courses": 12,
           "nb_victoires": 2,
           "nb_places": 5,
-          "cote": 2.8,
+          "cote": 4.9,
           "cote_tendance": "",
+          "cote_reference": 3.9,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1715,6 +1861,9 @@
           "nb_courses": 17,
           "nb_victoires": 1,
           "nb_places": 8,
+          "cote": 418.0,
+          "cote_tendance": "",
+          "cote_reference": 721.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1736,8 +1885,9 @@
           "nb_courses": 17,
           "nb_victoires": 3,
           "nb_places": 9,
-          "cote": 5.7,
+          "cote": 13.0,
           "cote_tendance": "",
+          "cote_reference": 13.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1759,6 +1909,9 @@
           "nb_courses": 13,
           "nb_victoires": 2,
           "nb_places": 7,
+          "cote": 27.0,
+          "cote_tendance": "",
+          "cote_reference": 32.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1780,8 +1933,9 @@
           "nb_courses": 16,
           "nb_victoires": 4,
           "nb_places": 11,
-          "cote": 5.7,
+          "cote": 9.6,
           "cote_tendance": "",
+          "cote_reference": 11.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1803,6 +1957,9 @@
           "nb_courses": 26,
           "nb_victoires": 1,
           "nb_places": 18,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 15.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1824,6 +1981,9 @@
           "nb_courses": 21,
           "nb_victoires": 2,
           "nb_places": 12,
+          "cote": 6.6,
+          "cote_tendance": "",
+          "cote_reference": 7.6,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -1845,6 +2005,9 @@
           "nb_courses": 19,
           "nb_victoires": 1,
           "nb_places": 10,
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0,
           "avis_entraineur": "NEUTRE"
         }
       ],
@@ -1877,6 +2040,9 @@
           "nb_courses": 63,
           "nb_victoires": 8,
           "nb_places": 39,
+          "cote": 32.0,
+          "cote_tendance": "",
+          "cote_reference": 25.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1898,8 +2064,9 @@
           "nb_courses": 9,
           "nb_victoires": 1,
           "nb_places": 7,
-          "cote": 19.0,
+          "cote": 88.0,
           "cote_tendance": "",
+          "cote_reference": 100.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1921,8 +2088,9 @@
           "nb_courses": 35,
           "nb_victoires": 7,
           "nb_places": 18,
-          "cote": 9.7,
+          "cote": 2.9,
           "cote_tendance": "",
+          "cote_reference": 3.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1944,8 +2112,9 @@
           "nb_courses": 85,
           "nb_victoires": 9,
           "nb_places": 42,
-          "cote": 19.0,
+          "cote": 43.0,
           "cote_tendance": "",
+          "cote_reference": 35.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1967,6 +2136,9 @@
           "nb_courses": 86,
           "nb_victoires": 5,
           "nb_places": 50,
+          "cote": 24.0,
+          "cote_tendance": "",
+          "cote_reference": 21.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -1988,6 +2160,9 @@
           "nb_courses": 73,
           "nb_victoires": 12,
           "nb_places": 26,
+          "cote": 25.0,
+          "cote_tendance": "",
+          "cote_reference": 28.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2009,6 +2184,9 @@
           "nb_courses": 92,
           "nb_victoires": 13,
           "nb_places": 47,
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 20.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2030,8 +2208,9 @@
           "nb_courses": 35,
           "nb_victoires": 13,
           "nb_places": 7,
-          "cote": 2.1,
+          "cote": 2.8,
           "cote_tendance": "",
+          "cote_reference": 2.9,
           "avis_entraineur": "POSITIF"
         },
         {
@@ -2053,8 +2232,9 @@
           "nb_courses": 37,
           "nb_victoires": 10,
           "nb_places": 13,
-          "cote": 4.8,
+          "cote": 14.0,
           "cote_tendance": "",
+          "cote_reference": 11.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2076,8 +2256,9 @@
           "nb_courses": 77,
           "nb_victoires": 15,
           "nb_places": 42,
-          "cote": 19.0,
+          "cote": 12.0,
           "cote_tendance": "",
+          "cote_reference": 11.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2099,8 +2280,9 @@
           "nb_courses": 48,
           "nb_victoires": 8,
           "nb_places": 20,
-          "cote": 4.8,
+          "cote": 10.0,
           "cote_tendance": "",
+          "cote_reference": 10.0,
           "avis_entraineur": "NEUTRE"
         }
       ],
@@ -2133,8 +2315,9 @@
           "nb_courses": 42,
           "nb_victoires": 3,
           "nb_places": 17,
-          "cote": 11.0,
+          "cote": 27.0,
           "cote_tendance": "",
+          "cote_reference": 27.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2156,6 +2339,9 @@
           "nb_courses": 20,
           "nb_victoires": 3,
           "nb_places": 11,
+          "cote": 90.0,
+          "cote_tendance": "",
+          "cote_reference": 73.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2177,8 +2363,9 @@
           "nb_courses": 30,
           "nb_victoires": 2,
           "nb_places": 11,
-          "cote": 11.0,
+          "cote": 17.0,
           "cote_tendance": "",
+          "cote_reference": 15.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2200,6 +2387,9 @@
           "nb_courses": 20,
           "nb_victoires": 4,
           "nb_places": 6,
+          "cote": 294.0,
+          "cote_tendance": "",
+          "cote_reference": 269.0,
           "avis_entraineur": "NEGATIF"
         },
         {
@@ -2221,6 +2411,9 @@
           "nb_courses": 29,
           "nb_victoires": 3,
           "nb_places": 18,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 15.0,
           "avis_entraineur": "NEGATIF"
         },
         {
@@ -2242,8 +2435,9 @@
           "nb_courses": 37,
           "nb_victoires": 2,
           "nb_places": 18,
-          "cote": 2.2,
+          "cote": 12.0,
           "cote_tendance": "",
+          "cote_reference": 11.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2265,6 +2459,9 @@
           "nb_courses": 29,
           "nb_victoires": 4,
           "nb_places": 15,
+          "cote": 8.7,
+          "cote_tendance": "",
+          "cote_reference": 7.4,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2286,6 +2483,9 @@
           "nb_courses": 19,
           "nb_victoires": 4,
           "nb_places": 13,
+          "cote": 10.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2307,8 +2507,9 @@
           "nb_courses": 19,
           "nb_victoires": 6,
           "nb_places": 5,
-          "cote": 5.7,
+          "cote": 4.8,
           "cote_tendance": "",
+          "cote_reference": 4.1,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2330,8 +2531,9 @@
           "nb_courses": 33,
           "nb_victoires": 6,
           "nb_places": 12,
-          "cote": 5.7,
+          "cote": 4.0,
           "cote_tendance": "",
+          "cote_reference": 3.4,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2353,6 +2555,9 @@
           "nb_courses": 43,
           "nb_victoires": 1,
           "nb_places": 29,
+          "cote": 43.0,
+          "cote_tendance": "",
+          "cote_reference": 40.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2374,29 +2579,9 @@
           "nb_courses": 69,
           "nb_victoires": 4,
           "nb_places": 29,
-          "avis_entraineur": "NEUTRE"
-        },
-        {
-          "n°": "13",
-          "cheval": "LOLITA STEED F.TR. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: VILLAGE MYSTIC et UNA PRIMA STEED",
-          "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261222/VIN/8/20261222-VIN-8-13.png",
-          "propriétaire": "Ecurie AB TROT",
-          "entraineur": "R. DERIEUX",
-          "éleveurs": "Ecurie AB TROT",
-          "jockey": "R. DERIEUX",
-          "poids": "",
-          "gains": "8343500",
-          "musique": "6a8a0a1a3aDa2a1a(25)4a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 18,
-          "nb_victoires": 5,
-          "nb_places": 8,
-          "cote": 5.7,
+          "cote": 117.0,
           "cote_tendance": "",
+          "cote_reference": 115.0,
           "avis_entraineur": "NEUTRE"
         },
         {
@@ -2418,6 +2603,9 @@
           "nb_courses": 25,
           "nb_victoires": 3,
           "nb_places": 18,
+          "cote": 5.6,
+          "cote_tendance": "",
+          "cote_reference": 11.0,
           "avis_entraineur": "NEUTRE"
         }
       ],
