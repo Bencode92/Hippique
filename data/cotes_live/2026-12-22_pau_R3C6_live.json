@@ -4,143 +4,143 @@
   "reunion": 3,
   "heure_depart": 1797947220000,
   "distance": 2400,
-  "scraped_at": "2026-12-22T14:35:12.664756+01:00",
-  "minutes_avant_depart": 12,
+  "scraped_at": "2026-12-22T14:39:12.581319+01:00",
+  "minutes_avant_depart": 8,
   "participants": [
     {
       "numPmu": 1,
       "nom": "BATURHAN",
-      "cote_live": 6.8,
+      "cote_live": 7.8,
       "cote_reference": 6.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797946484000
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 2,
       "nom": "BELLE DE CLHOE",
-      "cote_live": 34.0,
+      "cote_live": 31.0,
       "cote_reference": 34.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797946484000
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 3,
       "nom": "THE MAGIC MAN",
-      "cote_live": 20.0,
+      "cote_live": 18.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797946484000
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 4,
       "nom": "JUREER",
-      "cote_live": 8.4,
+      "cote_live": 8.7,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797946484000
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 5,
       "nom": "PIRAILLAN",
-      "cote_live": 17.0,
+      "cote_live": 19.0,
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797946484000
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 6,
       "nom": "BEAUTIFUL MESS",
-      "cote_live": 6.4,
+      "cote_live": 6.0,
       "cote_reference": 7.8,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1797946484000
+      "favoris": true,
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 7,
       "nom": "NEROKAS",
-      "cote_live": 4.7,
+      "cote_live": 6.1,
       "cote_reference": 3.1,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1797946484000
+      "favoris": false,
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 8,
       "nom": "THECLIMB",
-      "cote_live": 10.0,
+      "cote_live": 8.5,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797946484000
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 9,
       "nom": "WAKIF",
-      "cote_live": 37.0,
+      "cote_live": 42.0,
       "cote_reference": 41.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797946484000
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 10,
       "nom": "JOSHUA MOON",
-      "cote_live": 13.0,
+      "cote_live": 11.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797946484000
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 11,
       "nom": "ASSIER",
-      "cote_live": 33.0,
+      "cote_live": 21.0,
       "cote_reference": 36.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797946484000
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 12,
       "nom": "AND WE DANCED",
-      "cote_live": 20.0,
+      "cote_live": 19.0,
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797946484000
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 13,
       "nom": "COSQUER VRAS",
-      "cote_live": 32.0,
+      "cote_live": 31.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797946484000
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 15,
       "nom": "MA TORNADE",
-      "cote_live": 42.0,
+      "cote_live": 41.0,
       "cote_reference": 36.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797946484000
+      "timestamp_cote": 1797946726000
     },
     {
       "numPmu": 16,
       "nom": "TOP GLORY",
-      "cote_live": 21.0,
+      "cote_live": 20.0,
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797946484000
+      "timestamp_cote": 1797946726000
     }
   ],
   "hippodrome": "PAU",
@@ -206,6 +206,27 @@
         "13": 32.0,
         "15": 42.0,
         "16": 21.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-22T14:39:12.581319+01:00",
+      "minutes_avant_depart": 7.799686033333333,
+      "cotes": {
+        "1": 7.8,
+        "2": 31.0,
+        "3": 18.0,
+        "4": 8.7,
+        "5": 19.0,
+        "6": 6.0,
+        "7": 6.1,
+        "8": 8.5,
+        "9": 42.0,
+        "10": 11.0,
+        "11": 21.0,
+        "12": 19.0,
+        "13": 31.0,
+        "15": 41.0,
+        "16": 20.0
       }
     }
   ]
