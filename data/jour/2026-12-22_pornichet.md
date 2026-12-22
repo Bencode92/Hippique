@@ -1,6 +1,6 @@
 # PORNICHET — 22/12/2026
 
-8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -73,24 +73,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX SOCIETE WEWRAP PORNICHET
 
-*18h20 · plat · 1700 m · 14 partants · cotes de l'extraction*
+*18h20 · plat · 1700 m · 14 partants · cotes à T−29:39*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 11 | KIEVSKY | 4,1 | 4,11 | -0,2 % | A.MADAMET | 12/271/376/313 |
-| 2 | CICCIO BOY | 5,9 | 6,41 | -7,9 % | J.LACROIX | 97/130/398/388 |
-| 5 | GREAT ART | 10 | 12,09 | -17,3 % | H.LEBOUC | 22/47/108/1807 |
-| 6 | NIPPE DE STAR | 10 | 12,29 | -18,7 % | L.DENUAULT | 151/47/2667/778 |
-| 8 | MARSIHO | 12 | 15,62 | -23,2 % | M.JUSTUM | 87/130/72/2219 |
-| 3 | QUIET SEA | 13 | 17,51 | -25,7 % | A.MOLINS | 28/93/9/296 |
-| 13 | LE CHAT BOTTE | 13 | 16,73 | -22,3 % | C.COLLET-VIDAL | 107/146/472/1272 |
-| 4 | MY QUEEN | 16 | 21,34 | -25,0 % | W.LEVESQUE | 88/158/1161/861 |
-| 1 | GRECIAN STAR | 19 | 19,89 | -4,5 % | T.BREBION | 84/123/57/748 |
-| 14 | NIGHT ACTION | 19 | 19,89 | -4,5 % | R.JUTEAU | 144/472/883/1315 |
-| 10 | MISS DAVIER | 20 | 26,44 | -24,3 % | A.BARON | 38/98/314/2915 |
-| 9 | POMME SURETTE | 24 | 34,12 | -29,7 % | L.ROUSSEL | 18/47/348/1245 |
-| 12 | LAKES DANCER | 27 | 37,26 | -27,5 % | H.JOURNIAC | 41/47/49/1900 |
-| 7 | MYBOYFRIEND | 52 | 82,96 | -37,3 % | C.GROSBOIS | 26/262/1138/2389 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 11 | KIEVSKY | 5,1 | 4,1 | 5,53 | -7,8 % | A.MADAMET | 12/271/376/313 |
+| 6 | NIPPE DE STAR | 5,9 | 10 | 6,86 | -13,9 % | L.DENUAULT | 151/47/2667/778 |
+| 2 | CICCIO BOY | 7,1 | 5,9 | 8,49 | -16,4 % | J.LACROIX | 97/130/398/388 |
+| 5 | GREAT ART | 10 | 10 | 11,94 | -16,2 % | H.LEBOUC | 22/47/108/1807 |
+| 3 | QUIET SEA | 11 | 13 | 12,99 | -15,3 % | A.MOLINS | 28/93/9/296 |
+| 8 | MARSIHO | 12 | 12 | 15,41 | -22,1 % | M.JUSTUM | 87/130/72/2219 |
+| 4 | MY QUEEN | 15 | 16 | 19,53 | -23,2 % | W.LEVESQUE | 88/158/1161/861 |
+| 13 | LE CHAT BOTTE | 16 | 13 | 21,06 | -24,0 % | C.COLLET-VIDAL | 107/146/472/1272 |
+| 14 | NIGHT ACTION | 17 | 19 | 17,28 | -1,6 % | R.JUTEAU | 144/472/883/1315 |
+| 9 | POMME SURETTE | 18 | 24 | 24,16 | -25,5 % | L.ROUSSEL | 18/47/348/1245 |
+| 1 | GRECIAN STAR | 28 | 19 | 30,52 | -8,2 % | T.BREBION | 84/123/57/748 |
+| 10 | MISS DAVIER | 29 | 20 | 43,81 | -33,8 % | A.BARON | 38/98/314/2915 |
+| 7 | MYBOYFRIEND | 33 | 52 | 49,64 | -33,5 % | C.GROSBOIS | 26/262/1138/2389 |
+| 12 | LAKES DANCER | 35 | 27 | 49,28 | -29,0 % | H.JOURNIAC | 41/47/49/1900 |
 
 ### 5. PRIX DE LA CALECHE DU PERE NOEL
 
