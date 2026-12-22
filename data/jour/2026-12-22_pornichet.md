@@ -114,20 +114,20 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DES MARCHES DE NOEL
 
-*19h27 · plat · 1700 m · 10 partants · cotes à T−29:27*
+*19h27 · plat · 1700 m · 10 partants · cotes à T−24:47*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 4 | LENDAS | 5,4 | 5,5 | 6,92 | -21,9 % | H.LEBOUC | 22/47/14/2601 |
-| 9 | KARLOVSKY | 5,8 | 6 | 7,21 | -19,6 % | A.MOLINS | 28/59/18/3312 |
-| 1 | GOLDEN RUN | 5,9 | 5,5 | 6,37 | -7,3 % | A.MADAMET | 12/82/177/21 |
-| 10 | OBSCURE | 6,8 | 5,4 | 7,79 | -12,8 % | C.GROSBOIS | 26/31/1/2 |
-| 7 | RUN CLEAR | 10 | 10 | 13,67 | -26,9 % | M.MARQUETTE | 51/6/303/425 |
-| 2 | VALIANTUS | 11 | 16 | 14,29 | -23,0 % | E.VERHESTRAETEN | 50/13/3728/1466 |
-| 3 | MAGIEL | 12 | 11 | 15,52 | -22,7 % | L.BOISSEAU | 37/92/21/2318 |
-| 5 | OZARK JAMES | 12 | 13 | 14,49 | -17,2 % | H.JOURNIAC | 41/204/576/1440 |
-| 11 | FATHIYYA | 14 | 17 | 17,35 | -19,3 % | P.REMOUE | 35/43/260/1452 |
-| 8 | PEGSPACE FAL | 18 | 19 | 23,26 | -22,6 % | L.PLOMMEE | 36/298/31/35 |
+| 4 | LENDAS | 3,9 | 5,5 | 4,30 | -9,4 % | H.LEBOUC | 22/47/14/2601 |
+| 1 | GOLDEN RUN | 5,7 | 5,5 | 6,10 | -6,6 % | A.MADAMET | 12/82/177/21 |
+| 9 | KARLOVSKY | 6 | 6 | 7,47 | -19,7 % | A.MOLINS | 28/59/18/3312 |
+| 10 | OBSCURE | 9,1 | 5,4 | 10,90 | -16,5 % | C.GROSBOIS | 26/31/1/2 |
+| 5 | OZARK JAMES | 11 | 13 | 13,04 | -15,6 % | H.JOURNIAC | 41/204/576/1440 |
+| 7 | RUN CLEAR | 11 | 10 | 14,58 | -24,6 % | M.MARQUETTE | 51/6/303/425 |
+| 2 | VALIANTUS | 12 | 16 | 15,78 | -23,9 % | E.VERHESTRAETEN | 50/13/3728/1466 |
+| 3 | MAGIEL | 14 | 11 | 18,54 | -24,5 % | L.BOISSEAU | 37/92/21/2318 |
+| 11 | FATHIYYA | 16 | 17 | 20,21 | -20,8 % | P.REMOUE | 35/43/260/1452 |
+| 8 | PEGSPACE FAL | 21 | 19 | 27,70 | -24,2 % | L.PLOMMEE | 36/298/31/35 |
 
 ### 7. PRIX DU SAPIN DE NOEL
 
