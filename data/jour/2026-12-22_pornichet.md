@@ -1,6 +1,6 @@
 # PORNICHET — 22/12/2026
 
-8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -94,23 +94,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DE LA CALECHE DU PERE NOEL
 
-*18h55 · plat · 1700 m · 13 partants · cotes de l'extraction*
+*18h55 · plat · 1700 m · 13 partants · cotes à T−29:27*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 5 | MIDNIGHT MAGIC | 3,8 | 4,07 | -6,7 % | A.MADAMET | 12/31/1419/2940 |
-| 10 | UNE AVENTURE | 7,8 | 9,83 | -20,7 % | A.BARON | 38/98/166/3009 |
-| 1 | LOVE ADDICT | 8,3 | 9,48 | -12,4 % | A.MOLINS | 28/202/752/307 |
-| 4 | OPENSOLA FAL | 8,3 | 9,48 | -12,4 % | L.PLOMMEE | 36/298/31/2318 |
-| 6 | DARYA | 8,8 | 10,39 | -15,3 % | T.BREBION | 84/354/1372/– |
-| 14 | PERFECT MOON | 10 | 11,28 | -11,4 % | C.COLLET-VIDAL | 107/146/1240/427 |
-| 7 | XTREME | 14 | 17,92 | -21,9 % | P.REMOUE | 35/204/1/372 |
-| 13 | LAKE DREAM | 14 | 16,71 | -16,2 % | M.JUSTUM | 87/203/2199/1485 |
-| 2 | GOT LOOK | 15 | 19,83 | -24,4 % | L.ROUSSEL | 18/31/69/1011 |
-| 12 | BENOLY FAL | 16 | 20,43 | -21,7 % | H.LEBOUC | 22/47/8/170 |
-| 9 | ERA CHO | 56 | 79,94 | -29,9 % | J.LACROIX | 97/144/1404/– |
-| 3 | SAO HUNTER'S | 99 | 159,56 | -38,0 % | C.POIRIER | 154/351/1709/3963 |
-| 8 | NUITS DE COUGNY | 396 | 589,72 | -32,8 % | D.PILITTA | 260/316/2744/524 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 5 | MIDNIGHT MAGIC | 3,2 | 3,8 | 3,41 | -6,2 % | A.MADAMET | 12/31/1419/2940 |
+| 6 | DARYA | 8,7 | 8,8 | 10,24 | -15,1 % | T.BREBION | 84/354/1372/– |
+| 10 | UNE AVENTURE | 9,2 | 7,8 | 11,93 | -22,9 % | A.BARON | 38/98/166/3009 |
+| 1 | LOVE ADDICT | 9,3 | 8,3 | 10,81 | -13,9 % | A.MOLINS | 28/202/752/307 |
+| 4 | OPENSOLA FAL | 9,8 | 8,3 | 11,49 | -14,7 % | L.PLOMMEE | 36/298/31/2318 |
+| 14 | PERFECT MOON | 10 | 10 | 11,27 | -11,3 % | C.COLLET-VIDAL | 107/146/1240/427 |
+| 13 | LAKE DREAM | 13 | 14 | 15,30 | -15,0 % | M.JUSTUM | 87/203/2199/1485 |
+| 12 | BENOLY FAL | 14 | 16 | 17,45 | -19,8 % | H.LEBOUC | 22/47/8/170 |
+| 2 | GOT LOOK | 15 | 15 | 19,81 | -24,3 % | L.ROUSSEL | 18/31/69/1011 |
+| 7 | XTREME | 17 | 14 | 22,47 | -24,3 % | P.REMOUE | 35/204/1/372 |
+| 9 | ERA CHO | 65 | 56 | 93,61 | -30,6 % | J.LACROIX | 97/144/1404/– |
+| 3 | SAO HUNTER'S | 108 | 99 | 174,07 | -38,0 % | C.POIRIER | 154/351/1709/3963 |
+| 8 | NUITS DE COUGNY | 325 | 396 | 495,31 | -34,4 % | D.PILITTA | 260/316/2744/524 |
 
 ### 6. PRIX DES MARCHES DE NOEL
 
