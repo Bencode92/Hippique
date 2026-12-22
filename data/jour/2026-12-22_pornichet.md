@@ -131,17 +131,17 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DU SAPIN DE NOEL
 
-*19h59 · plat · 2400 m · 7 partants · cotes à T−16:47*
+*19h59 · plat · 2400 m · 7 partants · cotes à T−12:47*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | LE FUTUR | 1,9 | 2,9 | 2,05 | -7,2 % | L.ROUSSEL | 18/117/21/1608 |
-| 6 | ZELZANA | 7,5 | 11 | 8,87 | -15,5 % | L.PLOMMEE | 36/123/4/748 |
-| 7 | REVE DE VIE | 8,3 | 3,4 | 9,17 | -9,5 % | J.LACROIX | 97/95/946/2448 |
-| 8 | RUSH TO WAIT | 8,8 | 5,7 | 10,24 | -14,0 % | T.BREBION | 84/45/487/275 |
-| 5 | LAGER | 9 | 9,6 | 10,51 | -14,4 % | A.MADAMET | 12/61/155/336 |
-| 2 | MISS HENGE | 10 | 10 | 12,18 | -17,9 % | H.LEBOUC | 22/232/242/1643 |
-| 4 | MUST BE CRACKERS | 20 | 26 | 27,42 | -27,1 % | C.BOUVIER | 189/13/520/1542 |
+| 1 | LE FUTUR | 2 | 2,9 | 2,11 | -5,3 % | L.ROUSSEL | 18/117/21/1608 |
+| 8 | RUSH TO WAIT | 7,7 | 5,7 | 8,65 | -11,0 % | T.BREBION | 84/45/487/275 |
+| 5 | LAGER | 8 | 9,6 | 9,05 | -11,6 % | A.MADAMET | 12/61/155/336 |
+| 7 | REVE DE VIE | 8,7 | 3,4 | 9,56 | -9,0 % | J.LACROIX | 97/95/946/2448 |
+| 6 | ZELZANA | 9,1 | 11 | 10,98 | -17,1 % | L.PLOMMEE | 36/123/4/748 |
+| 2 | MISS HENGE | 10 | 10 | 12,03 | -16,9 % | H.LEBOUC | 22/232/242/1643 |
+| 4 | MUST BE CRACKERS | 16 | 26 | 20,88 | -23,4 % | C.BOUVIER | 189/13/520/1542 |
 
 ### 8. PRIX FINALE DU CHALLENGE FRANCE SIRE
 
