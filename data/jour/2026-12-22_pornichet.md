@@ -94,23 +94,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DE LA CALECHE DU PERE NOEL
 
-*18h55 · plat · 1700 m · 13 partants · cotes à T−21:26*
+*18h55 · plat · 1700 m · 13 partants · cotes à T−16:47*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 5 | MIDNIGHT MAGIC | 3,3 | 3,8 | 3,61 | -8,5 % | A.MADAMET | 12/31/1419/2940 |
-| 14 | PERFECT MOON | 7 | 10 | 7,67 | -8,7 % | C.COLLET-VIDAL | 107/146/1240/427 |
-| 10 | UNE AVENTURE | 7,5 | 7,8 | 9,64 | -22,2 % | A.BARON | 38/98/166/3009 |
-| 2 | GOT LOOK | 10 | 15 | 11,59 | -13,7 % | L.ROUSSEL | 18/31/69/1011 |
-| 6 | DARYA | 10 | 8,8 | 12,40 | -19,4 % | T.BREBION | 84/354/1372/– |
-| 1 | LOVE ADDICT | 11 | 8,3 | 13,53 | -18,7 % | A.MOLINS | 28/202/752/307 |
-| 13 | LAKE DREAM | 12 | 14 | 13,12 | -8,5 % | M.JUSTUM | 87/203/2199/1485 |
-| 4 | OPENSOLA FAL | 13 | 8,3 | 16,46 | -21,0 % | L.PLOMMEE | 36/298/31/2318 |
-| 12 | BENOLY FAL | 13 | 16 | 16,46 | -21,0 % | H.LEBOUC | 22/47/8/170 |
-| 7 | XTREME | 25 | 14 | 36,06 | -30,7 % | P.REMOUE | 35/204/1/372 |
-| 9 | ERA CHO | 69 | 56 | 102,25 | -32,5 % | J.LACROIX | 97/144/1404/– |
-| 8 | NUITS DE COUGNY | 134 | 396 | 220,99 | -39,4 % | D.PILITTA | 260/316/2744/524 |
-| 3 | SAO HUNTER'S | 171 | 99 | 279,94 | -38,9 % | C.POIRIER | 154/351/1709/3963 |
+| 5 | MIDNIGHT MAGIC | 3,5 | 3,8 | 3,79 | -7,7 % | A.MADAMET | 12/31/1419/2940 |
+| 14 | PERFECT MOON | 7,1 | 10 | 7,71 | -7,9 % | C.COLLET-VIDAL | 107/146/1240/427 |
+| 10 | UNE AVENTURE | 7,8 | 7,8 | 9,99 | -21,9 % | A.BARON | 38/98/166/3009 |
+| 6 | DARYA | 8,4 | 8,8 | 10,00 | -16,0 % | T.BREBION | 84/354/1372/– |
+| 12 | BENOLY FAL | 10 | 16 | 12,51 | -20,1 % | H.LEBOUC | 22/47/8/170 |
+| 1 | LOVE ADDICT | 12 | 8,3 | 14,82 | -19,0 % | A.MOLINS | 28/202/752/307 |
+| 2 | GOT LOOK | 12 | 15 | 14,19 | -15,4 % | L.ROUSSEL | 18/31/69/1011 |
+| 13 | LAKE DREAM | 13 | 14 | 15,57 | -16,5 % | M.JUSTUM | 87/203/2199/1485 |
+| 4 | OPENSOLA FAL | 14 | 8,3 | 17,76 | -21,2 % | L.PLOMMEE | 36/298/31/2318 |
+| 7 | XTREME | 24 | 14 | 34,05 | -29,5 % | P.REMOUE | 35/204/1/372 |
+| 9 | ERA CHO | 75 | 56 | 110,50 | -32,1 % | J.LACROIX | 97/144/1404/– |
+| 3 | SAO HUNTER'S | 89 | 99 | 145,10 | -38,7 % | C.POIRIER | 154/351/1709/3963 |
+| 8 | NUITS DE COUGNY | 110 | 396 | 179,94 | -38,9 % | D.PILITTA | 260/316/2744/524 |
 
 ### 6. PRIX DES MARCHES DE NOEL
 
