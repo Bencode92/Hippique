@@ -4,26 +4,26 @@
   "reunion": 4,
   "heure_depart": 1797965940000,
   "distance": 2400,
-  "scraped_at": "2026-12-22T19:29:32.651985+01:00",
-  "minutes_avant_depart": 29,
+  "scraped_at": "2026-12-22T19:33:33.241309+01:00",
+  "minutes_avant_depart": 25,
   "participants": [
     {
       "numPmu": 1,
       "nom": "LE FUTUR",
-      "cote_live": 3.1,
+      "cote_live": 2.6,
       "cote_reference": 3.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797963350000
+      "timestamp_cote": 1797964410000
     },
     {
       "numPmu": 2,
       "nom": "MISS HENGE",
-      "cote_live": 6.2,
+      "cote_live": 6.8,
       "cote_reference": 6.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797963350000
+      "timestamp_cote": 1797964410000
     },
     {
       "numPmu": 4,
@@ -32,16 +32,16 @@
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797963350000
+      "timestamp_cote": 1797964410000
     },
     {
       "numPmu": 5,
       "nom": "LAGER",
-      "cote_live": 7.7,
+      "cote_live": 7.5,
       "cote_reference": 7.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797963350000
+      "timestamp_cote": 1797964410000
     },
     {
       "numPmu": 6,
@@ -50,25 +50,25 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797963350000
+      "timestamp_cote": 1797964410000
     },
     {
       "numPmu": 7,
       "nom": "REVE DE VIE",
-      "cote_live": 5.2,
+      "cote_live": 6.2,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797963350000
+      "timestamp_cote": 1797964410000
     },
     {
       "numPmu": 8,
       "nom": "RUSH TO WAIT",
-      "cote_live": 4.9,
+      "cote_live": 5.4,
       "cote_reference": 4.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797963350000
+      "timestamp_cote": 1797964410000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -84,6 +84,19 @@
         "6": 11.0,
         "7": 5.2,
         "8": 4.9
+      }
+    },
+    {
+      "scraped_at": "2026-12-22T19:33:33.241309+01:00",
+      "minutes_avant_depart": 25.44908828333333,
+      "cotes": {
+        "1": 2.6,
+        "2": 6.8,
+        "4": 21.0,
+        "5": 7.5,
+        "6": 11.0,
+        "7": 6.2,
+        "8": 5.4
       }
     }
   ]
