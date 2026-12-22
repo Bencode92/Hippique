@@ -2,10 +2,10 @@
   "course": "PRIX DU SAPIN DE NOEL",
   "numero": 7,
   "reunion": 4,
-  "heure_depart": 1797965940000,
+  "heure_depart": 1797966000000,
   "distance": 2400,
-  "scraped_at": "2026-12-22T19:46:12.731649+01:00",
-  "minutes_avant_depart": 13,
+  "scraped_at": "2026-12-22T19:50:13.491696+01:00",
+  "minutes_avant_depart": 10,
   "participants": [
     {
       "numPmu": 1,
@@ -14,52 +14,52 @@
       "cote_reference": 3.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797965158000
+      "timestamp_cote": 1797965400000
     },
     {
       "numPmu": 2,
       "nom": "MISS HENGE",
-      "cote_live": 10.0,
+      "cote_live": 8.8,
       "cote_reference": 6.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797965158000
+      "timestamp_cote": 1797965400000
     },
     {
       "numPmu": 4,
       "nom": "MUST BE CRACKERS",
-      "cote_live": 16.0,
+      "cote_live": 17.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797965158000
+      "timestamp_cote": 1797965400000
     },
     {
       "numPmu": 5,
       "nom": "LAGER",
-      "cote_live": 8.0,
+      "cote_live": 7.1,
       "cote_reference": 7.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797965158000
+      "timestamp_cote": 1797965400000
     },
     {
       "numPmu": 6,
       "nom": "ZELZANA",
-      "cote_live": 9.1,
+      "cote_live": 9.8,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797965158000
+      "timestamp_cote": 1797965400000
     },
     {
       "numPmu": 7,
       "nom": "REVE DE VIE",
-      "cote_live": 8.7,
+      "cote_live": 9.4,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797965158000
+      "timestamp_cote": 1797965400000
     },
     {
       "numPmu": 8,
@@ -68,7 +68,7 @@
       "cote_reference": 4.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797965158000
+      "timestamp_cote": 1797965400000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -135,6 +135,19 @@
         "5": 8.0,
         "6": 9.1,
         "7": 8.7,
+        "8": 7.7
+      }
+    },
+    {
+      "scraped_at": "2026-12-22T19:50:13.491696+01:00",
+      "minutes_avant_depart": 9.77909605,
+      "cotes": {
+        "1": 2.0,
+        "2": 8.8,
+        "4": 17.0,
+        "5": 7.1,
+        "6": 9.8,
+        "7": 9.4,
         "8": 7.7
       }
     }
