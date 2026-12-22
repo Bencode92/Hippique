@@ -1,6 +1,6 @@
 # PORNICHET — 22/12/2026
 
-8 courses. 7 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 8 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -131,30 +131,30 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DU SAPIN DE NOEL
 
-*19h59 · plat · 2400 m · 7 partants · cotes à T−1:07*
+*19h59 · plat · 2400 m · 7 partants · cotes à T−0:27*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | LE FUTUR | 2 | 2,9 | 2,13 | -6,0 % | L.ROUSSEL | 18/117/21/1608 |
-| 5 | LAGER | 5,1 | 9,6 | 5,70 | -10,5 % | A.MADAMET | 12/61/155/336 |
-| 8 | RUSH TO WAIT | 6 | 5,7 | 6,57 | -8,7 % | T.BREBION | 84/45/487/275 |
-| 2 | MISS HENGE | 9,5 | 10 | 11,45 | -17,0 % | H.LEBOUC | 22/232/242/1643 |
-| 6 | ZELZANA | 11 | 11 | 13,27 | -17,1 % | L.PLOMMEE | 36/123/4/748 |
-| 7 | REVE DE VIE | 18 | 3,4 | 23,61 | -23,7 % | J.LACROIX | 97/95/946/2448 |
-| 4 | MUST BE CRACKERS | 26 | 26 | 40,60 | -36,0 % | C.BOUVIER | 189/13/520/1542 |
+| 1 | LE FUTUR | 2 | 2,9 | 2,14 | -6,4 % | L.ROUSSEL | 18/117/21/1608 |
+| 5 | LAGER | 5 | 9,6 | 5,61 | -10,9 % | A.MADAMET | 12/61/155/336 |
+| 8 | RUSH TO WAIT | 6 | 5,7 | 6,62 | -9,3 % | T.BREBION | 84/45/487/275 |
+| 2 | MISS HENGE | 9,5 | 10 | 11,53 | -17,6 % | H.LEBOUC | 22/232/242/1643 |
+| 6 | ZELZANA | 11 | 11 | 13,36 | -17,7 % | L.PLOMMEE | 36/123/4/748 |
+| 7 | REVE DE VIE | 17 | 3,4 | 22,25 | -23,6 % | J.LACROIX | 97/95/946/2448 |
+| 4 | MUST BE CRACKERS | 26 | 26 | 40,89 | -36,4 % | C.BOUVIER | 189/13/520/1542 |
 
 ### 8. PRIX FINALE DU CHALLENGE FRANCE SIRE
 
-*20h31 · plat · 2100 m · 9 partants · cotes de l'extraction*
+*20h31 · plat · 2100 m · 9 partants · cotes à T−29:27*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 4 | MY EDEN JAMES | 4,6 | 5,91 | -22,1 % | M.LEBAS | –/147/576/2072 |
-| 5 | SEE THE LIGHT | 4,6 | 5,47 | -15,9 % | L.LE GEAY | –/117/40/757 |
-| 9 | GRIS DE PERLES | 4,7 | 4,43 | **+6,2 %** | D.LOPEZ LERET | –/315/388/701 |
-| 8 | BON ESPRIT | 7,2 | 7,98 | -9,7 % | C.THELIER-MELE | –/28/15/562 |
-| 6 | LINTERPRETE | 10 | 11,22 | -10,9 % | M.BOURGEAIS | –/348/1192/593 |
-| 1 | HUTTON | 12 | 13,88 | -13,5 % | R.VALAIS | –/28/3216/86 |
-| 2 | COEUR DE ROUME | 12 | 15,81 | -24,1 % | A.PELTIER | –/307/1410/2307 |
-| 7 | CANNELLO | 14 | 18,96 | -26,2 % | I.CHABIRON | –/116/524/1117 |
-| 3 | CAZADERO | 31 | 48,71 | -36,4 % | J.MERCIER | –/524/174/1625 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 5 | SEE THE LIGHT | 3,7 | 4,6 | 4,14 | -10,7 % | L.LE GEAY | –/117/40/757 |
+| 6 | LINTERPRETE | 6 | 10 | 5,71 | **+5,1 %** | M.BOURGEAIS | –/348/1192/593 |
+| 9 | GRIS DE PERLES | 7,3 | 4,7 | 7,11 | **+2,7 %** | D.LOPEZ LERET | –/315/388/701 |
+| 8 | BON ESPRIT | 8,3 | 7,2 | 9,31 | -10,8 % | C.THELIER-MELE | –/28/15/562 |
+| 4 | MY EDEN JAMES | 8,4 | 4,6 | 10,08 | -16,7 % | M.LEBAS | –/147/576/2072 |
+| 1 | HUTTON | 8,5 | 12 | 8,45 | **+0,6 %** | R.VALAIS | –/28/3216/86 |
+| 2 | COEUR DE ROUME | 9,2 | 12 | 11,44 | -19,6 % | A.PELTIER | –/307/1410/2307 |
+| 7 | CANNELLO | 15 | 14 | 20,34 | -26,3 % | I.CHABIRON | –/116/524/1117 |
+| 3 | CAZADERO | 25 | 31 | 37,75 | -33,8 % | J.MERCIER | –/524/174/1625 |
