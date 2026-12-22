@@ -52,22 +52,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX LE DAUPHIN (PRIX DE L'HIVER)
 
-*17h42 · plat · 1700 m · 14 partants · cotes à T−20:59*
+*17h42 · plat · 1700 m · 14 partants · cotes à T−16:58*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | DARIYANGEL | 4,6 | 4,2 | 5,54 | -17,0 % | L.PLOMMEE | 36/116/591/819 |
-| 9 | HARMATTAN | 5,4 | 5,4 | 5,12 | **+5,5 %** | C.GROSBOIS | 26/296/394/566 |
-| 3 | GOLDEN RIVER | 7 | 5,7 | 7,89 | -11,3 % | O.ANDIGNE | 77/116/662/2160 |
-| 7 | ALPHA SPIRIT | 11 | 16 | 11,95 | -7,9 % | Y.ROUSSET | 56/149/530/1055 |
-| 8 | KATHALINA | 14 | 21 | 18,88 | -25,9 % | C.POIRIER | 154/196/607/4520 |
-| 5 | TOOCOOLFORSCHOOL | 15 | 17 | 18,69 | -19,8 % | M.JUSTUM | 87/130/353/745 |
-| 1 | BLACK STORM | 17 | 23 | 23,71 | -28,3 % | L.ROUSSEL | 18/378/3720/5061 |
-| 10 | TOOGOODTOBEROOD | 17 | 19 | 21,65 | -21,5 % | J.CLAUDIC | 40/130/528/424 |
-| 6 | MEARAS STYLE | 18 | 17 | 23,12 | -22,1 % | A.PIHERY | 327/144/379/– |
+| 2 | DARIYANGEL | 4,4 | 4,2 | 5,27 | -16,5 % | L.PLOMMEE | 36/116/591/819 |
+| 9 | HARMATTAN | 5,6 | 5,4 | 5,76 | -2,7 % | C.GROSBOIS | 26/296/394/566 |
+| 3 | GOLDEN RIVER | 7,3 | 5,7 | 8,28 | -11,9 % | O.ANDIGNE | 77/116/662/2160 |
+| 7 | ALPHA SPIRIT | 8,9 | 16 | 9,35 | -4,8 % | Y.ROUSSET | 56/149/530/1055 |
+| 5 | TOOCOOLFORSCHOOL | 14 | 17 | 17,25 | -18,8 % | M.JUSTUM | 87/130/353/745 |
+| 10 | TOOGOODTOBEROOD | 15 | 19 | 18,71 | -19,8 % | J.CLAUDIC | 40/130/528/424 |
+| 1 | BLACK STORM | 18 | 23 | 25,35 | -29,0 % | L.ROUSSEL | 18/378/3720/5061 |
 | 11 | YASHAN FAL | 19 | 26 | 26,99 | -29,6 % | H.LEBOUC | 22/47/27/– |
-| 12 | MISTER BRYAN | 19 | 15 | 28,98 | -34,4 % | L.POGGIONOVO | 75/86/237/42 |
-| 14 | STEPASIDE BELL | 24 | 19 | 32,24 | -25,6 % | J.LACROIX | 97/229/419/623 |
+| 6 | MEARAS STYLE | 20 | 17 | 26,12 | -23,4 % | A.PIHERY | 327/144/379/– |
+| 12 | MISTER BRYAN | 20 | 15 | 29,37 | -31,9 % | L.POGGIONOVO | 75/86/237/42 |
+| 14 | STEPASIDE BELL | 21 | 19 | 27,65 | -24,1 % | J.LACROIX | 97/229/419/623 |
+| 8 | KATHALINA | 22 | 21 | 30,53 | -27,9 % | C.POIRIER | 154/196/607/4520 |
 | 13 | PERFECTO | 27 | 23 | 39,62 | -31,9 % | R.JUTEAU | 144/414/77/946 |
 | 4 | PENNYGRAPHIE | 43 | 31 | 56,45 | -23,8 % | P.REMOUE | 35/217/582/717 |
 
