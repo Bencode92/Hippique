@@ -4,89 +4,89 @@
   "reunion": 4,
   "heure_depart": 1797967860000,
   "distance": 2100,
-  "scraped_at": "2026-12-22T20:30:52.867607+01:00",
-  "minutes_avant_depart": 0,
+  "scraped_at": "2026-12-22T20:33:33.646952+01:00",
+  "minutes_avant_depart": -3,
   "participants": [
     {
       "numPmu": 1,
       "nom": "HUTTON",
-      "cote_live": 5.8,
+      "cote_live": 6.1,
       "cote_reference": 8.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967852000
+      "timestamp_cote": 1797967940000
     },
     {
       "numPmu": 2,
       "nom": "COEUR DE ROUME",
-      "cote_live": 6.8,
+      "cote_live": 8.9,
       "cote_reference": 9.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967852000
+      "timestamp_cote": 1797967940000
     },
     {
       "numPmu": 3,
       "nom": "CAZADERO",
-      "cote_live": 21.0,
+      "cote_live": 25.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967852000
+      "timestamp_cote": 1797967940000
     },
     {
       "numPmu": 4,
       "nom": "MY EDEN JAMES",
-      "cote_live": 7.8,
+      "cote_live": 6.8,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967852000
+      "timestamp_cote": 1797967940000
     },
     {
       "numPmu": 5,
       "nom": "SEE THE LIGHT",
-      "cote_live": 4.1,
+      "cote_live": 3.5,
       "cote_reference": 3.7,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797967852000
+      "timestamp_cote": 1797967940000
     },
     {
       "numPmu": 6,
       "nom": "LINTERPRETE",
-      "cote_live": 4.7,
+      "cote_live": 4.9,
       "cote_reference": 6.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967852000
+      "timestamp_cote": 1797967940000
     },
     {
       "numPmu": 7,
       "nom": "CANNELLO",
-      "cote_live": 20.0,
+      "cote_live": 21.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967852000
+      "timestamp_cote": 1797967940000
     },
     {
       "numPmu": 8,
       "nom": "BON ESPRIT",
-      "cote_live": 12.0,
+      "cote_live": 14.0,
       "cote_reference": 8.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967852000
+      "timestamp_cote": 1797967940000
     },
     {
       "numPmu": 9,
       "nom": "GRIS DE PERLES",
-      "cote_live": 15.0,
+      "cote_live": 14.0,
       "cote_reference": 7.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797967852000
+      "timestamp_cote": 1797967940000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -314,6 +314,66 @@
         "7": 20.0,
         "8": 12.0,
         "9": 15.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-22T20:31:32.354090+01:00",
+      "minutes_avant_depart": -0.5385664333333333,
+      "cotes": {
+        "1": 6.1,
+        "2": 7.7,
+        "3": 23.0,
+        "4": 6.8,
+        "5": 4.1,
+        "6": 4.5,
+        "7": 22.0,
+        "8": 13.0,
+        "9": 13.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-22T20:32:12.738977+01:00",
+      "minutes_avant_depart": -1.2052347666666667,
+      "cotes": {
+        "1": 5.9,
+        "2": 7.6,
+        "3": 26.0,
+        "4": 7.6,
+        "5": 3.7,
+        "6": 4.8,
+        "7": 21.0,
+        "8": 14.0,
+        "9": 13.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-22T20:32:52.867541+01:00",
+      "minutes_avant_depart": -1.8719034,
+      "cotes": {
+        "1": 6.1,
+        "2": 8.9,
+        "3": 25.0,
+        "4": 6.8,
+        "5": 3.5,
+        "6": 4.9,
+        "7": 21.0,
+        "8": 14.0,
+        "9": 14.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-22T20:33:33.646952+01:00",
+      "minutes_avant_depart": -2.5578771666666666,
+      "cotes": {
+        "1": 6.1,
+        "2": 8.9,
+        "3": 25.0,
+        "4": 6.8,
+        "5": 3.5,
+        "6": 4.9,
+        "7": 21.0,
+        "8": 14.0,
+        "9": 14.0
       }
     }
   ]
