@@ -4,8 +4,8 @@
   "reunion": 4,
   "heure_depart": 1797962100000,
   "distance": 1700,
-  "scraped_at": "2026-12-22T18:38:12.565028+01:00",
-  "minutes_avant_depart": 17,
+  "scraped_at": "2026-12-22T18:42:12.674918+01:00",
+  "minutes_avant_depart": 13,
   "participants": [
     {
       "numPmu": 1,
@@ -14,25 +14,25 @@
       "cote_reference": 9.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797961078000
+      "timestamp_cote": 1797961320000
     },
     {
       "numPmu": 2,
       "nom": "GOT LOOK",
-      "cote_live": 12.0,
+      "cote_live": 11.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797961078000
+      "timestamp_cote": 1797961320000
     },
     {
       "numPmu": 3,
       "nom": "SAO HUNTER'S",
-      "cote_live": 89.0,
+      "cote_live": 105.0,
       "cote_reference": 108.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797961078000
+      "timestamp_cote": 1797961320000
     },
     {
       "numPmu": 4,
@@ -41,88 +41,88 @@
       "cote_reference": 9.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797961078000
+      "timestamp_cote": 1797961320000
     },
     {
       "numPmu": 5,
       "nom": "MIDNIGHT MAGIC",
-      "cote_live": 3.5,
+      "cote_live": 3.3,
       "cote_reference": 3.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797961078000
+      "timestamp_cote": 1797961320000
     },
     {
       "numPmu": 6,
       "nom": "DARYA",
-      "cote_live": 8.4,
+      "cote_live": 8.5,
       "cote_reference": 8.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797961078000
+      "timestamp_cote": 1797961320000
     },
     {
       "numPmu": 7,
       "nom": "XTREME",
-      "cote_live": 24.0,
+      "cote_live": 25.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797961078000
+      "timestamp_cote": 1797961320000
     },
     {
       "numPmu": 8,
       "nom": "NUITS DE COUGNY",
-      "cote_live": 110.0,
+      "cote_live": 128.0,
       "cote_reference": 324.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797961078000
+      "timestamp_cote": 1797961320000
     },
     {
       "numPmu": 9,
       "nom": "ERA CHO",
-      "cote_live": 75.0,
+      "cote_live": 84.0,
       "cote_reference": 64.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797961078000
+      "timestamp_cote": 1797961320000
     },
     {
       "numPmu": 10,
       "nom": "UNE AVENTURE",
-      "cote_live": 7.8,
+      "cote_live": 7.6,
       "cote_reference": 9.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797961078000
+      "timestamp_cote": 1797961320000
     },
     {
       "numPmu": 12,
       "nom": "BENOLY FAL",
-      "cote_live": 10.0,
+      "cote_live": 12.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797961078000
+      "timestamp_cote": 1797961320000
     },
     {
       "numPmu": 13,
       "nom": "LAKE DREAM",
-      "cote_live": 13.0,
+      "cote_live": 15.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797961078000
+      "timestamp_cote": 1797961320000
     },
     {
       "numPmu": 14,
       "nom": "PERFECT MOON",
-      "cote_live": 7.1,
+      "cote_live": 7.4,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797961078000
+      "timestamp_cote": 1797961320000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -201,6 +201,25 @@
         "12": 10.0,
         "13": 13.0,
         "14": 7.1
+      }
+    },
+    {
+      "scraped_at": "2026-12-22T18:42:12.674918+01:00",
+      "minutes_avant_depart": 12.795108433333333,
+      "cotes": {
+        "1": 12.0,
+        "2": 11.0,
+        "3": 105.0,
+        "4": 14.0,
+        "5": 3.3,
+        "6": 8.5,
+        "7": 25.0,
+        "8": 128.0,
+        "9": 84.0,
+        "10": 7.6,
+        "12": 12.0,
+        "13": 15.0,
+        "14": 7.4
       }
     }
   ]
