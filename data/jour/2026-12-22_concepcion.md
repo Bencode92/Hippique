@@ -1,8 +1,8 @@
 # CONCEPCION — 22/12/2026
 
-6 courses.
+6 courses (1 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -94,6 +94,7 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 8 | SMALL SHY | 1,1 | LUIS EDUARDO ROJAS ARANGUREN |
 | 1 | LOST IN SUMMER | – | JELY BRAYAN BARRIL CURIN |
 | 2 | SUENA EL DEMBOW | – | ANANIAS  PEREDA |
 | 3 | LINDA LA GRINGA | – | VICENTE ALEXANDER MARDONES GONZA |
@@ -101,7 +102,6 @@
 | 5 | TROMBONCITO | – | ALEXIS EDUARDO CORDERO MESIAS |
 | 6 | MANHATTAN BLONDE | – | JUAN P. TORRES |
 | 7 | STAIN | – | NICOLAS IGNACIO VENEGAS OSSES |
-| 8 | SMALL SHY | – | LUIS EDUARDO ROJAS ARANGUREN |
 | 9 | JUDGE ROOM | – | NELSON ENRIQUE FIGUEROA |
 | 10 | PERTINAX | – | LUIS AROS HARVEY |
 | 11 | VERSERO | – | GUSTAVO VERA |

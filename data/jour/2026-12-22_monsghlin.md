@@ -1,8 +1,8 @@
 # MONS (GHLIN) — 22/12/2026
 
-8 courses.
+8 courses (2 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,6 +12,7 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 12 | TRAUSTI | 1,1 | JOS VERBEECK |
 | 1 | PEPITE DES D | – | FREDERIC DEHUT |
 | 2 | LELFEST DES AULNIS | – | JEAN-CHRISTOPHE MESTRÉ |
 | 3 | GASTOON A. | – | GUIDO LAUREYS |
@@ -23,7 +24,6 @@
 | 9 | TREASURE BOLETS | – | JULES VAN DEN PUTTE |
 | 10 | KHOL SMART | – | NICO DHAENENS |
 | 11 | PANTANI STARLAKE | – | JAAP VAN RIJN |
-| 12 | TRAUSTI | – | JOS VERBEECK |
 
 ### 2. PRIX HAWAI                              BELGIQUE
 
@@ -126,8 +126,8 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 2 | RED D'OVER | 1,1 | Mme HANNA HUYGENS |
 | 1 | SILVER JACK | – | JULES VAN DEN PUTTE |
-| 2 | RED D'OVER | – | Mme HANNA HUYGENS |
 | 3 | LADY OF DURBUY | – | MARC MOES |
 | 4 | LORD DE LA FUTAIE | – | GILLES WILLEMS |
 | 5 | SAM PIERJI | – | PAVEL TAMSIN |
