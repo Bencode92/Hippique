@@ -4,35 +4,35 @@
   "reunion": 4,
   "heure_depart": 1797960000000,
   "distance": 1700,
-  "scraped_at": "2026-12-22T18:02:21.569174+01:00",
-  "minutes_avant_depart": 18,
+  "scraped_at": "2026-12-22T18:06:21.566758+01:00",
+  "minutes_avant_depart": 14,
   "participants": [
     {
       "numPmu": 1,
       "nom": "GRECIAN STAR",
-      "cote_live": 24.0,
+      "cote_live": 23.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     },
     {
       "numPmu": 2,
       "nom": "CICCIO BOY",
-      "cote_live": 7.5,
+      "cote_live": 7.9,
       "cote_reference": 7.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     },
     {
       "numPmu": 3,
       "nom": "QUIET SEA",
-      "cote_live": 12.0,
+      "cote_live": 11.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     },
     {
       "numPmu": 4,
@@ -41,25 +41,25 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     },
     {
       "numPmu": 5,
       "nom": "GREAT ART",
-      "cote_live": 8.6,
+      "cote_live": 8.9,
       "cote_reference": 9.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     },
     {
       "numPmu": 6,
       "nom": "NIPPE DE STAR",
-      "cote_live": 6.1,
+      "cote_live": 6.3,
       "cote_reference": 5.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     },
     {
       "numPmu": 7,
@@ -68,16 +68,16 @@
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     },
     {
       "numPmu": 8,
       "nom": "MARSIHO",
-      "cote_live": 13.0,
+      "cote_live": 14.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     },
     {
       "numPmu": 9,
@@ -86,7 +86,7 @@
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     },
     {
       "numPmu": 10,
@@ -95,43 +95,43 @@
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     },
     {
       "numPmu": 11,
       "nom": "KIEVSKY",
-      "cote_live": 5.8,
+      "cote_live": 5.7,
       "cote_reference": 5.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     },
     {
       "numPmu": 12,
       "nom": "LAKES DANCER",
-      "cote_live": 32.0,
+      "cote_live": 30.0,
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     },
     {
       "numPmu": 13,
       "nom": "LE CHAT BOTTE",
-      "cote_live": 17.0,
+      "cote_live": 16.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     },
     {
       "numPmu": 14,
       "nom": "NIGHT ACTION",
-      "cote_live": 18.0,
+      "cote_live": 16.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1797958933000
+      "timestamp_cote": 1797959153000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -214,6 +214,26 @@
         "12": 32.0,
         "13": 17.0,
         "14": 18.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-22T18:06:21.566758+01:00",
+      "minutes_avant_depart": 13.643604816666668,
+      "cotes": {
+        "1": 23.0,
+        "2": 7.9,
+        "3": 11.0,
+        "4": 13.0,
+        "5": 8.9,
+        "6": 6.3,
+        "7": 26.0,
+        "8": 14.0,
+        "9": 15.0,
+        "10": 24.0,
+        "11": 5.7,
+        "12": 30.0,
+        "13": 16.0,
+        "14": 16.0
       }
     }
   ]

@@ -73,24 +73,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX SOCIETE WEWRAP PORNICHET
 
-*18h20 · plat · 1700 m · 14 partants · cotes à T−17:38*
+*18h20 · plat · 1700 m · 14 partants · cotes à T−13:38*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 11 | KIEVSKY | 5,8 | 4,1 | 6,42 | -9,6 % | A.MADAMET | 12/271/376/313 |
-| 6 | NIPPE DE STAR | 6,1 | 10 | 7,15 | -14,7 % | L.DENUAULT | 151/47/2667/778 |
-| 2 | CICCIO BOY | 7,5 | 5,9 | 9,08 | -17,4 % | J.LACROIX | 97/130/398/388 |
-| 5 | GREAT ART | 8,6 | 10 | 10,05 | -14,4 % | H.LEBOUC | 22/47/108/1807 |
-| 3 | QUIET SEA | 12 | 13 | 14,44 | -16,9 % | A.MOLINS | 28/93/9/296 |
-| 4 | MY QUEEN | 13 | 16 | 16,58 | -21,6 % | W.LEVESQUE | 88/158/1161/861 |
-| 8 | MARSIHO | 13 | 12 | 17,00 | -23,5 % | M.JUSTUM | 87/130/72/2219 |
-| 9 | POMME SURETTE | 15 | 24 | 20,53 | -26,9 % | L.ROUSSEL | 18/47/348/1245 |
-| 13 | LE CHAT BOTTE | 17 | 13 | 22,70 | -25,1 % | C.COLLET-VIDAL | 107/146/472/1272 |
-| 14 | NIGHT ACTION | 18 | 19 | 18,53 | -2,9 % | R.JUTEAU | 144/472/883/1315 |
-| 1 | GRECIAN STAR | 24 | 19 | 25,73 | -6,7 % | T.BREBION | 84/123/57/748 |
-| 10 | MISS DAVIER | 24 | 20 | 35,44 | -32,3 % | A.BARON | 38/98/314/2915 |
-| 7 | MYBOYFRIEND | 26 | 52 | 38,04 | -31,7 % | C.GROSBOIS | 26/262/1138/2389 |
-| 12 | LAKES DANCER | 32 | 27 | 44,75 | -28,5 % | H.JOURNIAC | 41/47/49/1900 |
+| 11 | KIEVSKY | 5,7 | 4,1 | 6,31 | -9,7 % | A.MADAMET | 12/271/376/313 |
+| 6 | NIPPE DE STAR | 6,3 | 10 | 7,45 | -15,4 % | L.DENUAULT | 151/47/2667/778 |
+| 2 | CICCIO BOY | 7,9 | 5,9 | 9,69 | -18,5 % | J.LACROIX | 97/130/398/388 |
+| 5 | GREAT ART | 8,9 | 10 | 10,50 | -15,2 % | H.LEBOUC | 22/47/108/1807 |
+| 3 | QUIET SEA | 11 | 13 | 13,09 | -16,0 % | A.MOLINS | 28/93/9/296 |
+| 4 | MY QUEEN | 13 | 16 | 16,64 | -21,9 % | W.LEVESQUE | 88/158/1161/861 |
+| 8 | MARSIHO | 14 | 12 | 18,62 | -24,8 % | M.JUSTUM | 87/130/72/2219 |
+| 9 | POMME SURETTE | 15 | 24 | 20,60 | -27,2 % | L.ROUSSEL | 18/47/348/1245 |
+| 13 | LE CHAT BOTTE | 16 | 13 | 21,23 | -24,6 % | C.COLLET-VIDAL | 107/146/472/1272 |
+| 14 | NIGHT ACTION | 16 | 19 | 16,24 | -1,5 % | R.JUTEAU | 144/472/883/1315 |
+| 1 | GRECIAN STAR | 23 | 19 | 24,61 | -6,5 % | T.BREBION | 84/123/57/748 |
+| 10 | MISS DAVIER | 24 | 20 | 35,57 | -32,5 % | A.BARON | 38/98/314/2915 |
+| 7 | MYBOYFRIEND | 26 | 52 | 38,18 | -31,9 % | C.GROSBOIS | 26/262/1138/2389 |
+| 12 | LAKES DANCER | 30 | 27 | 41,76 | -28,2 % | H.JOURNIAC | 41/47/49/1900 |
 
 ### 5. PRIX DE LA CALECHE DU PERE NOEL
 
