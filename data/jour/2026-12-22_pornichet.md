@@ -145,16 +145,16 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX FINALE DU CHALLENGE FRANCE SIRE
 
-*20h31 · plat · 2100 m · 9 partants · cotes à T−16:07*
+*20h31 · plat · 2100 m · 9 partants · cotes à T−12:07*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 5 | SEE THE LIGHT | 4,9 | 4,6 | 5,83 | -16,0 % | L.LE GEAY | –/117/40/757 |
-| 1 | HUTTON | 5 | 12 | 4,70 | **+6,4 %** | R.VALAIS | –/28/3216/86 |
-| 2 | COEUR DE ROUME | 5,9 | 12 | 6,32 | -6,6 % | A.PELTIER | –/307/1410/2307 |
-| 6 | LINTERPRETE | 6,1 | 10 | 5,83 | **+4,6 %** | M.BOURGEAIS | –/348/1192/593 |
-| 8 | BON ESPRIT | 8,6 | 7,2 | 9,74 | -11,7 % | C.THELIER-MELE | –/28/15/562 |
-| 9 | GRIS DE PERLES | 11 | 4,7 | 12,45 | -11,7 % | D.LOPEZ LERET | –/315/388/701 |
-| 4 | MY EDEN JAMES | 12 | 4,6 | 16,83 | -28,7 % | M.LEBAS | –/147/576/2072 |
-| 7 | CANNELLO | 15 | 14 | 20,42 | -26,6 % | I.CHABIRON | –/116/524/1117 |
-| 3 | CAZADERO | 18 | 31 | 27,14 | -33,7 % | J.MERCIER | –/524/174/1625 |
+| 5 | SEE THE LIGHT | 4 | 4,6 | 4,67 | -14,3 % | L.LE GEAY | –/117/40/757 |
+| 1 | HUTTON | 4,7 | 12 | 4,41 | **+6,6 %** | R.VALAIS | –/28/3216/86 |
+| 2 | COEUR DE ROUME | 6,4 | 12 | 6,94 | -7,8 % | A.PELTIER | –/307/1410/2307 |
+| 6 | LINTERPRETE | 6,4 | 10 | 6,16 | **+3,8 %** | M.BOURGEAIS | –/348/1192/593 |
+| 8 | BON ESPRIT | 9,5 | 7,2 | 10,95 | -13,3 % | C.THELIER-MELE | –/28/15/562 |
+| 9 | GRIS DE PERLES | 12 | 4,7 | 13,81 | -13,1 % | D.LOPEZ LERET | –/315/388/701 |
+| 4 | MY EDEN JAMES | 13 | 4,6 | 18,54 | -29,9 % | M.LEBAS | –/147/576/2072 |
+| 3 | CAZADERO | 18 | 31 | 27,18 | -33,8 % | J.MERCIER | –/524/174/1625 |
+| 7 | CANNELLO | 18 | 14 | 25,32 | -28,9 % | I.CHABIRON | –/116/524/1117 |
