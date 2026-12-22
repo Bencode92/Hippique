@@ -1,6 +1,6 @@
 # PORNICHET — 22/12/2026
 
-8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 7 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -114,34 +114,34 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DES MARCHES DE NOEL
 
-*19h27 · plat · 1700 m · 10 partants · cotes à T−1:07*
+*19h27 · plat · 1700 m · 10 partants · cotes à T−0:27*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | GOLDEN RUN | 3,4 | 5,5 | 3,73 | -8,7 % | A.MADAMET | 12/82/177/21 |
-| 4 | LENDAS | 4,1 | 5,5 | 4,26 | -3,7 % | H.LEBOUC | 22/47/14/2601 |
-| 9 | KARLOVSKY | 6,9 | 6 | 8,78 | -21,4 % | A.MOLINS | 28/59/18/3312 |
-| 2 | VALIANTUS | 10 | 16 | 12,71 | -21,3 % | E.VERHESTRAETEN | 50/13/3728/1466 |
-| 10 | OBSCURE | 13 | 5,4 | 16,55 | -21,4 % | C.GROSBOIS | 26/31/1/2 |
-| 3 | MAGIEL | 14 | 11 | 18,52 | -24,4 % | L.BOISSEAU | 37/92/21/2318 |
-| 5 | OZARK JAMES | 15 | 13 | 18,72 | -19,9 % | H.JOURNIAC | 41/204/576/1440 |
-| 7 | RUN CLEAR | 16 | 10 | 22,65 | -29,4 % | M.MARQUETTE | 51/6/303/425 |
-| 8 | PEGSPACE FAL | 20 | 19 | 26,16 | -23,5 % | L.PLOMMEE | 36/298/31/35 |
-| 11 | FATHIYYA | 23 | 17 | 30,72 | -25,1 % | P.REMOUE | 35/43/260/1452 |
+| 1 | GOLDEN RUN | 3,5 | 5,5 | 3,85 | -9,1 % | A.MADAMET | 12/82/177/21 |
+| 4 | LENDAS | 4 | 5,5 | 4,16 | -3,9 % | H.LEBOUC | 22/47/14/2601 |
+| 9 | KARLOVSKY | 6,5 | 6 | 8,23 | -21,0 % | A.MOLINS | 28/59/18/3312 |
+| 2 | VALIANTUS | 10 | 16 | 12,76 | -21,7 % | E.VERHESTRAETEN | 50/13/3728/1466 |
+| 10 | OBSCURE | 13 | 5,4 | 16,62 | -21,8 % | C.GROSBOIS | 26/31/1/2 |
+| 3 | MAGIEL | 15 | 11 | 20,16 | -25,6 % | L.BOISSEAU | 37/92/21/2318 |
+| 5 | OZARK JAMES | 15 | 13 | 18,80 | -20,2 % | H.JOURNIAC | 41/204/576/1440 |
+| 7 | RUN CLEAR | 15 | 10 | 21,09 | -28,9 % | M.MARQUETTE | 51/6/303/425 |
+| 8 | PEGSPACE FAL | 20 | 19 | 26,27 | -23,9 % | L.PLOMMEE | 36/298/31/35 |
+| 11 | FATHIYYA | 24 | 17 | 32,39 | -25,9 % | P.REMOUE | 35/43/260/1452 |
 
 ### 7. PRIX DU SAPIN DE NOEL
 
-*19h59 · plat · 2400 m · 7 partants · cotes de l'extraction*
+*19h59 · plat · 2400 m · 7 partants · cotes à T−29:27*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 1 | LE FUTUR | 2,9 | 3,63 | -20,1 % | L.ROUSSEL | 18/117/21/1608 |
-| 7 | REVE DE VIE | 3,4 | 3,43 | -0,8 % | J.LACROIX | 97/95/946/2448 |
-| 8 | RUSH TO WAIT | 5,7 | 6,17 | -7,6 % | T.BREBION | 84/45/487/275 |
-| 5 | LAGER | 9,6 | 11,25 | -14,7 % | A.MADAMET | 12/61/155/336 |
-| 2 | MISS HENGE | 10 | 12,10 | -17,3 % | H.LEBOUC | 22/232/242/1643 |
-| 6 | ZELZANA | 11 | 13,20 | -16,7 % | L.PLOMMEE | 36/123/4/748 |
-| 4 | MUST BE CRACKERS | 26 | 40,40 | -35,6 % | C.BOUVIER | 189/13/520/1542 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 1 | LE FUTUR | 3,1 | 2,9 | 3,89 | -20,4 % | L.ROUSSEL | 18/117/21/1608 |
+| 8 | RUSH TO WAIT | 4,9 | 5,7 | 5,22 | -6,1 % | T.BREBION | 84/45/487/275 |
+| 7 | REVE DE VIE | 5,2 | 3,4 | 5,36 | -3,0 % | J.LACROIX | 97/95/946/2448 |
+| 2 | MISS HENGE | 6,2 | 10 | 6,95 | -10,8 % | H.LEBOUC | 22/232/242/1643 |
+| 5 | LAGER | 7,7 | 9,6 | 8,71 | -11,6 % | A.MADAMET | 12/61/155/336 |
+| 6 | ZELZANA | 11 | 11 | 13,21 | -16,7 % | L.PLOMMEE | 36/123/4/748 |
+| 4 | MUST BE CRACKERS | 21 | 26 | 28,84 | -27,2 % | C.BOUVIER | 189/13/520/1542 |
 
 ### 8. PRIX FINALE DU CHALLENGE FRANCE SIRE
 
