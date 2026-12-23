@@ -106,25 +106,25 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DU DOMFRONTAIS
 
-*16h50 · plat · 1300 m · 15 partants · cotes à T−14:55*
+*16h50 · plat · 1300 m · 15 partants · cotes à T−10:55*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 6 | JESS LIVERMORE | 4,9 | 5,1 | 4,86 | **+0,8 %** | S. PASQUIER | 20/55/13/5 |
-| 8 | MICOLEO | 5,9 | 8,4 | 5,79 | **+2,0 %** | H.BOUTIN | 17/33/24/92 |
-| 4 | ZIFULOTT | 7,9 | 5,5 | 8,90 | -11,3 % | A.LEMAITRE | 10/376/42/729 |
-| 1 | WIND OF CHANGE | 8,6 | 8,9 | 10,52 | -18,2 % | A.MOLINS | 28/77/40/191 |
-| 12 | NIKULYA FAL | 10 | 8,3 | 12,56 | -20,4 % | T.TRULLIER | 24/77/31/2763 |
-| 10 | MRS HOLIDAY | 11 | 12 | 13,22 | -16,8 % | H.LEBOUC | 22/130/256/2598 |
-| 14 | THE CAT'S | 12 | 16 | 11,46 | **+4,7 %** | R.MANGIONE | 86/341/287/578 |
-| 3 | INSIDE MATTERS | 14 | 12 | 16,36 | -14,4 % | T.BACHELOT | 16/269/10/334 |
-| 11 | HAPPY AGAIN | 23 | 19 | 26,49 | -13,2 % | D.PROVOST | 33/317/30/205 |
-| 5 | EL KRAKEN | 24 | 23 | 37,54 | -36,1 % | C.BELMONT | 146/128/174/421 |
-| 13 | LORD POST OFFICE | 34 | 39 | 51,88 | -34,5 % | J.LACROIX | 97/144/493/– |
-| 15 | DON GERASIMOS | 41 | 61 | 60,90 | -32,7 % | L.BOISSEAU | 37/121/4096/1585 |
-| 9 | AMELIA | 51 | 45 | 78,96 | -35,4 % | A.MADAMET | 12/256/5/1032 |
-| 2 | HELLO VEGA | 53 | 75 | 74,93 | -29,3 % | C.GROSBOIS | 26/124/489/839 |
-| 7 | AVEC DES SI | 69 | 58 | 109,07 | -36,7 % | A.PIHERY | 327/144/66/– |
+| 6 | JESS LIVERMORE | 4,7 | 5,1 | 4,66 | **+0,9 %** | S. PASQUIER | 20/55/13/5 |
+| 1 | WIND OF CHANGE | 6,8 | 8,9 | 7,38 | -7,9 % | A.MOLINS | 28/77/40/191 |
+| 8 | MICOLEO | 6,8 | 8,4 | 7,38 | -7,8 % | H.BOUTIN | 17/33/24/92 |
+| 4 | ZIFULOTT | 9,4 | 5,5 | 10,93 | -14,0 % | A.LEMAITRE | 10/376/42/729 |
+| 3 | INSIDE MATTERS | 9,9 | 12 | 10,95 | -9,6 % | T.BACHELOT | 16/269/10/334 |
+| 12 | NIKULYA FAL | 11 | 8,3 | 13,48 | -18,4 % | T.TRULLIER | 24/77/31/2763 |
+| 10 | MRS HOLIDAY | 12 | 12 | 14,68 | -18,3 % | H.LEBOUC | 22/130/256/2598 |
+| 14 | THE CAT'S | 15 | 16 | 16,24 | -7,7 % | R.MANGIONE | 86/341/287/578 |
+| 11 | HAPPY AGAIN | 23 | 19 | 26,57 | -13,4 % | D.PROVOST | 33/317/30/205 |
+| 13 | LORD POST OFFICE | 25 | 39 | 33,47 | -25,3 % | J.LACROIX | 97/144/493/– |
+| 5 | EL KRAKEN | 26 | 23 | 41,26 | -37,0 % | C.BELMONT | 146/128/174/421 |
+| 15 | DON GERASIMOS | 35 | 61 | 51,23 | -31,7 % | L.BOISSEAU | 37/121/4096/1585 |
+| 9 | AMELIA | 54 | 45 | 84,20 | -35,9 % | A.MADAMET | 12/256/5/1032 |
+| 2 | HELLO VEGA | 60 | 75 | 85,81 | -30,1 % | C.GROSBOIS | 26/124/489/839 |
+| 7 | AVEC DES SI | 63 | 58 | 99,31 | -36,6 % | A.PIHERY | 327/144/66/– |
 
 ### 7. PRIX DU VAL D'ORNE
 
