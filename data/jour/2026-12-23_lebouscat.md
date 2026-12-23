@@ -1,8 +1,8 @@
 # LE BOUSCAT — 23/12/2026
 
-8 courses.
+8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,22 +12,22 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | JAZZMAN ERDE | – | D. RABILLER |
-| 2 | JE SUIS RENKA | – | J. MARC |
-| 3 | KUPIDON DE CORBERY | – | J. BOUYNE |
-| 4 | KEVISE BECO | – | M. PRAT |
-| 5 | KINGPIN | – | M. RAHAULT |
-| 6 | KAIROS DU GOUTIER | – | Mlle G. GARRAUD |
-| 7 | HARCADY | – | L. HEUZE |
-| 8 | JASMIN DE COEUR | – | C. BATY |
-| 9 | KAPEO | – | A. RAFFIN |
-| 10 | KISS ME JIHEM | – | P.X.  FLEURY |
-| 11 | GAPACHE DE HOUELLE | – | D.E. CORDEAU |
-| 12 | JAGER BOUMBOUM | – | Mlle A. LEYSSENNE |
-| 13 | HIDALGO PLANCHETTE | – | Mlle ADELINE HARET |
-| 14 | IRELAND TEAM | – | J.CL. LOUCHE |
-| 15 | KING IMPERIAL | – | T. VALLETTE |
-| 16 | HEZA DE L'ERDRE | – | C. CHESNE |
+| 15 | KING IMPERIAL | 2,5 | T. VALLETTE |
+| 9 | KAPEO | 3,9 | A. RAFFIN |
+| 4 | KEVISE BECO | 5,6 | M. PRAT |
+| 13 | HIDALGO PLANCHETTE | 13 | Mlle ADELINE HARET |
+| 3 | KUPIDON DE CORBERY | 18 | J. BOUYNE |
+| 11 | GAPACHE DE HOUELLE | 33 | D.E. CORDEAU |
+| 5 | KINGPIN | 33 | M. RAHAULT |
+| 8 | JASMIN DE COEUR | 34 | C. BATY |
+| 12 | JAGER BOUMBOUM | 36 | Mlle A. LEYSSENNE |
+| 1 | JAZZMAN ERDE | 59 | D. RABILLER |
+| 6 | KAIROS DU GOUTIER | 71 | Mlle G. GARRAUD |
+| 10 | KISS ME JIHEM | 71 | P.X.  FLEURY |
+| 7 | HARCADY | 91 | L. HEUZE |
+| 2 | JE SUIS RENKA | 131 | J. MARC |
+| 16 | HEZA DE L'ERDRE | 153 | C. CHESNE |
+| 14 | IRELAND TEAM | 213 | J.CL. LOUCHE |
 
 ### 2. PRIX DE L'HIPPODROME DE CAGNES-SUR-MER
 
@@ -35,15 +35,15 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | OVNI DE LA COTE | – | S. LALOUM |
-| 2 | OCEAN DU DROPT | – | A. HONORE |
-| 3 | OUZO SIM | – | Q. MACHET |
-| 4 | OCORSICO | – | L. LALANDE |
-| 5 | OLLY DUEM | – | Mme LANA HENRY |
-| 6 | OVALIE DU FEYNAT | – | P. GERAY |
-| 7 | ORLANDO MAGIC | – | M. GRASSET |
-| 8 | OCCITAN | – | G. GELORMINI |
-| 9 | OBELLA DES BORDES | – | B. ROCHARD |
+| 8 | OCCITAN | 2 | G. GELORMINI |
+| 9 | OBELLA DES BORDES | 2,9 | B. ROCHARD |
+| 7 | ORLANDO MAGIC | 8,9 | M. GRASSET |
+| 4 | OCORSICO | 15 | L. LALANDE |
+| 6 | OVALIE DU FEYNAT | 17 | P. GERAY |
+| 5 | OLLY DUEM | 25 | Mme LANA HENRY |
+| 3 | OUZO SIM | 61 | Q. MACHET |
+| 2 | OCEAN DU DROPT | 88 | A. HONORE |
+| 1 | OVNI DE LA COTE | 89 | S. LALOUM |
 
 ### 3. PRIX TH DIFFUSION
 
@@ -51,22 +51,22 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | LA BIO JOSSELYN | – | P. DEVESLY |
-| 2 | LANCIANO | – | L. AUDEBERT |
-| 3 | LILY BECO | – | E. BARE |
-| 4 | LANA DE BRUYERE | – | M. BEAUVAIS |
-| 5 | LOUPIAC D'HERFRAIE | – | E. SALMON |
-| 6 | LIKE A DESTINY | – | Mme CH. SCHOTTER |
-| 7 | LOVAT | – | R. VILAULT |
-| 8 | LADY DE LA NOE | – | A. BORDEAU |
-| 9 | LUMIERE DU LOOK | – | M. POTIER |
-| 10 | LAMYA DES LANDES | – | L. LEGRAND |
-| 11 | LOULOU CHAFS | – | L. CHUPIN |
-| 12 | LIBERTY DU RIF | – | B. SEMET |
-| 13 | LYNX DES RACQUES | – | Mme S. DECAUDIN |
-| 14 | LEON JERSOP | – | Mlle L. VOISIN |
-| 15 | LOLITA DE RICO | – | Q. LUC |
-| 16 | LUNA BLACK | – | Mme M.A. OLIVIER |
+| 7 | LOVAT | 2,9 | R. VILAULT |
+| 4 | LANA DE BRUYERE | 5,8 | M. BEAUVAIS |
+| 2 | LANCIANO | 5,9 | L. AUDEBERT |
+| 1 | LA BIO JOSSELYN | 7,3 | P. DEVESLY |
+| 5 | LOUPIAC D'HERFRAIE | 10 | E. SALMON |
+| 11 | LOULOU CHAFS | 13 | L. CHUPIN |
+| 9 | LUMIERE DU LOOK | 27 | M. POTIER |
+| 3 | LILY BECO | 37 | E. BARE |
+| 10 | LAMYA DES LANDES | 56 | L. LEGRAND |
+| 12 | LIBERTY DU RIF | 69 | B. SEMET |
+| 15 | LOLITA DE RICO | 71 | Q. LUC |
+| 16 | LUNA BLACK | 96 | Mme M.A. OLIVIER |
+| 6 | LIKE A DESTINY | 98 | Mme CH. SCHOTTER |
+| 13 | LYNX DES RACQUES | 135 | Mme S. DECAUDIN |
+| 8 | LADY DE LA NOE | 136 | A. BORDEAU |
+| 14 | LEON JERSOP | 350 | Mlle L. VOISIN |
 
 ### 4. PRIX BELLINO II
 
@@ -74,68 +74,68 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NOUIC DI PALBA | – | Q. MACHET |
-| 2 | NEW ANNA'S PROJECT | – | F. CLOZIER |
-| 3 | NAGUERE TURGOT | – | B. ROCHARD |
-| 4 | NICOTINE D'ELLE | – | M. GRASSET |
-| 5 | NOUBA CAILLERIE | – | AURELIEN DESMARRES |
-| 6 | NELLY DES CHARMES | – | TH. BRIAND |
-| 7 | NEVIDENCE ROC | – | ET. CLOZIER |
-| 8 | NINO DE LIGNY | – | Y. LACOMBE |
-| 9 | NIKITA DES ILES | – | A. BUISSON |
-| 10 | NOUBA BAROQUE | – | N. LANGLOIS |
-| 11 | NEPTUNE MADRIK | – | CEDRIC TERRY |
-| 12 | NIKE RIVER | – | M. TIJOU |
-| 13 | NAOMIE DUEM | – | P. GESRET |
-| 14 | NEZHA DU PATURAL | – | P. GERAY |
-| 15 | NECTAR DU PERCHE | – | R.W. DENECHERRE |
-| 16 | NOLDO D'ECHAL | – | CHRISTOPHER CORBINEAU |
+| 3 | NAGUERE TURGOT | 1,7 | B. ROCHARD |
+| 16 | NOLDO D'ECHAL | 7 | CHRISTOPHER CORBINEAU |
+| 6 | NELLY DES CHARMES | 8,9 | TH. BRIAND |
+| 4 | NICOTINE D'ELLE | 13 | M. GRASSET |
+| 11 | NEPTUNE MADRIK | 15 | CEDRIC TERRY |
+| 5 | NOUBA CAILLERIE | 16 | AURELIEN DESMARRES |
+| 12 | NIKE RIVER | 36 | M. TIJOU |
+| 1 | NOUIC DI PALBA | 53 | Q. MACHET |
+| 15 | NECTAR DU PERCHE | 79 | R.W. DENECHERRE |
+| 7 | NEVIDENCE ROC | 86 | ET. CLOZIER |
+| 9 | NIKITA DES ILES | 99 | A. BUISSON |
+| 13 | NAOMIE DUEM | 108 | P. GESRET |
+| 2 | NEW ANNA'S PROJECT | 128 | F. CLOZIER |
+| 8 | NINO DE LIGNY | 157 | Y. LACOMBE |
+| 14 | NEZHA DU PATURAL | 168 | P. GERAY |
+| 10 | NOUBA BAROQUE | 229 | N. LANGLOIS |
 
 ### 5. PRIX TIMOKO
 
-*14h12 · attelé · 2650 m · 18 partants · cotes à T−0:38*
+*14h14 · attelé · 2650 m · 18 partants · cotes à T−0:38*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 18 | KING PRESTIGE | 2,1 | CEDRIC TERRY |
-| 17 | KANGAE DE GUEZ | 4,2 | B. ROCHARD |
-| 16 | KIFILL CHOISI | 10 | F. CLOZIER |
-| 10 | KENAVO TUILERIE | 11 | R. VILAULT |
-| 14 | KEEPING JYL | 20 | M. GRASSET |
-| 12 | KYMJO DE BELFOND | 26 | TH. BRIAND |
-| 15 | KAMARAN MADRIK | 29 | M. CRIADO |
-| 6 | KRAC DE GUIBRAY | 36 | B. VALLETTE |
-| 5 | KOITRO DE QUERY | 38 | B. HARDY |
-| 4 | KICK DES LANDES | 50 | L. LEGRAND |
-| 11 | KOUSINE CARISAIE | 79 | Mme LANA HENRY |
-| 9 | KWICK DU PASSAGE | 96 | Y.R. LE MEE |
-| 7 | KALINE DE CONNEE | 130 | ST. DESHAYES |
-| 8 | KILT DU RADON | 133 | N. PACHA |
-| 1 | KELLE NANA | 139 | Q. FLEURY |
-| 3 | KRACK DES VIGNES | 154 | Mme E. LEPAGE |
-| 2 | KOGNAC DES TOURS | 204 | P. GESRET |
-| 13 | KING DE BOUTEAU | 238 | R.W. DENECHERRE |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 18 | KING PRESTIGE | 2,1 | 2,2 | CEDRIC TERRY |
+| 17 | KANGAE DE GUEZ | 4,2 | 3,8 | B. ROCHARD |
+| 16 | KIFILL CHOISI | 10 | 9,3 | F. CLOZIER |
+| 10 | KENAVO TUILERIE | 11 | 12 | R. VILAULT |
+| 14 | KEEPING JYL | 20 | 21 | M. GRASSET |
+| 12 | KYMJO DE BELFOND | 26 | 20 | TH. BRIAND |
+| 15 | KAMARAN MADRIK | 29 | 35 | M. CRIADO |
+| 6 | KRAC DE GUIBRAY | 36 | 32 | B. VALLETTE |
+| 5 | KOITRO DE QUERY | 38 | 44 | B. HARDY |
+| 4 | KICK DES LANDES | 50 | 51 | L. LEGRAND |
+| 11 | KOUSINE CARISAIE | 79 | 79 | Mme LANA HENRY |
+| 9 | KWICK DU PASSAGE | 96 | 120 | Y.R. LE MEE |
+| 7 | KALINE DE CONNEE | 130 | 179 | ST. DESHAYES |
+| 8 | KILT DU RADON | 133 | 138 | N. PACHA |
+| 1 | KELLE NANA | 139 | 185 | Q. FLEURY |
+| 3 | KRACK DES VIGNES | 154 | 214 | Mme E. LEPAGE |
+| 2 | KOGNAC DES TOURS | 204 | 217 | P. GESRET |
+| 13 | KING DE BOUTEAU | 238 | 203 | R.W. DENECHERRE |
 
 ### 6. PRIX YVES BOURNAZEL
 
 *14h47 · attelé · 2650 m · 14 partants · cotes à T−29:38*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 10 | MORESCA | 3,2 | B. ROCHARD |
-| 14 | MIDINETTE DU YUCCA | 3,9 | M. CRIADO |
-| 2 | MUSE DES PLAINES | 8,2 | TH. BRIAND |
-| 8 | MAGGIE MAY | 13 | CEDRIC TERRY |
-| 12 | MANON DES SOURCES | 14 | J. CHAVATTE |
-| 13 | MAJORA BELLA | 14 | AURELIEN DESMARRES |
-| 6 | MA PETITE PLANETE | 21 | N.R. BROSSARD |
-| 4 | MOON PELSA | 25 | J.M. GODARD |
-| 1 | MUMBAY | 27 | M. GRASSET |
-| 3 | MAGIE ATALANTE | 30 | S. LELIEVRE |
-| 11 | METISSE DES LANDES | 30 | B. HARDY |
-| 5 | MODESTY D'AS | 45 | ET. CLOZIER |
-| 9 | MAZA MENCOURT | 51 | G. DEMOULIN |
-| 7 | MADELIA | 58 | Mme LANA HENRY |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 10 | MORESCA | 3,2 | 2,1 | B. ROCHARD |
+| 14 | MIDINETTE DU YUCCA | 3,9 | 5,4 | M. CRIADO |
+| 2 | MUSE DES PLAINES | 8,2 | 10 | TH. BRIAND |
+| 8 | MAGGIE MAY | 13 | 17 | CEDRIC TERRY |
+| 12 | MANON DES SOURCES | 14 | 22 | J. CHAVATTE |
+| 13 | MAJORA BELLA | 14 | 21 | AURELIEN DESMARRES |
+| 6 | MA PETITE PLANETE | 21 | 11 | N.R. BROSSARD |
+| 4 | MOON PELSA | 25 | 38 | J.M. GODARD |
+| 1 | MUMBAY | 27 | 40 | M. GRASSET |
+| 3 | MAGIE ATALANTE | 30 | 45 | S. LELIEVRE |
+| 11 | METISSE DES LANDES | 30 | 37 | B. HARDY |
+| 5 | MODESTY D'AS | 45 | 70 | ET. CLOZIER |
+| 9 | MAZA MENCOURT | 51 | 54 | G. DEMOULIN |
+| 7 | MADELIA | 58 | 84 | Mme LANA HENRY |
 
 ### 7. PRIX DE LA MAISON DU SAUTERNES
 
@@ -143,20 +143,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MISTRAL D'ESTRELLA | – | Mme E. LEPAGE |
-| 2 | MONECK BRILLOUARD | – | F. CLOZIER |
-| 3 | MICKEY DE VIVOIN | – | P. GESRET |
-| 4 | MIESKO MAY | – | M. GRASSET |
-| 5 | MAGNUS CABIRAT | – | Mme G. HERITIER |
-| 6 | MIO MANNETOT | – | Y. LACOMBE |
-| 7 | MELGAFELL | – | B. ROCHARD |
-| 8 | MAKISAR DES TORONS | – | TH. BRIAND |
-| 9 | MAGNUS DE LUCAS | – | J. CHAVATTE |
-| 10 | MAESTRO GRIFF | – | R. VILAULT |
-| 11 | MILWAUKEE | – | CEDRIC TERRY |
-| 12 | MANHATTAN DUEM | – | M. CRIADO |
-| 13 | MAC TYSON | – | B. OLICARD |
-| 14 | MANCEAU DU BRAY | – | J.Y. RICART |
+| 7 | MELGAFELL | 2,8 | B. ROCHARD |
+| 3 | MICKEY DE VIVOIN | 7,5 | P. GESRET |
+| 11 | MILWAUKEE | 8,1 | CEDRIC TERRY |
+| 8 | MAKISAR DES TORONS | 10 | TH. BRIAND |
+| 10 | MAESTRO GRIFF | 11 | R. VILAULT |
+| 4 | MIESKO MAY | 13 | M. GRASSET |
+| 9 | MAGNUS DE LUCAS | 14 | J. CHAVATTE |
+| 12 | MANHATTAN DUEM | 18 | M. CRIADO |
+| 14 | MANCEAU DU BRAY | 18 | J.Y. RICART |
+| 5 | MAGNUS CABIRAT | 33 | Mme G. HERITIER |
+| 2 | MONECK BRILLOUARD | 35 | F. CLOZIER |
+| 13 | MAC TYSON | 53 | B. OLICARD |
+| 6 | MIO MANNETOT | 66 | Y. LACOMBE |
+| 1 | MISTRAL D'ESTRELLA | 178 | Mme E. LEPAGE |
 
 ### 8. PRIX RENE EXPERT
 
@@ -164,20 +164,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | IGOR DU PLANTIS | – | Y. LACOMBE |
-| 2 | IBRAHISCO | – | Y.R. LE MEE |
-| 3 | UTAH SOUTHWIND | – | M. GRASSET |
-| 4 | HAYRTON MAGIC | – | S. LALOUM |
-| 5 | JOSEPHA CHOUP | – | M. CRIADO |
-| 6 | ICLO | – | TH. BRIAND |
-| 7 | JUNO DE BANVILLE | – | J. CHAVATTE |
-| 8 | IRON D'ESPOIR | – | P. GERAY |
-| 9 | IDEFIX DE CENTULE | – | ET. CLOZIER |
-| 10 | HAMIGO | – | TH. DUCOS |
-| 11 | JASMIN DU VALLON | – | F. CLOZIER |
-| 12 | JAIN MAB | – | B. ROCHARD |
-| 13 | JOYCE DELTO | – | A. THOMAS |
-| 14 | HECTOR DE BASSIERE | – | E. LETOUZE |
-| 15 | INFINIMENT CITRON | – | N. PACHA |
-| 16 | GREG DE NIRO | – | CEDRIC TERRY |
-| 17 | COOL KRONOS | – | CH. MARTENS |
+| 12 | JAIN MAB | 3,5 | B. ROCHARD |
+| 17 | COOL KRONOS | 5,4 | CH. MARTENS |
+| 13 | JOYCE DELTO | 7 | A. THOMAS |
+| 3 | UTAH SOUTHWIND | 8,2 | M. GRASSET |
+| 6 | ICLO | 8,9 | TH. BRIAND |
+| 11 | JASMIN DU VALLON | 17 | F. CLOZIER |
+| 5 | JOSEPHA CHOUP | 19 | M. CRIADO |
+| 14 | HECTOR DE BASSIERE | 22 | E. LETOUZE |
+| 16 | GREG DE NIRO | 22 | CEDRIC TERRY |
+| 15 | INFINIMENT CITRON | 39 | N. PACHA |
+| 8 | IRON D'ESPOIR | 45 | P. GERAY |
+| 4 | HAYRTON MAGIC | 76 | S. LALOUM |
+| 10 | HAMIGO | 76 | TH. DUCOS |
+| 2 | IBRAHISCO | 124 | Y.R. LE MEE |
+| 1 | IGOR DU PLANTIS | 166 | Y. LACOMBE |
+| 7 | JUNO DE BANVILLE | 199 | J. CHAVATTE |
+| 9 | IDEFIX DE CENTULE | 498 | ET. CLOZIER |

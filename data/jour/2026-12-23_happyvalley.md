@@ -1,8 +1,8 @@
 # HAPPY VALLEY — 23/12/2026
 
-9 courses.
+9 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,18 +12,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | FAMILY FORTUNE | – | MCMONAGLE D.B. |
-| 2 | GLORIOUS RYDER | – | AVDULLA B. |
-| 3 | GOR GOR | – | RYAN R. |
-| 4 | JOLLY COMPANION | – | GUYON M. |
-| 5 | MAJESTIC LIFE | – | HO C.Y. |
-| 6 | WINNING DIAMOND | – | KINGSCOTE R. |
-| 7 | COLOURFUL WINNER | – | YEUNG M.L. |
-| 8 | MULTISUPERSTAR | – | CHADWICK M. |
-| 9 | ONLY U | – | DOYLE H. |
-| 10 | SETANTA | – | CHUNG Y.L. |
-| 11 | SPECIAL HEDGE | – | POON M.F. |
-| 12 | WINDICATOR FAMILY | – | TEETAN K. |
+| 6 | WINNING DIAMOND | 3,7 | KINGSCOTE R. |
+| 9 | ONLY U | 4,6 | DOYLE H. |
+| 1 | FAMILY FORTUNE | 6,9 | MCMONAGLE D.B. |
+| 8 | MULTISUPERSTAR | 7,4 | CHADWICK M. |
+| 12 | WINDICATOR FAMILY | 7,5 | TEETAN K. |
+| 11 | SPECIAL HEDGE | 12 | POON M.F. |
+| 10 | SETANTA | 15 | CHUNG Y.L. |
+| 7 | COLOURFUL WINNER | 20 | YEUNG M.L. |
+| 3 | GOR GOR | 25 | RYAN R. |
+| 4 | JOLLY COMPANION | 31 | GUYON M. |
+| 5 | MAJESTIC LIFE | 40 | HO C.Y. |
+| 2 | GLORIOUS RYDER | 42 | AVDULLA B. |
 
 ### 2. VENUS HANDICAP - SECTION 1
 
@@ -31,18 +31,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | HYMNBOOK | – | MCMONAGLE D.B. |
-| 2 | TRINITY TREASURE | – | AVDULLA B. |
-| 3 | GLORIOUS JOURNEY | – | RYAN R. |
-| 4 | SHAMZ | – | CHADWICK M. |
-| 5 | OLDTOWN | – | FERRARIS L. |
-| 6 | CALIFORNIA WAVES | – | HO C.Y. |
-| 7 | KWAI CHUNG TALENTS | – | YEUNG M.L. |
-| 8 | DRAGON GENERATION | – | HEWITSON L. |
-| 9 | LEAPING STAR | – | BENTLEY H. |
-| 10 | BIG BIG WORLD | – | OSBORNE S. |
-| 11 | LOVELY MILES | – | BADEL A. |
-| 12 | PRESIDENT PEGASUS | – | DOYLE H. |
+| 1 | HYMNBOOK | 3,1 | MCMONAGLE D.B. |
+| 6 | CALIFORNIA WAVES | 5,1 | HO C.Y. |
+| 11 | LOVELY MILES | 6,7 | BADEL A. |
+| 7 | KWAI CHUNG TALENTS | 7 | YEUNG M.L. |
+| 12 | PRESIDENT PEGASUS | 10 | DOYLE H. |
+| 3 | GLORIOUS JOURNEY | 13 | RYAN R. |
+| 9 | LEAPING STAR | 15 | BENTLEY H. |
+| 2 | TRINITY TREASURE | 18 | AVDULLA B. |
+| 5 | OLDTOWN | 22 | FERRARIS L. |
+| 4 | SHAMZ | 29 | CHADWICK M. |
+| 10 | BIG BIG WORLD | 47 | OSBORNE S. |
+| 8 | DRAGON GENERATION | 55 | HEWITSON L. |
 
 ### 3. MARS HANDICAP
 
@@ -50,18 +50,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | POCKETING | – | AVDULLA B. |
-| 2 | FIVEFORTWO | – | GUYON M. |
-| 3 | ENTHUSIUM | – | MCMONAGLE D.B. |
-| 4 | GALLANT DREAM | – | HEWITSON L. |
-| 5 | GLITTERING LEGEND | – | WONG E.C.W. |
-| 6 | MONDIAL | – | CHADWICK M. |
-| 7 | THE AUSPICIOUS | – | TEETAN K. |
-| 8 | FOREVER FOLKS | – | YUEN H.Y. |
-| 9 | FLYING FORTUNE | – | HO C.Y. |
-| 10 | LUCKY BALERION | – | POON M.F. |
-| 11 | SONIC LINER | – | OSBORNE S. |
-| 12 | VICTOR SUPREME | – | DOYLE H. |
+| 12 | VICTOR SUPREME | 2,9 | DOYLE H. |
+| 10 | LUCKY BALERION | 3,7 | POON M.F. |
+| 2 | FIVEFORTWO | 5,4 | GUYON M. |
+| 7 | THE AUSPICIOUS | 9,5 | TEETAN K. |
+| 3 | ENTHUSIUM | 10 | MCMONAGLE D.B. |
+| 5 | GLITTERING LEGEND | 22 | WONG E.C.W. |
+| 1 | POCKETING | 23 | AVDULLA B. |
+| 9 | FLYING FORTUNE | 30 | HO C.Y. |
+| 11 | SONIC LINER | 34 | OSBORNE S. |
+| 8 | FOREVER FOLKS | 37 | YUEN H.Y. |
+| 4 | GALLANT DREAM | 59 | HEWITSON L. |
+| 6 | MONDIAL | 81 | CHADWICK M. |
 
 ### 4. JUPITER HANDICAP - SECTION 2
 
@@ -69,18 +69,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | WUKONG JEWELLERY | – | AVDULLA B. |
-| 2 | VOYAGE HORIZON | – | HO C.Y. |
-| 3 | LOVE ESPRESSO | – | KINGSCOTE R. |
-| 4 | FIND MY LOVE | – | FERRARIS L. |
-| 5 | HEART INVINCIBLE | – | ORMAN J. |
-| 6 | MR INVINCIBLE | – | MCMONAGLE D.B. |
-| 7 | SASSPHIRE | – | RYAN R. |
-| 8 | PARROT BLESSING | – | MO H.T. |
-| 9 | PRECISION MIND | – | BADEL A. |
-| 10 | SEA CHARIOT | – | DOYLE H. |
-| 11 | VERBIER | – | TEETAN K. |
-| 12 | HAPPY BRETHREN | – | HEWITSON L. |
+| 9 | PRECISION MIND | 2,3 | BADEL A. |
+| 12 | HAPPY BRETHREN | 5,5 | HEWITSON L. |
+| 11 | VERBIER | 6,4 | TEETAN K. |
+| 6 | MR INVINCIBLE | 7,6 | MCMONAGLE D.B. |
+| 1 | WUKONG JEWELLERY | 9,3 | AVDULLA B. |
+| 8 | PARROT BLESSING | 16 | MO H.T. |
+| 4 | FIND MY LOVE | 17 | FERRARIS L. |
+| 5 | HEART INVINCIBLE | 32 | ORMAN J. |
+| 10 | SEA CHARIOT | 44 | DOYLE H. |
+| 7 | SASSPHIRE | 69 | RYAN R. |
+| 2 | VOYAGE HORIZON | 135 | HO C.Y. |
+| 3 | LOVE ESPRESSO | 136 | KINGSCOTE R. |
 
 ### 5. VENUS HANDICAP - SECTION 2
 
@@ -88,18 +88,18 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | ACE | – | RYAN R. | –/–/–/– |
-| 2 | CALL ME TOPSEED | – | ORMAN J. | –/–/–/– |
-| 3 | GENERAL REDWOOD | – | WONG E.C.W. | –/–/–/– |
-| 4 | WITHOUT RHYME | – | CHUNG Y.L. | –/–/–/– |
-| 5 | DECISION LINK | – | MCMONAGLE D.B. | –/–/–/– |
-| 6 | STORM RUNNER | – | YUEN H.Y. | –/–/–/– |
-| 7 | VIGOR FLY | – | BENTLEY H. | –/–/–/– |
-| 8 | AMAZING AWARD | – | TEETAN K. | –/–/–/– |
-| 9 | FLYING AMANI | – | POON M.F. | –/–/–/– |
-| 10 | SUPERB KID | – | YEUNG M.L. | –/–/–/– |
-| 11 | SURE JOYFUL | – | DOYLE H. | –/–/–/– |
-| 12 | POET'S REIGN | – | BADEL A. | –/–/–/– |
+| 5 | DECISION LINK | 4 | MCMONAGLE D.B. | –/–/–/– |
+| 1 | ACE | 4,5 | RYAN R. | –/–/–/– |
+| 6 | STORM RUNNER | 5,7 | YUEN H.Y. | –/–/–/– |
+| 8 | AMAZING AWARD | 7,4 | TEETAN K. | –/–/–/– |
+| 10 | SUPERB KID | 10 | YEUNG M.L. | –/–/–/– |
+| 11 | SURE JOYFUL | 12 | DOYLE H. | –/–/–/– |
+| 2 | CALL ME TOPSEED | 15 | ORMAN J. | –/–/–/– |
+| 9 | FLYING AMANI | 18 | POON M.F. | –/–/–/– |
+| 3 | GENERAL REDWOOD | 20 | WONG E.C.W. | –/–/–/– |
+| 7 | VIGOR FLY | 27 | BENTLEY H. | –/–/–/– |
+| 12 | POET'S REIGN | 34 | BADEL A. | –/–/–/– |
+| 4 | WITHOUT RHYME | 82 | CHUNG Y.L. | –/–/–/– |
 
 ### 6. JUPITER HANDICAP - SECTION 1
 
@@ -107,18 +107,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | INCREDIBLE MOMENT | – | YUEN H.Y. |
-| 2 | KING MILES | – | FERRARIS L. |
-| 3 | JOKER ORBIT | – | MCMONAGLE D.B. |
-| 4 | ROCK YOUR DREAM | – | ORMAN J. |
-| 5 | STANLEY EXPRESS | – | AVDULLA B. |
-| 6 | TOURBILLON GOLFER | – | HEWITSON L. |
-| 7 | SAME TO YOU | – | BADEL A. |
-| 8 | IRON SECURITY | – | YEUNG M.L. |
-| 9 | WARRIORS DREAM | – | GUYON M. |
-| 10 | COMET RADIANCE | – | CHUNG Y.L. |
-| 11 | RIDING HIGH | – | TEETAN K. |
-| 12 | DAILY FUN | – | CHADWICK M. |
+| 3 | JOKER ORBIT | 3,9 | MCMONAGLE D.B. |
+| 9 | WARRIORS DREAM | 5,3 | GUYON M. |
+| 5 | STANLEY EXPRESS | 5,7 | AVDULLA B. |
+| 2 | KING MILES | 7,8 | FERRARIS L. |
+| 6 | TOURBILLON GOLFER | 10 | HEWITSON L. |
+| 11 | RIDING HIGH | 13 | TEETAN K. |
+| 1 | INCREDIBLE MOMENT | 14 | YUEN H.Y. |
+| 7 | SAME TO YOU | 14 | BADEL A. |
+| 12 | DAILY FUN | 16 | CHADWICK M. |
+| 8 | IRON SECURITY | 18 | YEUNG M.L. |
+| 10 | COMET RADIANCE | 27 | CHUNG Y.L. |
+| 4 | ROCK YOUR DREAM | 117 | ORMAN J. |
 
 ### 7. SATURN HANDICAP - SECTION 2
 
@@ -126,18 +126,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | BRAVE STAR | – | HO C.Y. |
-| 2 | DAZZLING BLUE | – | AVDULLA B. |
-| 3 | SYMBOL OF STRENGTH | – | MCMONAGLE D.B. |
-| 4 | KYRUS DRAGON | – | WONG P.N. |
-| 5 | JUBILANT WINNER | – | GUYON M. |
-| 6 | AESTHETIC AURA | – | POON M.F. |
-| 7 | LIVE WIRE | – | DOYLE H. |
-| 8 | MEOWTH | – | CHADWICK M. |
-| 9 | NORTHERN FIRE BALL | – | CHUNG Y.L. |
-| 10 | VIRTUS GLORY | – | YUEN H.Y. |
-| 11 | CONGHUA GALAXY | – | TEETAN K. |
-| 12 | TURBO GRANNY | – | OSBORNE S. |
+| 10 | VIRTUS GLORY | 2,8 | YUEN H.Y. |
+| 7 | LIVE WIRE | 4,6 | DOYLE H. |
+| 8 | MEOWTH | 6,1 | CHADWICK M. |
+| 1 | BRAVE STAR | 8 | HO C.Y. |
+| 3 | SYMBOL OF STRENGTH | 9,5 | MCMONAGLE D.B. |
+| 6 | AESTHETIC AURA | 15 | POON M.F. |
+| 12 | TURBO GRANNY | 18 | OSBORNE S. |
+| 11 | CONGHUA GALAXY | 25 | TEETAN K. |
+| 4 | KYRUS DRAGON | 41 | WONG P.N. |
+| 5 | JUBILANT WINNER | 42 | GUYON M. |
+| 2 | DAZZLING BLUE | 55 | AVDULLA B. |
+| 9 | NORTHERN FIRE BALL | 56 | CHUNG Y.L. |
 
 ### 8. SATURN HANDICAP - SECTION 1
 
@@ -145,18 +145,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | LEADING AGILITY | – | RYAN R. |
-| 2 | GREATER BAE | – | FERRARIS L. |
-| 3 | HAR HAR POWER | – | HO C.Y. |
-| 4 | LUCRATIVE EIGHT | – | GUYON M. |
-| 5 | DYNAMIC GOLF | – | BENTLEY H. |
-| 6 | HAPPY YOUMZAIN | – | POON M.F. |
-| 7 | ROYAL BLITZ | – | CHADWICK M. |
-| 8 | FORTUNE BONUS | – | CHUNG Y.L. |
-| 9 | MASK WARRIOR | – | BADEL A. |
-| 10 | NOVA TREE | – | DOYLE H. |
-| 11 | LEGEND RED HARE | – | WONG P.N. |
-| 12 | TOGETHER WE VALUE | – | TEETAN K. |
+| 2 | GREATER BAE | 3,5 | FERRARIS L. |
+| 4 | LUCRATIVE EIGHT | 3,9 | GUYON M. |
+| 9 | MASK WARRIOR | 6,8 | BADEL A. |
+| 12 | TOGETHER WE VALUE | 8 | TEETAN K. |
+| 1 | LEADING AGILITY | 10 | RYAN R. |
+| 3 | HAR HAR POWER | 10 | HO C.Y. |
+| 6 | HAPPY YOUMZAIN | 17 | POON M.F. |
+| 8 | FORTUNE BONUS | 27 | CHUNG Y.L. |
+| 5 | DYNAMIC GOLF | 31 | BENTLEY H. |
+| 7 | ROYAL BLITZ | 31 | CHADWICK M. |
+| 10 | NOVA TREE | 32 | DOYLE H. |
+| 11 | LEGEND RED HARE | 42 | WONG P.N. |
 
 ### 9. NEPTUNE HANDICAP
 
@@ -164,15 +164,15 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | HELENE FEELING | – | WONG E.C.W. |
-| 2 | PACKING ANGEL | – | BENTLEY H. |
-| 3 | TALENTS AMBITION | – | RYAN R. |
-| 4 | LE ZONDA | – | MCMONAGLE D.B. |
-| 5 | POPE CODY | – | BADEL A. |
-| 6 | BRAVEMARCH | – | TEETAN K. |
-| 7 | LUCKY SAM GOR | – | POON M.F. |
-| 8 | BEAUTY ALLIANCE | – | CHADWICK M. |
-| 9 | TARGET AUDIENCE | – | OSBORNE S. |
-| 10 | NAUTICAL FORCE | – | YEUNG M.L. |
-| 11 | REGAL GEM | – | DOYLE H. |
-| 12 | PRESTIGE GOOD | – | GUYON M. |
+| 5 | POPE CODY | 4 | BADEL A. |
+| 12 | PRESTIGE GOOD | 6,8 | GUYON M. |
+| 6 | BRAVEMARCH | 7,8 | TEETAN K. |
+| 2 | PACKING ANGEL | 8,1 | BENTLEY H. |
+| 9 | TARGET AUDIENCE | 8,7 | OSBORNE S. |
+| 4 | LE ZONDA | 8,8 | MCMONAGLE D.B. |
+| 1 | HELENE FEELING | 12 | WONG E.C.W. |
+| 7 | LUCKY SAM GOR | 12 | POON M.F. |
+| 11 | REGAL GEM | 12 | DOYLE H. |
+| 8 | BEAUTY ALLIANCE | 23 | CHADWICK M. |
+| 10 | NAUTICAL FORCE | 32 | YEUNG M.L. |
+| 3 | TALENTS AMBITION | 39 | RYAN R. |
