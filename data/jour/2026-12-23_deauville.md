@@ -150,25 +150,25 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX DU MASSIF ARMORICAIN
 
-*18h00 · plat · 1300 m · 15 partants · cotes à T−3:35*
+*18h00 · plat · 1300 m · 15 partants · cotes à T−0:55*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 5 | SLEIPNIR NORMANDY | 5,1 | 3,6 | 5,08 | **+0,3 %** | J.MOUTARD | 42/41/295/1172 |
-| 15 | GOLDFIELD | 6,7 | 8 | 6,44 | **+4,1 %** | S.PASQUIER | 20/96/101/1482 |
-| 2 | GOUTTES DE DIEU | 10 | 8,8 | 12,04 | -16,9 % | R.THOMAS | 68/12/67/3171 |
-| 4 | REGALIEN | 10 | 12 | 11,52 | -13,2 % | T.BACHELOT | 16/86/42/1485 |
-| 10 | LEOPARDUCCIO | 12 | 16 | 13,43 | -10,6 % | J.LACROIX | 97/95/1049/2091 |
-| 8 | AVERSA | 13 | 13 | 13,76 | -5,5 % | D.SANTIAGO | 19/23/5/42 |
-| 1 | DIVERTIMENTO | 15 | 10 | 17,24 | -13,0 % | A.VILCHIEN | 98/17/10/85 |
-| 6 | BARGING THRU | 15 | 21 | 18,53 | -19,1 % | S.TISON | 108/382/571/742 |
-| 13 | HATFAVILLE | 16 | 19 | 17,50 | -8,6 % | A.MOLINS | 28/238/372/517 |
-| 11 | ANDARTIS | 18 | 24 | 20,05 | -10,2 % | M.VELON | 27/121/3252/727 |
-| 9 | BEAU GARS | 21 | 29 | 29,41 | -28,6 % | A.HAMELIN | 23/87/69/– |
-| 12 | RASSENI CHOP | 24 | 38 | 31,09 | -22,8 % | D.PROVOST | 33/88/6/397 |
-| 3 | GAILLARD | 25 | 20 | 30,57 | -18,2 % | A.BARON | 38/98/78/1274 |
-| 7 | IRONICO | 26 | 33 | 38,37 | -32,2 % | P.LE DIGABEL | 113/120/4287/224 |
-| 14 | IKOTOFETSY | 32 | 30 | 41,06 | -22,1 % | A.ANDRIANTSOA RATSIMIHAH | –/302/49/452 |
+| 5 | SLEIPNIR NORMANDY | 4,9 | 3,6 | 4,91 | -0,1 % | J.MOUTARD | 42/41/295/1172 |
+| 15 | GOLDFIELD | 7 | 8 | 6,82 | **+2,7 %** | S.PASQUIER | 20/96/101/1482 |
+| 2 | GOUTTES DE DIEU | 9,9 | 8,8 | 12,00 | -17,5 % | R.THOMAS | 68/12/67/3171 |
+| 10 | LEOPARDUCCIO | 10 | 16 | 10,95 | -8,7 % | J.LACROIX | 97/95/1049/2091 |
+| 4 | REGALIEN | 11 | 12 | 12,99 | -15,3 % | T.BACHELOT | 16/86/42/1485 |
+| 8 | AVERSA | 13 | 13 | 13,88 | -6,3 % | D.SANTIAGO | 19/23/5/42 |
+| 6 | BARGING THRU | 14 | 21 | 17,24 | -18,8 % | S.TISON | 108/382/571/742 |
+| 1 | DIVERTIMENTO | 15 | 10 | 17,39 | -13,7 % | A.VILCHIEN | 98/17/10/85 |
+| 11 | ANDARTIS | 15 | 24 | 16,38 | -8,4 % | M.VELON | 27/121/3252/727 |
+| 13 | HATFAVILLE | 17 | 19 | 20,72 | -18,0 % | A.MOLINS | 28/238/372/517 |
+| 7 | IRONICO | 21 | 33 | 27,61 | -23,9 % | P.LE DIGABEL | 113/120/4287/224 |
+| 3 | GAILLARD | 25 | 20 | 30,82 | -18,9 % | A.BARON | 38/98/78/1274 |
+| 9 | BEAU GARS | 26 | 29 | 41,57 | -37,5 % | A.HAMELIN | 23/87/69/– |
+| 12 | RASSENI CHOP | 29 | 38 | 38,87 | -25,4 % | D.PROVOST | 33/88/6/397 |
+| 14 | IKOTOFETSY | 41 | 30 | 54,51 | -24,8 % | A.ANDRIANTSOA RATSIMIHAH | –/302/49/452 |
 
 ### 9. PRIX DU BOCAGE VIROIS
 
