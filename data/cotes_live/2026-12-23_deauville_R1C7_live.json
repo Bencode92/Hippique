@@ -4,8 +4,8 @@
   "reunion": 1,
   "heure_depart": 1798043100000,
   "distance": 1300,
-  "scraped_at": "2026-12-23T17:03:05.064177+01:00",
-  "minutes_avant_depart": 22,
+  "scraped_at": "2026-12-23T17:07:44.695264+01:00",
+  "minutes_avant_depart": 17,
   "participants": [
     {
       "numPmu": 1,
@@ -14,79 +14,79 @@
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 2,
       "nom": "GOLDEN KNIGHT",
-      "cote_live": 7.6,
+      "cote_live": 7.2,
       "cote_reference": 7.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 3,
       "nom": "SNOW GHOST",
-      "cote_live": 17.0,
+      "cote_live": 18.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 4,
       "nom": "HELLO MASTER",
-      "cote_live": 14.0,
+      "cote_live": 15.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 5,
       "nom": "DREAM OP FAL",
-      "cote_live": 13.0,
+      "cote_live": 11.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 6,
       "nom": "BACCHILIDE",
-      "cote_live": 19.0,
+      "cote_live": 20.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 7,
       "nom": "EN PLEIN AIR",
-      "cote_live": 5.5,
+      "cote_live": 5.8,
       "cote_reference": 6.9,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 8,
       "nom": "CRACK CITY",
-      "cote_live": 14.0,
+      "cote_live": 13.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 9,
       "nom": "STELLAR CHOP",
-      "cote_live": 29.0,
+      "cote_live": 31.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 10,
@@ -95,16 +95,16 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 11,
       "nom": "WILD MOOR",
-      "cote_live": 9.5,
+      "cote_live": 9.0,
       "cote_reference": 9.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 12,
@@ -113,25 +113,25 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 13,
       "nom": "EYWA",
-      "cote_live": 29.0,
+      "cote_live": 32.0,
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 14,
       "nom": "TIME LIKE A RIVER",
-      "cote_live": 11.0,
+      "cote_live": 12.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     },
     {
       "numPmu": 15,
@@ -140,7 +140,7 @@
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798041766000
+      "timestamp_cote": 1798042052000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -205,6 +205,27 @@
         "12": 15.0,
         "13": 29.0,
         "14": 11.0,
+        "15": 20.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-23T17:07:44.695264+01:00",
+      "minutes_avant_depart": 17.259786366666667,
+      "cotes": {
+        "1": 24.0,
+        "2": 7.2,
+        "3": 18.0,
+        "4": 15.0,
+        "5": 11.0,
+        "6": 20.0,
+        "7": 5.8,
+        "8": 13.0,
+        "9": 31.0,
+        "10": 11.0,
+        "11": 9.0,
+        "12": 15.0,
+        "13": 32.0,
+        "14": 12.0,
         "15": 20.0
       }
     }
