@@ -128,25 +128,25 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DU VAL D'ORNE
 
-*17h25 · plat · 1300 m · 15 partants · cotes à T−3:15*
+*17h25 · plat · 1300 m · 15 partants · cotes à T−0:35*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 7 | EN PLEIN AIR | 5,9 | 5,7 | 6,53 | -9,6 % | T.BACHELOT | 16/59/120/2470 |
-| 2 | GOLDEN KNIGHT | 8,9 | 11 | 10,59 | -16,0 % | C.BELMONT | 146/172/1651/1092 |
-| 10 | YAKFEEK | 9,4 | 8,2 | 10,82 | -13,2 % | P.CHEYER | 101/391/3229/798 |
-| 5 | DREAM OP FAL | 10 | 11 | 13,59 | -26,4 % | D.SANTIAGO | 19/337/31/565 |
-| 14 | TIME LIKE A RIVER | 11 | 10 | 13,25 | -17,0 % | M.VELON | 27/85/330/94 |
-| 8 | CRACK CITY | 12 | 22 | 12,65 | -5,2 % | A.LEMAITRE | 10/317/1011/205 |
-| 11 | WILD MOOR | 12 | 8,5 | 15,74 | -23,8 % | D.PILITTA | 260/36/40/209 |
-| 4 | HELLO MASTER | 14 | 20 | 15,36 | -8,9 % | J.MOUTARD | 42/137/21/21 |
-| 12 | IDEE DE CHEVAL | 15 | 17 | 16,37 | -8,4 % | C.GROSBOIS | 26/119/85/1576 |
-| 1 | SIGNOR GALLI | 17 | 22 | 23,21 | -26,7 % | H.BOUTIN | 17/33/24/92 |
-| 13 | EYWA | 18 | 33 | 23,11 | -22,1 % | T.TRULLIER | 24/52/32/1633 |
-| 3 | SNOW GHOST | 20 | 11 | 25,01 | -20,0 % | J.CLAUDIC | 40/616/225/2505 |
-| 15 | HUR CAT | 21 | 22 | 27,60 | -23,9 % | A.MOLINS | 28/103/342/1479 |
-| 9 | STELLAR CHOP | 26 | 24 | 33,64 | -22,7 % | B.LABATE | 106/88/6/732 |
-| 6 | BACCHILIDE | 33 | 16 | 48,35 | -31,7 % | X.BERGERON | 71/85/462/4210 |
+| 7 | EN PLEIN AIR | 4,4 | 5,7 | 4,39 | **+0,2 %** | T.BACHELOT | 16/59/120/2470 |
+| 4 | HELLO MASTER | 9,7 | 20 | 10,08 | -3,8 % | J.MOUTARD | 42/137/21/21 |
+| 10 | YAKFEEK | 10 | 8,2 | 11,68 | -14,4 % | P.CHEYER | 101/391/3229/798 |
+| 2 | GOLDEN KNIGHT | 11 | 11 | 13,63 | -19,3 % | C.BELMONT | 146/172/1651/1092 |
+| 5 | DREAM OP FAL | 11 | 11 | 14,60 | -24,7 % | D.SANTIAGO | 19/337/31/565 |
+| 1 | SIGNOR GALLI | 12 | 22 | 15,49 | -22,5 % | H.BOUTIN | 17/33/24/92 |
+| 14 | TIME LIKE A RIVER | 12 | 10 | 14,72 | -18,5 % | M.VELON | 27/85/330/94 |
+| 11 | WILD MOOR | 13 | 8,5 | 17,36 | -25,1 % | D.PILITTA | 260/36/40/209 |
+| 8 | CRACK CITY | 14 | 22 | 15,18 | -7,8 % | A.LEMAITRE | 10/317/1011/205 |
+| 12 | IDEE DE CHEVAL | 16 | 17 | 17,71 | -9,6 % | C.GROSBOIS | 26/119/85/1576 |
+| 13 | EYWA | 23 | 33 | 33,76 | -31,9 % | T.TRULLIER | 24/52/32/1633 |
+| 3 | SNOW GHOST | 25 | 11 | 30,95 | -19,2 % | J.CLAUDIC | 40/616/225/2505 |
+| 9 | STELLAR CHOP | 27 | 24 | 35,24 | -23,4 % | B.LABATE | 106/88/6/732 |
+| 15 | HUR CAT | 29 | 22 | 38,21 | -24,1 % | A.MOLINS | 28/103/342/1479 |
+| 6 | BACCHILIDE | 42 | 16 | 63,43 | -33,8 % | X.BERGERON | 71/85/462/4210 |
 
 ### 8. PRIX DU MASSIF ARMORICAIN
 
