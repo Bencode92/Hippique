@@ -118,24 +118,24 @@
 
 ### 6. PRIX YVES BOURNAZEL
 
-*14h47 · attelé · 2650 m · 14 partants · cotes de l'extraction*
+*14h47 · attelé · 2650 m · 14 partants · cotes à T−29:38*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MUMBAY | – | M. GRASSET |
-| 2 | MUSE DES PLAINES | – | TH. BRIAND |
-| 3 | MAGIE ATALANTE | – | S. LELIEVRE |
-| 4 | MOON PELSA | – | J.M. GODARD |
-| 5 | MODESTY D'AS | – | ET. CLOZIER |
-| 6 | MA PETITE PLANETE | – | N.R. BROSSARD |
-| 7 | MADELIA | – | Mme LANA HENRY |
-| 8 | MAGGIE MAY | – | CEDRIC TERRY |
-| 9 | MAZA MENCOURT | – | G. DEMOULIN |
-| 10 | MORESCA | – | B. ROCHARD |
-| 11 | METISSE DES LANDES | – | B. HARDY |
-| 12 | MANON DES SOURCES | – | J. CHAVATTE |
-| 13 | MAJORA BELLA | – | AURELIEN DESMARRES |
-| 14 | MIDINETTE DU YUCCA | – | M. CRIADO |
+| 10 | MORESCA | 3,2 | B. ROCHARD |
+| 14 | MIDINETTE DU YUCCA | 3,9 | M. CRIADO |
+| 2 | MUSE DES PLAINES | 8,2 | TH. BRIAND |
+| 8 | MAGGIE MAY | 13 | CEDRIC TERRY |
+| 12 | MANON DES SOURCES | 14 | J. CHAVATTE |
+| 13 | MAJORA BELLA | 14 | AURELIEN DESMARRES |
+| 6 | MA PETITE PLANETE | 21 | N.R. BROSSARD |
+| 4 | MOON PELSA | 25 | J.M. GODARD |
+| 1 | MUMBAY | 27 | M. GRASSET |
+| 3 | MAGIE ATALANTE | 30 | S. LELIEVRE |
+| 11 | METISSE DES LANDES | 30 | B. HARDY |
+| 5 | MODESTY D'AS | 45 | ET. CLOZIER |
+| 9 | MAZA MENCOURT | 51 | G. DEMOULIN |
+| 7 | MADELIA | 58 | Mme LANA HENRY |
 
 ### 7. PRIX DE LA MAISON DU SAUTERNES
 
