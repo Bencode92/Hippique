@@ -2,7 +2,9 @@
 
 9 courses.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+**Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
+La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
+Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classements ci-dessus.
 
 ---
 
@@ -30,21 +32,21 @@
 
 ### 2. PRIX CHARLES BOUILLON
 
-*14h30 · plat · 1900 m · 11 partants · cotes de l'extraction*
+*14h30 · plat · 1900 m · 11 partants · cotes à T−26:38*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 1 | GAJ OF QUALITY | – | B.LABATE | 106/159/3330/1891 |
-| 2 | GREY MIA | – | M.PROTTI | 29/82/276/21 |
-| 3 | REGAL CHOP | – | L.GALLO | 47/33/6/21 |
-| 4 | DO YOU SEA | – | L.PLOMMEE | 36/20/20/10 |
-| 5 | GIO TITAN | – | T.BREBION | 84/59/–/4189 |
-| 6 | WILLA | – | G.MEURY | 73/42/375/– |
-| 7 | LADY LUCKY CHARM | – | L.DENUAULT | 151/47/2202/170 |
-| 8 | BLUE STAR | – | P.LE DIGABEL | 113/805/2779/4945 |
-| 9 | ARIZONA'S VICTORIA | – | M.CALBRIX | 105/107/3260/1848 |
-| 10 | TROPEA | – | A.VILCHIEN | 98/96/–/– |
-| 11 | CHAMPAGNE SUNSET | – | L.MABROUK | 208/10/301/2899 |
+| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|:--|--:|
+| 4 | DO YOU SEA | 3,1 | 3,62 | -14,5 % | L.PLOMMEE | 36/20/20/10 |
+| 11 | CHAMPAGNE SUNSET | 4,1 | 4,84 | -15,3 % | L.MABROUK | 208/10/301/2899 |
+| 7 | LADY LUCKY CHARM | 6,3 | 7,39 | -14,7 % | L.DENUAULT | 151/47/2202/170 |
+| 3 | REGAL CHOP | 10 | 12,67 | -21,0 % | L.GALLO | 47/33/6/21 |
+| 2 | GREY MIA | 13 | 17,25 | -24,7 % | M.PROTTI | 29/82/276/21 |
+| 5 | GIO TITAN | 14 | 18,82 | -25,6 % | T.BREBION | 84/59/–/4189 |
+| 9 | ARIZONA'S VICTORIA | 15 | 20,41 | -26,5 % | M.CALBRIX | 105/107/3260/1848 |
+| 10 | TROPEA | 19 | 28,89 | -34,2 % | A.VILCHIEN | 98/96/–/– |
+| 6 | WILLA | 25 | 36,92 | -32,3 % | G.MEURY | 73/42/375/– |
+| 8 | BLUE STAR | 67 | 117,79 | -43,1 % | P.LE DIGABEL | 113/805/2779/4945 |
+| 1 | GAJ OF QUALITY | 76 | 124,97 | -39,2 % | B.LABATE | 106/159/3330/1891 |
 
 ### 3. PRIX DU JARDIN DU TRIPOT
 
