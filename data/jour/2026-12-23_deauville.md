@@ -1,6 +1,6 @@
 # DEAUVILLE — 23/12/2026
 
-9 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+9 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -106,25 +106,25 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DU DOMFRONTAIS
 
-*16h50 · plat · 1300 m · 15 partants · cotes de l'extraction*
+*16h50 · plat · 1300 m · 15 partants · cotes à T−23:35*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 6 | JESS LIVERMORE | 5,1 | 5,06 | **+0,9 %** | S. PASQUIER | 20/55/13/5 |
-| 4 | ZIFULOTT | 5,5 | 6,11 | -10,0 % | A.LEMAITRE | 10/376/42/729 |
-| 12 | NIKULYA FAL | 8,3 | 10,05 | -17,4 % | T.TRULLIER | 24/77/31/2763 |
-| 8 | MICOLEO | 8,4 | 9,35 | -10,2 % | H.BOUTIN | 17/33/24/92 |
-| 1 | WIND OF CHANGE | 8,9 | 10,91 | -18,4 % | A.MOLINS | 28/77/40/191 |
-| 3 | INSIDE MATTERS | 12 | 13,61 | -11,8 % | T.BACHELOT | 16/269/10/334 |
-| 10 | MRS HOLIDAY | 12 | 14,58 | -17,7 % | H.LEBOUC | 22/130/256/2598 |
-| 14 | THE CAT'S | 16 | 17,38 | -8,0 % | R.MANGIONE | 86/341/287/578 |
-| 11 | HAPPY AGAIN | 19 | 21,19 | -10,4 % | D.PROVOST | 33/317/30/205 |
-| 5 | EL KRAKEN | 23 | 35,60 | -35,4 % | C.BELMONT | 146/128/174/421 |
-| 13 | LORD POST OFFICE | 39 | 60,21 | -35,2 % | J.LACROIX | 97/144/493/– |
-| 9 | AMELIA | 45 | 68,63 | -34,4 % | A.MADAMET | 12/256/5/1032 |
-| 7 | AVEC DES SI | 58 | 90,34 | -35,8 % | A.PIHERY | 327/144/66/– |
-| 15 | DON GERASIMOS | 61 | 102,57 | -40,5 % | L.BOISSEAU | 37/121/4096/1585 |
-| 2 | HELLO VEGA | 75 | 118,60 | -36,8 % | C.GROSBOIS | 26/124/489/839 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 6 | JESS LIVERMORE | 5 | 5,1 | 4,97 | **+0,5 %** | S. PASQUIER | 20/55/13/5 |
+| 4 | ZIFULOTT | 6,3 | 5,5 | 7,16 | -12,1 % | A.LEMAITRE | 10/376/42/729 |
+| 8 | MICOLEO | 7,8 | 8,4 | 8,63 | -9,6 % | H.BOUTIN | 17/33/24/92 |
+| 1 | WIND OF CHANGE | 9,1 | 8,9 | 11,26 | -19,2 % | A.MOLINS | 28/77/40/191 |
+| 12 | NIKULYA FAL | 9,1 | 8,3 | 11,26 | -19,2 % | T.TRULLIER | 24/77/31/2763 |
+| 14 | THE CAT'S | 11 | 16 | 10,39 | **+5,9 %** | R.MANGIONE | 86/341/287/578 |
+| 3 | INSIDE MATTERS | 13 | 12 | 15,02 | -13,5 % | T.BACHELOT | 16/269/10/334 |
+| 10 | MRS HOLIDAY | 13 | 12 | 16,10 | -19,3 % | H.LEBOUC | 22/130/256/2598 |
+| 11 | HAPPY AGAIN | 19 | 19 | 21,31 | -10,8 % | D.PROVOST | 33/317/30/205 |
+| 5 | EL KRAKEN | 21 | 23 | 32,22 | -34,8 % | C.BELMONT | 146/128/174/421 |
+| 13 | LORD POST OFFICE | 31 | 39 | 42,65 | -27,3 % | J.LACROIX | 97/144/493/– |
+| 9 | AMELIA | 46 | 45 | 70,65 | -34,9 % | A.MADAMET | 12/256/5/1032 |
+| 2 | HELLO VEGA | 58 | 75 | 82,64 | -29,8 % | C.GROSBOIS | 26/124/489/839 |
+| 15 | DON GERASIMOS | 60 | 61 | 101,28 | -40,8 % | L.BOISSEAU | 37/121/4096/1585 |
+| 7 | AVEC DES SI | 64 | 58 | 100,84 | -36,5 % | A.PIHERY | 327/144/66/– |
 
 ### 7. PRIX DU VAL D'ORNE
 
