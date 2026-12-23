@@ -1,0 +1,86 @@
+# SAN ISIDRO — 23/12/2026
+
+5 courses.
+
+*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+
+---
+
+### 7. PREMIO NEVADA DEL ALBA 2004
+
+*21h00 · plat · 1600 m · 7 partants · cotes de l'extraction*
+
+| n° | cheval | cote | jockey |
+|--:|:--|--:|:--|
+| 1 | XA | – | RUBEN DARIO TARRAGONA |
+| 2 | SUSPICAZ DARK | – | FRANCISCO JESUS LAVIGNA |
+| 3 | FUEGO Y ALMA | – | MARIA INES FLEITAS |
+| 4 | SEXY SIXTIES | – | RAMIRO RODOLFO BARRUECO |
+| 5 | GANDALF JOY | – | HECTOR EZEQUIEL DYKE |
+| 6 | XABI | – | WILFREDO ANDRES TORRES MALDONADO |
+| 7 | TERUEL | – | MARTIN JAVIER VALLE |
+
+### 8. PREMIO POLAR STAR
+
+*21h30 · plat · 1400 m · 6 partants · cotes de l'extraction*
+
+| n° | cheval | cote | jockey |
+|--:|:--|--:|:--|
+| 1 | SATIRA GAUCHA | – | IVAN MONASTEROLO |
+| 2 | LOVE SOUND | – | MAXIMILIANO HERNAN MACHADO |
+| 3 | CATYS QUEEN | – | JUAN PABLO PAOLONI |
+| 4 | JORDANS LOVE | – | WILLIAM PEREYRA |
+| 5 | ESPERANZA ETERNA | – | MARTIN JAVIER VALLE |
+| 6 | SER LADY LEGS | – | MARTIN ANTONIO LA PALMA |
+
+### 9. PREMIO NORTHERN DANCER (CAN)
+
+*22h00 · plat · 1000 m · 15 partants · cotes de l'extraction*
+
+| n° | cheval | cote | jockey |
+|--:|:--|--:|:--|
+| 1 | NASCIANO | – | MARIA EUGENIA SCHNEIDER |
+| 2 | MADRIGALES | – | LUIS FERNANDO VAI |
+| 3 | CABALLERO ALAZAN | – | MARTIN ANTONIO LA PALMA |
+| 4 | DANCING PETRONILO | – | WILFREDO ANDRES TORRES MALDONADO |
+| 5 | CAPITANI | – | LEO NICOLAS ACUNA |
+| 6 | SIEMPRE OCUPADO | – | JUAN PABLO PAOLONI |
+| 7 | MESSIENTO BIEN | – | RODRIGUEZ MAXIM ASERITO |
+| 8 | DISTINGUIDO DEJU | – | TOMAS DANIEL BAEZ |
+| 9 | OPTIMUS MAX | – | LUCIANO MATIAS RECUERO |
+| 10 | POBRE PAPI | – | NON COMMUNIQUE |
+| 11 | ACIREALE | – | BRIAN RODRIGO ENRIQUE |
+| 12 | PULMAN FIL | – | LUCAS FRANCISCO GONZALEZ |
+| 13 | BUDDY BENIGNO | – | LAUREANO VLADIMIR COLASSO |
+| 14 | ARTEMONE | – | SERGIO R.E. BARRIONUEVO |
+| 15 | LENOVO IS BACK | – | IVAN MONASTEROLO |
+
+### 10. PREMIO OTHELLIZA 2001
+
+*22h30 · plat · 1400 m · 9 partants · cotes de l'extraction*
+
+| n° | cheval | cote | jockey |
+|--:|:--|--:|:--|
+| 1 | SAVILE THUNDER | – | GABRIEL ALEJANDRO SEDIARI |
+| 2 | MINA SALVAJE | – | NON COMMUNIQUE |
+| 3 | CHISMOSA GREY | – | LUIS FERNANDO VAI |
+| 4 | FLORCITA ESCONDIDA | – | FELIX OSCAR PINTOS |
+| 5 | DECIME MARUCA | – | MARIO ENRIQUE FERNANDEZ |
+| 6 | SUGGESTIVE BEAM | – | JOSE DEL JESUS ESPINOZA |
+| 7 | PUERTO ESMERALDA | – | MARTIN JAVIER VALLE |
+| 8 | MILL BEACH | – | RAMON ARIEL AGUIRRE |
+| 9 | SIRINIANA | – | EMILIANO FABRIZIO SINIANI |
+
+### 11. PREMIO CAUSEWAY GIRL 2025
+
+*23h00 · plat · 1200 m · 7 partants · cotes de l'extraction*
+
+| n° | cheval | cote | jockey |
+|--:|:--|--:|:--|
+| 1 | SENOR LAKE | – | CRISTIAN ERNESTO VELAZQUEZ |
+| 2 | FARALE | – | NON COMMUNIQUE |
+| 3 | CLICQUOT RICH | – | WILSON ROSARIO MOREYRA |
+| 4 | ESTELA DE MAR | – | NON COMMUNIQUE. |
+| 5 | ESTABLISHMENT | – | WILLIAM PEREYRA |
+| 6 | THINK NICE | – | LEOPOLDO MATEO ARMOHA |
+| 7 | LLANERO RYE | – | ELVIO G CANDIA GUTIERREZ |
