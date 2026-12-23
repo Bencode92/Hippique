@@ -4,71 +4,71 @@
   "reunion": 1,
   "heure_depart": 1798041000000,
   "distance": 1300,
-  "scraped_at": "2026-12-23T16:47:04.951232+01:00",
-  "minutes_avant_depart": 3,
+  "scraped_at": "2026-12-23T16:49:45.529386+01:00",
+  "minutes_avant_depart": 0,
   "participants": [
     {
       "numPmu": 1,
       "nom": "WIND OF CHANGE",
-      "cote_live": 7.7,
+      "cote_live": 8.6,
       "cote_reference": 8.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 2,
       "nom": "HELLO VEGA",
-      "cote_live": 69.0,
+      "cote_live": 76.0,
       "cote_reference": 75.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 3,
       "nom": "INSIDE MATTERS",
-      "cote_live": 4.6,
+      "cote_live": 3.6,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 4,
       "nom": "ZIFULOTT",
-      "cote_live": 11.0,
+      "cote_live": 12.0,
       "cote_reference": 5.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 5,
       "nom": "EL KRAKEN",
-      "cote_live": 19.0,
+      "cote_live": 18.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 6,
       "nom": "JESS LIVERMORE",
-      "cote_live": 6.7,
+      "cote_live": 6.8,
       "cote_reference": 5.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 7,
       "nom": "AVEC DES SI",
-      "cote_live": 62.0,
+      "cote_live": 73.0,
       "cote_reference": 58.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 8,
@@ -77,70 +77,70 @@
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 9,
       "nom": "AMELIA",
-      "cote_live": 45.0,
+      "cote_live": 54.0,
       "cote_reference": 45.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 10,
       "nom": "MRS HOLIDAY",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 11,
       "nom": "HAPPY AGAIN",
-      "cote_live": 26.0,
+      "cote_live": 30.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 12,
       "nom": "NIKULYA FAL",
-      "cote_live": 12.0,
+      "cote_live": 15.0,
       "cote_reference": 8.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 13,
       "nom": "LORD POST OFFICE",
-      "cote_live": 31.0,
+      "cote_live": 33.0,
       "cote_reference": 39.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 14,
       "nom": "THE CAT'S",
-      "cote_live": 17.0,
+      "cote_live": 19.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     },
     {
       "numPmu": 15,
       "nom": "DON GERASIMOS",
-      "cote_live": 50.0,
+      "cote_live": 63.0,
       "cote_reference": 61.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798040820000
+      "timestamp_cote": 1798040980000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -353,6 +353,90 @@
         "13": 31.0,
         "14": 17.0,
         "15": 50.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-23T16:47:44.601547+01:00",
+      "minutes_avant_depart": 2.25984405,
+      "cotes": {
+        "1": 8.1,
+        "2": 70.0,
+        "3": 4.1,
+        "4": 12.0,
+        "5": 19.0,
+        "6": 6.7,
+        "7": 68.0,
+        "8": 7.9,
+        "9": 46.0,
+        "10": 10.0,
+        "11": 27.0,
+        "12": 13.0,
+        "13": 33.0,
+        "14": 18.0,
+        "15": 54.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-23T16:48:25.170377+01:00",
+      "minutes_avant_depart": 1.5931761333333334,
+      "cotes": {
+        "1": 8.1,
+        "2": 72.0,
+        "3": 4.3,
+        "4": 11.0,
+        "5": 17.0,
+        "6": 6.7,
+        "7": 65.0,
+        "8": 7.9,
+        "9": 46.0,
+        "10": 10.0,
+        "11": 25.0,
+        "12": 13.0,
+        "13": 32.0,
+        "14": 17.0,
+        "15": 58.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-23T16:49:04.617142+01:00",
+      "minutes_avant_depart": 0.9265079666666666,
+      "cotes": {
+        "1": 8.0,
+        "2": 77.0,
+        "3": 3.9,
+        "4": 12.0,
+        "5": 17.0,
+        "6": 6.9,
+        "7": 67.0,
+        "8": 8.1,
+        "9": 49.0,
+        "10": 10.0,
+        "11": 28.0,
+        "12": 14.0,
+        "13": 32.0,
+        "14": 18.0,
+        "15": 59.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-23T16:49:45.529386+01:00",
+      "minutes_avant_depart": 0.24898855,
+      "cotes": {
+        "1": 8.6,
+        "2": 76.0,
+        "3": 3.6,
+        "4": 12.0,
+        "5": 18.0,
+        "6": 6.8,
+        "7": 73.0,
+        "8": 7.6,
+        "9": 54.0,
+        "10": 11.0,
+        "11": 30.0,
+        "12": 15.0,
+        "13": 33.0,
+        "14": 19.0,
+        "15": 63.0
       }
     }
   ]
