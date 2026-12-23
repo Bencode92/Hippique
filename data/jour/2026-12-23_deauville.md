@@ -32,21 +32,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 2. PRIX CHARLES BOUILLON
 
-*14h30 · plat · 1900 m · 11 partants · cotes à T−26:38*
+*14h30 · plat · 1900 m · 11 partants · cotes à T−21:59*
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 4 | DO YOU SEA | 3,1 | 3,62 | -14,5 % | L.PLOMMEE | 36/20/20/10 |
-| 11 | CHAMPAGNE SUNSET | 4,1 | 4,84 | -15,3 % | L.MABROUK | 208/10/301/2899 |
-| 7 | LADY LUCKY CHARM | 6,3 | 7,39 | -14,7 % | L.DENUAULT | 151/47/2202/170 |
-| 3 | REGAL CHOP | 10 | 12,67 | -21,0 % | L.GALLO | 47/33/6/21 |
-| 2 | GREY MIA | 13 | 17,25 | -24,7 % | M.PROTTI | 29/82/276/21 |
-| 5 | GIO TITAN | 14 | 18,82 | -25,6 % | T.BREBION | 84/59/–/4189 |
-| 9 | ARIZONA'S VICTORIA | 15 | 20,41 | -26,5 % | M.CALBRIX | 105/107/3260/1848 |
-| 10 | TROPEA | 19 | 28,89 | -34,2 % | A.VILCHIEN | 98/96/–/– |
-| 6 | WILLA | 25 | 36,92 | -32,3 % | G.MEURY | 73/42/375/– |
-| 8 | BLUE STAR | 67 | 117,79 | -43,1 % | P.LE DIGABEL | 113/805/2779/4945 |
-| 1 | GAJ OF QUALITY | 76 | 124,97 | -39,2 % | B.LABATE | 106/159/3330/1891 |
+| 4 | DO YOU SEA | 3,1 | 3,62 | -14,3 % | L.PLOMMEE | 36/20/20/10 |
+| 11 | CHAMPAGNE SUNSET | 4,5 | 5,35 | -15,9 % | L.MABROUK | 208/10/301/2899 |
+| 3 | REGAL CHOP | 7 | 8,32 | -15,8 % | L.GALLO | 47/33/6/21 |
+| 7 | LADY LUCKY CHARM | 7,6 | 9,15 | -17,0 % | L.DENUAULT | 151/47/2202/170 |
+| 2 | GREY MIA | 15 | 20,35 | -26,3 % | M.PROTTI | 29/82/276/21 |
+| 5 | GIO TITAN | 15 | 20,35 | -26,3 % | T.BREBION | 84/59/–/4189 |
+| 9 | ARIZONA'S VICTORIA | 15 | 20,35 | -26,3 % | M.CALBRIX | 105/107/3260/1848 |
+| 10 | TROPEA | 17 | 25,29 | -32,8 % | A.VILCHIEN | 98/96/–/– |
+| 6 | WILLA | 24 | 35,14 | -31,7 % | G.MEURY | 73/42/375/– |
+| 1 | GAJ OF QUALITY | 46 | 72,88 | -36,9 % | B.LABATE | 106/159/3330/1891 |
+| 8 | BLUE STAR | 60 | 104,48 | -42,6 % | P.LE DIGABEL | 113/805/2779/4945 |
 
 ### 3. PRIX DU JARDIN DU TRIPOT
 
