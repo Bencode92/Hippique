@@ -4,17 +4,17 @@
   "reunion": 2,
   "heure_depart": 1798118340000,
   "distance": 3500,
-  "scraped_at": "2026-12-24T14:19:11.134263+01:00",
-  "minutes_avant_depart": 0,
+  "scraped_at": "2026-12-24T14:21:51.227094+01:00",
+  "minutes_avant_depart": -3,
   "participants": [
     {
       "numPmu": 1,
       "nom": "QALABOURDANE",
-      "cote_live": 9.3,
+      "cote_live": 8.8,
       "cote_reference": 6.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118343000
+      "timestamp_cote": 1798118400000
     },
     {
       "numPmu": 2,
@@ -23,16 +23,16 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118343000
+      "timestamp_cote": 1798118400000
     },
     {
       "numPmu": 3,
       "nom": "NASHIRA",
-      "cote_live": 5.3,
+      "cote_live": 5.9,
       "cote_reference": 9.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118343000
+      "timestamp_cote": 1798118400000
     },
     {
       "numPmu": 4,
@@ -41,70 +41,70 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118343000
+      "timestamp_cote": 1798118400000
     },
     {
       "numPmu": 5,
       "nom": "ULTRA SWING",
-      "cote_live": 46.0,
+      "cote_live": 51.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118343000
+      "timestamp_cote": 1798118400000
     },
     {
       "numPmu": 6,
       "nom": "JOSHUA GIRL",
-      "cote_live": 4.3,
+      "cote_live": 4.0,
       "cote_reference": 3.4,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798118343000
+      "timestamp_cote": 1798118400000
     },
     {
       "numPmu": 7,
       "nom": "NOVA MAG",
-      "cote_live": 61.0,
+      "cote_live": 62.0,
       "cote_reference": 33.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118343000
+      "timestamp_cote": 1798118400000
     },
     {
       "numPmu": 8,
       "nom": "BROCELIANDE",
-      "cote_live": 8.4,
+      "cote_live": 8.0,
       "cote_reference": 7.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118343000
+      "timestamp_cote": 1798118400000
     },
     {
       "numPmu": 9,
       "nom": "NINA DU CHENET",
-      "cote_live": 22.0,
+      "cote_live": 25.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118343000
+      "timestamp_cote": 1798118400000
     },
     {
       "numPmu": 10,
       "nom": "MANDIKA DE MAI",
-      "cote_live": 29.0,
+      "cote_live": 28.0,
       "cote_reference": 56.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118343000
+      "timestamp_cote": 1798118400000
     },
     {
       "numPmu": 11,
       "nom": "N'EN DEPLAISE",
-      "cote_live": 17.0,
+      "cote_live": 20.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118343000
+      "timestamp_cote": 1798118400000
     },
     {
       "numPmu": 12,
@@ -113,7 +113,7 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118343000
+      "timestamp_cote": 1798118400000
     }
   ],
   "hippodrome": "PAU",
@@ -313,6 +313,78 @@
         "9": 22.0,
         "10": 29.0,
         "11": 17.0,
+        "12": 22.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-24T14:19:50.814071+01:00",
+      "minutes_avant_depart": -0.8436333333333333,
+      "cotes": {
+        "1": 8.8,
+        "2": 5.2,
+        "3": 5.8,
+        "4": 11.0,
+        "5": 49.0,
+        "6": 4.1,
+        "7": 60.0,
+        "8": 8.2,
+        "9": 24.0,
+        "10": 28.0,
+        "11": 20.0,
+        "12": 22.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-24T14:20:30.902041+01:00",
+      "minutes_avant_depart": -1.5103014,
+      "cotes": {
+        "1": 8.8,
+        "2": 5.3,
+        "3": 5.9,
+        "4": 11.0,
+        "5": 51.0,
+        "6": 4.0,
+        "7": 62.0,
+        "8": 8.0,
+        "9": 25.0,
+        "10": 28.0,
+        "11": 20.0,
+        "12": 22.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-24T14:21:10.902189+01:00",
+      "minutes_avant_depart": -2.1769699833333336,
+      "cotes": {
+        "1": 8.8,
+        "2": 5.3,
+        "3": 5.9,
+        "4": 11.0,
+        "5": 51.0,
+        "6": 4.0,
+        "7": 62.0,
+        "8": 8.0,
+        "9": 25.0,
+        "10": 28.0,
+        "11": 20.0,
+        "12": 22.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-24T14:21:51.227094+01:00",
+      "minutes_avant_depart": -2.84900705,
+      "cotes": {
+        "1": 8.8,
+        "2": 5.3,
+        "3": 5.9,
+        "4": 11.0,
+        "5": 51.0,
+        "6": 4.0,
+        "7": 62.0,
+        "8": 8.0,
+        "9": 25.0,
+        "10": 28.0,
+        "11": 20.0,
         "12": 22.0
       }
     }
