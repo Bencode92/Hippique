@@ -153,40 +153,40 @@
 
 ### 8. PRIX DE SAINT-AUBIN-LES-ELBEUF
 
-*16h25 · attelé · 2700 m · 13 partants · cotes de l'extraction*
+*16h32 · attelé · 2700 m · 13 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 5 | LASCAUX | 4,5 | R. DERIEUX |
-| 7 | L'AMOUR D'ETANG | 4,6 | D. THOMAIN |
-| 11 | L'AMOUR | 5,6 | J.M. BAZIRE |
-| 8 | LOVE ACTUALLY | 9,7 | M. MOTTIER |
-| 1 | LUDO PAROYO | 12 | F. NIVARD |
-| 10 | LEXINGTON DANICA | 13 | B. ROCHARD |
-| 6 | LOIC D'AVEL | 14 | M. ABRIVARD |
+| 7 | L'AMOUR D'ETANG | 2,7 | D. THOMAIN |
+| 5 | LASCAUX | 4,9 | R. DERIEUX |
+| 11 | L'AMOUR | 6,5 | J.M. BAZIRE |
+| 8 | LOVE ACTUALLY | 11 | M. MOTTIER |
+| 6 | LOIC D'AVEL | 12 | M. ABRIVARD |
 | 9 | LAKOS DE BERLES | 15 | G. GELORMINI |
-| 2 | LEADER ATOUT | 22 | P.PH. PLOQUIN |
-| 12 | LOOPING MIL | 29 | A. COLLETTE |
-| 4 | LOYAL FRIEND | 40 | E. RAFFIN |
-| 3 | LOBBY MESLOIS | 42 | D. BONNE |
-| 13 | LUTIN DE BAFFAIS | 103 | R. LAMY |
+| 10 | LEXINGTON DANICA | 22 | B. ROCHARD |
+| 1 | LUDO PAROYO | 23 | F. NIVARD |
+| 2 | LEADER ATOUT | 36 | P.PH. PLOQUIN |
+| 3 | LOBBY MESLOIS | 44 | D. BONNE |
+| 12 | LOOPING MIL | 47 | A. COLLETTE |
+| 4 | LOYAL FRIEND | 68 | E. RAFFIN |
+| 13 | LUTIN DE BAFFAIS | 216 | R. LAMY |
 
 ### 9. PRIX D'AMBOISE
 
-*17h02 · attelé · 2700 m · 13 partants · cotes de l'extraction*
+*17h08 · attelé · 2700 m · 13 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 12 | KASSYA | 3,2 | B. ROCHARD |
-| 6 | KALISKANA | 4,4 | M. ABRIVARD |
-| 2 | ELEONORA GRIF | 6 | M. MOTTIER |
-| 11 | JAFLOSA GIRL | 13 | E. RAFFIN |
-| 3 | NIKKI LANE | 14 | F. NIVARD |
-| 4 | KAPUSHA MIP | 14 | D. THOMAIN |
-| 10 | DADA DEL RONCO | 19 | F. LAGADEUC |
-| 5 | STARO RAILI | 22 | P.PH. PLOQUIN |
-| 13 | IN RACE LORRAINE | 24 | G.A. POU POU |
-| 7 | ISOLEE DU BOUILLON | 30 | M. LEGROS |
-| 8 | KANDIE D'ORCO | 32 | A. COLLETTE |
-| 9 | IROISE DE MADKER | 66 | P.Y. VERVA |
-| 1 | XANTHIS IBIZA | 95 | R. LAMY |
+| 12 | KASSYA | 3,4 | B. ROCHARD |
+| 2 | ELEONORA GRIF | 4,3 | M. MOTTIER |
+| 6 | KALISKANA | 4,9 | M. ABRIVARD |
+| 3 | NIKKI LANE | 8,8 | F. NIVARD |
+| 11 | JAFLOSA GIRL | 14 | E. RAFFIN |
+| 10 | DADA DEL RONCO | 16 | F. LAGADEUC |
+| 4 | KAPUSHA MIP | 22 | D. THOMAIN |
+| 8 | KANDIE D'ORCO | 27 | A. COLLETTE |
+| 5 | STARO RAILI | 27 | P.PH. PLOQUIN |
+| 13 | IN RACE LORRAINE | 35 | G.A. POU POU |
+| 7 | ISOLEE DU BOUILLON | 81 | M. LEGROS |
+| 9 | IROISE DE MADKER | 88 | P.Y. VERVA |
+| 1 | XANTHIS IBIZA | 147 | R. LAMY |
