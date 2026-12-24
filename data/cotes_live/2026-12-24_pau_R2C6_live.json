@@ -4,44 +4,44 @@
   "reunion": 2,
   "heure_depart": 1798120200000,
   "distance": 3700,
-  "scraped_at": "2026-12-24T14:20:31.220201+01:00",
-  "minutes_avant_depart": 29,
+  "scraped_at": "2026-12-24T14:25:11.172311+01:00",
+  "minutes_avant_depart": 25,
   "participants": [
     {
       "numPmu": 1,
       "nom": "KISS KISS",
-      "cote_live": 5.1,
+      "cote_live": 6.1,
       "cote_reference": 5.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118130000
+      "timestamp_cote": 1798118694000
     },
     {
       "numPmu": 2,
       "nom": "ILTONE",
-      "cote_live": 4.5,
+      "cote_live": 3.9,
       "cote_reference": 4.2,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798118130000
+      "favoris": true,
+      "timestamp_cote": 1798118694000
     },
     {
       "numPmu": 3,
       "nom": "JERIKO BOULOISE",
-      "cote_live": 8.2,
+      "cote_live": 9.0,
       "cote_reference": 8.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118130000
+      "timestamp_cote": 1798118694000
     },
     {
       "numPmu": 4,
       "nom": "KIRIKOO",
-      "cote_live": 11.0,
+      "cote_live": 13.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118130000
+      "timestamp_cote": 1798118694000
     },
     {
       "numPmu": 5,
@@ -50,34 +50,34 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118130000
+      "timestamp_cote": 1798118694000
     },
     {
       "numPmu": 7,
       "nom": "KOLOMBIN DES ISLES",
-      "cote_live": 8.8,
+      "cote_live": 9.5,
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118130000
+      "timestamp_cote": 1798118694000
     },
     {
       "numPmu": 8,
       "nom": "LUTECE D'ARTHEL",
-      "cote_live": 4.4,
+      "cote_live": 3.9,
       "cote_reference": 4.4,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798118130000
+      "timestamp_cote": 1798118694000
     },
     {
       "numPmu": 9,
       "nom": "LUNATIQUE D'AINAY",
-      "cote_live": 10.0,
+      "cote_live": 9.5,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798118130000
+      "timestamp_cote": 1798118694000
     }
   ],
   "hippodrome": "PAU",
@@ -94,6 +94,20 @@
         "7": 8.8,
         "8": 4.4,
         "9": 10.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-24T14:25:11.172311+01:00",
+      "minutes_avant_depart": 24.816975,
+      "cotes": {
+        "1": 6.1,
+        "2": 3.9,
+        "3": 9.0,
+        "4": 13.0,
+        "5": 12.0,
+        "7": 9.5,
+        "8": 3.9,
+        "9": 9.5
       }
     }
   ]
