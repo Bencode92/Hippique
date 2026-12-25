@@ -4,35 +4,35 @@
   "reunion": 2,
   "heure_depart": 1798204860000,
   "distance": 3400,
-  "scraped_at": "2026-12-25T14:15:42.187832+01:00",
-  "minutes_avant_depart": 5,
+  "scraped_at": "2026-12-25T14:18:22.176692+01:00",
+  "minutes_avant_depart": 3,
   "participants": [
     {
       "numPmu": 1,
       "nom": "MISS OLIVATE",
-      "cote_live": 12.0,
+      "cote_live": 10.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798204536000
+      "timestamp_cote": 1798204690000
     },
     {
       "numPmu": 2,
       "nom": "STUPEFIANTE",
-      "cote_live": 4.4,
+      "cote_live": 4.2,
       "cote_reference": 8.7,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798204536000
+      "favoris": true,
+      "timestamp_cote": 1798204690000
     },
     {
       "numPmu": 3,
       "nom": "ETXEAN EGINA",
-      "cote_live": 4.3,
+      "cote_live": 4.2,
       "cote_reference": 2.8,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798204536000
+      "timestamp_cote": 1798204690000
     },
     {
       "numPmu": 4,
@@ -41,61 +41,61 @@
       "cote_reference": 8.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798204536000
+      "timestamp_cote": 1798204690000
     },
     {
       "numPmu": 5,
       "nom": "MELODIE DU DOUBS",
-      "cote_live": 31.0,
+      "cote_live": 33.0,
       "cote_reference": 30.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798204536000
+      "timestamp_cote": 1798204690000
     },
     {
       "numPmu": 6,
       "nom": "OZONE DE HOUELLE",
-      "cote_live": 9.1,
+      "cote_live": 11.0,
       "cote_reference": 8.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798204536000
+      "timestamp_cote": 1798204690000
     },
     {
       "numPmu": 7,
       "nom": "SOIREE BRESILIENNE",
-      "cote_live": 20.0,
+      "cote_live": 19.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798204536000
+      "timestamp_cote": 1798204690000
     },
     {
       "numPmu": 9,
       "nom": "MADONA DES PICTONS",
-      "cote_live": 43.0,
+      "cote_live": 37.0,
       "cote_reference": 60.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798204536000
+      "timestamp_cote": 1798204690000
     },
     {
       "numPmu": 10,
       "nom": "SAFURA",
-      "cote_live": 5.5,
+      "cote_live": 7.1,
       "cote_reference": 6.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798204536000
+      "timestamp_cote": 1798204690000
     },
     {
       "numPmu": 11,
       "nom": "MIRAGE DES PINS",
-      "cote_live": 13.0,
+      "cote_live": 10.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798204536000
+      "timestamp_cote": 1798204690000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -194,6 +194,70 @@
         "9": 43.0,
         "10": 5.5,
         "11": 13.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-25T14:16:22.207590+01:00",
+      "minutes_avant_depart": 4.6323568,
+      "cotes": {
+        "1": 12.0,
+        "2": 4.4,
+        "3": 4.4,
+        "4": 7.5,
+        "5": 30.0,
+        "6": 9.4,
+        "7": 18.0,
+        "9": 33.0,
+        "10": 5.9,
+        "11": 12.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-25T14:17:02.624643+01:00",
+      "minutes_avant_depart": 3.958522766666667,
+      "cotes": {
+        "1": 11.0,
+        "2": 4.5,
+        "3": 3.9,
+        "4": 7.4,
+        "5": 30.0,
+        "6": 12.0,
+        "7": 17.0,
+        "9": 35.0,
+        "10": 6.3,
+        "11": 11.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-25T14:17:42.420930+01:00",
+      "minutes_avant_depart": 3.29901965,
+      "cotes": {
+        "1": 10.0,
+        "2": 4.1,
+        "3": 4.0,
+        "4": 7.8,
+        "5": 33.0,
+        "6": 12.0,
+        "7": 18.0,
+        "9": 36.0,
+        "10": 6.8,
+        "11": 11.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-25T14:18:22.176692+01:00",
+      "minutes_avant_depart": 2.6323509333333335,
+      "cotes": {
+        "1": 10.0,
+        "2": 4.2,
+        "3": 4.2,
+        "4": 7.5,
+        "5": 33.0,
+        "6": 11.0,
+        "7": 19.0,
+        "9": 37.0,
+        "10": 7.1,
+        "11": 10.0
       }
     }
   ]
