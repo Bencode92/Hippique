@@ -1,8 +1,8 @@
 # CAGNES/MER — 25/12/2026
 
-7 courses.
+7 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -12,12 +12,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | PASCIALELLA | – | L.PHILIPPERON | 284/75/2160/996 |
-| 2 | WOODS | – | L.NEPRASOVA | –/–/139/– |
-| 3 | FANFARON | – | F.GILES | –/390/720/2273 |
-| 4 | MY GEMME | – | E.PUILLET-RODA | 69/26/3615/3627 |
-| 5 | MIKI BILLY | – | T.BEAURAIN | 182/390/2652/3985 |
-| 6 | BRUN DE TZAR | – | G.FAIVRE-PICON | 300/232/3085/2684 |
+| 4 | MY GEMME | 3,2 | E.PUILLET-RODA | 69/26/3615/3627 |
+| 2 | WOODS | 3,6 | L.NEPRASOVA | –/–/139/– |
+| 3 | FANFARON | 4 | F.GILES | –/390/720/2273 |
+| 1 | PASCIALELLA | 4,8 | L.PHILIPPERON | 284/75/2160/996 |
+| 5 | MIKI BILLY | 18 | T.BEAURAIN | 182/390/2652/3985 |
+| 6 | BRUN DE TZAR | 24 | G.FAIVRE-PICON | 300/232/3085/2684 |
 
 ### 2. PRIX BERJOU
 
@@ -25,13 +25,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | ANOTHER WORLD | – | T.VENTADOUR | 252/443/142/3918 |
-| 2 | GARDIEN DE MUSEE | – | T.BEAURAIN | 182/373/196/12 |
-| 3 | KACOU | – | E.PUILLET-RODA | 69/26/–/515 |
-| 4 | JOLI COUR | – | G.CHAMPIER | 351/26/–/– |
-| 5 | LIBRE ARBITRE | – | J.MAJORCRYK | 415/390/52/3561 |
-| 6 | L'AZIZA DES PLACES | – | L.NEPRASOVA | –/–/600/– |
-| 7 | PROUD LUCY | – | L.PHILIPPERON | 284/75/2785/2301 |
+| 2 | GARDIEN DE MUSEE | 1,7 | T.BEAURAIN | 182/373/196/12 |
+| 7 | PROUD LUCY | 4,2 | L.PHILIPPERON | 284/75/2785/2301 |
+| 3 | KACOU | 8,8 | E.PUILLET-RODA | 69/26/–/515 |
+| 5 | LIBRE ARBITRE | 12 | J.MAJORCRYK | 415/390/52/3561 |
+| 1 | ANOTHER WORLD | 18 | T.VENTADOUR | 252/443/142/3918 |
+| 4 | JOLI COUR | 21 | G.CHAMPIER | 351/26/–/– |
+| 6 | L'AZIZA DES PLACES | 27 | L.NEPRASOVA | –/–/600/– |
 
 ### 3. PRIX DE GLASGOW
 
@@ -39,33 +39,33 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | TEDERINO | – | T.SERVIER | 305/443/40/187 |
-| 2 | MINDANAO | – | G.SANCHEZ | 139/438/35/– |
-| 3 | NEXTOBE HAS | – | T.BEAURAIN | 182/438/1354/3743 |
-| 4 | BORN TO DEFEAT | – | J.HONDIER | 438/47/2918/170 |
-| 5 | CRYSTAL TONE | – | J.PHELIPPE | 345/75/88/128 |
-| 6 | NO PAIN NO GAIN | – | E.PUILLET-RODA | 69/100/13/303 |
-| 7 | MAILUNE | – | A.CHESNEAU | 251/373/15/1647 |
+| 3 | NEXTOBE HAS | 2,4 | T.BEAURAIN | 182/438/1354/3743 |
+| 1 | TEDERINO | 4,9 | T.SERVIER | 305/443/40/187 |
+| 7 | MAILUNE | 5,7 | A.CHESNEAU | 251/373/15/1647 |
+| 5 | CRYSTAL TONE | 8,6 | J.PHELIPPE | 345/75/88/128 |
+| 4 | BORN TO DEFEAT | 9,7 | J.HONDIER | 438/47/2918/170 |
+| 6 | NO PAIN NO GAIN | 11 | E.PUILLET-RODA | 69/100/13/303 |
+| 2 | MINDANAO | 21 | G.SANCHEZ | 139/438/35/– |
 
 ### 4. PRIX DU BREIL
 
-*13h40 · haies · 4000 m · 9 partants · cotes de l'extraction*
+*13h46 · haies · 4000 m · 9 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | ROCK AND ROLL | – | L.PHILIPPERON | 284/75/209/2541 |
-| 2 | ASTORIUS | – | T.BEAURAIN | 182/26/3869/– |
-| 3 | ANGE PITOU | – | N.FERREIRA | 489/–/23/– |
-| 4 | SOPRAN MISTERY | – | L.NEPRASOVA | –/–/–/– |
-| 5 | DUNSTALL STAR | – | J.HONDIER | 438/405/–/– |
-| 6 | GALIWAY D'ANGE | – | B.CLAUDIC | –/251/2103/4000 |
-| 7 | BROOKS | – | T.CHEVILLARD | 162/47/2610/2389 |
-| 8 | MADISON ROQUE | – | F.GILES | –/405/1266/4225 |
-| 9 | JIGORO | – | D.UBEDA | –/405/531/2940 |
+| 8 | MADISON ROQUE | 3,4 | F.GILES | –/405/1266/4225 |
+| 2 | ASTORIUS | 4,8 | T.BEAURAIN | 182/26/3869/– |
+| 7 | BROOKS | 4,9 | T.CHEVILLARD | 162/47/2610/2389 |
+| 3 | ANGE PITOU | 6,4 | N.FERREIRA | 489/–/23/– |
+| 1 | ROCK AND ROLL | 10 | L.PHILIPPERON | 284/75/209/2541 |
+| 9 | JIGORO | 11 | D.UBEDA | –/405/531/2940 |
+| 5 | DUNSTALL STAR | 28 | J.HONDIER | 438/405/–/– |
+| 4 | SOPRAN MISTERY | 30 | L.NEPRASOVA | –/–/–/– |
+| 6 | GALIWAY D'ANGE | 35 | B.CLAUDIC | –/251/2103/4000 |
 
 ### 5. PRIX JEAN DOUMEN
 
-*14h15 · haies · 3400 m · 10 partants · cotes à T−2:38*
+*14h21 · haies · 3400 m · 10 partants · cotes à T−2:38*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
@@ -86,35 +86,34 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | ROYAL PALOMA | – | J.HONDIER | 438/438/–/– |
-| 2 | MESSY | – | F.GILES | –/405/1040/74 |
-| 3 | WORTH A TEAM | – | L.BEAUBOIS | –/642/77/4683 |
-| 4 | AIR FORCE TWO | – | J.MAJORCRYK | 415/47/2667/170 |
-| 5 | LINDA SLIDE | – | G.CHAMPIER | 351/26/415/1888 |
-| 6 | POLO DANCER | – | T.BEAURAIN | 182/383/3178/– |
-| 7 | JEANNE DE GUYE | – | JF.RAMBUR | 396/26/2090/1318 |
-| 8 | HELLO BALL | – | G.SANCHEZ | 139/438/1274/1669 |
-| 9 | JANGO D'AIRY | – | A.POLLIONI | –/–/1396/– |
-| 10 | SUROIT | – | G.R .GHELARDI | –/–/116/– |
+| 8 | HELLO BALL | 4,3 | G.SANCHEZ | 139/438/1274/1669 |
+| 4 | AIR FORCE TWO | 4,7 | J.MAJORCRYK | 415/47/2667/170 |
+| 1 | ROYAL PALOMA | 6,7 | J.HONDIER | 438/438/–/– |
+| 3 | WORTH A TEAM | 8,6 | L.BEAUBOIS | –/642/77/4683 |
+| 2 | MESSY | 8,8 | F.GILES | –/405/1040/74 |
+| 7 | JEANNE DE GUYE | 10 | JF.RAMBUR | 396/26/2090/1318 |
+| 6 | POLO DANCER | 15 | T.BEAURAIN | 182/383/3178/– |
+| 9 | JANGO D'AIRY | 15 | A.POLLIONI | –/–/1396/– |
+| 5 | LINDA SLIDE | 18 | G.CHAMPIER | 351/26/415/1888 |
+| 10 | SUROIT | 26 | G.R .GHELARDI | –/–/116/– |
 
 ### 7. PRIX DE CAMBRIDGE
 
-*15h32 · haies · 3300 m · 15 partants · cotes de l'extraction*
+*15h32 · haies · 3300 m · 14 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | SORAYA | – | T.CHEVILLARD | 162/26/71/15 |
-| 2 | BAILADORA | – | L.PHILIPPERON | 284/75/13/98 |
-| 3 | INTESA DEI GRIF | – | A.LEBDUSKOVA | –/–/931/– |
-| 4 | ZENDAYA D'OROUX | – | N.FERREIRA | 489/232/1547/– |
-| 5 | KENDELYA | – | L.BEAUBOIS | –/642/131/1485 |
-| 6 | MADAME TEMPLAR | – | G.CHAMPIER | 351/26/–/3538 |
-| 7 | GUCCI GIRL | – | J.PHELIPPE | 345/75/2811/1982 |
-| 8 | PIBOLE | – | G.SANCHEZ | 139/438/486/185 |
-| 9 | PARAMORE | – | J.HONDIER | 438/438/1093/613 |
-| 10 | BIGOOD HAS | – | T.BEAURAIN | 182/373/1354/3743 |
-| 11 | DAMABIAH ANGEL | – | E.PUILLET-RODA | 69/26/96/403 |
-| 12 | NIAGARA DU BREUIL | – | B.CLAUDIC | –/251/4290/1352 |
-| 13 | GREAT OLYMP | – | G.FAIVRE-PICON | 300/232/168/275 |
-| 14 | KALIRISK DU GRENAT | – | B.MARCHAND | 315/75/757/874 |
-| 15 | GET LUCKY | – | F.GILES | –/405/354/3733 |
+| 2 | BAILADORA | 2,9 | L.PHILIPPERON | 284/75/13/98 |
+| 1 | SORAYA | 5,6 | T.CHEVILLARD | 162/26/71/15 |
+| 7 | GUCCI GIRL | 10 | J.PHELIPPE | 345/75/2811/1982 |
+| 11 | DAMABIAH ANGEL | 10 | E.PUILLET-RODA | 69/26/96/403 |
+| 15 | GET LUCKY | 11 | F.GILES | –/405/354/3733 |
+| 12 | NIAGARA DU BREUIL | 12 | B.CLAUDIC | –/251/4290/1352 |
+| 10 | BIGOOD HAS | 13 | T.BEAURAIN | 182/373/1354/3743 |
+| 4 | ZENDAYA D'OROUX | 16 | N.FERREIRA | 489/232/1547/– |
+| 13 | GREAT OLYMP | 21 | G.FAIVRE-PICON | 300/232/168/275 |
+| 3 | INTESA DEI GRIF | 44 | A.LEBDUSKOVA | –/–/931/– |
+| 14 | KALIRISK DU GRENAT | 44 | B.MARCHAND | 315/75/757/874 |
+| 9 | PARAMORE | 46 | J.HONDIER | 438/438/1093/613 |
+| 5 | KENDELYA | 92 | L.BEAUBOIS | –/642/131/1485 |
+| 8 | PIBOLE | 145 | G.SANCHEZ | 139/438/486/185 |

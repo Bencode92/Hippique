@@ -1,7 +1,7 @@
 {
   "hippodrome": "WOLVEGA",
   "type_reunion": "ATTELE",
-  "date_extraction": "2026-12-25T02:19:16.718346",
+  "date_extraction": "2026-12-25T14:18:25.899957",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/25122026/R3",
   "courses": [
     {
@@ -12,46 +12,6 @@
       "distance": "2600m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "LUGER H.TR. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: OLBLAK DU BOCAGE et CREEDENCE",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/WOL/1/20261225-WOL-1-1.png",
-          "propriétaire": "STAL PAYDAY",
-          "entraineur": "B.J. CREBAS",
-          "éleveurs": "M. Mathias MAUNY",
-          "jockey": "BAS CREBAS",
-          "poids": "",
-          "gains": "5834000",
-          "musique": "2a2a2a2a3a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 43,
-          "nb_victoires": 8,
-          "nb_places": 29
-        },
-        {
-          "n°": "2",
-          "cheval": "KADOLINE WEST F.TR. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: PAGALOR et DOLOZIA WEST",
-          "corde": "(Corde:02)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/WOL/1/20261225-WOL-1-2.png",
-          "propriétaire": "STAL PAYDAY",
-          "entraineur": "B.J. CREBAS",
-          "éleveurs": "M. Michel MAUNY",
-          "jockey": "STEFAN SCHOONHOVEN",
-          "poids": "",
-          "gains": "5849000",
-          "musique": "4a2a3a1a5a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 50,
-          "nb_victoires": 6,
-          "nb_places": 27
-        },
         {
           "n°": "3",
           "cheval": "KAISER DES CHAMPS H.TR. 6 a.",
@@ -70,27 +30,10 @@
           "equipement(s)": "",
           "nb_courses": 49,
           "nb_victoires": 1,
-          "nb_places": 28
-        },
-        {
-          "n°": "4",
-          "cheval": "JAGGERS H.TR. 7 a.",
-          "cheval_url": "",
-          "père_mère": "Par: ORLANDO VICI et PRIVATE LOVE",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/WOL/1/20261225-WOL-1-4.png",
-          "propriétaire": "STAL PAYDAY",
-          "entraineur": "B.J. CREBAS",
-          "éleveurs": "Ecurie LE TREMONT",
-          "jockey": "JAAP VAN RIJN",
-          "poids": "",
-          "gains": "7363000",
-          "musique": "3a0a2a2a4a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 68,
-          "nb_victoires": 7,
-          "nb_places": 41
+          "nb_places": 28,
+          "cote": 5.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0
         },
         {
           "n°": "5",
@@ -110,7 +53,10 @@
           "equipement(s)": "",
           "nb_courses": 56,
           "nb_victoires": 14,
-          "nb_places": 28
+          "nb_places": 28,
+          "cote": 1.9,
+          "cote_tendance": "",
+          "cote_reference": 2.0
         },
         {
           "n°": "6",
@@ -130,7 +76,10 @@
           "equipement(s)": "",
           "nb_courses": 35,
           "nb_victoires": 5,
-          "nb_places": 21
+          "nb_places": 21,
+          "cote": 5.8,
+          "cote_tendance": "",
+          "cote_reference": 4.1
         },
         {
           "n°": "7",
@@ -150,7 +99,10 @@
           "equipement(s)": "",
           "nb_courses": 169,
           "nb_victoires": 5,
-          "nb_places": 102
+          "nb_places": 102,
+          "cote": 11.0,
+          "cote_tendance": "",
+          "cote_reference": 8.2
         },
         {
           "n°": "8",
@@ -170,7 +122,10 @@
           "equipement(s)": "",
           "nb_courses": 38,
           "nb_victoires": 1,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 14.0,
+          "cote_tendance": "",
+          "cote_reference": 10.0
         },
         {
           "n°": "9",
@@ -190,7 +145,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 14.0,
+          "cote_tendance": "",
+          "cote_reference": 8.2
         },
         {
           "n°": "10",
@@ -210,9 +168,12 @@
           "equipement(s)": "",
           "nb_courses": 58,
           "nb_victoires": 3,
-          "nb_places": 18
+          "nb_places": 18,
+          "cote": 70.0,
+          "cote_tendance": ""
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_GAUCHE"
     },
     {
       "nom": "PRIX MODRIC RENKA                       PAYS BAS",
@@ -240,7 +201,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 2.6,
+          "cote_tendance": "",
+          "cote_reference": 4.2
         },
         {
           "n°": "2",
@@ -260,7 +224,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 18.0
         },
         {
           "n°": "3",
@@ -300,7 +267,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 7.3,
+          "cote_tendance": "",
+          "cote_reference": 6.1
         },
         {
           "n°": "5",
@@ -320,7 +290,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 27.0
         },
         {
           "n°": "6",
@@ -340,7 +313,10 @@
           "equipement(s)": "",
           "nb_courses": 1,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 13.0
         },
         {
           "n°": "7",
@@ -360,7 +336,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 2.5,
+          "cote_tendance": "",
+          "cote_reference": 1.9
         },
         {
           "n°": "8",
@@ -380,9 +359,13 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 18.0,
+          "cote_tendance": "",
+          "cote_reference": 18.0
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_GAUCHE"
     },
     {
       "nom": "PRIX A MIRACLE                          PAYS BAS",
@@ -410,7 +393,10 @@
           "equipement(s)": "",
           "nb_courses": 18,
           "nb_victoires": 0,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 1.2,
+          "cote_tendance": "",
+          "cote_reference": 1.2
         },
         {
           "n°": "2",
@@ -430,7 +416,10 @@
           "equipement(s)": "",
           "nb_courses": 27,
           "nb_victoires": 0,
-          "nb_places": 13
+          "nb_places": 13,
+          "cote": 80.0,
+          "cote_tendance": "",
+          "cote_reference": 58.0
         },
         {
           "n°": "3",
@@ -470,7 +459,10 @@
           "equipement(s)": "",
           "nb_courses": 9,
           "nb_victoires": 1,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 40.0,
+          "cote_tendance": "",
+          "cote_reference": 29.0
         },
         {
           "n°": "5",
@@ -490,7 +482,10 @@
           "equipement(s)": "",
           "nb_courses": 9,
           "nb_victoires": 0,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 16.0,
+          "cote_tendance": "",
+          "cote_reference": 58.0
         },
         {
           "n°": "6",
@@ -510,7 +505,10 @@
           "equipement(s)": "",
           "nb_courses": 41,
           "nb_victoires": 0,
-          "nb_places": 18
+          "nb_places": 18,
+          "cote": 26.0,
+          "cote_tendance": "",
+          "cote_reference": 19.0
         },
         {
           "n°": "7",
@@ -530,7 +528,10 @@
           "equipement(s)": "",
           "nb_courses": 54,
           "nb_victoires": 2,
-          "nb_places": 41
+          "nb_places": 41,
+          "cote": 80.0,
+          "cote_tendance": "",
+          "cote_reference": 58.0
         },
         {
           "n°": "8",
@@ -550,7 +551,10 @@
           "equipement(s)": "",
           "nb_courses": 37,
           "nb_victoires": 1,
-          "nb_places": 23
+          "nb_places": 23,
+          "cote": 80.0,
+          "cote_tendance": "",
+          "cote_reference": 58.0
         },
         {
           "n°": "9",
@@ -570,7 +574,10 @@
           "equipement(s)": "",
           "nb_courses": 21,
           "nb_victoires": 1,
-          "nb_places": 13
+          "nb_places": 13,
+          "cote": 8.0,
+          "cote_tendance": "",
+          "cote_reference": 6.4
         },
         {
           "n°": "10",
@@ -590,9 +597,13 @@
           "equipement(s)": "",
           "nb_courses": 43,
           "nb_victoires": 9,
-          "nb_places": 23
+          "nb_places": 23,
+          "cote": 16.0,
+          "cote_tendance": "",
+          "cote_reference": 19.0
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_GAUCHE"
     },
     {
       "nom": "PRIX HARRIE VAN DEN BOSCH               PAYS BAS",
@@ -620,7 +631,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 71.0,
+          "cote_tendance": "",
+          "cote_reference": 60.0
         },
         {
           "n°": "2",
@@ -680,7 +694,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 23.0,
+          "cote_tendance": "",
+          "cote_reference": 20.0
         },
         {
           "n°": "5",
@@ -700,7 +717,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 35.0,
+          "cote_tendance": ""
         },
         {
           "n°": "6",
@@ -720,7 +739,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 7.9,
+          "cote_tendance": "",
+          "cote_reference": 6.7
         },
         {
           "n°": "7",
@@ -740,7 +762,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 5.9,
+          "cote_tendance": "",
+          "cote_reference": 6.0
         },
         {
           "n°": "8",
@@ -760,9 +785,13 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 1.3,
+          "cote_tendance": "",
+          "cote_reference": 1.3
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_GAUCHE"
     },
     {
       "nom": "GRAND PRIX DE NOËL                      PAYS BAS",
@@ -790,7 +819,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 31.0,
+          "cote_tendance": "",
+          "cote_reference": 23.0
         },
         {
           "n°": "2",
@@ -810,7 +842,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 7.7,
+          "cote_tendance": "",
+          "cote_reference": 34.0
         },
         {
           "n°": "3",
@@ -850,7 +885,10 @@
           "equipement(s)": "",
           "nb_courses": 12,
           "nb_victoires": 2,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 3.8,
+          "cote_tendance": "",
+          "cote_reference": 5.3
         },
         {
           "n°": "5",
@@ -870,7 +908,10 @@
           "equipement(s)": "",
           "nb_courses": 60,
           "nb_victoires": 27,
-          "nb_places": 19
+          "nb_places": 19,
+          "cote": 5.8,
+          "cote_tendance": "",
+          "cote_reference": 6.9
         },
         {
           "n°": "6",
@@ -890,7 +931,10 @@
           "equipement(s)": "",
           "nb_courses": 65,
           "nb_victoires": 16,
-          "nb_places": 40
+          "nb_places": 40,
+          "cote": 1.8,
+          "cote_tendance": "",
+          "cote_reference": 1.3
         }
       ],
       "cordeCourse": "CORDE_GAUCHE"
@@ -961,7 +1005,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 11.0,
+          "cote_tendance": "",
+          "cote_reference": 9.8
         },
         {
           "n°": "4",
@@ -981,7 +1028,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 3.7,
+          "cote_tendance": "",
+          "cote_reference": 4.4
         },
         {
           "n°": "5",
@@ -1001,7 +1051,10 @@
           "equipement(s)": "",
           "nb_courses": 126,
           "nb_victoires": 16,
-          "nb_places": 56
+          "nb_places": 56,
+          "cote": 2.0,
+          "cote_tendance": "",
+          "cote_reference": 1.8
         },
         {
           "n°": "6",
@@ -1021,7 +1074,10 @@
           "equipement(s)": "",
           "nb_courses": 119,
           "nb_victoires": 19,
-          "nb_places": 63
+          "nb_places": 63,
+          "cote": 3.3,
+          "cote_tendance": "",
+          "cote_reference": 3.7
         }
       ],
       "cordeCourse": "CORDE_GAUCHE"
@@ -1052,7 +1108,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 4.1,
+          "cote_tendance": "",
+          "cote_reference": 4.1
         },
         {
           "n°": "2",
@@ -1092,7 +1151,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 6.1,
+          "cote_tendance": "",
+          "cote_reference": 6.1
         },
         {
           "n°": "4",
@@ -1132,7 +1194,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 2.0,
+          "cote_tendance": "",
+          "cote_reference": 2.0
         },
         {
           "n°": "6",
@@ -1152,9 +1217,13 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 4.1,
+          "cote_tendance": "",
+          "cote_reference": 4.1
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_GAUCHE"
     },
     {
       "nom": "PRIX JOYEUX NOËL                        PAYS BAS",
@@ -1182,7 +1251,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 1.1,
+          "cote_tendance": "",
+          "cote_reference": 2.1
         },
         {
           "n°": "2",
@@ -1202,7 +1274,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 12.0,
+          "cote_tendance": "",
+          "cote_reference": 3.6
         },
         {
           "n°": "3",
@@ -1222,7 +1297,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 30.0,
+          "cote_tendance": "",
+          "cote_reference": 38.0
         },
         {
           "n°": "4",
@@ -1242,7 +1320,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 16.0,
+          "cote_tendance": "",
+          "cote_reference": 4.2
         },
         {
           "n°": "5",
@@ -1262,9 +1343,13 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 13.0,
+          "cote_tendance": "",
+          "cote_reference": 7.7
         }
-      ]
+      ],
+      "cordeCourse": "CORDE_GAUCHE"
     }
   ]
 }
