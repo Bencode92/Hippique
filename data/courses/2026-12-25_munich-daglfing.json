@@ -1,7 +1,7 @@
 {
   "hippodrome": "MUNICH-DAGLFING",
   "type_reunion": "ATTELE",
-  "date_extraction": "2026-12-25T16:19:32.729951",
+  "date_extraction": "2026-12-25T18:00:49.797651",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/25122026/R4",
   "courses": [
     {
@@ -12,52 +12,6 @@
       "distance": "2100m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "UNDERDOG H.TR. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: QUICK WOOD (FR) et PREMIÈRE DE MAI",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/1/20261225-D93-1-1.png",
-          "propriétaire": "THOMAS HIERL",
-          "entraineur": "M. SCHUB",
-          "éleveurs": "",
-          "jockey": "FISCHER CHRISTOPH",
-          "poids": "",
-          "gains": "",
-          "musique": "0a0a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0,
-          "cote": 69.0,
-          "cote_tendance": "",
-          "cote_reference": 64.0
-        },
-        {
-          "n°": "2",
-          "cheval": "TWISTER BO M.TR. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: GREEN MANALISHI (SE) et OCEAN DREAM (SE)",
-          "corde": "(Corde:02)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/1/20261225-D93-1-2.png",
-          "propriétaire": "KARIN WALTER-MOMMERT",
-          "entraineur": "J. FRANZL",
-          "éleveurs": "",
-          "jockey": "KARTEN TOM",
-          "poids": "",
-          "gains": "",
-          "musique": "0a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0,
-          "cote": 1.8,
-          "cote_tendance": "",
-          "cote_reference": 1.9
-        },
         {
           "n°": "3",
           "cheval": "WUTSCH H.TR. 3 a.",
@@ -77,9 +31,10 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 1.9,
+          "cote": 2.0,
           "cote_tendance": "",
-          "cote_reference": 1.8
+          "cote_reference": 1.8,
+          "arrivee": 1
         },
         {
           "n°": "5",
@@ -100,9 +55,10 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 43.0,
+          "cote": 21.0,
           "cote_tendance": "",
-          "cote_reference": 41.0
+          "cote_reference": 41.0,
+          "arrivee": 2
         },
         {
           "n°": "6",
@@ -123,9 +79,57 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 28.0,
+          "cote": 4.2,
           "cote_tendance": "",
-          "cote_reference": 28.0
+          "cote_reference": 28.0,
+          "arrivee": 3
+        },
+        {
+          "n°": "1",
+          "cheval": "UNDERDOG H.TR. 4 a.",
+          "cheval_url": "",
+          "père_mère": "Par: QUICK WOOD (FR) et PREMIÈRE DE MAI",
+          "corde": "(Corde:01)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/1/20261225-D93-1-1.png",
+          "propriétaire": "THOMAS HIERL",
+          "entraineur": "M. SCHUB",
+          "éleveurs": "",
+          "jockey": "FISCHER CHRISTOPH",
+          "poids": "",
+          "gains": "",
+          "musique": "0a0a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 0,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 19.0,
+          "cote_tendance": "",
+          "cote_reference": 64.0,
+          "arrivee": 4
+        },
+        {
+          "n°": "2",
+          "cheval": "TWISTER BO M.TR. 3 a.",
+          "cheval_url": "",
+          "père_mère": "Par: GREEN MANALISHI (SE) et OCEAN DREAM (SE)",
+          "corde": "(Corde:02)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/1/20261225-D93-1-2.png",
+          "propriétaire": "KARIN WALTER-MOMMERT",
+          "entraineur": "J. FRANZL",
+          "éleveurs": "",
+          "jockey": "KARTEN TOM",
+          "poids": "",
+          "gains": "",
+          "musique": "0a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 0,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 3.8,
+          "cote_tendance": "",
+          "cote_reference": 1.9
         },
         {
           "n°": "7",
@@ -146,12 +150,13 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 63.0,
+          "cote": 21.0,
           "cote_tendance": "",
           "cote_reference": 53.0
         }
       ],
-      "cordeCourse": "CORDE_GAUCHE"
+      "cordeCourse": "CORDE_GAUCHE",
+      "arrivee_definitive": true
     },
     {
       "nom": "PREIS RUDI HALLER - RENNEN              ALLEMAGNE",
@@ -161,28 +166,6 @@
       "distance": "2100m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "MOUNTAIN AFFAIR H.TR. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: DJANGO RIFF et DAVENTRY (IT)",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/2/20261225-D93-2-1.png",
-          "propriétaire": "SANDRO SCHMID",
-          "entraineur": "S. SCHMID",
-          "éleveurs": "",
-          "jockey": "GRUNDHOFER LASSE",
-          "poids": "",
-          "gains": "455500",
-          "musique": "2a4a4a5a0a9a7a0a7a5a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0,
-          "cote": 10.0,
-          "cote_tendance": ""
-        },
         {
           "n°": "2",
           "cheval": "WILCOX H.TR. 3 a.",
@@ -202,31 +185,34 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 1.8,
+          "cote": 1.5,
           "cote_tendance": "",
-          "cote_reference": 1.4
+          "cote_reference": 1.1,
+          "arrivee": 1
         },
         {
-          "n°": "3",
-          "cheval": "MA JOLIE F.TR. 4 a.",
+          "n°": "1",
+          "cheval": "MOUNTAIN AFFAIR H.TR. 5 a.",
           "cheval_url": "",
-          "père_mère": "Par: SAM BOURBON et NYUMA D'ANEROL (IT)",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/2/20261225-D93-2-3.png",
-          "propriétaire": "HERBERT PLANKL",
-          "entraineur": "H. PLANKL",
+          "père_mère": "Par: DJANGO RIFF et DAVENTRY (IT)",
+          "corde": "(Corde:01)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/2/20261225-D93-2-1.png",
+          "propriétaire": "SANDRO SCHMID",
+          "entraineur": "S. SCHMID",
           "éleveurs": "",
-          "jockey": "PLANKL HERBERT",
+          "jockey": "GRUNDHOFER LASSE",
           "poids": "",
-          "gains": "172500",
-          "musique": "5a7aDa5a2a6a3a2a2a0a",
+          "gains": "455500",
+          "musique": "2a4a4a5a0a9a7a0a7a5a",
           "valeur": "",
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 18.0,
-          "cote_tendance": ""
+          "cote": 23.0,
+          "cote_tendance": "",
+          "cote_reference": 52.0,
+          "arrivee": 2
         },
         {
           "n°": "4",
@@ -247,9 +233,10 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 13.0,
+          "cote": 14.0,
           "cote_tendance": "",
-          "cote_reference": 12.0
+          "cote_reference": 58.0,
+          "arrivee": 3
         },
         {
           "n°": "5",
@@ -270,9 +257,10 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 3.8,
+          "cote": 3.1,
           "cote_tendance": "",
-          "cote_reference": 3.3
+          "cote_reference": 20.0,
+          "arrivee": 4
         },
         {
           "n°": "6",
@@ -293,12 +281,38 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 10.0,
+          "cote": 48.0,
           "cote_tendance": "",
-          "cote_reference": 12.0
+          "cote_reference": 58.0,
+          "arrivee": 5
+        },
+        {
+          "n°": "3",
+          "cheval": "MA JOLIE F.TR. 4 a.",
+          "cheval_url": "",
+          "père_mère": "Par: SAM BOURBON et NYUMA D'ANEROL (IT)",
+          "corde": "(Corde:03)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/2/20261225-D93-2-3.png",
+          "propriétaire": "HERBERT PLANKL",
+          "entraineur": "H. PLANKL",
+          "éleveurs": "",
+          "jockey": "PLANKL HERBERT",
+          "poids": "",
+          "gains": "172500",
+          "musique": "5a7aDa5a2a6a3a2a2a0a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 0,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 37.0,
+          "cote_tendance": "",
+          "cote_reference": 96.0,
+          "arrivee": 6
         }
       ],
-      "cordeCourse": "CORDE_GAUCHE"
+      "cordeCourse": "CORDE_GAUCHE",
+      "arrivee_definitive": true
     },
     {
       "nom": "PRIX DU CHAMPION DES AMATEURS           ALLEMAGNE",
@@ -309,48 +323,28 @@
       "url": "",
       "participants": [
         {
-          "n°": "1",
-          "cheval": "GRANELLI MF H.TR. 4 a.",
+          "n°": "8",
+          "cheval": "VAIANA F.TR. 4 a.",
           "cheval_url": "",
-          "père_mère": "Par: NAD AL SHEBA et GHINEA AS (IT)",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/3/20261225-D93-3-1.png",
-          "propriétaire": "FATMIR SHKAMBAJ",
-          "entraineur": "A. GEINEDER",
+          "père_mère": "Par: TOBIN KRONOS et MYSTICAL SUNSHINE",
+          "corde": "(Corde:08)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/3/20261225-D93-3-8.png",
+          "propriétaire": "HERBERT LORENZ",
+          "entraineur": "H. LORENZ",
           "éleveurs": "",
-          "jockey": "SHKAMBAJ FATMIR",
+          "jockey": "LORENZ HERBERT",
           "poids": "",
-          "gains": "445200",
-          "musique": "4a0aDa8a4a4aDa2a7a1a",
+          "gains": "1019000",
+          "musique": "5a4a4aDa3a7a8a4a0a3a",
           "valeur": "",
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 15.0,
-          "cote_tendance": ""
-        },
-        {
-          "n°": "2",
-          "cheval": "LA MIRAGE F.TR. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: READLY EXPRESS et IDA F BOKO",
-          "corde": "(Corde:02)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/3/20261225-D93-3-2.png",
-          "propriétaire": "NICOLE A. MANSEL-CHRIST",
-          "entraineur": "A. GEINEDER",
-          "éleveurs": "",
-          "jockey": "Mme MANSEL-CHRIST NICOLE A.",
-          "poids": "",
-          "gains": "653200",
-          "musique": "3aDaDaDa6a2a2a7a2aDa",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0,
-          "cote": 10.0,
-          "cote_tendance": ""
+          "cote": 2.6,
+          "cote_tendance": "",
+          "cote_reference": 4.4,
+          "arrivee": 1
         },
         {
           "n°": "3",
@@ -371,101 +365,10 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 10.0,
+          "cote": 4.7,
           "cote_tendance": "",
-          "cote_reference": 11.0
-        },
-        {
-          "n°": "4",
-          "cheval": "LOTS OF LOVE H.TR. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: TOP OF THE ROCKS et BELOVED BOSHOEVE",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/3/20261225-D93-3-4.png",
-          "propriétaire": "ELISABETH PLANKL",
-          "entraineur": "H. PLANKL",
-          "éleveurs": "",
-          "jockey": "Mme PLANKL JOHANNA",
-          "poids": "",
-          "gains": "882500",
-          "musique": "9a8a2a3a5a5a1a2a7a7a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0,
-          "cote": 6.1,
-          "cote_tendance": "",
-          "cote_reference": 2.8
-        },
-        {
-          "n°": "6",
-          "cheval": "JUSTWALKONBY H.TR. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: SJ'S PHOTO et BYEBYEANDOVER (DK)",
-          "corde": "(Corde:06)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/3/20261225-D93-3-6.png",
-          "propriétaire": "SIEGFRIED KIESLINGER",
-          "entraineur": "S. KIESLINGER",
-          "éleveurs": "",
-          "jockey": "Mme WIESNER JULIA",
-          "poids": "",
-          "gains": "938600",
-          "musique": "6a9a5aDa6a7a9aDaDa4a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0,
-          "cote": 15.0,
-          "cote_tendance": "",
-          "cote_reference": 5.7
-        },
-        {
-          "n°": "7",
-          "cheval": "RINGO LA ROQUE H.TR. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: RINGOSTARR TREB (IT) et STORMIE DE VIE (US)",
-          "corde": "(Corde:07)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/3/20261225-D93-3-7.png",
-          "propriétaire": "STALL LITTLE SUCCESS",
-          "entraineur": "R. PLETSCHACHER",
-          "éleveurs": "",
-          "jockey": "BELOHAUBEK ANDREA",
-          "poids": "",
-          "gains": "993400",
-          "musique": "6a8a3a6a6a7aDa4a5a4a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0,
-          "cote": 10.0,
-          "cote_tendance": "",
-          "cote_reference": 5.7
-        },
-        {
-          "n°": "8",
-          "cheval": "VAIANA F.TR. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: TOBIN KRONOS et MYSTICAL SUNSHINE",
-          "corde": "(Corde:08)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/3/20261225-D93-3-8.png",
-          "propriétaire": "HERBERT LORENZ",
-          "entraineur": "H. LORENZ",
-          "éleveurs": "",
-          "jockey": "LORENZ HERBERT",
-          "poids": "",
-          "gains": "1019000",
-          "musique": "5a4a4aDa3a7a8a4a0a3a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0,
-          "cote": 7.7,
-          "cote_tendance": "",
-          "cote_reference": 3.8
+          "cote_reference": 7.1,
+          "arrivee": 2
         },
         {
           "n°": "9",
@@ -486,9 +389,58 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 15.0,
+          "cote": 24.0,
           "cote_tendance": "",
-          "cote_reference": 11.0
+          "cote_reference": 42.0,
+          "arrivee": 3
+        },
+        {
+          "n°": "6",
+          "cheval": "JUSTWALKONBY H.TR. 6 a.",
+          "cheval_url": "",
+          "père_mère": "Par: SJ'S PHOTO et BYEBYEANDOVER (DK)",
+          "corde": "(Corde:06)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/3/20261225-D93-3-6.png",
+          "propriétaire": "SIEGFRIED KIESLINGER",
+          "entraineur": "S. KIESLINGER",
+          "éleveurs": "",
+          "jockey": "Mme WIESNER JULIA",
+          "poids": "",
+          "gains": "938600",
+          "musique": "6a9a5aDa6a7a9aDaDa4a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 0,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 30.0,
+          "cote_tendance": "",
+          "cote_reference": 17.0,
+          "arrivee": 4
+        },
+        {
+          "n°": "4",
+          "cheval": "LOTS OF LOVE H.TR. 6 a.",
+          "cheval_url": "",
+          "père_mère": "Par: TOP OF THE ROCKS et BELOVED BOSHOEVE",
+          "corde": "(Corde:04)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/3/20261225-D93-3-4.png",
+          "propriétaire": "ELISABETH PLANKL",
+          "entraineur": "H. PLANKL",
+          "éleveurs": "",
+          "jockey": "Mme PLANKL JOHANNA",
+          "poids": "",
+          "gains": "882500",
+          "musique": "9a8a2a3a5a5a1a2a7a7a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 0,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 10.0,
+          "cote_tendance": "",
+          "cote_reference": 3.6,
+          "arrivee": 5
         },
         {
           "n°": "10",
@@ -509,11 +461,86 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 2.8,
-          "cote_tendance": ""
+          "cote": 15.0,
+          "cote_tendance": "",
+          "cote_reference": 5.6,
+          "arrivee": 6
+        },
+        {
+          "n°": "7",
+          "cheval": "RINGO LA ROQUE H.TR. 6 a.",
+          "cheval_url": "",
+          "père_mère": "Par: RINGOSTARR TREB (IT) et STORMIE DE VIE (US)",
+          "corde": "(Corde:07)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/3/20261225-D93-3-7.png",
+          "propriétaire": "STALL LITTLE SUCCESS",
+          "entraineur": "R. PLETSCHACHER",
+          "éleveurs": "",
+          "jockey": "BELOHAUBEK ANDREA",
+          "poids": "",
+          "gains": "993400",
+          "musique": "6a8a3a6a6a7aDa4a5a4a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 0,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 23.0,
+          "cote_tendance": "",
+          "cote_reference": 7.1,
+          "arrivee": 7
+        },
+        {
+          "n°": "2",
+          "cheval": "LA MIRAGE F.TR. 4 a.",
+          "cheval_url": "",
+          "père_mère": "Par: READLY EXPRESS et IDA F BOKO",
+          "corde": "(Corde:02)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/3/20261225-D93-3-2.png",
+          "propriétaire": "NICOLE A. MANSEL-CHRIST",
+          "entraineur": "A. GEINEDER",
+          "éleveurs": "",
+          "jockey": "Mme MANSEL-CHRIST NICOLE A.",
+          "poids": "",
+          "gains": "653200",
+          "musique": "3aDaDaDa6a2a2a7a2aDa",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 0,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 5.4,
+          "cote_tendance": "",
+          "cote_reference": 17.0,
+          "arrivee": 8
+        },
+        {
+          "n°": "1",
+          "cheval": "GRANELLI MF H.TR. 4 a.",
+          "cheval_url": "",
+          "père_mère": "Par: NAD AL SHEBA et GHINEA AS (IT)",
+          "corde": "(Corde:01)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/D93/3/20261225-D93-3-1.png",
+          "propriétaire": "FATMIR SHKAMBAJ",
+          "entraineur": "A. GEINEDER",
+          "éleveurs": "",
+          "jockey": "SHKAMBAJ FATMIR",
+          "poids": "",
+          "gains": "445200",
+          "musique": "4a0aDa8a4a4aDa2a7a1a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 0,
+          "nb_victoires": 0,
+          "nb_places": 0,
+          "cote": 11.0,
+          "cote_tendance": "",
+          "cote_reference": 28.0,
+          "arrivee": 9
         }
       ],
-      "cordeCourse": "CORDE_GAUCHE"
+      "cordeCourse": "CORDE_GAUCHE",
+      "arrivee_definitive": true
     },
     {
       "nom": "PRIX ELISABETH MANN                     ALLEMAGNE",
@@ -542,7 +569,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 7.7,
+          "cote": 15.0,
           "cote_tendance": "",
           "cote_reference": 11.0
         },
@@ -564,7 +591,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 45.0,
+          "cote_tendance": "",
+          "cote_reference": 44.0
         },
         {
           "n°": "3",
@@ -584,7 +614,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 35.0,
+          "cote_tendance": "",
+          "cote_reference": 55.0
         },
         {
           "n°": "4",
@@ -605,9 +638,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 3.1,
+          "cote": 6.3,
           "cote_tendance": "",
-          "cote_reference": 5.7
+          "cote_reference": 7.1
         },
         {
           "n°": "5",
@@ -628,9 +661,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 6.6,
+          "cote": 2.1,
           "cote_tendance": "",
-          "cote_reference": 3.8
+          "cote_reference": 3.6
         },
         {
           "n°": "6",
@@ -651,9 +684,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 4.2,
+          "cote": 42.0,
           "cote_tendance": "",
-          "cote_reference": 11.0
+          "cote_reference": 17.0
         },
         {
           "n°": "7",
@@ -674,9 +707,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 46.0,
+          "cote": 55.0,
           "cote_tendance": "",
-          "cote_reference": 11.0
+          "cote_reference": 14.0
         },
         {
           "n°": "8",
@@ -697,8 +730,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 23.0,
-          "cote_tendance": ""
+          "cote": 11.0,
+          "cote_tendance": "",
+          "cote_reference": 5.7
         },
         {
           "n°": "9",
@@ -719,9 +753,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 15.0,
+          "cote": 10.0,
           "cote_tendance": "",
-          "cote_reference": 5.7
+          "cote_reference": 14.0
         },
         {
           "n°": "10",
@@ -742,9 +776,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 9.3,
+          "cote": 13.0,
           "cote_tendance": "",
-          "cote_reference": 11.0
+          "cote_reference": 9.6
         },
         {
           "n°": "11",
@@ -765,9 +799,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 15.0,
+          "cote": 16.0,
           "cote_tendance": "",
-          "cote_reference": 5.7
+          "cote_reference": 10.0
         },
         {
           "n°": "12",
@@ -787,7 +821,10 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 42.0,
+          "cote_tendance": "",
+          "cote_reference": 37.0
         }
       ],
       "cordeCourse": "CORDE_GAUCHE"
@@ -819,7 +856,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 23.0,
+          "cote": 10.0,
           "cote_tendance": ""
         },
         {
@@ -841,7 +878,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 15.0,
+          "cote": 7.1,
           "cote_tendance": "",
           "cote_reference": 7.3
         },
@@ -864,7 +901,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 11.0,
+          "cote": 8.9,
           "cote_tendance": "",
           "cote_reference": 22.0
         },
@@ -887,7 +924,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 15.0,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 11.0
         },
@@ -910,7 +947,7 @@
           "nb_courses": 7,
           "nb_victoires": 1,
           "nb_places": 4,
-          "cote": 9.3,
+          "cote": 5.5,
           "cote_tendance": "",
           "cote_reference": 11.0
         },
@@ -933,7 +970,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 23.0,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 11.0
         },
@@ -956,7 +993,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 4.6,
+          "cote": 6.6,
           "cote_tendance": "",
           "cote_reference": 2.4
         },
@@ -979,7 +1016,7 @@
           "nb_courses": 102,
           "nb_victoires": 13,
           "nb_places": 51,
-          "cote": 1.9,
+          "cote": 3.6,
           "cote_tendance": "",
           "cote_reference": 3.6
         }
@@ -1013,7 +1050,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 2.1,
+          "cote": 3.2,
           "cote_tendance": "",
           "cote_reference": 16.0
         },
@@ -1036,7 +1073,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 17.0,
+          "cote": 28.0,
           "cote_tendance": "",
           "cote_reference": 16.0
         },
@@ -1059,7 +1096,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 8.5,
+          "cote": 6.2,
           "cote_tendance": "",
           "cote_reference": 4.1
         },
@@ -1081,7 +1118,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 10.0,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -1102,7 +1141,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 6.8,
+          "cote": 6.5,
           "cote_tendance": "",
           "cote_reference": 16.0
         },
@@ -1125,7 +1164,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 8.5,
+          "cote": 16.0,
           "cote_tendance": "",
           "cote_reference": 4.1
         },
@@ -1148,7 +1187,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 4.2,
+          "cote": 3.1,
           "cote_tendance": "",
           "cote_reference": 2.0
         }
@@ -1182,7 +1221,7 @@
           "nb_courses": 29,
           "nb_victoires": 2,
           "nb_places": 12,
-          "cote": 7.4,
+          "cote": 5.2,
           "cote_tendance": ""
         },
         {
@@ -1204,7 +1243,7 @@
           "nb_courses": 3,
           "nb_victoires": 1,
           "nb_places": 1,
-          "cote": 4.3,
+          "cote": 3.2,
           "cote_tendance": "",
           "cote_reference": 3.7
         },
@@ -1227,7 +1266,7 @@
           "nb_courses": 43,
           "nb_victoires": 20,
           "nb_places": 17,
-          "cote": 41.0,
+          "cote": 17.0,
           "cote_tendance": "",
           "cote_reference": 13.0
         },
@@ -1250,7 +1289,7 @@
           "nb_courses": 85,
           "nb_victoires": 3,
           "nb_places": 42,
-          "cote": 13.0,
+          "cote": 17.0,
           "cote_tendance": "",
           "cote_reference": 5.2
         },
@@ -1273,7 +1312,7 @@
           "nb_courses": 61,
           "nb_victoires": 5,
           "nb_places": 27,
-          "cote": 27.0,
+          "cote": 17.0,
           "cote_tendance": "",
           "cote_reference": 26.0
         },
@@ -1296,7 +1335,7 @@
           "nb_courses": 103,
           "nb_victoires": 8,
           "nb_places": 66,
-          "cote": 4.1,
+          "cote": 5.5,
           "cote_tendance": "",
           "cote_reference": 3.3
         },
@@ -1319,7 +1358,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 2.5,
+          "cote": 3.5,
           "cote_tendance": "",
           "cote_reference": 3.7
         }
