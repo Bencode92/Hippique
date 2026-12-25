@@ -1,7 +1,7 @@
 {
   "hippodrome": "WOLVEGA",
   "type_reunion": "ATTELE",
-  "date_extraction": "2026-12-25T14:18:25.899957",
+  "date_extraction": "2026-12-25T16:19:25.475204",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/25122026/R3",
   "courses": [
     {
@@ -12,29 +12,6 @@
       "distance": "2600m",
       "url": "",
       "participants": [
-        {
-          "n°": "3",
-          "cheval": "KAISER DES CHAMPS H.TR. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: CHARLY DU NOYER et FALBALA DES CHAMPS",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/WOL/1/20261225-WOL-1-3.png",
-          "propriétaire": "R. WESTER",
-          "entraineur": "R. WESTER",
-          "éleveurs": "Ecurie des CHAMPS",
-          "jockey": "RICK WESTER",
-          "poids": "",
-          "gains": "3360500",
-          "musique": "0a2a0a3a5a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 49,
-          "nb_victoires": 1,
-          "nb_places": 28,
-          "cote": 5.0,
-          "cote_tendance": "",
-          "cote_reference": 13.0
-        },
         {
           "n°": "5",
           "cheval": "JETLAG HOPE H.TR. 7 a.",
@@ -54,32 +31,34 @@
           "nb_courses": 56,
           "nb_victoires": 14,
           "nb_places": 28,
-          "cote": 1.9,
+          "cote": 1.6,
           "cote_tendance": "",
-          "cote_reference": 2.0
+          "cote_reference": 2.5,
+          "arrivee": 1
         },
         {
-          "n°": "6",
-          "cheval": "KRISTAL D'ANGELY H.TR. 6 a.",
+          "n°": "3",
+          "cheval": "KAISER DES CHAMPS H.TR. 6 a.",
           "cheval_url": "",
-          "père_mère": "Par: ALTO DE VIETTE et VENDETTA DREAM",
-          "corde": "(Corde:06)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/WOL/1/20261225-WOL-1-6.png",
-          "propriétaire": "I. DE JONG",
-          "entraineur": "T.H. KOOYMAN",
-          "éleveurs": "Mme Angélique PERMENTIER",
-          "jockey": "JEFFREY MIERAS",
+          "père_mère": "Par: CHARLY DU NOYER et FALBALA DES CHAMPS",
+          "corde": "(Corde:03)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/WOL/1/20261225-WOL-1-3.png",
+          "propriétaire": "R. WESTER",
+          "entraineur": "R. WESTER",
+          "éleveurs": "Ecurie des CHAMPS",
+          "jockey": "RICK WESTER",
           "poids": "",
-          "gains": "2557000",
-          "musique": "1a1a1a2a4a",
+          "gains": "3360500",
+          "musique": "0a2a0a3a5a",
           "valeur": "",
           "equipement(s)": "",
-          "nb_courses": 35,
-          "nb_victoires": 5,
-          "nb_places": 21,
-          "cote": 5.8,
+          "nb_courses": 49,
+          "nb_victoires": 1,
+          "nb_places": 28,
+          "cote": 18.0,
           "cote_tendance": "",
-          "cote_reference": 4.1
+          "cote_reference": 6.0,
+          "arrivee": 2
         },
         {
           "n°": "7",
@@ -100,32 +79,10 @@
           "nb_courses": 169,
           "nb_victoires": 5,
           "nb_places": 102,
-          "cote": 11.0,
+          "cote": 15.0,
           "cote_tendance": "",
-          "cote_reference": 8.2
-        },
-        {
-          "n°": "8",
-          "cheval": "LIBRE PENSEUR MEEK H.TR. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: UZO JOSSELYN et AUSTINE DES ONDES",
-          "corde": "(Corde:08)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/WOL/1/20261225-WOL-1-8.png",
-          "propriétaire": "R. BRINKMAN",
-          "entraineur": "J.H. JANSSEN",
-          "éleveurs": "M. Johann LOUTREUIL",
-          "jockey": "DANNY DEN DUBBELDEN",
-          "poids": "",
-          "gains": "4296000",
-          "musique": "0a0a0a0a0a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 38,
-          "nb_victoires": 1,
-          "nb_places": 8,
-          "cote": 14.0,
-          "cote_tendance": "",
-          "cote_reference": 10.0
+          "cote_reference": 6.9,
+          "arrivee": 3
         },
         {
           "n°": "9",
@@ -146,9 +103,57 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 14.0,
+          "cote": 5.9,
           "cote_tendance": "",
-          "cote_reference": 8.2
+          "cote_reference": 10.0,
+          "arrivee": 4
+        },
+        {
+          "n°": "8",
+          "cheval": "LIBRE PENSEUR MEEK H.TR. 5 a.",
+          "cheval_url": "",
+          "père_mère": "Par: UZO JOSSELYN et AUSTINE DES ONDES",
+          "corde": "(Corde:08)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/WOL/1/20261225-WOL-1-8.png",
+          "propriétaire": "R. BRINKMAN",
+          "entraineur": "J.H. JANSSEN",
+          "éleveurs": "M. Johann LOUTREUIL",
+          "jockey": "DANNY DEN DUBBELDEN",
+          "poids": "",
+          "gains": "4296000",
+          "musique": "0a0a0a0a0a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 38,
+          "nb_victoires": 1,
+          "nb_places": 8,
+          "cote": 74.0,
+          "cote_tendance": "",
+          "cote_reference": 7.8,
+          "arrivee": 5
+        },
+        {
+          "n°": "6",
+          "cheval": "KRISTAL D'ANGELY H.TR. 6 a.",
+          "cheval_url": "",
+          "père_mère": "Par: ALTO DE VIETTE et VENDETTA DREAM",
+          "corde": "(Corde:06)",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/WOL/1/20261225-WOL-1-6.png",
+          "propriétaire": "I. DE JONG",
+          "entraineur": "T.H. KOOYMAN",
+          "éleveurs": "Mme Angélique PERMENTIER",
+          "jockey": "JEFFREY MIERAS",
+          "poids": "",
+          "gains": "2557000",
+          "musique": "1a1a1a2a4a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 35,
+          "nb_victoires": 5,
+          "nb_places": 21,
+          "cote": 4.4,
+          "cote_tendance": "",
+          "cote_reference": 5.5
         },
         {
           "n°": "10",
@@ -169,11 +174,13 @@
           "nb_courses": 58,
           "nb_victoires": 3,
           "nb_places": 18,
-          "cote": 70.0,
-          "cote_tendance": ""
+          "cote": 122.0,
+          "cote_tendance": "",
+          "cote_reference": 45.0
         }
       ],
-      "cordeCourse": "CORDE_GAUCHE"
+      "cordeCourse": "CORDE_GAUCHE",
+      "arrivee_definitive": true
     },
     {
       "nom": "PRIX MODRIC RENKA                       PAYS BAS",
@@ -202,9 +209,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 2.6,
+          "cote": 2.4,
           "cote_tendance": "",
-          "cote_reference": 4.2
+          "cote_reference": 2.0
         },
         {
           "n°": "2",
@@ -225,29 +232,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 18.0,
+          "cote": 17.0,
           "cote_tendance": "",
-          "cote_reference": 18.0
-        },
-        {
-          "n°": "3",
-          "cheval": "NO SURRENDER H.TR. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: FAWKES et CHILD IN TIME",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/WOL/2/20261225-WOL-2-3.png",
-          "propriétaire": "S.K. DE GLEE",
-          "entraineur": "S.K. DE GLEE",
-          "éleveurs": "",
-          "jockey": "FLORIS VANDENABEELE",
-          "poids": "",
-          "gains": "1854500",
-          "musique": "2a4a4a0a0a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0
+          "cote_reference": 20.0
         },
         {
           "n°": "4",
@@ -268,9 +255,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 7.3,
+          "cote": 11.0,
           "cote_tendance": "",
-          "cote_reference": 6.1
+          "cote_reference": 10.0
         },
         {
           "n°": "5",
@@ -291,9 +278,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 18.0,
+          "cote": 5.6,
           "cote_tendance": "",
-          "cote_reference": 27.0
+          "cote_reference": 6.3
         },
         {
           "n°": "6",
@@ -314,9 +301,9 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 18.0,
+          "cote": 19.0,
           "cote_tendance": "",
-          "cote_reference": 13.0
+          "cote_reference": 20.0
         },
         {
           "n°": "7",
@@ -337,9 +324,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 2.5,
+          "cote": 3.3,
           "cote_tendance": "",
-          "cote_reference": 1.9
+          "cote_reference": 4.2
         },
         {
           "n°": "8",
@@ -360,9 +347,9 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 18.0,
+          "cote": 19.0,
           "cote_tendance": "",
-          "cote_reference": 18.0
+          "cote_reference": 16.0
         }
       ],
       "cordeCourse": "CORDE_GAUCHE"
@@ -394,7 +381,7 @@
           "nb_courses": 18,
           "nb_victoires": 0,
           "nb_places": 7,
-          "cote": 1.2,
+          "cote": 1.7,
           "cote_tendance": "",
           "cote_reference": 1.2
         },
@@ -417,7 +404,7 @@
           "nb_courses": 27,
           "nb_victoires": 0,
           "nb_places": 13,
-          "cote": 80.0,
+          "cote": 56.0,
           "cote_tendance": "",
           "cote_reference": 58.0
         },
@@ -460,7 +447,7 @@
           "nb_courses": 9,
           "nb_victoires": 1,
           "nb_places": 6,
-          "cote": 40.0,
+          "cote": 16.0,
           "cote_tendance": "",
           "cote_reference": 29.0
         },
@@ -506,7 +493,7 @@
           "nb_courses": 41,
           "nb_victoires": 0,
           "nb_places": 18,
-          "cote": 26.0,
+          "cote": 14.0,
           "cote_tendance": "",
           "cote_reference": 19.0
         },
@@ -529,7 +516,7 @@
           "nb_courses": 54,
           "nb_victoires": 2,
           "nb_places": 41,
-          "cote": 80.0,
+          "cote": 56.0,
           "cote_tendance": "",
           "cote_reference": 58.0
         },
@@ -552,7 +539,7 @@
           "nb_courses": 37,
           "nb_victoires": 1,
           "nb_places": 23,
-          "cote": 80.0,
+          "cote": 8.7,
           "cote_tendance": "",
           "cote_reference": 58.0
         },
@@ -575,7 +562,7 @@
           "nb_courses": 21,
           "nb_victoires": 1,
           "nb_places": 13,
-          "cote": 8.0,
+          "cote": 8.1,
           "cote_tendance": "",
           "cote_reference": 6.4
         },
@@ -598,7 +585,7 @@
           "nb_courses": 43,
           "nb_victoires": 9,
           "nb_places": 23,
-          "cote": 16.0,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 19.0
         }
@@ -632,7 +619,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 71.0,
+          "cote": 8.2,
           "cote_tendance": "",
           "cote_reference": 60.0
         },
@@ -674,7 +661,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 19.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -695,7 +684,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 23.0,
+          "cote": 14.0,
           "cote_tendance": "",
           "cote_reference": 20.0
         },
@@ -718,7 +707,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 35.0,
+          "cote": 19.0,
           "cote_tendance": ""
         },
         {
@@ -740,7 +729,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 7.9,
+          "cote": 8.2,
           "cote_tendance": "",
           "cote_reference": 6.7
         },
@@ -763,7 +752,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 5.9,
+          "cote": 7.5,
           "cote_tendance": "",
           "cote_reference": 6.0
         },
@@ -786,7 +775,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 1.3,
+          "cote": 1.7,
           "cote_tendance": "",
           "cote_reference": 1.3
         }
@@ -820,9 +809,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 31.0,
+          "cote": 11.0,
           "cote_tendance": "",
-          "cote_reference": 23.0
+          "cote_reference": 20.0
         },
         {
           "n°": "2",
@@ -843,9 +832,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 7.7,
+          "cote": 6.9,
           "cote_tendance": "",
-          "cote_reference": 34.0
+          "cote_reference": 30.0
         },
         {
           "n°": "3",
@@ -865,7 +854,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 15.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -888,30 +879,7 @@
           "nb_places": 6,
           "cote": 3.8,
           "cote_tendance": "",
-          "cote_reference": 5.3
-        },
-        {
-          "n°": "5",
-          "cheval": "JOS MAZA H.TR. 7 a.",
-          "cheval_url": "",
-          "père_mère": "Par: BIRD PARKER et ACTION CHARM",
-          "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/WOL/5/20261225-WOL-5-5.png",
-          "propriétaire": "SCHAVEMAKER LOGISTICS BV",
-          "entraineur": "M.F. ROTHENGATTER",
-          "éleveurs": "Ecurie du MAZA",
-          "jockey": "FLORIS VANDENABEELE",
-          "poids": "",
-          "gains": "23672800",
-          "musique": "3a3a0a2a2a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 60,
-          "nb_victoires": 27,
-          "nb_places": 19,
-          "cote": 5.8,
-          "cote_tendance": "",
-          "cote_reference": 6.9
+          "cote_reference": 4.6
         },
         {
           "n°": "6",
@@ -932,9 +900,9 @@
           "nb_courses": 65,
           "nb_victoires": 16,
           "nb_places": 40,
-          "cote": 1.8,
+          "cote": 1.7,
           "cote_tendance": "",
-          "cote_reference": 1.3
+          "cote_reference": 1.1
         }
       ],
       "cordeCourse": "CORDE_GAUCHE"
@@ -985,7 +953,9 @@
           "equipement(s)": "",
           "nb_courses": 101,
           "nb_victoires": 15,
-          "nb_places": 36
+          "nb_places": 36,
+          "cote": 9.5,
+          "cote_tendance": ""
         },
         {
           "n°": "3",
@@ -1006,7 +976,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 11.0,
+          "cote": 6.5,
           "cote_tendance": "",
           "cote_reference": 9.8
         },
@@ -1029,7 +999,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 3.7,
+          "cote": 4.9,
           "cote_tendance": "",
           "cote_reference": 4.4
         },
@@ -1052,7 +1022,7 @@
           "nb_courses": 126,
           "nb_victoires": 16,
           "nb_places": 56,
-          "cote": 2.0,
+          "cote": 1.9,
           "cote_tendance": "",
           "cote_reference": 1.8
         },
@@ -1075,7 +1045,7 @@
           "nb_courses": 119,
           "nb_victoires": 19,
           "nb_places": 63,
-          "cote": 3.3,
+          "cote": 5.8,
           "cote_tendance": "",
           "cote_reference": 3.7
         }
@@ -1090,29 +1060,6 @@
       "distance": "1609m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "OIKA VRIJTHOUT F.TR. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: FEELING CASH et BACHELET",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261225/WOL/7/20261225-WOL-7-1.png",
-          "propriétaire": "STAL HEIJNEN",
-          "entraineur": "D. BROUWER",
-          "éleveurs": "",
-          "jockey": "MICHA BROUWER",
-          "poids": "",
-          "gains": "664000",
-          "musique": "2a5a2a0a0a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0,
-          "cote": 4.1,
-          "cote_tendance": "",
-          "cote_reference": 4.1
-        },
         {
           "n°": "2",
           "cheval": "OCCIDENT BOKO H.TR. 5 a.",
@@ -1152,9 +1099,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 6.1,
+          "cote": 5.5,
           "cote_tendance": "",
-          "cote_reference": 6.1
+          "cote_reference": 4.8
         },
         {
           "n°": "4",
@@ -1174,7 +1121,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 16.0,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -1195,9 +1144,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 2.0,
+          "cote": 1.3,
           "cote_tendance": "",
-          "cote_reference": 2.0
+          "cote_reference": 1.6
         },
         {
           "n°": "6",
@@ -1218,9 +1167,9 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 4.1,
+          "cote": 5.5,
           "cote_tendance": "",
-          "cote_reference": 4.1
+          "cote_reference": 3.2
         }
       ],
       "cordeCourse": "CORDE_GAUCHE"
@@ -1252,7 +1201,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 1.1,
+          "cote": 1.2,
           "cote_tendance": "",
           "cote_reference": 2.1
         },
@@ -1275,7 +1224,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 12.0,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 3.6
         },
@@ -1298,7 +1247,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 30.0,
+          "cote": 20.0,
           "cote_tendance": "",
           "cote_reference": 38.0
         },
@@ -1321,7 +1270,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 16.0,
+          "cote": 12.0,
           "cote_tendance": "",
           "cote_reference": 4.2
         },
@@ -1344,7 +1293,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 13.0,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 7.7
         }
