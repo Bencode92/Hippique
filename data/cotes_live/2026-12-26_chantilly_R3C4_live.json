@@ -4,62 +4,62 @@
   "reunion": 3,
   "heure_depart": 1798288800000,
   "distance": 1900,
-  "scraped_at": "2026-12-26T13:31:41.690350+01:00",
-  "minutes_avant_depart": 8,
+  "scraped_at": "2026-12-26T13:35:41.504412+01:00",
+  "minutes_avant_depart": 4,
   "participants": [
     {
       "numPmu": 1,
       "nom": "MY LITTLE DARLING",
-      "cote_live": 20.0,
+      "cote_live": 22.0,
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798288285000
+      "timestamp_cote": 1798288527000
     },
     {
       "numPmu": 2,
       "nom": "CRAKOTTE",
-      "cote_live": 21.0,
+      "cote_live": 19.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798288285000
+      "timestamp_cote": 1798288527000
     },
     {
       "numPmu": 3,
       "nom": "THE FIRST TIME",
-      "cote_live": 20.0,
+      "cote_live": 16.0,
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798288285000
+      "timestamp_cote": 1798288527000
     },
     {
       "numPmu": 4,
       "nom": "MADE BY VICTOR",
-      "cote_live": 6.0,
+      "cote_live": 5.5,
       "cote_reference": 8.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798288285000
+      "timestamp_cote": 1798288527000
     },
     {
       "numPmu": 5,
       "nom": "RED WAY",
-      "cote_live": 6.7,
+      "cote_live": 6.4,
       "cote_reference": 6.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798288285000
+      "timestamp_cote": 1798288527000
     },
     {
       "numPmu": 6,
       "nom": "IXIA JODE",
-      "cote_live": 6.1,
+      "cote_live": 7.1,
       "cote_reference": 6.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798288285000
+      "timestamp_cote": 1798288527000
     },
     {
       "numPmu": 7,
@@ -68,34 +68,34 @@
       "cote_reference": 9.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798288285000
+      "timestamp_cote": 1798288527000
     },
     {
       "numPmu": 8,
       "nom": "MURZIM",
-      "cote_live": 2.8,
+      "cote_live": 3.0,
       "cote_reference": 3.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798288285000
+      "timestamp_cote": 1798288527000
     },
     {
       "numPmu": 9,
       "nom": "GOLDI",
-      "cote_live": 27.0,
+      "cote_live": 33.0,
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798288285000
+      "timestamp_cote": 1798288527000
     },
     {
       "numPmu": 10,
       "nom": "AVALIGHT",
-      "cote_live": 15.0,
+      "cote_live": 12.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798288285000
+      "timestamp_cote": 1798288527000
     }
   ],
   "hippodrome": "CHANTILLY",
@@ -146,6 +146,54 @@
         "8": 2.8,
         "9": 27.0,
         "10": 15.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-26T13:34:21.526429+01:00",
+      "minutes_avant_depart": 5.64375255,
+      "cotes": {
+        "1": 21.0,
+        "2": 17.0,
+        "3": 19.0,
+        "4": 5.2,
+        "5": 6.6,
+        "6": 6.9,
+        "7": 13.0,
+        "8": 3.1,
+        "9": 29.0,
+        "10": 15.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-26T13:35:01.462399+01:00",
+      "minutes_avant_depart": 4.9770841,
+      "cotes": {
+        "1": 21.0,
+        "2": 18.0,
+        "3": 18.0,
+        "4": 5.5,
+        "5": 6.2,
+        "6": 7.1,
+        "7": 13.0,
+        "8": 3.0,
+        "9": 32.0,
+        "10": 14.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-26T13:35:41.504412+01:00",
+      "minutes_avant_depart": 4.310415383333334,
+      "cotes": {
+        "1": 22.0,
+        "2": 19.0,
+        "3": 16.0,
+        "4": 5.5,
+        "5": 6.4,
+        "6": 7.1,
+        "7": 14.0,
+        "8": 3.0,
+        "9": 33.0,
+        "10": 12.0
       }
     }
   ]
