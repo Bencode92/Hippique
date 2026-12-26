@@ -4,53 +4,53 @@
   "reunion": 3,
   "heure_depart": 1798297620000,
   "distance": 1900,
-  "scraped_at": "2026-12-26T15:46:24.112217+01:00",
-  "minutes_avant_depart": 21,
+  "scraped_at": "2026-12-26T15:50:23.923052+01:00",
+  "minutes_avant_depart": 17,
   "participants": [
     {
       "numPmu": 1,
       "nom": "EAGLEHAWK",
-      "cote_live": 10.0,
+      "cote_live": 9.6,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     },
     {
       "numPmu": 2,
       "nom": "ZOLIA",
-      "cote_live": 20.0,
+      "cote_live": 19.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     },
     {
       "numPmu": 3,
       "nom": "BURATTINA",
-      "cote_live": 4.3,
+      "cote_live": 4.8,
       "cote_reference": 4.4,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     },
     {
       "numPmu": 4,
       "nom": "NEYSHAPUR",
-      "cote_live": 12.0,
+      "cote_live": 10.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     },
     {
       "numPmu": 5,
       "nom": "MARKSWOMAN",
-      "cote_live": 10.0,
+      "cote_live": 9.3,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     },
     {
       "numPmu": 6,
@@ -59,7 +59,7 @@
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     },
     {
       "numPmu": 7,
@@ -68,43 +68,43 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     },
     {
       "numPmu": 8,
       "nom": "CRACKNELL",
-      "cote_live": 8.5,
+      "cote_live": 8.8,
       "cote_reference": 8.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     },
     {
       "numPmu": 9,
       "nom": "HARRISON POINT",
-      "cote_live": 20.0,
+      "cote_live": 22.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     },
     {
       "numPmu": 10,
       "nom": "BOLZANO",
-      "cote_live": 25.0,
+      "cote_live": 24.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     },
     {
       "numPmu": 11,
       "nom": "MONEY MONEY",
-      "cote_live": 38.0,
+      "cote_live": 42.0,
       "cote_reference": 42.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     },
     {
       "numPmu": 12,
@@ -113,25 +113,25 @@
       "cote_reference": 9.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     },
     {
       "numPmu": 13,
       "nom": "COMTE NOIR",
-      "cote_live": 7.9,
+      "cote_live": 8.3,
       "cote_reference": 7.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     },
     {
       "numPmu": 14,
       "nom": "HAPPY HUNTER",
-      "cote_live": 25.0,
+      "cote_live": 24.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798296375000
+      "timestamp_cote": 1798296617000
     }
   ],
   "hippodrome": "CHANTILLY",
@@ -194,6 +194,26 @@
         "12": 13.0,
         "13": 7.9,
         "14": 25.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-26T15:50:23.923052+01:00",
+      "minutes_avant_depart": 16.60535356666667,
+      "cotes": {
+        "1": 9.6,
+        "2": 19.0,
+        "3": 4.8,
+        "4": 10.0,
+        "5": 9.3,
+        "6": 31.0,
+        "7": 12.0,
+        "8": 8.8,
+        "9": 22.0,
+        "10": 24.0,
+        "11": 42.0,
+        "12": 13.0,
+        "13": 8.3,
+        "14": 24.0
       }
     }
   ]
