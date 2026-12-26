@@ -1,7 +1,7 @@
 {
   "hippodrome": "GULFSTREAM PARK",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-26T15:33:09.677341",
+  "date_extraction": "2026-12-26T17:00:25.351389",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/26122026/R7",
   "courses": [
     {
@@ -73,26 +73,6 @@
           "nb_places": 2
         },
         {
-          "n°": "4",
-          "cheval": "THEGOVERNOR'SWIFE F.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: VINO ROSSO et FASHION ISLAND (MEDAGLIA D'ORO)",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261226/GPD/1/20261226-GPD-1-4.png",
-          "propriétaire": "AURELIANO NOGUEZ",
-          "entraineur": "H DOMINGUEZ",
-          "éleveurs": "",
-          "jockey": "M MENESES",
-          "poids": "54.5 kg",
-          "gains": "186000",
-          "musique": "7p4p",
-          "valeur": "54.5",
-          "equipement(s)": "",
-          "nb_courses": 2,
-          "nb_victoires": 0,
-          "nb_places": 1
-        },
-        {
           "n°": "5",
           "cheval": "CORNICHIWA F.PU. 2 a.",
           "cheval_url": "",
@@ -110,7 +90,9 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 4.1,
+          "cote_tendance": ""
         },
         {
           "n°": "6",
@@ -130,7 +112,9 @@
           "equipement(s)": "",
           "nb_courses": 3,
           "nb_victoires": 0,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 2.4,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -145,26 +129,6 @@
           "jockey": "R HUGHES",
           "poids": "54.5 kg",
           "gains": "290000",
-          "musique": "5p",
-          "valeur": "54.5",
-          "equipement(s)": "",
-          "nb_courses": 1,
-          "nb_victoires": 0,
-          "nb_places": 1
-        },
-        {
-          "n°": "8",
-          "cheval": "GOLDEN VERDICT F.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: MEDAGLIA D'ORO et LADY LAWYER (BLAME)",
-          "corde": "(Corde:08)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261226/GPD/1/20261226-GPD-1-8.png",
-          "propriétaire": "RABBAH BLOODSTOCK LLC",
-          "entraineur": "S A JOSEPH, JR.",
-          "éleveurs": "",
-          "jockey": "M J HUSBANDS",
-          "poids": "54.5 kg",
-          "gains": "40000",
           "musique": "5p",
           "valeur": "54.5",
           "equipement(s)": "",
@@ -190,7 +154,9 @@
           "equipement(s)": "",
           "nb_courses": 3,
           "nb_victoires": 0,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 12.0,
+          "cote_tendance": ""
         },
         {
           "n°": "10",
@@ -250,27 +216,9 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 2
-        },
-        {
-          "n°": "13",
-          "cheval": "CAT'S MEOW F.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: CHANNEL CAT et EVIL KITTEN (KITTEN'S JOY)",
-          "corde": "(Corde:13)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261226/GPD/1/20261226-GPD-1-13.png",
-          "propriétaire": "CALUMET FARM (BRAD MAURICE KELLE",
-          "entraineur": "H G MOTION",
-          "éleveurs": "",
-          "jockey": "RÉSERVISTE 1 AE",
-          "poids": "54.5 kg",
-          "gains": "906500",
-          "musique": "5p2p6p",
-          "valeur": "54.5",
-          "equipement(s)": "",
-          "nb_courses": 3,
-          "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 3.0,
+          "cote_tendance": ""
         },
         {
           "n°": "14",
@@ -282,7 +230,7 @@
           "propriétaire": "TONCH'S HORSES LLC AND BRANDYWIN",
           "entraineur": "A SANO",
           "éleveurs": "",
-          "jockey": "RÉSERVISTE 2 AE",
+          "jockey": "J M RIOS",
           "poids": "54.5 kg",
           "gains": "1341500",
           "musique": "2p2p0p5p",
@@ -290,10 +238,14 @@
           "equipement(s)": "",
           "nb_courses": 4,
           "nb_victoires": 0,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 12.0,
+          "cote_tendance": ""
         }
       ],
       "typePiste": "HERBE",
+      "terrain": "Souple",
+      "penetrometre": "3,5",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -322,7 +274,9 @@
           "equipement(s)": "",
           "nb_courses": 18,
           "nb_victoires": 2,
-          "nb_places": 14
+          "nb_places": 14,
+          "cote": 9.4,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -343,7 +297,7 @@
           "nb_courses": 22,
           "nb_victoires": 2,
           "nb_places": 12,
-          "cote": 2.1,
+          "cote": 2.9,
           "cote_tendance": "",
           "cote_reference": 1.3
         },
@@ -385,7 +339,9 @@
           "equipement(s)": "",
           "nb_courses": 10,
           "nb_victoires": 2,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 9.4,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -406,7 +362,7 @@
           "nb_courses": 29,
           "nb_victoires": 2,
           "nb_places": 12,
-          "cote": 2.7,
+          "cote": 3.7,
           "cote_tendance": "",
           "cote_reference": 8.2
         },
@@ -429,7 +385,7 @@
           "nb_courses": 15,
           "nb_victoires": 3,
           "nb_places": 10,
-          "cote": 6.7,
+          "cote": 9.4,
           "cote_tendance": "",
           "cote_reference": 4.1
         },
@@ -452,11 +408,13 @@
           "nb_courses": 16,
           "nb_victoires": 2,
           "nb_places": 11,
-          "cote": 6.7,
+          "cote": 4.7,
           "cote_tendance": ""
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -506,7 +464,7 @@
           "nb_courses": 5,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 3.1,
+          "cote": 4.3,
           "cote_tendance": "",
           "cote_reference": 1.1
         },
@@ -529,7 +487,7 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 6.7,
+          "cote": 9.4,
           "cote_tendance": ""
         },
         {
@@ -551,7 +509,7 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 3.3,
+          "cote": 4.7,
           "cote_tendance": ""
         },
         {
@@ -573,7 +531,7 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 13.0,
+          "cote": 2.6,
           "cote_tendance": "",
           "cote_reference": 4.6
         },
@@ -596,28 +554,8 @@
           "nb_courses": 8,
           "nb_victoires": 0,
           "nb_places": 7,
-          "cote": 6.7,
+          "cote": 9.4,
           "cote_tendance": ""
-        },
-        {
-          "n°": "7",
-          "cheval": "I'M HOT F.PU. 2 a.",
-          "cheval_url": "",
-          "père_mère": "Par: GREATEST HONOUR et LA VITA BELLA (GIANT'S CAUSEWAY)",
-          "corde": "(Corde:07)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261226/GPD/3/20261226-GPD-3-7.png",
-          "propriétaire": "MM BLOODSTOCK LLC (MOHAMED MOUBA",
-          "entraineur": "T MOUBARAK",
-          "éleveurs": "",
-          "jockey": "D A HERRERA",
-          "poids": "54.5 kg",
-          "gains": "193500",
-          "musique": "4p9p6p",
-          "valeur": "54.5",
-          "equipement(s)": "",
-          "nb_courses": 3,
-          "nb_victoires": 0,
-          "nb_places": 1
         },
         {
           "n°": "8",
@@ -638,7 +576,7 @@
           "nb_courses": 3,
           "nb_victoires": 0,
           "nb_places": 3,
-          "cote": 6.7,
+          "cote": 9.4,
           "cote_tendance": ""
         },
         {
@@ -683,6 +621,8 @@
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -712,7 +652,7 @@
           "nb_courses": 6,
           "nb_victoires": 3,
           "nb_places": 2,
-          "cote": 3.7,
+          "cote": 7.2,
           "cote_tendance": "",
           "cote_reference": 3.1
         },
@@ -735,7 +675,7 @@
           "nb_courses": 17,
           "nb_victoires": 3,
           "nb_places": 10,
-          "cote": 2.1,
+          "cote": 4.2,
           "cote_tendance": "",
           "cote_reference": 2.9
         },
@@ -758,29 +698,9 @@
           "nb_courses": 14,
           "nb_victoires": 2,
           "nb_places": 7,
-          "cote": 11.0,
+          "cote": 21.0,
           "cote_tendance": "",
           "cote_reference": 9.4
-        },
-        {
-          "n°": "4",
-          "cheval": "IRON HAND M.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: VALIANT MINISTER et BEV'S HUMOR (DISTORTED HUMOR)",
-          "corde": "(Corde:04)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261226/GPD/4/20261226-GPD-4-4.png",
-          "propriétaire": "BAOMA CORPORATION (CHARLES CHU)",
-          "entraineur": "J F D'ANGELO",
-          "éleveurs": "",
-          "jockey": "L REYES",
-          "poids": "55.5 kg",
-          "gains": "17672000",
-          "musique": "1p6p9p7p(25)",
-          "valeur": "55.5",
-          "equipement(s)": "",
-          "nb_courses": 13,
-          "nb_victoires": 5,
-          "nb_places": 4
         },
         {
           "n°": "5",
@@ -801,7 +721,7 @@
           "nb_courses": 5,
           "nb_victoires": 3,
           "nb_places": 1,
-          "cote": 7.4,
+          "cote": 6.2,
           "cote_tendance": "",
           "cote_reference": 6.2
         },
@@ -824,7 +744,7 @@
           "nb_courses": 7,
           "nb_victoires": 2,
           "nb_places": 4,
-          "cote": 11.0,
+          "cote": 21.0,
           "cote_tendance": "",
           "cote_reference": 9.4
         },
@@ -867,12 +787,14 @@
           "nb_courses": 8,
           "nb_victoires": 2,
           "nb_places": 4,
-          "cote": 11.0,
+          "cote": 1.9,
           "cote_tendance": "",
           "cote_reference": 9.4
         }
       ],
       "typePiste": "HERBE",
+      "terrain": "Souple",
+      "penetrometre": "3,5",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -922,9 +844,9 @@
           "nb_courses": 30,
           "nb_victoires": 1,
           "nb_places": 23,
-          "cote": 1.6,
+          "cote": 2.0,
           "cote_tendance": "",
-          "cote_reference": 1.1
+          "cote_reference": 1.2
         },
         {
           "n°": "3",
@@ -985,7 +907,7 @@
           "nb_courses": 13,
           "nb_victoires": 1,
           "nb_places": 10,
-          "cote": 13.0,
+          "cote": 3.4,
           "cote_tendance": "",
           "cote_reference": 9.9
         },
@@ -1008,7 +930,7 @@
           "nb_courses": 8,
           "nb_victoires": 1,
           "nb_places": 6,
-          "cote": 6.7,
+          "cote": 8.5,
           "cote_tendance": "",
           "cote_reference": 4.9
         },
@@ -1031,7 +953,7 @@
           "nb_courses": 3,
           "nb_victoires": 1,
           "nb_places": 1,
-          "cote": 3.3,
+          "cote": 4.2,
           "cote_tendance": ""
         },
         {
@@ -1053,29 +975,11 @@
           "nb_courses": 4,
           "nb_victoires": 1,
           "nb_places": 1
-        },
-        {
-          "n°": "9",
-          "cheval": "FULL EXCHANGE F.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: AWESOME SLEW et LADY NINA (UNCAPTURED)",
-          "corde": "(Corde:09)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261226/GPD/5/20261226-GPD-5-9.png",
-          "propriétaire": "MORGAN MILLER",
-          "entraineur": "A GARDEA",
-          "éleveurs": "",
-          "jockey": "J E MORELOS",
-          "poids": "56.5 kg",
-          "gains": "3427500",
-          "musique": "5p7p1p6p0p",
-          "valeur": "56.5",
-          "equipement(s)": "",
-          "nb_courses": 15,
-          "nb_victoires": 1,
-          "nb_places": 5
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1159,7 +1063,7 @@
           "propriétaire": "ANDREW DIXON",
           "entraineur": "M MCGOEY",
           "éleveurs": "",
-          "jockey": "I VILLALOBOS",
+          "jockey": "J E MORELOS",
           "poids": "55.5 kg",
           "gains": "8640300",
           "musique": "7p2p3p5p5p",
@@ -1188,7 +1092,7 @@
           "nb_courses": 11,
           "nb_victoires": 1,
           "nb_places": 10,
-          "cote": 99.0,
+          "cote": 20.0,
           "cote_tendance": "",
           "cote_reference": 8.2
         },
@@ -1254,12 +1158,14 @@
           "nb_courses": 5,
           "nb_victoires": 1,
           "nb_places": 1,
-          "cote": 49.0,
+          "cote": 51.0,
           "cote_tendance": "",
           "cote_reference": 4.1
         }
       ],
       "typePiste": "HERBE",
+      "terrain": "Souple",
+      "penetrometre": "3,5",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1289,7 +1195,7 @@
           "nb_courses": 22,
           "nb_victoires": 5,
           "nb_places": 16,
-          "cote": 20.0,
+          "cote": 30.0,
           "cote_tendance": "",
           "cote_reference": 19.0
         },
@@ -1312,7 +1218,7 @@
           "nb_courses": 48,
           "nb_victoires": 3,
           "nb_places": 29,
-          "cote": 9.6,
+          "cote": 14.0,
           "cote_tendance": "",
           "cote_reference": 8.8
         },
@@ -1335,7 +1241,7 @@
           "nb_courses": 41,
           "nb_victoires": 6,
           "nb_places": 27,
-          "cote": 10.0,
+          "cote": 15.0,
           "cote_tendance": ""
         },
         {
@@ -1377,7 +1283,7 @@
           "nb_courses": 28,
           "nb_victoires": 3,
           "nb_places": 12,
-          "cote": 41.0,
+          "cote": 61.0,
           "cote_tendance": "",
           "cote_reference": 38.0
         },
@@ -1440,7 +1346,7 @@
           "nb_courses": 15,
           "nb_victoires": 3,
           "nb_places": 9,
-          "cote": 2.6,
+          "cote": 1.6,
           "cote_tendance": "",
           "cote_reference": 2.3
         },
@@ -1454,7 +1360,7 @@
           "propriétaire": "STEVE BUDHOO",
           "entraineur": "S BUDHOO",
           "éleveurs": "",
-          "jockey": "R HUGHES",
+          "jockey": "L REYES",
           "poids": "55.5 kg",
           "gains": "22903000",
           "musique": "4p0p7p6p5p",
@@ -1503,12 +1409,14 @@
           "nb_courses": 39,
           "nb_victoires": 3,
           "nb_places": 18,
-          "cote": 2.0,
+          "cote": 3.0,
           "cote_tendance": "",
           "cote_reference": 1.9
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1519,26 +1427,6 @@
       "distance": "1800m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "CUGINO H.PU. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: TWIRLING CANDY et ADORABLE MISS (KITTEN'S JOY)",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261226/GPD/8/20261226-GPD-8-1.png",
-          "propriétaire": "WEST POINT THOROUGHBREDS (TERREN",
-          "entraineur": "C R MCGAUGHEY III",
-          "éleveurs": "",
-          "jockey": "L SAEZ",
-          "poids": "55.5 kg",
-          "gains": "84481000",
-          "musique": "3p3p3p0p(25)",
-          "valeur": "55.5",
-          "equipement(s)": "",
-          "nb_courses": 18,
-          "nb_victoires": 6,
-          "nb_places": 9
-        },
         {
           "n°": "2",
           "cheval": "PAPA GOLF H.PU. 4 a.",
@@ -1558,29 +1446,9 @@
           "nb_courses": 14,
           "nb_victoires": 4,
           "nb_places": 10,
-          "cote": 2.6,
+          "cote": 2.9,
           "cote_tendance": "",
           "cote_reference": 1.8
-        },
-        {
-          "n°": "3",
-          "cheval": "ROYAL CAUSEWAY H.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: NOT THIS TIME et BAHAMA HALO (MORE THAN READY)",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261226/GPD/8/20261226-GPD-8-3.png",
-          "propriétaire": "GERVAIS RACING LLC",
-          "entraineur": "D STEWART",
-          "éleveurs": "",
-          "jockey": "M GUTIERREZ",
-          "poids": "54 kg",
-          "gains": "29759800",
-          "musique": "4p3p7p2p1p",
-          "valeur": "54.0",
-          "equipement(s)": "",
-          "nb_courses": 14,
-          "nb_victoires": 2,
-          "nb_places": 10
         },
         {
           "n°": "4",
@@ -1601,7 +1469,7 @@
           "nb_courses": 15,
           "nb_victoires": 4,
           "nb_places": 8,
-          "cote": 8.5,
+          "cote": 9.4,
           "cote_tendance": "",
           "cote_reference": 5.8
         },
@@ -1624,7 +1492,7 @@
           "nb_courses": 15,
           "nb_victoires": 5,
           "nb_places": 6,
-          "cote": 5.6,
+          "cote": 6.2,
           "cote_tendance": "",
           "cote_reference": 3.9
         },
@@ -1647,7 +1515,7 @@
           "nb_courses": 19,
           "nb_victoires": 4,
           "nb_places": 14,
-          "cote": 2.1,
+          "cote": 1.8,
           "cote_tendance": "",
           "cote_reference": 5.8
         },
@@ -1693,6 +1561,8 @@
         }
       ],
       "typePiste": "HERBE",
+      "terrain": "Souple",
+      "penetrometre": "3,5",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1742,7 +1612,7 @@
           "nb_courses": 18,
           "nb_victoires": 4,
           "nb_places": 9,
-          "cote": 8.0,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 3.9
         },
@@ -1764,7 +1634,9 @@
           "equipement(s)": "",
           "nb_courses": 21,
           "nb_victoires": 6,
-          "nb_places": 10
+          "nb_places": 10,
+          "cote": 5.4,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -1785,7 +1657,7 @@
           "nb_courses": 10,
           "nb_victoires": 5,
           "nb_places": 3,
-          "cote": 1.1,
+          "cote": 1.3,
           "cote_tendance": "",
           "cote_reference": 1.4
         },
@@ -1808,7 +1680,7 @@
           "nb_courses": 7,
           "nb_victoires": 3,
           "nb_places": 3,
-          "cote": 34.0,
+          "cote": 14.0,
           "cote_tendance": "",
           "cote_reference": 17.0
         },
@@ -1831,12 +1703,14 @@
           "nb_courses": 28,
           "nb_victoires": 5,
           "nb_places": 20,
-          "cote": 17.0,
+          "cote": 21.0,
           "cote_tendance": "",
           "cote_reference": 8.5
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1866,7 +1740,7 @@
           "nb_courses": 15,
           "nb_victoires": 6,
           "nb_places": 6,
-          "cote": 4.9,
+          "cote": 6.7,
           "cote_tendance": "",
           "cote_reference": 3.2
         },
@@ -1889,7 +1763,7 @@
           "nb_courses": 11,
           "nb_victoires": 6,
           "nb_places": 5,
-          "cote": 2.3,
+          "cote": 3.1,
           "cote_tendance": "",
           "cote_reference": 1.4
         },
@@ -1952,7 +1826,7 @@
           "nb_courses": 21,
           "nb_victoires": 4,
           "nb_places": 15,
-          "cote": 9.9,
+          "cote": 13.0,
           "cote_tendance": "",
           "cote_reference": 6.4
         },
@@ -1975,26 +1849,6 @@
           "nb_courses": 13,
           "nb_victoires": 3,
           "nb_places": 9
-        },
-        {
-          "n°": "7",
-          "cheval": "LAIGINA F.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: LEINSTER et PATRIOTIC BROTHER (BROTHER DEREK)",
-          "corde": "(Corde:07)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261226/GPD/10/20261226-GPD-10-7.png",
-          "propriétaire": "GREEN WITH MV STABLE AND PATRICK",
-          "entraineur": "P L BIANCONE",
-          "éleveurs": "",
-          "jockey": "K J ASMUSSEN",
-          "poids": "54 kg",
-          "gains": "32265500",
-          "musique": "2p1p2p5p2p",
-          "valeur": "54.0",
-          "equipement(s)": "",
-          "nb_courses": 12,
-          "nb_victoires": 3,
-          "nb_places": 8
         },
         {
           "n°": "8",
@@ -2035,28 +1889,8 @@
           "nb_courses": 23,
           "nb_victoires": 5,
           "nb_places": 13,
-          "cote": 2.4,
+          "cote": 3.3,
           "cote_tendance": ""
-        },
-        {
-          "n°": "10",
-          "cheval": "FANTASTIC FLAME F.PU. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: FLAMEAWAY et TOMATO BISQUE (MACHO UNO)",
-          "corde": "(Corde:10)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261226/GPD/10/20261226-GPD-10-10.png",
-          "propriétaire": "ERIC SIZEMORE",
-          "entraineur": "T MOUBARAK",
-          "éleveurs": "",
-          "jockey": "D EGAN",
-          "poids": "55.5 kg",
-          "gains": "8983000",
-          "musique": "4p5p6p5p8p",
-          "valeur": "55.5",
-          "equipement(s)": "",
-          "nb_courses": 12,
-          "nb_victoires": 2,
-          "nb_places": 7
         },
         {
           "n°": "11",
@@ -2096,10 +1930,14 @@
           "equipement(s)": "",
           "nb_courses": 12,
           "nb_victoires": 5,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 3.3,
+          "cote_tendance": ""
         }
       ],
       "typePiste": "HERBE",
+      "terrain": "Souple",
+      "penetrometre": "3,5",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -2110,26 +1948,6 @@
       "distance": "1200m",
       "url": "",
       "participants": [
-        {
-          "n°": "1",
-          "cheval": "TROPICAL WATERS F.PU. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: FIRST SAMURAI et RAISA (ALDEBARAN)",
-          "corde": "(Corde:01)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261226/GPD/11/20261226-GPD-11-1.png",
-          "propriétaire": "MICHAEL LERMAN",
-          "entraineur": "M LERMAN",
-          "éleveurs": "",
-          "jockey": "L REYES",
-          "poids": "56 kg",
-          "gains": "31000",
-          "musique": "(25)5p",
-          "valeur": "56.0",
-          "equipement(s)": "",
-          "nb_courses": 1,
-          "nb_victoires": 0,
-          "nb_places": 1
-        },
         {
           "n°": "2",
           "cheval": "COUNTESS KITTY F.PU. 3 a.",
@@ -2323,6 +2141,8 @@
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     }
   ]

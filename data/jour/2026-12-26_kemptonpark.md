@@ -51,15 +51,15 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | KITZBUHEL | 3,2 | P. TOWNEND | –/789/–/– |
-| 8 | LULAMBA | 3,8 | NICO DE BOINVILLE | –/–/–/– |
-| 7 | KOLOKICO | 4,4 | FELIX DE GILES | –/195/–/1227 |
-| 1 | BANBRIDGE | 9,1 | SEAN BOWEN | –/39/–/– |
-| 6 | KOKTAIL DIVIN | 14 | DARRAGH O'KEEFFE | –/843/–/– |
-| 9 | PIC D'ORHY | 19 | HARRY SKELTON | –/–/–/5438 |
-| 2 | DJELO | 23 | BRENDAN POWELL | –/–/–/– |
-| 3 | FLEUR IN THE PARK | 30 | C. M. QUIRKE | –/864/–/– |
-| 4 | JAGWAR | 31 | JONJO O'NEILL JR. | –/–/–/– |
+| 8 | LULAMBA | 3,3 | NICO DE BOINVILLE | –/–/–/– |
+| 5 | KITZBUHEL | 3,3 | P. TOWNEND | –/789/–/– |
+| 7 | KOLOKICO | 4,6 | FELIX DE GILES | –/195/–/1227 |
+| 1 | BANBRIDGE | 9,5 | SEAN BOWEN | –/39/–/– |
+| 6 | KOKTAIL DIVIN | 15 | DARRAGH O'KEEFFE | –/843/–/– |
+| 9 | PIC D'ORHY | 20 | HARRY SKELTON | –/–/–/5438 |
+| 2 | DJELO | 25 | BRENDAN POWELL | –/–/–/– |
+| 3 | FLEUR IN THE PARK | 31 | C. M. QUIRKE | –/864/–/– |
+| 4 | JAGWAR | 32 | JONJO O'NEILL JR. | –/–/–/– |
 
 ### 5. NOVICES' LIMITED HANDICAP CHASE (CLASS 3)
 
@@ -67,15 +67,15 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | AGUELLID | 2,6 | BRENDAN POWELL | –/–/–/– |
-| 4 | HARDLY SURPRISING | 3,9 | BRYAN CARVER | –/–/–/– |
-| 5 | DON'T TELL SU | 9,8 | NICO DE BOINVILLE | –/–/–/– |
-| 2 | LETTERSTON LADY | 11 | SEAN BOWEN | –/–/–/– |
-| 6 | GENERAL BRIAR | 11 | PAUL O'BRIEN | –/–/–/– |
-| 7 | EVERYONESGAME | 12 | CHARLIE PRICE | 312/–/–/– |
-| 9 | KAPABILITY | 13 | ROBERT DUNNE | –/–/–/– |
-| 8 | YOUDECIDE | 23 | CALLUM PRITCHARD | –/–/–/– |
-| 3 | GLEN TO GLEN | 27 | JACK QUINLAN | –/–/–/– |
+| 1 | AGUELLID | 1,7 | BRENDAN POWELL | –/–/–/– |
+| 4 | HARDLY SURPRISING | 6 | BRYAN CARVER | –/–/–/– |
+| 5 | DON'T TELL SU | 9,3 | NICO DE BOINVILLE | –/–/–/– |
+| 6 | GENERAL BRIAR | 14 | PAUL O'BRIEN | –/–/–/– |
+| 2 | LETTERSTON LADY | 15 | SEAN BOWEN | –/–/–/– |
+| 8 | YOUDECIDE | 17 | CALLUM PRITCHARD | –/–/–/– |
+| 7 | EVERYONESGAME | 18 | CHARLIE PRICE | 312/–/–/– |
+| 9 | KAPABILITY | 35 | ROBERT DUNNE | –/–/–/– |
+| 3 | GLEN TO GLEN | 122 | JACK QUINLAN | –/–/–/– |
 
 ### 6. MARES' HANDICAP HURDLE (CLASS 2)
 
@@ -83,13 +83,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | LOVE OF NEYMORE | 3,2 | CHARLIE PRICE | 312/–/–/– |
-| 1 | TAKE NO CHANCES | 3,3 | HARRY SKELTON | –/–/–/– |
-| 3 | DELLA CASA LUNGA | 4,1 | JONJO O'NEILL JR. | –/–/–/– |
-| 5 | BETTY'S DAISY | 8,2 | CALLUM PRITCHARD | –/–/–/– |
-| 6 | THAT'S NICE | 16 | NICO DE BOINVILLE | –/–/–/– |
-| 8 | RIALANNAH | 19 | SEAN BOWEN | –/–/–/– |
-| 9 | MISS GOLDFIRE | 33 | CIARAN O'SHEA | –/–/–/– |
-| 4 | POPOVA | 49 | ROBERT DUNNE | –/–/–/– |
-| 7 | TANKARDSTOWN DIVA | – | FINN LAMBERT | –/–/–/– |
-| 10 | MAYHEM MYA | – | BRYAN CARVER | –/–/–/– |
+| 8 | RIALANNAH | 4,1 | SEAN BOWEN | –/–/–/– |
+| 1 | TAKE NO CHANCES | 5,6 | HARRY SKELTON | –/–/–/– |
+| 2 | LOVE OF NEYMORE | 6,5 | CHARLIE PRICE | 312/–/–/– |
+| 3 | DELLA CASA LUNGA | 7,6 | JONJO O'NEILL JR. | –/–/–/– |
+| 5 | BETTY'S DAISY | 8,7 | CALLUM PRITCHARD | –/–/–/– |
+| 6 | THAT'S NICE | 10 | NICO DE BOINVILLE | –/–/–/– |
+| 9 | MISS GOLDFIRE | 10 | CIARAN O'SHEA | –/–/–/– |
+| 7 | TANKARDSTOWN DIVA | 14 | FINN LAMBERT | –/–/–/– |
+| 10 | MAYHEM MYA | 27 | BRYAN CARVER | –/–/–/– |
+| 4 | POPOVA | 37 | ROBERT DUNNE | –/–/–/– |
