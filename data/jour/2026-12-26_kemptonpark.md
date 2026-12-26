@@ -1,28 +1,27 @@
 # KEMPTON PARK — 26/12/2026
 
-6 courses.
+6 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
 ### 1. MAIDEN HURDLE (CLASS 2)
 
-*13h45 · haies · 3200 m · 11 partants · cotes de l'extraction*
+*13h45 · haies · 3200 m · 10 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | CARNIVAL DAY | – | TOBY MCCAIN-MITCHELL | –/558/–/– |
-| 2 | CATCHEM BLACK | – | CALLUM PRITCHARD | –/–/–/– |
-| 3 | DOUBLY BLESSED | – | HARRY SKELTON | –/–/–/– |
-| 4 | DUHALLOW STORM | – | SEAN BOWEN | –/–/–/– |
-| 5 | IN THE POST | – | LEE EDWARDS | –/481/–/– |
-| 6 | LOVER DESBOIS | – | PAUL O'BRIEN | –/–/–/– |
-| 7 | MACAO | – | BRENDAN POWELL | –/–/–/– |
-| 8 | PRINCE RUPERT | – | NICO DE BOINVILLE | –/–/–/– |
-| 9 | RAMBLINGAMBLINMAN | – | BRYAN CARVER | –/–/–/– |
-| 10 | WITHOUT CAUSE | – | MR FREDDIE ROBSON | –/–/–/– |
-| 11 | WOLF RAYET | – | ROBERT DUNNE | –/–/–/– |
+| 8 | PRINCE RUPERT | 3,2 | NICO DE BOINVILLE | –/–/–/– |
+| 6 | LOVER DESBOIS | 4,8 | PAUL O'BRIEN | –/–/–/– |
+| 3 | DOUBLY BLESSED | 5,3 | HARRY SKELTON | –/–/–/– |
+| 7 | MACAO | 7,5 | BRENDAN POWELL | –/–/–/– |
+| 11 | WOLF RAYET | 10 | ROBERT DUNNE | –/–/–/– |
+| 1 | CARNIVAL DAY | 18 | TOBY MCCAIN-MITCHELL | –/558/–/– |
+| 4 | DUHALLOW STORM | 19 | SEAN BOWEN | –/–/–/– |
+| 2 | CATCHEM BLACK | 20 | CALLUM PRITCHARD | –/–/–/– |
+| 9 | RAMBLINGAMBLINMAN | 32 | BRYAN CARVER | –/–/–/– |
+| 10 | WITHOUT CAUSE | 43 | MR FREDDIE ROBSON | –/–/–/– |
 
 ### 2. WAYWARD LAD NOVICES' CHASE (CLASS 1) (GRADE 2)
 
@@ -30,9 +29,9 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | KLUB DE REVE | – | PAUL O'BRIEN |
-| 2 | SINNATRA | – | HARRY SKELTON |
-| 3 | SPECTACULARSUNRISE | – | TOBY MCCAIN-MITCHELL |
+| 1 | KLUB DE REVE | 2,1 | PAUL O'BRIEN |
+| 2 | SINNATRA | 2,3 | HARRY SKELTON |
+| 3 | SPECTACULARSUNRISE | 4 | TOBY MCCAIN-MITCHELL |
 
 ### 3. CHRISTMAS HURDLE (CLASS 1) (GRADE 1)
 
@@ -40,11 +39,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | ALEXEI | – | BRENDAN POWELL | –/–/–/– |
-| 2 | EBONY KING | – | C. M. QUIRKE | –/864/–/– |
-| 3 | MINELLA STUDY | – | RYAN MANIA | –/–/–/– |
-| 4 | MYDADDYPADDY | – | HARRY SKELTON | –/–/–/– |
-| 5 | STORMING GEORGE | – | JACK QUINLAN | –/–/–/– |
+| 4 | MYDADDYPADDY | 2,3 | HARRY SKELTON | –/–/–/– |
+| 1 | ALEXEI | 2,9 | BRENDAN POWELL | –/–/–/– |
+| 5 | STORMING GEORGE | 5,9 | JACK QUINLAN | –/–/–/– |
+| 3 | MINELLA STUDY | 8,7 | RYAN MANIA | –/–/–/– |
+| 2 | EBONY KING | 12 | C. M. QUIRKE | –/864/–/– |
 
 ### 4. KING GEORGE VI CHASE (CLASS 1) (GRADE 1)
 
@@ -52,15 +51,15 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | BANBRIDGE | – | SEAN BOWEN | –/39/–/– |
-| 2 | DJELO | – | BRENDAN POWELL | –/–/–/– |
-| 3 | FLEUR IN THE PARK | – | C. M. QUIRKE | –/864/–/– |
-| 4 | JAGWAR | – | JONJO O'NEILL JR. | –/–/–/– |
-| 5 | KITZBUHEL | – | P. TOWNEND | –/789/–/– |
-| 6 | KOKTAIL DIVIN | – | DARRAGH O'KEEFFE | –/843/–/– |
-| 7 | KOLOKICO | – | FELIX DE GILES | –/195/–/1227 |
-| 8 | LULAMBA | – | NICO DE BOINVILLE | –/–/–/– |
-| 9 | PIC D'ORHY | – | HARRY SKELTON | –/–/–/5438 |
+| 7 | KOLOKICO | 2,6 | FELIX DE GILES | –/195/–/1227 |
+| 5 | KITZBUHEL | 4,7 | P. TOWNEND | –/789/–/– |
+| 1 | BANBRIDGE | 7,3 | SEAN BOWEN | –/39/–/– |
+| 9 | PIC D'ORHY | 8,5 | HARRY SKELTON | –/–/–/5438 |
+| 2 | DJELO | 10 | BRENDAN POWELL | –/–/–/– |
+| 8 | LULAMBA | 10 | NICO DE BOINVILLE | –/–/–/– |
+| 6 | KOKTAIL DIVIN | 15 | DARRAGH O'KEEFFE | –/843/–/– |
+| 4 | JAGWAR | 38 | JONJO O'NEILL JR. | –/–/–/– |
+| 3 | FLEUR IN THE PARK | 153 | C. M. QUIRKE | –/864/–/– |
 
 ### 5. NOVICES' LIMITED HANDICAP CHASE (CLASS 3)
 
@@ -68,14 +67,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | AGUELLID | – | BRENDAN POWELL | –/–/–/– |
-| 2 | LETTERSTON LADY | – | SEAN BOWEN | –/–/–/– |
-| 3 | GLEN TO GLEN | – | JACK QUINLAN | –/–/–/– |
-| 4 | HARDLY SURPRISING | – | BRYAN CARVER | –/–/–/– |
-| 5 | DON'T TELL SU | – | NICO DE BOINVILLE | –/–/–/– |
-| 6 | GENERAL BRIAR | – | PAUL O'BRIEN | –/–/–/– |
-| 7 | EVERYONESGAME | – | CHARLIE PRICE | 312/–/–/– |
-| 8 | YOUDECIDE | – | CALLUM PRITCHARD | –/–/–/– |
+| 1 | AGUELLID | 2,1 | BRENDAN POWELL | –/–/–/– |
+| 6 | GENERAL BRIAR | 5 | PAUL O'BRIEN | –/–/–/– |
+| 4 | HARDLY SURPRISING | 8 | BRYAN CARVER | –/–/–/– |
+| 5 | DON'T TELL SU | 10 | NICO DE BOINVILLE | –/–/–/– |
+| 7 | EVERYONESGAME | 10 | CHARLIE PRICE | 312/–/–/– |
+| 2 | LETTERSTON LADY | 11 | SEAN BOWEN | –/–/–/– |
+| 3 | GLEN TO GLEN | 25 | JACK QUINLAN | –/–/–/– |
+| 8 | YOUDECIDE | 50 | CALLUM PRITCHARD | –/–/–/– |
 | 9 | KAPABILITY | – | ROBERT DUNNE | –/–/–/– |
 
 ### 6. MARES' HANDICAP HURDLE (CLASS 2)
@@ -84,13 +83,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | TAKE NO CHANCES | – | HARRY SKELTON | –/–/–/– |
-| 2 | LOVE OF NEYMORE | – | CHARLIE PRICE | 312/–/–/– |
-| 3 | DELLA CASA LUNGA | – | JONJO O'NEILL JR. | –/–/–/– |
+| 3 | DELLA CASA LUNGA | 1,5 | JONJO O'NEILL JR. | –/–/–/– |
+| 1 | TAKE NO CHANCES | 6,2 | HARRY SKELTON | –/–/–/– |
+| 5 | BETTY'S DAISY | 6,2 | CALLUM PRITCHARD | –/–/–/– |
+| 2 | LOVE OF NEYMORE | 8,6 | CHARLIE PRICE | 312/–/–/– |
+| 8 | RIALANNAH | 37 | SEAN BOWEN | –/–/–/– |
+| 9 | MISS GOLDFIRE | 37 | CIARAN O'SHEA | –/–/–/– |
 | 4 | POPOVA | – | ROBERT DUNNE | –/–/–/– |
-| 5 | BETTY'S DAISY | – | CALLUM PRITCHARD | –/–/–/– |
 | 6 | THAT'S NICE | – | NICO DE BOINVILLE | –/–/–/– |
 | 7 | TANKARDSTOWN DIVA | – | FINN LAMBERT | –/–/–/– |
-| 8 | RIALANNAH | – | SEAN BOWEN | –/–/–/– |
-| 9 | MISS GOLDFIRE | – | CIARAN O'SHEA | –/–/–/– |
 | 10 | MAYHEM MYA | – | BRYAN CARVER | –/–/–/– |

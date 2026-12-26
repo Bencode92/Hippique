@@ -1,6 +1,6 @@
 # CHANTILLY — 26/12/2026
 
-8 courses.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -12,144 +12,143 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 *11h53 · plat · 1400 m · 7 partants · cotes de l'extraction*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 1 | TAKAVOR | – | D.PROVOST | 33/105/4/205 |
-| 2 | SULEO | – | T.BACHELOT | 16/45/352/1265 |
-| 3 | PERSIAN MIRAGE | – | L.ROUSSEL | 18/31/8/212 |
-| 4 | ALPSEE | – | A.LEMAITRE | 10/5/23/30 |
-| 5 | PETITE VAGABONDE | – | P.BAZIRE | 57/107/1143/115 |
-| 6 | SZECHUAN | – | C.BELMONT | 146/219/29/548 |
-| 7 | HOMBRE VERTICAL | – | A.CRASTUS | 15/85/4124/– |
+| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|:--|--:|
+| 5 | PETITE VAGABONDE | 2,6 | 3,33 | -22,0 % | P.BAZIRE | 57/107/1143/115 |
+| 3 | PERSIAN MIRAGE | 3,9 | 4,04 | -3,6 % | L.ROUSSEL | 18/31/8/212 |
+| 4 | ALPSEE | 6,1 | 7,15 | -14,7 % | A.LEMAITRE | 10/5/23/30 |
+| 2 | SULEO | 7,6 | 9,85 | -22,8 % | T.BACHELOT | 16/45/352/1265 |
+| 1 | TAKAVOR | 11 | 15,25 | -27,9 % | D.PROVOST | 33/105/4/205 |
+| 6 | SZECHUAN | 12 | 15,77 | -23,9 % | C.BELMONT | 146/219/29/548 |
+| 7 | HOMBRE VERTICAL | 19 | 25,80 | -26,4 % | A.CRASTUS | 15/85/4124/– |
 
 ### 2. PRIX DU CHATEAU DU HERON BLANC
 
-*12h28 · plat · 1600 m · 10 partants · cotes de l'extraction*
+*12h30 · plat · 1600 m · 10 partants · cotes de l'extraction*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 1 | SHAZANI | – | E.HARDOUIN | 30/58/101/181 |
-| 2 | SERIE | – | A.LEMAITRE | 10/77/78/1829 |
-| 3 | QUASAR | – | P.BAZIRE | 57/69/10/111 |
-| 4 | SAIDI EL FAL | – | L.PLOMMEE | 36/19/139/35 |
-| 5 | BOLKHOV | – | J.CLAUDIC | 40/36/85/864 |
-| 6 | OLYMPIC MESSAGE | – | T.TRULLIER | 24/20/30/219 |
-| 7 | CHARENGO | – | T.BACHELOT | 16/140/29/1491 |
-| 8 | CHILLS | – | J.MOISAN | 66/332/2799/585 |
-| 9 | CELENTA | – | J.MARIEN | 165/503/35/– |
-| 10 | TSUKI | – | A.CRASTUS | 15/13/–/1046 |
+| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|:--|--:|
+| 6 | OLYMPIC MESSAGE | 3 | 3,15 | -4,9 % | T.TRULLIER | 24/20/30/219 |
+| 4 | SAIDI EL FAL | 3,9 | 3,86 | **+0,9 %** | L.PLOMMEE | 36/19/139/35 |
+| 7 | CHARENGO | 6,3 | 7,32 | -13,9 % | T.BACHELOT | 16/140/29/1491 |
+| 5 | BOLKHOV | 7 | 8,82 | -20,6 % | J.CLAUDIC | 40/36/85/864 |
+| 3 | QUASAR | 12 | 13,38 | -10,3 % | P.BAZIRE | 57/69/10/111 |
+| 2 | SERIE | 14 | 17,52 | -20,1 % | A.LEMAITRE | 10/77/78/1829 |
+| 1 | SHAZANI | 21 | 29,93 | -29,8 % | E.HARDOUIN | 30/58/101/181 |
+| 10 | TSUKI | 35 | 53,54 | -34,6 % | A.CRASTUS | 15/13/–/1046 |
+| 8 | CHILLS | 49 | 77,60 | -36,9 % | J.MOISAN | 66/332/2799/585 |
+| 9 | CELENTA | 119 | 195,89 | -39,3 % | C. BELMONT | 146/503/35/– |
 
 ### 3. PRIX DU SALON D'ORLEANS
 
-*13h03 · plat · 1900 m · 9 partants · cotes de l'extraction*
+*13h03 · plat · 1900 m · 8 partants · cotes de l'extraction*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 1 | LORD SIOUX | – | P.REMOUE | 35/120/146/1129 |
-| 2 | RULED BRITANNIA | – | H.LEBOUC | 22/41/1958/3024 |
-| 3 | ABBAYE GREY | – | T.TRULLIER | 24/124/4/104 |
-| 4 | LAMIRAL SONG | – | A.LEMAITRE | 10/5/107/30 |
-| 5 | SPEEDRACE | – | E.CORALLO | 59/126/3880/1070 |
-| 6 | LE GUELWAR | – | H.BOUTIN | 17/55/1070/567 |
-| 7 | AQUEDUC | – | B.KALYSBEK UULU | 178/73/101/413 |
-| 8 | RECONNU | – | J.MOUTARD | 42/124/2193/674 |
-| 9 | MELNICK | – | T.BACHELOT | 16/25/199/612 |
+| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|:--|--:|
+| 9 | MELNICK | 3,4 | 4,12 | -17,4 % | T.BACHELOT | 16/25/199/612 |
+| 6 | LE GUELWAR | 5 | 5,21 | -4,1 % | H.BOUTIN | 17/55/1070/567 |
+| 4 | LAMIRAL SONG | 5,6 | 6,40 | -12,5 % | A.LEMAITRE | 10/5/107/30 |
+| 7 | AQUEDUC | 8,9 | 10,74 | -17,1 % | B.KALYSBEK UULU | 178/73/101/413 |
+| 3 | ABBAYE GREY | 8,9 | 10,95 | -18,7 % | T.TRULLIER | 24/124/4/104 |
+| 2 | RULED BRITANNIA | 9,3 | 11,80 | -21,2 % | H.LEBOUC | 22/41/1958/3024 |
+| 1 | LORD SIOUX | 12 | 14,88 | -19,3 % | P.REMOUE | 35/120/146/1129 |
+| 8 | RECONNU | 16 | 23,42 | -31,7 % | J.MOUTARD | 42/124/2193/674 |
 
 ### 4. PRIX DU CABINET DES DESSINS
 
 *13h40 · plat · 1900 m · 10 partants · cotes à T−1:39*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 8 | MURZIM | 3,6 | 4,22 | -14,8 % | S.PASQUIER | 20/25/26/612 |
-| 4 | MADE BY VICTOR | 4,8 | 5,75 | -16,5 % | P.BAZIRE | 57/23/232/– |
-| 5 | RED WAY | 5,9 | 6,83 | -13,6 % | J.MOUTARD | 42/82/422/21 |
-| 6 | IXIA JODE | 6,4 | 7,99 | -19,9 % | C.BELMONT | 146/128/441/388 |
-| 10 | AVALIGHT | 10 | 13,52 | -26,0 % | J.CLAUDIC | 40/565/1082/– |
-| 3 | THE FIRST TIME | 15 | 20,35 | -26,3 % | L.BOISSEAU | 37/353/279/– |
-| 7 | TELA MARINERA | 15 | 20,35 | -26,3 % | E.CORALLO | 59/390/3795/3012 |
-| 1 | MY LITTLE DARLING | 22 | 31,78 | -30,8 % | J.MOISAN | 66/332/662/585 |
-| 2 | CRAKOTTE | 24 | 35,12 | -31,7 % | G.BON | 39/879/833/2440 |
-| 9 | GOLDI | 40 | 62,48 | -36,0 % | P.CHEYER | 101/892/577/5459 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 8 | MURZIM | 3,6 | 3,9 | 4,22 | -14,8 % | S.PASQUIER | 20/25/26/612 |
+| 4 | MADE BY VICTOR | 4,8 | 4,5 | 5,32 | -9,8 % | P.BAZIRE | 57/23/232/– |
+| 5 | RED WAY | 5,9 | 6,4 | 6,83 | -13,6 % | J.MOUTARD | 42/82/422/21 |
+| 6 | IXIA JODE | 6,4 | 7,3 | 7,99 | -19,9 % | C.BELMONT | 146/128/441/388 |
+| 10 | AVALIGHT | 10 | 10 | 13,52 | -26,0 % | J.CLAUDIC | 40/565/1082/– |
+| 3 | THE FIRST TIME | 15 | 15 | 18,59 | -19,3 % | L.BOISSEAU | 37/353/279/– |
+| 7 | TELA MARINERA | 15 | 8,6 | 19,44 | -22,8 % | E.CORALLO | 59/390/3795/3012 |
+| 1 | MY LITTLE DARLING | 22 | 25 | 28,98 | -24,1 % | J.MOISAN | 66/332/662/585 |
+| 2 | CRAKOTTE | 24 | 27 | 33,52 | -28,4 % | G.BON | 39/879/833/2440 |
+| 9 | GOLDI | 40 | 45 | 59,59 | -32,9 % | P.CHEYER | 101/892/577/5459 |
 
 ### 5. PRIX DU CHATEAU DE HIMEJI
 
 *14h15 · plat · 1900 m · 14 partants · cotes de l'extraction*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 1 | SECRET GLORY | – | J.CLAUDIC | 40/103/298/73 |
-| 2 | MAGURO | – | R.MANGIONE | 86/330/56/553 |
-| 3 | BECH RIVER | – | A.LE LAY MARTIN | 82/238/7/605 |
-| 4 | ZOUBAREVA | – | A.ANDRIANTSOA RATSIMIHAH | –/302/186/452 |
-| 5 | PUERTA DEL SOL | – | J.MOUTARD | 42/547/601/242 |
-| 6 | BERINGIA | – | D.SANTIAGO | 19/416/3229/4049 |
-| 7 | STRANGER | – | M.TEVELS | 265/456/64/1206 |
-| 8 | PRINCESS LAURA | – | T.TRULLIER | 24/144/17/5542 |
-| 9 | LANDARYNA | – | A.DUQUESNOY | 122/126/180/239 |
-| 10 | NOT SO SILLY | – | L.BAILS | 85/474/13/558 |
-| 11 | EMPRESS STAR | – | P.CHEYER | 101/388/528/792 |
-| 12 | LISA | – | H.BOUTIN | 17/131/118/3532 |
-| 13 | ALPENGEIST | – | S.TISON | 108/542/58/1885 |
-| 14 | PADDY WHITE HEART | – | A.CRASTUS | 15/503/1858/3292 |
+| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|:--|--:|
+| 12 | LISA | 6,5 | 5,66 | **+14,8 %** | H.BOUTIN | 17/131/118/3532 |
+| 2 | MAGURO | 6,9 | 8,30 | -16,9 % | R.MANGIONE | 86/330/56/553 |
+| 14 | PADDY WHITE HEART | 7,8 | 7,93 | -1,6 % | A.CRASTUS | 15/503/1858/3292 |
+| 3 | BECH RIVER | 8,5 | 8,73 | -2,6 % | A.LE LAY MARTIN | 82/238/7/605 |
+| 9 | LANDARYNA | 9,3 | 11,51 | -19,2 % | A.DUQUESNOY | 122/126/180/239 |
+| 1 | SECRET GLORY | 10 | 12,53 | -20,2 % | J.CLAUDIC | 40/103/298/73 |
+| 7 | STRANGER | 13 | 18,30 | -29,0 % | M.TEVELS | 265/456/64/1206 |
+| 6 | BERINGIA | 14 | 18,63 | -24,8 % | D.SANTIAGO | 19/416/3229/4049 |
+| 10 | NOT SO SILLY | 14 | 18,63 | -24,8 % | L.BAILS | 85/474/13/558 |
+| 5 | PUERTA DEL SOL | 20 | 22,55 | -11,3 % | J.MOUTARD | 42/547/601/242 |
+| 4 | ZOUBAREVA | 28 | 33,06 | -15,3 % | A.ANDRIANTSOA RATSIMIHAH | –/302/186/452 |
+| 8 | PRINCESS LAURA | 28 | 34,63 | -19,1 % | T.TRULLIER | 24/144/17/5542 |
+| 13 | ALPENGEIST | 30 | 44,97 | -33,3 % | S.TISON | 108/542/58/1885 |
+| 11 | EMPRESS STAR | 40 | 44,84 | -10,8 % | P.CHEYER | 101/388/528/792 |
 
 ### 6. PRIX DE WATERMAEL-BOITSFORT
 
 *14h50 · plat · 1900 m · 12 partants · cotes de l'extraction*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 1 | MR RIEM | – | A.CRASTUS | 15/272/1083/1714 |
-| 2 | BAILEYS ECLAIR | – | M.VELON | 27/276/131/349 |
-| 5 | JOUKOVKA | – | E.HARDOUIN | 30/220/18/347 |
-| 6 | PACO | – | H.BOUTIN | 17/33/7/51 |
-| 7 | JOAO | – | P.CHEYER | 101/585/1500/2210 |
-| 8 | BALTIMORE | – | P.REMOUE | 35/247/41/2422 |
-| 9 | JUST FOR GAB'S | – | D.SANTIAGO | 19/773/86/4434 |
-| 10 | GOLDEN TRIP | – | P.BAZIRE | 57/578/101/2187 |
-| 11 | KATANA DES ROCS | – | R.MANGIONE | 86/358/1065/635 |
-| 12 | ROXANA OF CECCA | – | J.CLAUDIC | 40/142/382/845 |
-| 13 | LA MOMY | – | L.PLOMMEE | 36/459/1525/1223 |
-| 14 | PALETUVIER | – | C.BELMONT | 146/888/1066/5391 |
+| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|:--|--:|
+| 12 | ROXANA OF CECCA | 2,9 | 3,04 | -4,7 % | J.CLAUDIC | 40/142/382/845 |
+| 1 | MR RIEM | 7,8 | 9,33 | -16,4 % | A.CRASTUS | 15/272/1083/1714 |
+| 8 | BALTIMORE | 8 | 10,27 | -22,1 % | P.REMOUE | 35/247/41/2422 |
+| 6 | PACO | 8,6 | 10,46 | -17,8 % | H.BOUTIN | 17/33/7/51 |
+| 2 | BAILEYS ECLAIR | 9,5 | 10,35 | -8,2 % | M.VELON | 27/276/131/349 |
+| 5 | JOUKOVKA | 14 | 16,96 | -17,5 % | E.HARDOUIN | 30/220/18/347 |
+| 7 | JOAO | 18 | 24,91 | -27,7 % | P.CHEYER | 101/585/1500/2210 |
+| 13 | LA MOMY | 21 | 23,74 | -11,5 % | L.PLOMMEE | 36/459/1525/1223 |
+| 14 | PALETUVIER | 23 | 31,04 | -25,9 % | C.BELMONT | 146/888/1066/5391 |
+| 9 | JUST FOR GAB'S | 25 | 33,17 | -24,6 % | D.SANTIAGO | 19/773/86/4434 |
+| 10 | GOLDEN TRIP | 26 | 33,24 | -21,8 % | P.BAZIRE | 57/578/101/2187 |
+| 11 | KATANA DES ROCS | 32 | 43,91 | -27,1 % | R.MANGIONE | 86/358/1065/635 |
 
 ### 7. PRIX D'UBERLINGEN
 
 *15h32 · plat · 1900 m · 14 partants · cotes de l'extraction*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 1 | ANTINEA | – | J.CLAUDIC | 40/103/169/1479 |
-| 2 | DSCHINGIS POWER | – | P.CHEYER | 101/585/76/2210 |
-| 3 | JUDICIOUS GAME | – | H.LEBOUC | 22/41/326/472 |
-| 4 | LAKE NAIVASHA | – | A.CRASTUS | 15/476/3211/1323 |
-| 5 | ANTICO | – | L.GALLO | 47/33/1/51 |
-| 6 | AMOUAGE | – | T.TRULLIER | 24/269/259/334 |
-| 7 | FURY BOXING | – | H.BOUTIN | 17/103/2553/1479 |
-| 8 | ORANGE VIF | – | M.VELON | 27/95/117/72 |
-| 9 | CAREGIVER | – | R.MANGIONE | 86/55/962/2499 |
-| 10 | TATOO | – | T.BACHELOT | 16/159/317/164 |
-| 11 | HARTWOOD MAN | – | L.BOISSEAU | 37/141/779/228 |
-| 12 | IFFROCTA FAL | – | L.PLOMMEE | 36/52/31/1193 |
-| 13 | JACK OF TRADES | – | L.BAILS | 85/360/4149/651 |
-| 14 | ANIELSKA | – | J.MOUTARD | 42/153/208/597 |
+| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|:--|--:|
+| 11 | HARTWOOD MAN | 5,9 | 7,81 | -24,5 % | L.BOISSEAU | 37/141/779/228 |
+| 9 | CAREGIVER | 6,8 | 6,58 | **+3,4 %** | R.MANGIONE | 86/55/962/2499 |
+| 10 | TATOO | 6,8 | 7,13 | -4,7 % | T.BACHELOT | 16/159/317/164 |
+| 6 | AMOUAGE | 8,9 | 9,72 | -8,4 % | T.TRULLIER | 24/269/259/334 |
+| 4 | LAKE NAIVASHA | 10 | 12,65 | -20,9 % | A.CRASTUS | 15/476/3211/1323 |
+| 7 | FURY BOXING | 12 | 15,68 | -23,5 % | H.BOUTIN | 17/103/2553/1479 |
+| 14 | ANIELSKA | 13 | 16,19 | -19,7 % | J.MOUTARD | 42/153/208/597 |
+| 8 | ORANGE VIF | 14 | 18,80 | -25,5 % | M.VELON | 27/95/117/72 |
+| 5 | ANTICO | 17 | 18,85 | -9,8 % | L.GALLO | 47/33/1/51 |
+| 13 | JACK OF TRADES | 17 | 25,33 | -32,9 % | L.BAILS | 85/360/4149/651 |
+| 3 | JUDICIOUS GAME | 19 | 26,86 | -29,3 % | H.LEBOUC | 22/41/326/472 |
+| 12 | IFFROCTA FAL | 25 | 33,61 | -25,6 % | L.PLOMMEE | 36/52/31/1193 |
+| 1 | ANTINEA | 45 | 64,80 | -30,6 % | J.CLAUDIC | 40/103/169/1479 |
+| 2 | DSCHINGIS POWER | 49 | 64,74 | -24,3 % | P.CHEYER | 101/585/76/2210 |
 
 ### 8. PRIX D'EPSOM
 
 *16h07 · plat · 1900 m · 14 partants · cotes de l'extraction*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 1 | EAGLEHAWK | – | A.CRASTUS | 15/15/557/1618 |
-| 2 | ZOLIA | – | F.LEFEBVRE | 46/382/4/742 |
-| 3 | BURATTINA | – | X.BERGERON | 71/129/3269/1061 |
-| 4 | NEYSHAPUR | – | J.MOISAN | 66/332/22/585 |
-| 5 | MARKSWOMAN | – | A.DUQUESNOY | 122/126/284/239 |
-| 6 | MASSA CHOP | – | E.HARDOUIN | 30/220/6/347 |
-| 7 | DOUBLE EFFECT | – | J.MOUTARD | 42/97/58/1027 |
-| 8 | CRACKNELL | – | T.BACHELOT | 16/387/702/4421 |
-| 9 | HARRISON POINT | – | C.BELMONT | 146/258/75/1098 |
-| 10 | BOLZANO | – | R.MANGIONE | 86/215/3229/3523 |
-| 11 | MONEY MONEY | – | S.TISON | 108/542/98/1885 |
-| 12 | LOVE THE STARS | – | L.GALLO | 47/126/1448/239 |
-| 13 | COMTE NOIR | – | S.PASQUIER | 20/213/190/191 |
-| 14 | HAPPY HUNTER | – | A.BARON | 38/219/327/2146 |
+| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|:--|--:|
+| 8 | CRACKNELL | 5,1 | 5,51 | -7,4 % | T.BACHELOT | 16/387/702/4421 |
+| 3 | BURATTINA | 6 | 6,95 | -13,7 % | X.BERGERON | 71/129/3269/1061 |
+| 13 | COMTE NOIR | 9 | 9,82 | -8,3 % | S.PASQUIER | 20/213/190/191 |
+| 1 | EAGLEHAWK | 10 | 13,50 | -25,9 % | A.CRASTUS | 15/15/557/1618 |
+| 12 | LOVE THE STARS | 10 | 11,56 | -13,5 % | L.GALLO | 47/126/1448/239 |
+| 5 | MARKSWOMAN | 11 | 11,36 | -3,2 % | A.DUQUESNOY | 122/126/284/239 |
+| 7 | DOUBLE EFFECT | 11 | 13,27 | -17,1 % | J.MOUTARD | 42/97/58/1027 |
+| 2 | ZOLIA | 14 | 17,12 | -18,2 % | F.LEFEBVRE | 46/382/4/742 |
+| 6 | MASSA CHOP | 19 | 24,42 | -22,2 % | E.HARDOUIN | 30/220/6/347 |
+| 14 | HAPPY HUNTER | 19 | 23,42 | -18,9 % | A.BARON | 38/219/327/2146 |
+| 9 | HARRISON POINT | 23 | 33,41 | -31,2 % | C.BELMONT | 146/258/75/1098 |
+| 10 | BOLZANO | 24 | 25,48 | -5,8 % | R.MANGIONE | 86/215/3229/3523 |
+| 4 | NEYSHAPUR | 31 | 50,46 | -38,6 % | J.MOISAN | 66/332/22/585 |
+| 11 | MONEY MONEY | 126 | 172,68 | -27,0 % | S.TISON | 108/542/98/1885 |

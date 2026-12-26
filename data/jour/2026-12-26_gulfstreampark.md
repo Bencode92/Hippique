@@ -1,8 +1,8 @@
 # GULFSTREAM PARK — 26/12/2026
 
-11 courses.
+11 courses (10 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -33,12 +33,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 2 | ARAUCANO | 1,3 | Y TORRES | –/–/–/– |
+| 6 | EL OREJON | 4,1 | D A HERRERA | –/–/–/– |
+| 5 | SPONGE TIME | 8,2 | M MENESES | –/–/–/– |
 | 1 | OTHER LEVEL | – | J SANTOS | 245/–/–/– |
-| 2 | ARAUCANO | – | Y TORRES | –/–/–/– |
 | 3 | CANDY ROAD | – | P LOPEZ | –/–/–/– |
 | 4 | NICE TRY RILEY | – | J E MORELOS | –/–/–/– |
-| 5 | SPONGE TIME | – | M MENESES | –/–/–/– |
-| 6 | EL OREJON | – | D A HERRERA | –/–/–/– |
 | 7 | RICHEZTOO | – | J E FELIX | –/–/–/– |
 
 ### 3. MAIDEN CLAIMING 1670
@@ -47,11 +47,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 2 | ONE MORE ROUND | 1,1 | E PEREZ | –/–/–/– |
+| 5 | RUBI CUBE | 4,6 | P PENA | –/–/–/– |
 | 1 | ST MARGARET'S BAY | – | J SANTOS | 245/–/–/– |
-| 2 | ONE MORE ROUND | – | E PEREZ | –/–/–/– |
 | 3 | ATHENA'S GRACE | – | J OCASIO | –/–/–/– |
 | 4 | GOLD GLITTERS | – | D EGAN | 330/–/–/– |
-| 5 | RUBI CUBE | – | P PENA | –/–/–/– |
 | 6 | DOROTHY | – | M J HUSBANDS | –/–/–/– |
 | 7 | I'M HOT | – | D A HERRERA | –/–/–/– |
 | 8 | CATHEDRAL SUN | – | L SAEZ | –/–/–/– |
@@ -64,14 +64,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | HIGHLANDS WAY | – | L SAEZ | –/–/–/– |
-| 2 | VERSUS | – | D EGAN | 330/–/–/– |
-| 3 | OUR STARRY NIGHT | – | M GUTIERREZ | –/–/–/– |
+| 2 | VERSUS | 2,9 | D EGAN | 330/–/–/– |
+| 1 | HIGHLANDS WAY | 3,1 | L SAEZ | –/–/–/– |
+| 5 | MCRAVIN | 6,2 | M A VASQUEZ | –/–/–/– |
+| 3 | OUR STARRY NIGHT | 9,4 | M GUTIERREZ | –/–/–/– |
+| 6 | TENACIOUS LEADER | 9,4 | J CASTELLANO | –/–/–/– |
+| 8 | PITKIN | 9,4 | D A HERRERA | –/–/–/– |
 | 4 | IRON HAND | – | L REYES | –/–/–/– |
-| 5 | MCRAVIN | – | M A VASQUEZ | –/–/–/– |
-| 6 | TENACIOUS LEADER | – | J CASTELLANO | –/–/–/– |
 | 7 | CONCORD GREEN | – | P LOPEZ | –/–/–/– |
-| 8 | PITKIN | – | D A HERRERA | –/–/–/– |
 
 ### 5. CLAIMING 1670
 
@@ -79,12 +79,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 2 | LADY O'BRIEN | 1,1 | P PENA | –/–/–/– |
+| 6 | SOCIAL TRIUMPH | 4,9 | L SAEZ | –/–/–/– |
+| 5 | LIST | 9,9 | D EGAN | 330/–/–/– |
 | 1 | BOOMBOX BETTY | – | J TORREALBA | –/–/–/– |
-| 2 | LADY O'BRIEN | – | P PENA | –/–/–/– |
 | 3 | COME ON POPPI | – | L REYES | –/–/–/– |
 | 4 | ENCHANT | – | P LOPEZ | –/–/–/– |
-| 5 | LIST | – | D EGAN | 330/–/–/– |
-| 6 | SOCIAL TRIUMPH | – | L SAEZ | –/–/–/– |
 | 7 | MISS SILIPO | – | M J HUSBANDS | –/–/–/– |
 | 8 | LOPING ALONG | – | D A HERRERA | –/–/–/2925 |
 | 9 | FULL EXCHANGE | – | J E MORELOS | –/–/–/– |
@@ -95,14 +95,14 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 2 | LITTLE TORCH | 1,9 | L REYES | –/–/–/– |
+| 6 | ALIBI | 4,1 | L SAEZ | –/–/–/– |
+| 8 | KOKOMOTION | 4,1 | D EGAN | 330/–/–/– |
+| 5 | GUM | 8,2 | D A HERRERA | –/–/–/– |
 | 1 | STARSHIP MELODY | – | J CASTELLANO | –/–/–/– |
-| 2 | LITTLE TORCH | – | L REYES | –/–/–/– |
 | 3 | MOONLIGHT DASH | – | M GUTIERREZ | –/–/–/– |
 | 4 | CHILLING FACTOR | – | I VILLALOBOS | –/–/–/– |
-| 5 | GUM | – | D A HERRERA | –/–/–/– |
-| 6 | ALIBI | – | L SAEZ | –/–/–/– |
 | 7 | CRYINGINTHERAIN | – | K J ASMUSSEN | –/–/–/– |
-| 8 | KOKOMOTION | – | D EGAN | 330/–/–/– |
 
 ### 7. CLAIMING 1670
 
@@ -110,17 +110,17 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | VENEZUELAN HOPE | – | J CASTELLANO | –/–/–/– |
-| 2 | LAS OLAS | – | C CEDENO | –/–/–/– |
+| 11 | NEVER SAY NEVER | 1,9 | P PENA | –/–/–/– |
+| 8 | BLUFF | 2,3 | P LOPEZ | –/–/–/– |
+| 2 | LAS OLAS | 8,8 | C CEDENO | –/–/–/– |
+| 1 | VENEZUELAN HOPE | 19 | J CASTELLANO | –/–/–/– |
+| 5 | WILL OF A WARRIOR | 38 | Y TORRES | –/–/–/– |
 | 3 | BATTLE OF DOVER | – | M GUTIERREZ | –/–/–/– |
 | 4 | SARATOGA FLASH | – | J E MORELOS | –/–/–/– |
-| 5 | WILL OF A WARRIOR | – | Y TORRES | –/–/–/– |
 | 6 | ALWAYS TRUE | – | N JUAREZ | –/–/–/– |
 | 7 | WALTER ME LAD | – | D A HERRERA | –/–/–/– |
-| 8 | BLUFF | – | P LOPEZ | –/–/–/– |
 | 9 | HONESTO | – | R HUGHES | –/–/–/– |
 | 10 | JAVA BUZZ | – | L SAEZ | –/–/–/– |
-| 11 | NEVER SAY NEVER | – | P PENA | –/–/–/– |
 
 ### 8. LAUDERDALE S. (GRADE III)
 
@@ -128,12 +128,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 2 | PAPA GOLF | 1,8 | L REYES | –/–/–/– |
+| 5 | LAYABOUT | 3,9 | D EGAN | 330/–/–/– |
+| 4 | COVERT LAW | 5,8 | D A HERRERA | –/–/–/– |
+| 6 | INTELLECT | 5,8 | J CASTELLANO | –/–/–/– |
 | 1 | CUGINO | – | L SAEZ | –/–/–/– |
-| 2 | PAPA GOLF | – | L REYES | –/–/–/– |
 | 3 | ROYAL CAUSEWAY | – | M GUTIERREZ | –/–/–/– |
-| 4 | COVERT LAW | – | D A HERRERA | –/–/–/– |
-| 5 | LAYABOUT | – | D EGAN | 330/–/–/– |
-| 6 | INTELLECT | – | J CASTELLANO | –/–/–/– |
 | 7 | GRAN ORIENTE | – | P LOPEZ | –/–/–/– |
 | 8 | DIVIN PROPOS | – | M J HUSBANDS | –/–/–/– |
 
@@ -143,12 +143,12 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 4 | POSTER | 1,4 | D A HERRERA | –/–/–/50 |
+| 2 | JOHNY'S RENDEZVOUS | 3,9 | J A TORRES | –/–/–/– |
+| 6 | BARTHOLDY | 8,5 | L SAEZ | –/–/–/– |
+| 5 | EMERGING MARKET | 17 | J CASTELLANO | –/–/–/– |
 | 1 | FULL SCREEN | – | M J HUSBANDS | –/–/–/– |
-| 2 | JOHNY'S RENDEZVOUS | – | J A TORRES | –/–/–/– |
 | 3 | FORGED STEEL | – | E GONZALEZ | –/–/–/– |
-| 4 | POSTER | – | D A HERRERA | –/–/–/50 |
-| 5 | EMERGING MARKET | – | J CASTELLANO | –/–/–/– |
-| 6 | BARTHOLDY | – | L SAEZ | –/–/–/– |
 
 ### 10. SUWANNEE RIVER S.
 
@@ -156,11 +156,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | LUSH LIPS | – | L SAEZ | –/–/–/– |
-| 2 | SISTER TROIENNE | – | M GUTIERREZ | –/–/–/– |
+| 2 | SISTER TROIENNE | 1,4 | M GUTIERREZ | –/–/–/– |
+| 1 | LUSH LIPS | 3,2 | L SAEZ | –/–/–/– |
+| 5 | LITTLE JAMIE | 6,4 | M J HUSBANDS | –/–/–/– |
 | 3 | ASHIMA | – | J A TORRES | –/–/–/– |
 | 4 | LUPA | – | P MORAN | –/–/–/– |
-| 5 | LITTLE JAMIE | – | M J HUSBANDS | –/–/–/– |
 | 6 | CANDY QUEST | – | D A HERRERA | –/–/–/– |
 | 7 | LAIGINA | – | K J ASMUSSEN | –/–/–/– |
 | 8 | DESTINO D'ORO | – | J CASTELLANO | –/–/–/– |
@@ -175,13 +175,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 5 | JUST A GIRL | 1,9 | L SAEZ | –/–/–/– |
+| 2 | COUNTESS KITTY | 2,3 | J CASTELLANO | –/–/–/– |
+| 8 | DELIGHTFUL DARLING | 4,9 | D A HERRERA | –/–/–/– |
 | 1 | TROPICAL WATERS | – | L REYES | –/–/–/– |
-| 2 | COUNTESS KITTY | – | J CASTELLANO | –/–/–/– |
 | 3 | SEI MIA | – | C MARAGH | –/–/–/– |
 | 4 | CHUCKS AUBURN GIRL | – | M A VASQUEZ | –/–/–/– |
-| 5 | JUST A GIRL | – | L SAEZ | –/–/–/– |
 | 6 | ALWAYS PRAISING | – | C MARTINEZ | –/–/–/– |
 | 7 | VIVA MISS VIVI | – | P LOPEZ | –/–/–/– |
-| 8 | DELIGHTFUL DARLING | – | D A HERRERA | –/–/–/– |
 | 9 | DYNAMIC CHARGE | – | J E FELIX | –/–/–/– |
 | 10 | SUGAR LADY | – | J A TORRES | –/–/–/– |
