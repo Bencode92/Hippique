@@ -2,7 +2,9 @@
 
 8 courses.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+**Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
+La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
+Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classements ci-dessus.
 
 ---
 
@@ -55,20 +57,20 @@
 
 ### 4. PRIX DU CABINET DES DESSINS
 
-*13h40 · plat · 1900 m · 10 partants · cotes de l'extraction*
+*13h40 · plat · 1900 m · 10 partants · cotes à T−16:58*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 1 | MY LITTLE DARLING | – | J.MOISAN | 66/332/662/585 |
-| 2 | CRAKOTTE | – | G.BON | 39/879/833/2440 |
-| 3 | THE FIRST TIME | – | L.BOISSEAU | 37/353/279/– |
-| 4 | MADE BY VICTOR | – | P.BAZIRE | 57/23/232/– |
-| 5 | RED WAY | – | J.MOUTARD | 42/82/422/21 |
-| 6 | IXIA JODE | – | C.BELMONT | 146/128/441/388 |
-| 7 | TELA MARINERA | – | E.CORALLO | 59/390/3795/3012 |
-| 8 | MURZIM | – | S.PASQUIER | 20/25/26/612 |
-| 9 | GOLDI | – | P.CHEYER | 101/892/577/5459 |
-| 10 | AVALIGHT | – | J.CLAUDIC | 40/565/1082/– |
+| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|:--|--:|
+| 8 | MURZIM | 2,8 | 3,28 | -14,8 % | S.PASQUIER | 20/25/26/612 |
+| 6 | IXIA JODE | 4,9 | 5,93 | -17,4 % | C.BELMONT | 146/128/441/388 |
+| 5 | RED WAY | 6,7 | 7,96 | -15,9 % | J.MOUTARD | 42/82/422/21 |
+| 4 | MADE BY VICTOR | 10 | 13,62 | -26,6 % | P.BAZIRE | 57/23/232/– |
+| 10 | AVALIGHT | 11 | 15,25 | -27,9 % | J.CLAUDIC | 40/565/1082/– |
+| 7 | TELA MARINERA | 14 | 18,91 | -26,0 % | E.CORALLO | 59/390/3795/3012 |
+| 2 | CRAKOTTE | 16 | 22,11 | -27,6 % | G.BON | 39/879/833/2440 |
+| 3 | THE FIRST TIME | 18 | 25,37 | -29,1 % | L.BOISSEAU | 37/353/279/– |
+| 1 | MY LITTLE DARLING | 22 | 32,02 | -31,3 % | J.MOISAN | 66/332/662/585 |
+| 9 | GOLDI | 35 | 54,25 | -35,5 % | P.CHEYER | 101/892/577/5459 |
 
 ### 5. PRIX DU CHATEAU DE HIMEJI
 
