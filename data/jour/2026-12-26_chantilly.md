@@ -134,21 +134,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX D'EPSOM
 
-*16h07 · plat · 1900 m · 14 partants · cotes à T−29:16*
+*16h07 · plat · 1900 m · 14 partants · cotes à T−24:36*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | BURATTINA | 4,3 | 4,2 | 4,73 | -9,2 % | X.BERGERON | 71/129/3269/1061 |
-| 13 | COMTE NOIR | 7,7 | 7,4 | 8,20 | -6,1 % | S.PASQUIER | 20/213/190/191 |
-| 8 | CRACKNELL | 8,2 | 8,9 | 8,45 | -2,9 % | T.BACHELOT | 16/387/702/4421 |
-| 12 | LOVE THE STARS | 9,5 | 8,8 | 10,89 | -12,7 % | L.GALLO | 47/126/1448/239 |
-| 7 | DOUBLE EFFECT | 11 | 11 | 13,27 | -17,1 % | J.MOUTARD | 42/97/58/1027 |
-| 5 | MARKSWOMAN | 12 | 12 | 12,57 | -4,5 % | A.DUQUESNOY | 122/126/284/239 |
-| 4 | NEYSHAPUR | 14 | 15 | 18,37 | -23,8 % | J.MOISAN | 66/332/22/585 |
-| 1 | EAGLEHAWK | 15 | 18 | 20,82 | -28,0 % | A.CRASTUS | 15/15/557/1618 |
-| 2 | ZOLIA | 20 | 22 | 24,74 | -19,2 % | F.LEFEBVRE | 46/382/4/742 |
-| 9 | HARRISON POINT | 20 | 20 | 28,43 | -29,6 % | C.BELMONT | 146/258/75/1098 |
-| 14 | HAPPY HUNTER | 22 | 21 | 27,73 | -20,7 % | A.BARON | 38/219/327/2146 |
-| 6 | MASSA CHOP | 24 | 22 | 31,96 | -24,9 % | E.HARDOUIN | 30/220/6/347 |
-| 10 | BOLZANO | 25 | 23 | 26,68 | -6,3 % | R.MANGIONE | 86/215/3229/3523 |
-| 11 | MONEY MONEY | 35 | 44 | 42,74 | -18,1 % | S.TISON | 108/542/98/1885 |
+| 3 | BURATTINA | 4 | 4,2 | 4,40 | -9,1 % | X.BERGERON | 71/129/3269/1061 |
+| 13 | COMTE NOIR | 6,6 | 7,4 | 6,91 | -4,5 % | S.PASQUIER | 20/213/190/191 |
+| 8 | CRACKNELL | 8,5 | 8,9 | 8,85 | -4,0 % | T.BACHELOT | 16/387/702/4421 |
+| 12 | LOVE THE STARS | 11 | 8,8 | 12,99 | -15,3 % | L.GALLO | 47/126/1448/239 |
+| 5 | MARKSWOMAN | 12 | 12 | 12,63 | -5,0 % | A.DUQUESNOY | 122/126/284/239 |
+| 7 | DOUBLE EFFECT | 12 | 11 | 14,13 | -15,1 % | J.MOUTARD | 42/97/58/1027 |
+| 4 | NEYSHAPUR | 13 | 15 | 16,93 | -23,2 % | J.MOISAN | 66/332/22/585 |
+| 1 | EAGLEHAWK | 15 | 18 | 20,94 | -28,4 % | A.CRASTUS | 15/15/557/1618 |
+| 9 | HARRISON POINT | 19 | 20 | 26,93 | -29,4 % | C.BELMONT | 146/258/75/1098 |
+| 14 | HAPPY HUNTER | 20 | 21 | 24,98 | -19,9 % | A.BARON | 38/219/327/2146 |
+| 2 | ZOLIA | 22 | 22 | 27,76 | -20,7 % | F.LEFEBVRE | 46/382/4/742 |
+| 6 | MASSA CHOP | 28 | 22 | 36,54 | -23,4 % | E.HARDOUIN | 30/220/6/347 |
+| 10 | BOLZANO | 29 | 23 | 31,71 | -8,5 % | R.MANGIONE | 86/215/3229/3523 |
+| 11 | MONEY MONEY | 41 | 44 | 51,17 | -19,9 % | S.TISON | 108/542/98/1885 |
