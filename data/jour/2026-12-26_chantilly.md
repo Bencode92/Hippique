@@ -57,20 +57,20 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DU CABINET DES DESSINS
 
-*13h40 · plat · 1900 m · 10 partants · cotes à T−4:18*
+*13h40 · plat · 1900 m · 10 partants · cotes à T−1:39*
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 8 | MURZIM | 3 | 3,50 | -14,2 % | S.PASQUIER | 20/25/26/612 |
-| 4 | MADE BY VICTOR | 5,5 | 6,72 | -18,1 % | P.BAZIRE | 57/23/232/– |
-| 5 | RED WAY | 6,4 | 7,50 | -14,7 % | J.MOUTARD | 42/82/422/21 |
-| 6 | IXIA JODE | 7,1 | 9,03 | -21,4 % | C.BELMONT | 146/128/441/388 |
-| 10 | AVALIGHT | 12 | 16,78 | -28,5 % | J.CLAUDIC | 40/565/1082/– |
-| 7 | TELA MARINERA | 14 | 18,77 | -25,4 % | E.CORALLO | 59/390/3795/3012 |
-| 3 | THE FIRST TIME | 16 | 21,96 | -27,1 % | L.BOISSEAU | 37/353/279/– |
-| 2 | CRAKOTTE | 19 | 26,83 | -29,2 % | G.BON | 39/879/833/2440 |
-| 1 | MY LITTLE DARLING | 22 | 31,80 | -30,8 % | J.MOISAN | 66/332/662/585 |
-| 9 | GOLDI | 33 | 50,45 | -34,6 % | P.CHEYER | 101/892/577/5459 |
+| 8 | MURZIM | 3,6 | 4,22 | -14,8 % | S.PASQUIER | 20/25/26/612 |
+| 4 | MADE BY VICTOR | 4,8 | 5,75 | -16,5 % | P.BAZIRE | 57/23/232/– |
+| 5 | RED WAY | 5,9 | 6,83 | -13,6 % | J.MOUTARD | 42/82/422/21 |
+| 6 | IXIA JODE | 6,4 | 7,99 | -19,9 % | C.BELMONT | 146/128/441/388 |
+| 10 | AVALIGHT | 10 | 13,52 | -26,0 % | J.CLAUDIC | 40/565/1082/– |
+| 3 | THE FIRST TIME | 15 | 20,35 | -26,3 % | L.BOISSEAU | 37/353/279/– |
+| 7 | TELA MARINERA | 15 | 20,35 | -26,3 % | E.CORALLO | 59/390/3795/3012 |
+| 1 | MY LITTLE DARLING | 22 | 31,78 | -30,8 % | J.MOISAN | 66/332/662/585 |
+| 2 | CRAKOTTE | 24 | 35,12 | -31,7 % | G.BON | 39/879/833/2440 |
+| 9 | GOLDI | 40 | 62,48 | -36,0 % | P.CHEYER | 101/892/577/5459 |
 
 ### 5. PRIX DU CHATEAU DE HIMEJI
 
