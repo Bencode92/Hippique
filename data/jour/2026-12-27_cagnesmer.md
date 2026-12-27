@@ -1,6 +1,6 @@
 # CAGNES/MER — 27/12/2026
 
-8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -108,24 +108,24 @@
 
 ### 6. PRIX LUGOLIN
 
-*19h02 · attelé · 2925 m · 14 partants · cotes de l'extraction*
+*19h02 · attelé · 2925 m · 14 partants · cotes à T−21:49*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 4 | LITCHI CASTELETS | 2,7 | TH. BRIAND |
-| 11 | LARA CROFT | 6,6 | T. LE BELLER |
-| 7 | MIDNIGHT EXPRESS | 7,6 | N. ENSCH |
-| 12 | LUTIN VENESI | 9,2 | D. BEKAERT |
-| 1 | LA REINE MARGOT | 17 | R. MOURICE |
-| 14 | JOOST D'OLERON | 17 | M. GRASSET |
-| 5 | LAKARA | 18 | J.CH. FERON |
-| 10 | LUTECIA ELLIS | 18 | R. BOUVIER |
-| 8 | KOOL CRISTAL | 21 | Y.A. BRIAND |
-| 13 | KALENCIO FLAC | 26 | CH. MARTENS |
-| 6 | JOLIE MOME CHIC | 28 | E. BRIAND |
-| 2 | LOOK D'HERMES | 54 | S. STEFANO |
-| 9 | LORKY RED | 77 | L. GOETZ |
-| 3 | KISS WOOD | 132 | D. CINIER |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 4 | LITCHI CASTELETS | 2,8 | 2,7 | TH. BRIAND |
+| 10 | LUTECIA ELLIS | 6,9 | 18 | R. BOUVIER |
+| 11 | LARA CROFT | 7,8 | 6,6 | T. LE BELLER |
+| 7 | MIDNIGHT EXPRESS | 8,6 | 7,6 | N. ENSCH |
+| 12 | LUTIN VENESI | 9,2 | 9,2 | D. BEKAERT |
+| 8 | KOOL CRISTAL | 13 | 21 | Y.A. BRIAND |
+| 14 | JOOST D'OLERON | 19 | 17 | M. GRASSET |
+| 13 | KALENCIO FLAC | 23 | 26 | CH. MARTENS |
+| 1 | LA REINE MARGOT | 31 | 17 | R. MOURICE |
+| 5 | LAKARA | 31 | 18 | J.CH. FERON |
+| 6 | JOLIE MOME CHIC | 44 | 28 | E. BRIAND |
+| 9 | LORKY RED | 73 | 77 | L. GOETZ |
+| 3 | KISS WOOD | 91 | 132 | D. CINIER |
+| 2 | LOOK D'HERMES | 103 | 54 | S. STEFANO |
 
 ### 7. PRIX DE LA LAPONIE
 
