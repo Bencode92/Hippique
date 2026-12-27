@@ -4,17 +4,17 @@
   "reunion": 4,
   "heure_depart": 1798396440000,
   "distance": 2925,
-  "scraped_at": "2026-12-27T19:32:50.464221+01:00",
-  "minutes_avant_depart": 1,
+  "scraped_at": "2026-12-27T19:35:30.623145+01:00",
+  "minutes_avant_depart": -2,
   "participants": [
     {
       "numPmu": 1,
       "nom": "LESLIE JUTH",
-      "cote_live": 4.8,
+      "cote_live": 5.0,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396360000
+      "timestamp_cote": 1798396460000
     },
     {
       "numPmu": 2,
@@ -23,70 +23,70 @@
       "cote_reference": 53.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396360000
+      "timestamp_cote": 1798396460000
     },
     {
       "numPmu": 3,
       "nom": "LADY STRYCK",
-      "cote_live": 88.0,
+      "cote_live": 122.0,
       "cote_reference": 77.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396360000
+      "timestamp_cote": 1798396460000
     },
     {
       "numPmu": 4,
       "nom": "LUNE SMILE",
-      "cote_live": 128.0,
+      "cote_live": 183.0,
       "cote_reference": 140.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396360000
+      "timestamp_cote": 1798396460000
     },
     {
       "numPmu": 5,
       "nom": "LA BELLE MISS",
-      "cote_live": 17.0,
+      "cote_live": 21.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396360000
+      "timestamp_cote": 1798396460000
     },
     {
       "numPmu": 6,
       "nom": "LEGENDE DU BOULAY",
-      "cote_live": 7.7,
+      "cote_live": 10.0,
       "cote_reference": 9.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396360000
+      "timestamp_cote": 1798396460000
     },
     {
       "numPmu": 7,
       "nom": "LOVICTORY WILLIAMS",
-      "cote_live": 14.0,
+      "cote_live": 13.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396360000
+      "timestamp_cote": 1798396460000
     },
     {
       "numPmu": 8,
       "nom": "LESLEY ARCTIC",
-      "cote_live": 2.3,
+      "cote_live": 2.2,
       "cote_reference": 1.9,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798396360000
+      "timestamp_cote": 1798396460000
     },
     {
       "numPmu": 9,
       "nom": "LUXY BLUE",
-      "cote_live": 13.0,
+      "cote_live": 8.2,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396360000
+      "timestamp_cote": 1798396460000
     },
     {
       "numPmu": 10,
@@ -95,7 +95,7 @@
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396360000
+      "timestamp_cote": 1798396460000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -321,6 +321,70 @@
         "7": 14.0,
         "8": 2.3,
         "9": 13.0,
+        "10": 7.6
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T19:33:31.720677+01:00",
+      "minutes_avant_depart": 0.47294563333333334,
+      "cotes": {
+        "1": 4.7,
+        "2": 38.0,
+        "3": 94.0,
+        "4": 139.0,
+        "5": 16.0,
+        "6": 7.8,
+        "7": 15.0,
+        "8": 2.3,
+        "9": 13.0,
+        "10": 7.9
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T19:34:10.585286+01:00",
+      "minutes_avant_depart": -0.17284731666666667,
+      "cotes": {
+        "1": 4.7,
+        "2": 42.0,
+        "3": 101.0,
+        "4": 157.0,
+        "5": 18.0,
+        "6": 8.8,
+        "7": 17.0,
+        "8": 2.2,
+        "9": 12.0,
+        "10": 8.1
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T19:34:50.631246+01:00",
+      "minutes_avant_depart": -0.83951585,
+      "cotes": {
+        "1": 5.0,
+        "2": 48.0,
+        "3": 122.0,
+        "4": 183.0,
+        "5": 21.0,
+        "6": 10.0,
+        "7": 13.0,
+        "8": 2.2,
+        "9": 8.2,
+        "10": 7.6
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T19:35:30.623145+01:00",
+      "minutes_avant_depart": -1.5061844333333334,
+      "cotes": {
+        "1": 5.0,
+        "2": 48.0,
+        "3": 122.0,
+        "4": 183.0,
+        "5": 21.0,
+        "6": 10.0,
+        "7": 13.0,
+        "8": 2.2,
+        "9": 8.2,
         "10": 7.6
       }
     }
