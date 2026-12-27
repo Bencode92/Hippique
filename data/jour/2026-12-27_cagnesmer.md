@@ -8,23 +8,23 @@
 
 ### 1. PRIX ELAINE RODNEY
 
-*16h09 · attelé · 2700 m · 13 partants · cotes à T−4:31*
+*16h09 · attelé · 2700 m · 13 partants · cotes à T−1:51*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
 | 13 | NACRE DE MOUTIERS | 3,2 | 3,7 | TH. BRIAND |
-| 6 | NOTTINGHAM ROYAL | 4,2 | 5,4 | L. GARCIA |
-| 8 | NECTAR DU BOCAGE | 8,4 | 10 | M. GRASSET |
+| 6 | NOTTINGHAM ROYAL | 4,1 | 5,4 | L. GARCIA |
+| 8 | NECTAR DU BOCAGE | 9,2 | 10 | M. GRASSET |
 | 1 | NIGHT FASHION | 11 | 10 | F. TUGEND |
+| 4 | NOBLESSE MIKA | 11 | 15 | ADRIEN RAFFEGEAU |
 | 7 | NIMITZ D'HERIPRE | 12 | 10 | PIERRICK LE MOEL |
 | 9 | NIRVANA D'HERMES | 13 | 10 | S. STEFANO |
-| 4 | NOBLESSE MIKA | 15 | 15 | ADRIEN RAFFEGEAU |
-| 5 | NOUMEA D'AMOUR | 16 | 12 | S. LALOUM |
-| 11 | NEUVILLOISE | 25 | 20 | B. MARIE |
-| 10 | NORTHERN WAY | 40 | 26 | R. MOURICE |
-| 3 | NEPTUNE DES ARRIS | 49 | 28 | N. CORMY |
-| 2 | NORIA DE BERTRANGE | 65 | 52 | LAURENT GOUT |
-| 12 | NORGAFLORE | 134 | 153 | P. BUHIGNE |
+| 5 | NOUMEA D'AMOUR | 17 | 12 | S. LALOUM |
+| 11 | NEUVILLOISE | 27 | 20 | B. MARIE |
+| 10 | NORTHERN WAY | 49 | 26 | R. MOURICE |
+| 3 | NEPTUNE DES ARRIS | 58 | 28 | N. CORMY |
+| 2 | NORIA DE BERTRANGE | 95 | 52 | LAURENT GOUT |
+| 12 | NORGAFLORE | 131 | 153 | P. BUHIGNE |
 
 ### 2. PRIX SEDDOUK SUPER
 

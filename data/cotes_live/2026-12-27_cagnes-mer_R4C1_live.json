@@ -4,8 +4,8 @@
   "reunion": 4,
   "heure_depart": 1798384140000,
   "distance": 2700,
-  "scraped_at": "2026-12-27T16:04:28.999208+01:00",
-  "minutes_avant_depart": 5,
+  "scraped_at": "2026-12-27T16:07:08.996266+01:00",
+  "minutes_avant_depart": 2,
   "participants": [
     {
       "numPmu": 1,
@@ -14,52 +14,52 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798383842000
+      "timestamp_cote": 1798384014000
     },
     {
       "numPmu": 2,
       "nom": "NORIA DE BERTRANGE",
-      "cote_live": 65.0,
+      "cote_live": 95.0,
       "cote_reference": 34.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798383842000
+      "timestamp_cote": 1798384014000
     },
     {
       "numPmu": 3,
       "nom": "NEPTUNE DES ARRIS",
-      "cote_live": 49.0,
+      "cote_live": 58.0,
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798383842000
+      "timestamp_cote": 1798384014000
     },
     {
       "numPmu": 4,
       "nom": "NOBLESSE MIKA",
-      "cote_live": 15.0,
+      "cote_live": 11.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798383842000
+      "timestamp_cote": 1798384014000
     },
     {
       "numPmu": 5,
       "nom": "NOUMEA D'AMOUR",
-      "cote_live": 16.0,
+      "cote_live": 17.0,
       "cote_reference": 9.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798383842000
+      "timestamp_cote": 1798384014000
     },
     {
       "numPmu": 6,
       "nom": "NOTTINGHAM ROYAL",
-      "cote_live": 4.2,
+      "cote_live": 4.1,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798383842000
+      "timestamp_cote": 1798384014000
     },
     {
       "numPmu": 7,
@@ -68,16 +68,16 @@
       "cote_reference": 6.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798383842000
+      "timestamp_cote": 1798384014000
     },
     {
       "numPmu": 8,
       "nom": "NECTAR DU BOCAGE",
-      "cote_live": 8.4,
+      "cote_live": 9.2,
       "cote_reference": 8.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798383842000
+      "timestamp_cote": 1798384014000
     },
     {
       "numPmu": 9,
@@ -86,34 +86,34 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798383842000
+      "timestamp_cote": 1798384014000
     },
     {
       "numPmu": 10,
       "nom": "NORTHERN WAY",
-      "cote_live": 40.0,
+      "cote_live": 49.0,
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798383842000
+      "timestamp_cote": 1798384014000
     },
     {
       "numPmu": 11,
       "nom": "NEUVILLOISE",
-      "cote_live": 25.0,
+      "cote_live": 27.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798383842000
+      "timestamp_cote": 1798384014000
     },
     {
       "numPmu": 12,
       "nom": "NORGAFLORE",
-      "cote_live": 134.0,
+      "cote_live": 131.0,
       "cote_reference": 186.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798383842000
+      "timestamp_cote": 1798384014000
     },
     {
       "numPmu": 13,
@@ -122,7 +122,7 @@
       "cote_reference": 4.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798383842000
+      "timestamp_cote": 1798384014000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -200,6 +200,82 @@
         "10": 40.0,
         "11": 25.0,
         "12": 134.0,
+        "13": 3.2
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T16:05:08.986942+01:00",
+      "minutes_avant_depart": 3.85103275,
+      "cotes": {
+        "1": 10.0,
+        "2": 71.0,
+        "3": 53.0,
+        "4": 14.0,
+        "5": 16.0,
+        "6": 4.2,
+        "7": 12.0,
+        "8": 8.3,
+        "9": 13.0,
+        "10": 41.0,
+        "11": 27.0,
+        "12": 144.0,
+        "13": 3.3
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T16:05:49.048481+01:00",
+      "minutes_avant_depart": 3.18436415,
+      "cotes": {
+        "1": 10.0,
+        "2": 78.0,
+        "3": 55.0,
+        "4": 13.0,
+        "5": 17.0,
+        "6": 4.1,
+        "7": 12.0,
+        "8": 8.5,
+        "9": 14.0,
+        "10": 44.0,
+        "11": 28.0,
+        "12": 136.0,
+        "13": 3.2
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T16:06:29.428693+01:00",
+      "minutes_avant_depart": 2.5102881333333333,
+      "cotes": {
+        "1": 10.0,
+        "2": 87.0,
+        "3": 54.0,
+        "4": 12.0,
+        "5": 16.0,
+        "6": 4.0,
+        "7": 12.0,
+        "8": 8.7,
+        "9": 15.0,
+        "10": 48.0,
+        "11": 30.0,
+        "12": 145.0,
+        "13": 3.2
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T16:07:08.996266+01:00",
+      "minutes_avant_depart": 1.8510266666666666,
+      "cotes": {
+        "1": 11.0,
+        "2": 95.0,
+        "3": 58.0,
+        "4": 11.0,
+        "5": 17.0,
+        "6": 4.1,
+        "7": 12.0,
+        "8": 9.2,
+        "9": 13.0,
+        "10": 49.0,
+        "11": 27.0,
+        "12": 131.0,
         "13": 3.2
       }
     }
