@@ -129,20 +129,20 @@
 
 ### 7. PRIX DE LA LAPONIE
 
-*19h34 · attelé · 2925 m · 10 partants · cotes à T−12:29*
+*19h34 · attelé · 2925 m · 10 partants · cotes à T−8:29*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 8 | LESLEY ARCTIC | 2,5 | 2 | TH. BRIAND |
-| 6 | LEGENDE DU BOULAY | 4,8 | 9,3 | M. GRASSET |
-| 1 | LESLIE JUTH | 5,4 | 4,2 | CH. MARTENS |
-| 10 | LILLY DE GOUYE | 8,9 | 9 | D. DESBORDES |
-| 9 | LUXY BLUE | 12 | 23 | E. BRIAND |
-| 5 | LA BELLE MISS | 13 | 14 | N. ENSCH |
-| 7 | LOVICTORY WILLIAMS | 21 | 22 | G. TUGEND |
+| 8 | LESLEY ARCTIC | 2,9 | 2 | TH. BRIAND |
+| 1 | LESLIE JUTH | 5,1 | 4,2 | CH. MARTENS |
+| 6 | LEGENDE DU BOULAY | 5,1 | 9,3 | M. GRASSET |
+| 10 | LILLY DE GOUYE | 7,7 | 9 | D. DESBORDES |
+| 9 | LUXY BLUE | 11 | 23 | E. BRIAND |
+| 7 | LOVICTORY WILLIAMS | 12 | 22 | G. TUGEND |
+| 5 | LA BELLE MISS | 14 | 14 | N. ENSCH |
 | 3 | LADY STRYCK | 74 | 71 | V. ROYER |
-| 2 | LA FLEUR | 77 | 39 | L. GOETZ |
-| 4 | LUNE SMILE | 159 | 89 | J.J. BELLEVEAUX |
+| 2 | LA FLEUR | 80 | 39 | L. GOETZ |
+| 4 | LUNE SMILE | 105 | 89 | J.J. BELLEVEAUX |
 
 ### 8. PRIX VALMIKI
 

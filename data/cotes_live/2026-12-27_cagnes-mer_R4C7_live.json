@@ -4,26 +4,26 @@
   "reunion": 4,
   "heure_depart": 1798396440000,
   "distance": 2925,
-  "scraped_at": "2026-12-27T19:21:30.756665+01:00",
-  "minutes_avant_depart": 12,
+  "scraped_at": "2026-12-27T19:25:30.935313+01:00",
+  "minutes_avant_depart": 8,
   "participants": [
     {
       "numPmu": 1,
       "nom": "LESLIE JUTH",
-      "cote_live": 5.4,
+      "cote_live": 5.1,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798395682000
+      "timestamp_cote": 1798395924000
     },
     {
       "numPmu": 2,
       "nom": "LA FLEUR",
-      "cote_live": 77.0,
+      "cote_live": 80.0,
       "cote_reference": 53.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798395682000
+      "timestamp_cote": 1798395924000
     },
     {
       "numPmu": 3,
@@ -32,70 +32,70 @@
       "cote_reference": 77.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798395682000
+      "timestamp_cote": 1798395924000
     },
     {
       "numPmu": 4,
       "nom": "LUNE SMILE",
-      "cote_live": 159.0,
+      "cote_live": 105.0,
       "cote_reference": 140.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798395682000
+      "timestamp_cote": 1798395924000
     },
     {
       "numPmu": 5,
       "nom": "LA BELLE MISS",
-      "cote_live": 13.0,
+      "cote_live": 14.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798395682000
+      "timestamp_cote": 1798395924000
     },
     {
       "numPmu": 6,
       "nom": "LEGENDE DU BOULAY",
-      "cote_live": 4.8,
+      "cote_live": 5.1,
       "cote_reference": 9.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798395682000
+      "timestamp_cote": 1798395924000
     },
     {
       "numPmu": 7,
       "nom": "LOVICTORY WILLIAMS",
-      "cote_live": 21.0,
+      "cote_live": 12.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798395682000
+      "timestamp_cote": 1798395924000
     },
     {
       "numPmu": 8,
       "nom": "LESLEY ARCTIC",
-      "cote_live": 2.5,
+      "cote_live": 2.9,
       "cote_reference": 1.9,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798395682000
+      "timestamp_cote": 1798395924000
     },
     {
       "numPmu": 9,
       "nom": "LUXY BLUE",
-      "cote_live": 12.0,
+      "cote_live": 11.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798395682000
+      "timestamp_cote": 1798395924000
     },
     {
       "numPmu": 10,
       "nom": "LILLY DE GOUYE",
-      "cote_live": 8.9,
+      "cote_live": 7.7,
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798395682000
+      "timestamp_cote": 1798395924000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -178,6 +178,22 @@
         "8": 2.5,
         "9": 12.0,
         "10": 8.9
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T19:25:30.935313+01:00",
+      "minutes_avant_depart": 8.493842933333333,
+      "cotes": {
+        "1": 5.1,
+        "2": 80.0,
+        "3": 74.0,
+        "4": 105.0,
+        "5": 14.0,
+        "6": 5.1,
+        "7": 12.0,
+        "8": 2.9,
+        "9": 11.0,
+        "10": 7.7
       }
     }
   ]
