@@ -71,22 +71,22 @@
 
 ### 4. PRIX TIKI R
 
-*17h52 · attelé · 2150 m · 12 partants · cotes à T−29:31*
+*17h52 · attelé · 2150 m · 12 partants · cotes à T−24:51*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 4 | LEADER BOURBON | 2,9 | 3,8 | TH. BRIAND |
-| 5 | LASKO DES FORGES | 5,4 | 8,4 | D. BEKAERT |
-| 9 | LOTTERIO | 7,2 | 5,5 | M. BROUWER |
+| 4 | LEADER BOURBON | 3 | 3,8 | TH. BRIAND |
+| 5 | LASKO DES FORGES | 5,8 | 8,4 | D. BEKAERT |
+| 9 | LOTTERIO | 6,8 | 5,5 | M. BROUWER |
 | 8 | LYS GEMA | 9,3 | 7,4 | A. GENDROT |
 | 3 | LAWMAN | 13 | 16 | N. ENSCH |
-| 1 | LABEL TURGOT | 15 | 11 | M. GRASSET |
-| 10 | LENNON | 15 | 13 | E. BRIAND |
-| 2 | LOTHBROCK | 16 | 8,8 | PIERRICK LE MOEL |
-| 7 | LOIC BARON | 23 | 21 | F. TUGEND |
+| 10 | LENNON | 14 | 13 | E. BRIAND |
+| 1 | LABEL TURGOT | 16 | 11 | M. GRASSET |
+| 2 | LOTHBROCK | 17 | 8,8 | PIERRICK LE MOEL |
+| 7 | LOIC BARON | 22 | 21 | F. TUGEND |
+| 6 | L'AVENIR | 31 | 273 | S. LALOUM |
 | 11 | LUTIN DE BOISNEY | 35 | 39 | B. MARIE |
-| 6 | L'AVENIR | 64 | 273 | S. LALOUM |
-| 12 | LEE ROCK BOND | 64 | 42 | T. LE BELLER |
+| 12 | LEE ROCK BOND | 69 | 42 | T. LE BELLER |
 
 ### 5. GRAND PRIX DE NOEL
 
