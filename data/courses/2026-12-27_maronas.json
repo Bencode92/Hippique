@@ -1,7 +1,7 @@
 {
   "hippodrome": "MARONAS",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-27T15:57:05.491742",
+  "date_extraction": "2026-12-27T17:46:56.731498",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/27122026/R5",
   "courses": [
     {
@@ -30,7 +30,9 @@
           "equipement(s)": "",
           "nb_courses": 9,
           "nb_victoires": 1,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 24.0,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -51,29 +53,7 @@
           "nb_courses": 26,
           "nb_victoires": 2,
           "nb_places": 10,
-          "cote": 2.7,
-          "cote_tendance": ""
-        },
-        {
-          "n°": "3",
-          "cheval": "PORCA MISERIA M.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: TEXAS FEVER et HAIL GLORY (HONOUR AND GLORY)",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261227/MXD/2/20261227-MXD-2-3.png",
-          "propriétaire": "ABRA DE ITAPE",
-          "entraineur": "PABLO GERMAN GONZALEZ",
-          "éleveurs": "",
-          "jockey": "PABLO RODRIGUEZ",
-          "poids": "58 kg",
-          "gains": "52149700",
-          "musique": "3p1p2p6p2p",
-          "valeur": "58.0",
-          "equipement(s)": "",
-          "nb_courses": 15,
-          "nb_victoires": 2,
-          "nb_places": 8,
-          "cote": 6.8,
+          "cote": 3.8,
           "cote_tendance": ""
         },
         {
@@ -95,7 +75,7 @@
           "nb_courses": 41,
           "nb_victoires": 2,
           "nb_places": 11,
-          "cote": 2.7,
+          "cote": 8.1,
           "cote_tendance": ""
         },
         {
@@ -117,7 +97,7 @@
           "nb_courses": 11,
           "nb_victoires": 1,
           "nb_places": 1,
-          "cote": 13.0,
+          "cote": 15.0,
           "cote_tendance": ""
         },
         {
@@ -139,7 +119,7 @@
           "nb_courses": 19,
           "nb_victoires": 2,
           "nb_places": 9,
-          "cote": 27.0,
+          "cote": 6.4,
           "cote_tendance": "",
           "cote_reference": 1.1
         },
@@ -161,7 +141,9 @@
           "equipement(s)": "",
           "nb_courses": 23,
           "nb_victoires": 1,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 24.0,
+          "cote_tendance": ""
         },
         {
           "n°": "8",
@@ -182,10 +164,12 @@
           "nb_courses": 23,
           "nb_victoires": 2,
           "nb_places": 10,
-          "cote": 6.8,
+          "cote": 2.2,
           "cote_tendance": ""
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -214,7 +198,9 @@
           "equipement(s)": "",
           "nb_courses": 14,
           "nb_victoires": 2,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 9.2,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -255,7 +241,7 @@
           "nb_courses": 10,
           "nb_victoires": 1,
           "nb_places": 6,
-          "cote": 7.0,
+          "cote": 9.2,
           "cote_tendance": ""
         },
         {
@@ -277,28 +263,8 @@
           "nb_courses": 21,
           "nb_victoires": 2,
           "nb_places": 11,
-          "cote": 2.3,
+          "cote": 4.6,
           "cote_tendance": ""
-        },
-        {
-          "n°": "5",
-          "cheval": "DESORIENTADA F.PU. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: DESCOCADO et SUB HEART (SUBORDINATION)",
-          "corde": "(Corde:05)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261227/MXD/3/20261227-MXD-3-5.png",
-          "propriétaire": "LA PAVITA",
-          "entraineur": "CLAUDIA TORRES",
-          "éleveurs": "",
-          "jockey": "LUCCA NAHUEL ORTIZ",
-          "poids": "53 kg",
-          "gains": "40625400",
-          "musique": "0p3p4p9p6p",
-          "valeur": "53.0",
-          "equipement(s)": "",
-          "nb_courses": 18,
-          "nb_victoires": 1,
-          "nb_places": 7
         },
         {
           "n°": "6",
@@ -318,7 +284,9 @@
           "equipement(s)": "",
           "nb_courses": 20,
           "nb_victoires": 1,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 4.6,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -338,7 +306,9 @@
           "equipement(s)": "",
           "nb_courses": 15,
           "nb_victoires": 2,
-          "nb_places": 5
+          "nb_places": 5,
+          "cote": 6.1,
+          "cote_tendance": ""
         },
         {
           "n°": "8",
@@ -399,11 +369,13 @@
           "nb_courses": 5,
           "nb_victoires": 2,
           "nb_places": 3,
-          "cote": 1.7,
+          "cote": 3.0,
           "cote_tendance": "",
           "cote_reference": 1.1
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -433,7 +405,7 @@
           "nb_courses": 10,
           "nb_victoires": 0,
           "nb_places": 7,
-          "cote": 3.5,
+          "cote": 6.1,
           "cote_tendance": "",
           "cote_reference": 1.7
         },
@@ -456,7 +428,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 3.5,
+          "cote": 12.0,
           "cote_tendance": ""
         },
         {
@@ -498,7 +470,7 @@
           "nb_courses": 8,
           "nb_victoires": 0,
           "nb_places": 5,
-          "cote": 3.5,
+          "cote": 4.1,
           "cote_tendance": ""
         },
         {
@@ -519,7 +491,9 @@
           "equipement(s)": "",
           "nb_courses": 19,
           "nb_victoires": 0,
-          "nb_places": 7
+          "nb_places": 7,
+          "cote": 3.0,
+          "cote_tendance": ""
         },
         {
           "n°": "6",
@@ -539,7 +513,9 @@
           "equipement(s)": "",
           "nb_courses": 19,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 12.0,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -579,7 +555,9 @@
           "equipement(s)": "",
           "nb_courses": 11,
           "nb_victoires": 1,
-          "nb_places": 4
+          "nb_places": 4,
+          "cote": 6.1,
+          "cote_tendance": ""
         },
         {
           "n°": "9",
@@ -620,11 +598,13 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 3.5,
+          "cote": 12.0,
           "cote_tendance": "",
           "cote_reference": 1.7
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -653,7 +633,9 @@
           "equipement(s)": "",
           "nb_courses": 1,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 11.0,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -672,26 +654,6 @@
           "valeur": "54.0",
           "equipement(s)": "",
           "nb_courses": 5,
-          "nb_victoires": 0,
-          "nb_places": 0
-        },
-        {
-          "n°": "3",
-          "cheval": "AWANTA F.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: AWESOME PATRIOT et QUITERIA",
-          "corde": "(Corde:03)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261227/MXD/5/20261227-MXD-5-3.png",
-          "propriétaire": "LOS PATRIOTAS",
-          "entraineur": "JOSE PABLO GARCIA",
-          "éleveurs": "",
-          "jockey": "CARLOS SEBASTIAN MENDEZ",
-          "poids": "56 kg",
-          "gains": "",
-          "musique": "0p",
-          "valeur": "56.0",
-          "equipement(s)": "",
-          "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 0
         },
@@ -733,7 +695,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 2.2,
+          "cote_tendance": ""
         },
         {
           "n°": "6",
@@ -753,7 +717,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 11.0,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -773,7 +739,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 11.0,
+          "cote_tendance": ""
         },
         {
           "n°": "8",
@@ -814,7 +782,7 @@
           "nb_courses": 6,
           "nb_victoires": 1,
           "nb_places": 3,
-          "cote": 1.7,
+          "cote": 3.8,
           "cote_tendance": ""
         },
         {
@@ -836,7 +804,7 @@
           "nb_courses": 2,
           "nb_victoires": 1,
           "nb_places": 1,
-          "cote": 1.7,
+          "cote": 5.7,
           "cote_tendance": "",
           "cote_reference": 1.1
         },
@@ -859,28 +827,10 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0
-        },
-        {
-          "n°": "12",
-          "cheval": "U BLONDY F.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: T. H. APPROVAL et JACARE BLOND (PEINTRE CELEBRE)",
-          "corde": "(Corde:12)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261227/MXD/5/20261227-MXD-5-12.png",
-          "propriétaire": "HARAS PHILLIPSON",
-          "entraineur": "RAIMUNDO SOARES",
-          "éleveurs": "",
-          "jockey": "EVAIR PEREIRA",
-          "poids": "56 kg",
-          "gains": "",
-          "musique": "",
-          "valeur": "56.0",
-          "equipement(s)": "",
-          "nb_courses": 0,
-          "nb_victoires": 0,
-          "nb_places": 0
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -909,7 +859,9 @@
           "equipement(s)": "",
           "nb_courses": 21,
           "nb_victoires": 4,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 3.3,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -930,7 +882,7 @@
           "nb_courses": 28,
           "nb_victoires": 4,
           "nb_places": 18,
-          "cote": 2.0,
+          "cote": 4.5,
           "cote_tendance": "",
           "cote_reference": 1.8
         },
@@ -953,7 +905,7 @@
           "nb_courses": 33,
           "nb_victoires": 6,
           "nb_places": 8,
-          "cote": 3.3,
+          "cote": 3.7,
           "cote_tendance": "",
           "cote_reference": 4.4
         },
@@ -976,7 +928,7 @@
           "nb_courses": 31,
           "nb_victoires": 4,
           "nb_places": 20,
-          "cote": 8.4,
+          "cote": 18.0,
           "cote_tendance": "",
           "cote_reference": 6.6
         },
@@ -999,7 +951,7 @@
           "nb_courses": 40,
           "nb_victoires": 5,
           "nb_places": 18,
-          "cote": 6.7,
+          "cote": 4.9,
           "cote_tendance": "",
           "cote_reference": 8.9
         },
@@ -1022,31 +974,13 @@
           "nb_courses": 22,
           "nb_victoires": 4,
           "nb_places": 9,
-          "cote": 11.0,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 8.9
-        },
-        {
-          "n°": "7",
-          "cheval": "NESCAU BALL M.PU. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: PUT IT BACK et VIP STAR (WILD EVENT)",
-          "corde": "(Corde:07)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261227/MXD/6/20261227-MXD-6-7.png",
-          "propriétaire": "LOS BANDIDOS",
-          "entraineur": "JUAN FRANCISCO TARRAGONA",
-          "éleveurs": "",
-          "jockey": "WALDEMAR MACIEL BOCCIA",
-          "poids": "57 kg",
-          "gains": "82396200",
-          "musique": "7p1p0p2p7p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 16,
-          "nb_victoires": 4,
-          "nb_places": 7
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1076,9 +1010,9 @@
           "nb_courses": 12,
           "nb_victoires": 1,
           "nb_places": 7,
-          "cote": 3.9,
+          "cote": 2.2,
           "cote_tendance": "",
-          "cote_reference": 2.5
+          "cote_reference": 2.1
         },
         {
           "n°": "2",
@@ -1099,9 +1033,9 @@
           "nb_courses": 16,
           "nb_victoires": 0,
           "nb_places": 5,
-          "cote": 8.5,
+          "cote": 15.0,
           "cote_tendance": "",
-          "cote_reference": 2.9
+          "cote_reference": 2.5
         },
         {
           "n°": "3",
@@ -1122,7 +1056,7 @@
           "nb_courses": 23,
           "nb_victoires": 0,
           "nb_places": 20,
-          "cote": 5.8,
+          "cote": 7.8,
           "cote_tendance": ""
         },
         {
@@ -1144,7 +1078,7 @@
           "nb_courses": 11,
           "nb_victoires": 1,
           "nb_places": 3,
-          "cote": 5.8,
+          "cote": 7.8,
           "cote_tendance": ""
         },
         {
@@ -1166,9 +1100,9 @@
           "nb_courses": 20,
           "nb_victoires": 1,
           "nb_places": 13,
-          "cote": 6.9,
+          "cote": 4.8,
           "cote_tendance": "",
-          "cote_reference": 12.0
+          "cote_reference": 10.0
         },
         {
           "n°": "6",
@@ -1189,32 +1123,9 @@
           "nb_courses": 26,
           "nb_victoires": 1,
           "nb_places": 13,
-          "cote": 4.4,
+          "cote": 7.8,
           "cote_tendance": "",
-          "cote_reference": 6.3
-        },
-        {
-          "n°": "7",
-          "cheval": "DON NILO M.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: TEXAS FEVER et CATY DANGER (SOAPY DANGER)",
-          "corde": "(Corde:07)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261227/MXD/7/20261227-MXD-7-7.png",
-          "propriétaire": "EL AMAMINGO",
-          "entraineur": "JOSE MARIO MORALES",
-          "éleveurs": "",
-          "jockey": "NICOLAS ALARCON",
-          "poids": "54 kg",
-          "gains": "4861300",
-          "musique": "8p7p5p4p",
-          "valeur": "54.0",
-          "equipement(s)": "",
-          "nb_courses": 4,
-          "nb_victoires": 0,
-          "nb_places": 2,
-          "cote": 18.0,
-          "cote_tendance": "",
-          "cote_reference": 6.3
+          "cote_reference": 5.4
         },
         {
           "n°": "8",
@@ -1254,9 +1165,13 @@
           "equipement(s)": "",
           "nb_courses": 16,
           "nb_victoires": 0,
-          "nb_places": 9
+          "nb_places": 9,
+          "cote": 32.0,
+          "cote_tendance": ""
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1285,7 +1200,9 @@
           "equipement(s)": "",
           "nb_courses": 26,
           "nb_victoires": 6,
-          "nb_places": 14
+          "nb_places": 14,
+          "cote": 16.0,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -1306,9 +1223,9 @@
           "nb_courses": 15,
           "nb_victoires": 4,
           "nb_places": 7,
-          "cote": 7.6,
+          "cote": 7.8,
           "cote_tendance": "",
-          "cote_reference": 2.9
+          "cote_reference": 1.9
         },
         {
           "n°": "4",
@@ -1331,29 +1248,6 @@
           "nb_places": 8
         },
         {
-          "n°": "5",
-          "cheval": "OLYMPIC OWNER M.PU. 5 a.",
-          "cheval_url": "",
-          "père_mère": "Par: VERRAZANO et SWEET LEMONADE (LEMON DROP KID)",
-          "corde": "(Corde:05)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261227/MXD/8/20261227-MXD-8-5.png",
-          "propriétaire": "MI VIEJO ARO",
-          "entraineur": "PABLO RICARDO DUARTE",
-          "éleveurs": "",
-          "jockey": "JAVIER EMANUEL PEREZ",
-          "poids": "55 kg",
-          "gains": "64171400",
-          "musique": "1p2p6p9p6p",
-          "valeur": "55.0",
-          "equipement(s)": "",
-          "nb_courses": 15,
-          "nb_victoires": 3,
-          "nb_places": 6,
-          "cote": 3.5,
-          "cote_tendance": "",
-          "cote_reference": 2.5
-        },
-        {
           "n°": "6",
           "cheval": "RAGNAROK M.PU. 5 a.",
           "cheval_url": "",
@@ -1372,9 +1266,9 @@
           "nb_courses": 19,
           "nb_victoires": 4,
           "nb_places": 11,
-          "cote": 4.5,
+          "cote": 2.9,
           "cote_tendance": "",
-          "cote_reference": 4.2
+          "cote_reference": 2.7
         },
         {
           "n°": "7",
@@ -1395,7 +1289,7 @@
           "nb_courses": 3,
           "nb_victoires": 2,
           "nb_places": 0,
-          "cote": 7.6,
+          "cote": 7.8,
           "cote_tendance": ""
         },
         {
@@ -1417,7 +1311,7 @@
           "nb_courses": 10,
           "nb_victoires": 2,
           "nb_places": 5,
-          "cote": 3.9,
+          "cote": 2.7,
           "cote_tendance": ""
         },
         {
@@ -1439,11 +1333,13 @@
           "nb_courses": 44,
           "nb_victoires": 5,
           "nb_places": 19,
-          "cote": 8.2,
+          "cote": 8.4,
           "cote_tendance": "",
-          "cote_reference": 6.3
+          "cote_reference": 4.1
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1493,7 +1389,7 @@
           "nb_courses": 14,
           "nb_victoires": 1,
           "nb_places": 6,
-          "cote": 2.9,
+          "cote": 4.5,
           "cote_tendance": "",
           "cote_reference": 1.2
         },
@@ -1556,7 +1452,7 @@
           "nb_courses": 19,
           "nb_victoires": 1,
           "nb_places": 8,
-          "cote": 12.0,
+          "cote": 2.1,
           "cote_tendance": "",
           "cote_reference": 5.5
         },
@@ -1599,7 +1495,7 @@
           "nb_courses": 16,
           "nb_victoires": 1,
           "nb_places": 8,
-          "cote": 6.3,
+          "cote": 9.8,
           "cote_tendance": ""
         },
         {
@@ -1621,7 +1517,7 @@
           "nb_courses": 10,
           "nb_victoires": 2,
           "nb_places": 4,
-          "cote": 3.1,
+          "cote": 4.9,
           "cote_tendance": ""
         },
         {
@@ -1663,7 +1559,7 @@
           "nb_courses": 23,
           "nb_victoires": 2,
           "nb_places": 16,
-          "cote": 4.2,
+          "cote": 6.5,
           "cote_tendance": "",
           "cote_reference": 5.5
         },
@@ -1708,6 +1604,8 @@
           "nb_places": 3
         }
       ],
+      "terrain": "Léger",
+      "penetrometre": "2,3",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1757,7 +1655,7 @@
           "nb_courses": 54,
           "nb_victoires": 2,
           "nb_places": 27,
-          "cote": 3.1,
+          "cote": 5.0,
           "cote_tendance": "",
           "cote_reference": 2.0
         },
@@ -1780,7 +1678,7 @@
           "nb_courses": 22,
           "nb_victoires": 3,
           "nb_places": 10,
-          "cote": 6.4,
+          "cote": 10.0,
           "cote_tendance": ""
         },
         {
@@ -1822,7 +1720,7 @@
           "nb_courses": 29,
           "nb_victoires": 1,
           "nb_places": 10,
-          "cote": 25.0,
+          "cote": 3.7,
           "cote_tendance": "",
           "cote_reference": 17.0
         },
@@ -1844,7 +1742,9 @@
           "equipement(s)": "",
           "nb_courses": 17,
           "nb_victoires": 2,
-          "nb_places": 10
+          "nb_places": 10,
+          "cote": 20.0,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -1885,7 +1785,7 @@
           "nb_courses": 19,
           "nb_victoires": 2,
           "nb_places": 14,
-          "cote": 3.2,
+          "cote": 2.9,
           "cote_tendance": "",
           "cote_reference": 8.5
         },
@@ -1928,11 +1828,13 @@
           "nb_courses": 65,
           "nb_victoires": 2,
           "nb_places": 25,
-          "cote": 3.2,
+          "cote": 5.2,
           "cote_tendance": "",
           "cote_reference": 2.1
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -1961,7 +1863,9 @@
           "equipement(s)": "",
           "nb_courses": 50,
           "nb_victoires": 3,
-          "nb_places": 20
+          "nb_places": 20,
+          "cote": 5.2,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -1982,7 +1886,7 @@
           "nb_courses": 24,
           "nb_victoires": 2,
           "nb_places": 13,
-          "cote": 3.1,
+          "cote": 12.0,
           "cote_tendance": "",
           "cote_reference": 2.3
         },
@@ -2005,7 +1909,7 @@
           "nb_courses": 10,
           "nb_victoires": 2,
           "nb_places": 3,
-          "cote": 3.3,
+          "cote": 13.0,
           "cote_tendance": "",
           "cote_reference": 2.4
         },
@@ -2048,7 +1952,7 @@
           "nb_courses": 50,
           "nb_victoires": 4,
           "nb_places": 17,
-          "cote": 4.5,
+          "cote": 3.4,
           "cote_tendance": "",
           "cote_reference": 9.9
         },
@@ -2071,7 +1975,7 @@
           "nb_courses": 28,
           "nb_victoires": 3,
           "nb_places": 15,
-          "cote": 6.7,
+          "cote": 13.0,
           "cote_tendance": "",
           "cote_reference": 4.9
         },
@@ -2134,7 +2038,7 @@
           "nb_courses": 28,
           "nb_victoires": 3,
           "nb_places": 10,
-          "cote": 6.7,
+          "cote": 26.0,
           "cote_tendance": ""
         },
         {
@@ -2175,9 +2079,13 @@
           "equipement(s)": "",
           "nb_courses": 49,
           "nb_victoires": 4,
-          "nb_places": 21
+          "nb_places": 21,
+          "cote": 2.6,
+          "cote_tendance": ""
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     }
   ]

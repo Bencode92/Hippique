@@ -109,65 +109,65 @@
 
 ### 6. PRIX DE MONTBRISON
 
-*16h25 · monté · 2700 m · 10 partants · cotes de l'extraction*
+*16h27 · monté · 2700 m · 10 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 9 | KERVELEAN | 2,1 | P.Y. VERVA |
-| 6 | KIKI AND CO | 4,3 | A. ABRIVARD |
-| 10 | KARNA DES BAULTS | 8,7 | M. MOTTIER |
-| 5 | ENAOZ | 11 | A. COLLETTE |
-| 4 | GASPARITO | 12 | E. RAFFIN |
-| 7 | KELVALSE CASTELETS | 24 | GUILLAUME MARTIN |
-| 2 | KAP ORNE | 25 | V. SAUSSAYE |
-| 3 | KASANGA | 40 | S.E. PASQUIER |
-| 1 | BIG LITTLE MAN | 45 | B. ROCHARD |
-| 8 | JIRI PACHA | 74 | TH. ROULLIER |
+| 9 | KERVELEAN | 2,5 | P.Y. VERVA |
+| 10 | KARNA DES BAULTS | 4,2 | M. MOTTIER |
+| 6 | KIKI AND CO | 6,7 | A. ABRIVARD |
+| 4 | GASPARITO | 7 | E. RAFFIN |
+| 5 | ENAOZ | 10 | A. COLLETTE |
+| 7 | KELVALSE CASTELETS | 26 | GUILLAUME MARTIN |
+| 3 | KASANGA | 34 | S.E. PASQUIER |
+| 1 | BIG LITTLE MAN | 51 | B. ROCHARD |
+| 2 | KAP ORNE | 55 | V. SAUSSAYE |
+| 8 | JIRI PACHA | 101 | TH. ROULLIER |
 
 ### 7. CRITERIUM CONTINENTAL-AMERIQUE RACES Q3
 
-*17h00 · attelé · 2100 m · 17 partants · cotes de l'extraction*
+*17h02 · attelé · 2100 m · 17 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
 | 7 | FRAGOLINO ROSSO | 2,9 | R. BAKKER |
-| 6 | MAITRE JACQUES | 3,9 | A. ABRIVARD |
-| 4 | MACK DE BLARY | 6,4 | THEO DUVALDESTIN |
-| 3 | MENTOR DE PLAY | 8,5 | F. BLANDIN |
-| 1 | GUGLIELMO JET | 19 | A. GOCCIADORO |
-| 5 | MAGIC NIGHT | 23 | B. ROCHARD |
-| 9 | MADRID HAUFOR | 24 | D. BONNE |
-| 15 | MAGIC MAN | 32 | E. RAFFIN |
-| 12 | BONSSE GARDE | 37 | F. NIVARD |
-| 14 | GOLDEN GIO | 49 | M. ABRIVARD |
-| 8 | WISE GUY | 63 | P.PH. PLOQUIN |
-| 2 | GABRIOZ | 120 | G. GELORMINI |
-| 16 | GAP KRONOS | 142 | A. COLLETTE |
-| 13 | GOLDEN BOY | 153 | A. GUZZINATI |
-| 17 | RECYCLE CASH | 168 | MATS DJUSE |
-| 11 | PERFECT CHEST | 187 | B. GOOP |
-| 18 | GINGER GIO | 240 | R. VECCHIONE |
+| 6 | MAITRE JACQUES | 4,5 | A. ABRIVARD |
+| 4 | MACK DE BLARY | 4,9 | THEO DUVALDESTIN |
+| 3 | MENTOR DE PLAY | 6,4 | F. BLANDIN |
+| 1 | GUGLIELMO JET | 16 | A. GOCCIADORO |
+| 5 | MAGIC NIGHT | 30 | B. ROCHARD |
+| 15 | MAGIC MAN | 40 | E. RAFFIN |
+| 9 | MADRID HAUFOR | 41 | D. BONNE |
+| 14 | GOLDEN GIO | 42 | M. ABRIVARD |
+| 8 | WISE GUY | 80 | P.PH. PLOQUIN |
+| 12 | BONSSE GARDE | 88 | F. NIVARD |
+| 11 | PERFECT CHEST | 124 | B. GOOP |
+| 2 | GABRIOZ | 148 | G. GELORMINI |
+| 17 | RECYCLE CASH | 208 | MATS DJUSE |
+| 16 | GAP KRONOS | 213 | A. COLLETTE |
+| 13 | GOLDEN BOY | 214 | A. GUZZINATI |
+| 18 | GINGER GIO | 423 | R. VECCHIONE |
 
 ### 8. PRIX DE LIMEIL
 
-*17h35 · attelé · 2700 m · 14 partants · cotes de l'extraction*
+*17h36 · attelé · 2700 m · 14 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 7 | LE REVE DE CAHOT | 2,4 | D. BONNE |
-| 13 | LARIMAR | 8,4 | E. DE JESUS |
-| 8 | LURISTAN | 13 | Y. LEBOURGEOIS |
-| 14 | LOOK DE GINAI | 13 | R. VILAULT |
-| 2 | LARGO DU PONT | 14 | P.Y. VERVA |
-| 4 | LAIOS DU GOUTIER | 15 | CH.J. BIGEON |
-| 6 | LUXOR DE VILLABON | 15 | M. MOTTIER |
-| 10 | LORD MIL | 18 | B. ROCHARD |
-| 9 | LYNX DU RUISSEAU | 21 | M. ABRIVARD |
-| 11 | LE CAP | 23 | A. COLLETTE |
-| 3 | LOUKY DE BAULON | 29 | N. BAZIRE |
-| 5 | LULU THICEMA | 30 | A. ABRIVARD |
-| 1 | LUCKY DU BOUFARD | 33 | G. GELORMINI |
-| 12 | LOTUS DE BEYLEV | 57 | J.CH. PITON |
+| 7 | LE REVE DE CAHOT | 3 | D. BONNE |
+| 13 | LARIMAR | 7,1 | E. DE JESUS |
+| 2 | LARGO DU PONT | 7,9 | P.Y. VERVA |
+| 14 | LOOK DE GINAI | 8,5 | R. VILAULT |
+| 8 | LURISTAN | 9,5 | Y. LEBOURGEOIS |
+| 4 | LAIOS DU GOUTIER | 11 | CH.J. BIGEON |
+| 9 | LYNX DU RUISSEAU | 18 | M. ABRIVARD |
+| 11 | LE CAP | 21 | A. COLLETTE |
+| 10 | LORD MIL | 22 | B. ROCHARD |
+| 5 | LULU THICEMA | 32 | A. ABRIVARD |
+| 12 | LOTUS DE BEYLEV | 55 | J.CH. PITON |
+| 6 | LUXOR DE VILLABON | 58 | M. MOTTIER |
+| 3 | LOUKY DE BAULON | 85 | N. BAZIRE |
+| 1 | LUCKY DU BOUFARD | 158 | G. GELORMINI |
 
 ### 9. PRIX DE GAMBAIS
 
@@ -176,12 +176,12 @@
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
 | 10 | MAMMA MIA DE LOU | 4,3 | A. ABRIVARD |
-| 8 | MISS DE BAILLE | 4,5 | M. MOTTIER |
-| 6 | MELODY LUDOISE | 5,6 | B. ROCHARD |
-| 4 | MA AM CHENU | 7,1 | E. RAFFIN |
-| 5 | MARIANNE | 10 | Mme CL. VERVA |
-| 9 | MYGIRL DES FORGES | 11 | GUILLAUME MARTIN |
-| 2 | MY BLACK CADENCE | 18 | F. DESMIGNEUX |
-| 1 | MAYA DES GENETS | 20 | Mme T. MATHIAS-MAISONNETTE |
-| 7 | MAYA GERBEHAYE | 20 | A. COLLETTE |
-| 3 | MUSE DE MONTCEAU | 27 | J.Y. RICART |
+| 4 | MA AM CHENU | 4,5 | E. RAFFIN |
+| 8 | MISS DE BAILLE | 4,7 | M. MOTTIER |
+| 6 | MELODY LUDOISE | 5,9 | B. ROCHARD |
+| 5 | MARIANNE | 11 | Mme CL. VERVA |
+| 9 | MYGIRL DES FORGES | 13 | GUILLAUME MARTIN |
+| 7 | MAYA GERBEHAYE | 22 | A. COLLETTE |
+| 2 | MY BLACK CADENCE | 26 | F. DESMIGNEUX |
+| 1 | MAYA DES GENETS | 33 | Mme T. MATHIAS-MAISONNETTE |
+| 3 | MUSE DE MONTCEAU | 33 | J.Y. RICART |
