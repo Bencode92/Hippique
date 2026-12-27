@@ -1,6 +1,6 @@
 # CAGNES/MER — 27/12/2026
 
-8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 7 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -146,20 +146,20 @@
 
 ### 8. PRIX VALMIKI
 
-*20h06 · attelé · 2925 m · 13 partants · cotes de l'extraction*
+*20h06 · attelé · 2925 m · 13 partants · cotes à T−29:49*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 9 | MIKADO CASTELETS | 3,2 | TH. BRIAND |
-| 4 | MILORD DARLING | 4,5 | D. BEKAERT |
-| 12 | MORETIME DU CAMPUS | 7 | CH. MARTENS |
-| 10 | MINK BOKO | 9,4 | M. BROUWER |
-| 14 | MISTRAL LOMIG | 9,8 | LAURENT GOUT |
-| 5 | MYSTERE DE L'AVRE | 15 | F. TUGEND |
-| 13 | MY DREAM DU GRAIS | 15 | M. GRASSET |
-| 3 | MERIDA DU GRANIT | 16 | T. LE BELLER |
-| 11 | MAASAI | 52 | Y.A. BRIAND |
-| 6 | MYRTILLE MARBOULA | 58 | B. MARIE |
-| 2 | MAGNIFICAT | 72 | N. ENSCH |
-| 7 | MEMORY STAR ELGE | 78 | L. GOETZ |
-| 1 | MALICE BLEUE | 134 | P. REPICHET |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 4 | MILORD DARLING | 3,4 | 4,5 | D. BEKAERT |
+| 9 | MIKADO CASTELETS | 4,3 | 3,2 | TH. BRIAND |
+| 12 | MORETIME DU CAMPUS | 5,9 | 7 | CH. MARTENS |
+| 10 | MINK BOKO | 6,7 | 9,4 | M. BROUWER |
+| 13 | MY DREAM DU GRAIS | 15 | 15 | M. GRASSET |
+| 14 | MISTRAL LOMIG | 18 | 9,8 | LAURENT GOUT |
+| 3 | MERIDA DU GRANIT | 23 | 16 | T. LE BELLER |
+| 5 | MYSTERE DE L'AVRE | 23 | 15 | F. TUGEND |
+| 7 | MEMORY STAR ELGE | 33 | 78 | L. GOETZ |
+| 6 | MYRTILLE MARBOULA | 39 | 58 | B. MARIE |
+| 11 | MAASAI | 68 | 52 | Y.A. BRIAND |
+| 2 | MAGNIFICAT | 79 | 72 | N. ENSCH |
+| 1 | MALICE BLEUE | 125 | 134 | P. REPICHET |
