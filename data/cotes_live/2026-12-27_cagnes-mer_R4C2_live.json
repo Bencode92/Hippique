@@ -4,35 +4,35 @@
   "reunion": 4,
   "heure_depart": 1798386180000,
   "distance": 2150,
-  "scraped_at": "2026-12-27T16:29:09.144106+01:00",
-  "minutes_avant_depart": 14,
+  "scraped_at": "2026-12-27T16:33:09.048581+01:00",
+  "minutes_avant_depart": 10,
   "participants": [
     {
       "numPmu": 1,
       "nom": "NARCISSO BELLO",
-      "cote_live": 6.3,
+      "cote_live": 6.0,
       "cote_reference": 8.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798385335000
+      "timestamp_cote": 1798385577000
     },
     {
       "numPmu": 2,
       "nom": "NOTTINGHAM PLACE",
-      "cote_live": 23.0,
+      "cote_live": 24.0,
       "cote_reference": 38.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798385335000
+      "timestamp_cote": 1798385577000
     },
     {
       "numPmu": 3,
       "nom": "NOBEL DE FAEL",
-      "cote_live": 9.7,
+      "cote_live": 10.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798385335000
+      "timestamp_cote": 1798385577000
     },
     {
       "numPmu": 4,
@@ -41,16 +41,16 @@
       "cote_reference": 2.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798385335000
+      "timestamp_cote": 1798385577000
     },
     {
       "numPmu": 5,
       "nom": "NEWTON DE L'AVRE",
-      "cote_live": 24.0,
+      "cote_live": 27.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798385335000
+      "timestamp_cote": 1798385577000
     },
     {
       "numPmu": 6,
@@ -59,34 +59,34 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798385335000
+      "timestamp_cote": 1798385577000
     },
     {
       "numPmu": 7,
       "nom": "NIARKOS DE CRENNES",
-      "cote_live": 23.0,
+      "cote_live": 24.0,
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798385335000
+      "timestamp_cote": 1798385577000
     },
     {
       "numPmu": 8,
       "nom": "NEBULO",
-      "cote_live": 5.5,
+      "cote_live": 5.0,
       "cote_reference": 4.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798385335000
+      "timestamp_cote": 1798385577000
     },
     {
       "numPmu": 9,
       "nom": "NECTAR D'ACADIE",
-      "cote_live": 118.0,
+      "cote_live": 116.0,
       "cote_reference": 110.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798385335000
+      "timestamp_cote": 1798385577000
     },
     {
       "numPmu": 11,
@@ -95,25 +95,25 @@
       "cote_reference": 51.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798385335000
+      "timestamp_cote": 1798385577000
     },
     {
       "numPmu": 12,
       "nom": "NUMBER ONE BOND",
-      "cote_live": 72.0,
+      "cote_live": 90.0,
       "cote_reference": 77.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798385335000
+      "timestamp_cote": 1798385577000
     },
     {
       "numPmu": 13,
       "nom": "NAZARIO DRY",
-      "cote_live": 59.0,
+      "cote_live": 61.0,
       "cote_reference": 48.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798385335000
+      "timestamp_cote": 1798385577000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -206,6 +206,24 @@
         "11": 27.0,
         "12": 72.0,
         "13": 59.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T16:33:09.048581+01:00",
+      "minutes_avant_depart": 9.849922483333334,
+      "cotes": {
+        "1": 6.0,
+        "2": 24.0,
+        "3": 10.0,
+        "4": 2.5,
+        "5": 27.0,
+        "6": 10.0,
+        "7": 24.0,
+        "8": 5.0,
+        "9": 116.0,
+        "11": 27.0,
+        "12": 90.0,
+        "13": 61.0
       }
     }
   ]
