@@ -8,7 +8,7 @@
 
 ### 4. FAREWELL ETHAN AND GOOD LUCK HANDICAP (1600 METRES)
 
-*07h50 · plat · 1600 m · 9 partants · cotes de l'extraction*
+*07h55 · plat · 1600 m · 9 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
@@ -34,7 +34,7 @@
 | 4 | ROYAL GAP | – | NATASHA FAITHFULL | –/–/–/– |
 | 5 | SECRET IDENTITY | – | BRAYDEN GAERTH | –/–/–/– |
 | 6 | PRO AUSSIE | – | MADI DERRICK | –/–/–/– |
-| 7 | ALL OUR FAITH | – | NON COMMUNIQUE | –/–/–/– |
+| 7 | ALL OUR FAITH | – | JEFFERSON TSANG | –/–/–/– |
 | 8 | CALEB | – | TROY TURNER | –/–/–/– |
 | 9 | DESERT SLEEVE | – | LISA STAPLES | –/–/–/– |
 | 10 | HOT PUDDIN | – | CASEY HUNTER | –/–/–/– |
@@ -60,7 +60,7 @@
 | 12 | SWISHGOBANGO | – | BRAYDEN GAERTH |
 | 13 | LOTSAMERIT | – | LISA STAPLES |
 | 14 | NOBILDONNA | – | JEFFERSON TSANG |
-| 15 | JET PLANES | – | RESERVISTE |
+| 15 | JET PLANES | – | SHAMI WEBSTER |
 
 ### 7. MDF SERVICES HANDICAP (1400 METRES)
 
