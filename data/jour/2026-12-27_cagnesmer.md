@@ -71,22 +71,22 @@
 
 ### 4. PRIX TIKI R
 
-*17h52 · attelé · 2150 m · 12 partants · cotes à T−24:51*
+*17h52 · attelé · 2150 m · 12 partants · cotes à T−20:51*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 4 | LEADER BOURBON | 3 | 3,8 | TH. BRIAND |
-| 5 | LASKO DES FORGES | 5,8 | 8,4 | D. BEKAERT |
-| 9 | LOTTERIO | 6,8 | 5,5 | M. BROUWER |
-| 8 | LYS GEMA | 9,3 | 7,4 | A. GENDROT |
-| 3 | LAWMAN | 13 | 16 | N. ENSCH |
-| 10 | LENNON | 14 | 13 | E. BRIAND |
-| 1 | LABEL TURGOT | 16 | 11 | M. GRASSET |
-| 2 | LOTHBROCK | 17 | 8,8 | PIERRICK LE MOEL |
-| 7 | LOIC BARON | 22 | 21 | F. TUGEND |
-| 6 | L'AVENIR | 31 | 273 | S. LALOUM |
-| 11 | LUTIN DE BOISNEY | 35 | 39 | B. MARIE |
-| 12 | LEE ROCK BOND | 69 | 42 | T. LE BELLER |
+| 4 | LEADER BOURBON | 3,3 | 3,8 | TH. BRIAND |
+| 5 | LASKO DES FORGES | 5,6 | 8,4 | D. BEKAERT |
+| 9 | LOTTERIO | 6,3 | 5,5 | M. BROUWER |
+| 8 | LYS GEMA | 7,9 | 7,4 | A. GENDROT |
+| 1 | LABEL TURGOT | 11 | 11 | M. GRASSET |
+| 3 | LAWMAN | 16 | 16 | N. ENSCH |
+| 10 | LENNON | 16 | 13 | E. BRIAND |
+| 2 | LOTHBROCK | 20 | 8,8 | PIERRICK LE MOEL |
+| 7 | LOIC BARON | 21 | 21 | F. TUGEND |
+| 6 | L'AVENIR | 34 | 273 | S. LALOUM |
+| 11 | LUTIN DE BOISNEY | 39 | 39 | B. MARIE |
+| 12 | LEE ROCK BOND | 76 | 42 | T. LE BELLER |
 
 ### 5. GRAND PRIX DE NOEL
 
