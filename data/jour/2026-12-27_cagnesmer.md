@@ -1,6 +1,6 @@
 # CAGNES/MER — 27/12/2026
 
-8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -28,23 +28,23 @@
 
 ### 2. PRIX SEDDOUK SUPER
 
-*16h42 · attelé · 2150 m · 13 partants · cotes de l'extraction*
+*16h42 · attelé · 2150 m · 13 partants · cotes à T−29:30*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 4 | NIDILLERO | 3,8 | M. BROUWER |
-| 8 | NEBULO | 4,3 | D. BEKAERT |
-| 1 | NARCISSO BELLO | 6,6 | LEO ABRIVARD |
-| 6 | NAMARIO BELLO | 7,5 | T. LE BELLER |
-| 3 | NOBEL DE FAEL | 10 | J.CH. SOREL |
-| 10 | NOTRE DEDE | 12 | TH. BRIAND |
-| 5 | NEWTON DE L'AVRE | 16 | R. MOURICE |
-| 7 | NIARKOS DE CRENNES | 27 | P. REPICHET |
-| 2 | NOTTINGHAM PLACE | 31 | E. BRIAND |
-| 12 | NUMBER ONE BOND | 55 | N. ENSCH |
-| 13 | NAZARIO DRY | 62 | C. DERHAN |
-| 11 | NEMO MARBOULA | 71 | D. CINIER |
-| 9 | NECTAR D'ACADIE | 100 | LAURENT GOUT |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 4 | NIDILLERO | 2,1 | 3,8 | M. BROUWER |
+| 8 | NEBULO | 4,5 | 4,3 | D. BEKAERT |
+| 1 | NARCISSO BELLO | 8,7 | 6,6 | LEO ABRIVARD |
+| 6 | NAMARIO BELLO | 10 | 7,5 | T. LE BELLER |
+| 10 | NOTRE DEDE | 12 | 12 | TH. BRIAND |
+| 3 | NOBEL DE FAEL | 13 | 10 | J.CH. SOREL |
+| 5 | NEWTON DE L'AVRE | 20 | 16 | R. MOURICE |
+| 7 | NIARKOS DE CRENNES | 32 | 27 | P. REPICHET |
+| 2 | NOTTINGHAM PLACE | 38 | 31 | E. BRIAND |
+| 13 | NAZARIO DRY | 48 | 62 | C. DERHAN |
+| 11 | NEMO MARBOULA | 51 | 71 | D. CINIER |
+| 12 | NUMBER ONE BOND | 77 | 55 | N. ENSCH |
+| 9 | NECTAR D'ACADIE | 110 | 100 | LAURENT GOUT |
 
 ### 3. PRIX MASINA
 
