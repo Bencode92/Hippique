@@ -1,6 +1,6 @@
 # CAGNES/MER — 27/12/2026
 
-8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -129,20 +129,20 @@
 
 ### 7. PRIX DE LA LAPONIE
 
-*19h34 · attelé · 2925 m · 10 partants · cotes de l'extraction*
+*19h34 · attelé · 2925 m · 10 partants · cotes à T−29:49*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 8 | LESLEY ARCTIC | 2 | TH. BRIAND |
-| 1 | LESLIE JUTH | 4,2 | CH. MARTENS |
-| 10 | LILLY DE GOUYE | 9 | D. DESBORDES |
-| 6 | LEGENDE DU BOULAY | 9,3 | M. GRASSET |
-| 5 | LA BELLE MISS | 14 | N. ENSCH |
-| 7 | LOVICTORY WILLIAMS | 22 | G. TUGEND |
-| 9 | LUXY BLUE | 23 | E. BRIAND |
-| 2 | LA FLEUR | 39 | L. GOETZ |
-| 3 | LADY STRYCK | 71 | V. ROYER |
-| 4 | LUNE SMILE | 89 | J.J. BELLEVEAUX |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 8 | LESLEY ARCTIC | 1,9 | 2 | TH. BRIAND |
+| 1 | LESLIE JUTH | 5,5 | 4,2 | CH. MARTENS |
+| 6 | LEGENDE DU BOULAY | 8,7 | 9,3 | M. GRASSET |
+| 10 | LILLY DE GOUYE | 9,4 | 9 | D. DESBORDES |
+| 9 | LUXY BLUE | 14 | 23 | E. BRIAND |
+| 5 | LA BELLE MISS | 16 | 14 | N. ENSCH |
+| 7 | LOVICTORY WILLIAMS | 17 | 22 | G. TUGEND |
+| 2 | LA FLEUR | 55 | 39 | L. GOETZ |
+| 3 | LADY STRYCK | 84 | 71 | V. ROYER |
+| 4 | LUNE SMILE | 132 | 89 | J.J. BELLEVEAUX |
 
 ### 8. PRIX VALMIKI
 
