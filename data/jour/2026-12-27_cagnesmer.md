@@ -1,6 +1,6 @@
 # CAGNES/MER — 27/12/2026
 
-8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -71,22 +71,22 @@
 
 ### 4. PRIX TIKI R
 
-*17h52 · attelé · 2150 m · 12 partants · cotes de l'extraction*
+*17h52 · attelé · 2150 m · 12 partants · cotes à T−29:31*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 4 | LEADER BOURBON | 3,8 | TH. BRIAND |
-| 9 | LOTTERIO | 5,5 | M. BROUWER |
-| 8 | LYS GEMA | 7,4 | A. GENDROT |
-| 5 | LASKO DES FORGES | 8,4 | D. BEKAERT |
-| 2 | LOTHBROCK | 8,8 | PIERRICK LE MOEL |
-| 1 | LABEL TURGOT | 11 | M. GRASSET |
-| 10 | LENNON | 13 | E. BRIAND |
-| 3 | LAWMAN | 16 | N. ENSCH |
-| 7 | LOIC BARON | 21 | F. TUGEND |
-| 11 | LUTIN DE BOISNEY | 39 | B. MARIE |
-| 12 | LEE ROCK BOND | 42 | T. LE BELLER |
-| 6 | L'AVENIR | 273 | S. LALOUM |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 4 | LEADER BOURBON | 2,9 | 3,8 | TH. BRIAND |
+| 5 | LASKO DES FORGES | 5,4 | 8,4 | D. BEKAERT |
+| 9 | LOTTERIO | 7,2 | 5,5 | M. BROUWER |
+| 8 | LYS GEMA | 9,3 | 7,4 | A. GENDROT |
+| 3 | LAWMAN | 13 | 16 | N. ENSCH |
+| 1 | LABEL TURGOT | 15 | 11 | M. GRASSET |
+| 10 | LENNON | 15 | 13 | E. BRIAND |
+| 2 | LOTHBROCK | 16 | 8,8 | PIERRICK LE MOEL |
+| 7 | LOIC BARON | 23 | 21 | F. TUGEND |
+| 11 | LUTIN DE BOISNEY | 35 | 39 | B. MARIE |
+| 6 | L'AVENIR | 64 | 273 | S. LALOUM |
+| 12 | LEE ROCK BOND | 64 | 42 | T. LE BELLER |
 
 ### 5. GRAND PRIX DE NOEL
 
