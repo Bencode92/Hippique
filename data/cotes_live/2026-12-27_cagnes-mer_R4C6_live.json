@@ -4,71 +4,71 @@
   "reunion": 4,
   "heure_depart": 1798394520000,
   "distance": 2925,
-  "scraped_at": "2026-12-27T18:48:50.615036+01:00",
-  "minutes_avant_depart": 13,
+  "scraped_at": "2026-12-27T18:52:50.541869+01:00",
+  "minutes_avant_depart": 9,
   "participants": [
     {
       "numPmu": 1,
       "nom": "LA REINE MARGOT",
-      "cote_live": 34.0,
+      "cote_live": 33.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     },
     {
       "numPmu": 2,
       "nom": "LOOK D'HERMES",
-      "cote_live": 133.0,
+      "cote_live": 147.0,
       "cote_reference": 53.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     },
     {
       "numPmu": 3,
       "nom": "KISS WOOD",
-      "cote_live": 106.0,
+      "cote_live": 118.0,
       "cote_reference": 124.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     },
     {
       "numPmu": 4,
       "nom": "LITCHI CASTELETS",
-      "cote_live": 2.7,
+      "cote_live": 2.6,
       "cote_reference": 2.9,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     },
     {
       "numPmu": 5,
       "nom": "LAKARA",
-      "cote_live": 37.0,
+      "cote_live": 39.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     },
     {
       "numPmu": 6,
       "nom": "JOLIE MOME CHIC",
-      "cote_live": 45.0,
+      "cote_live": 47.0,
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     },
     {
       "numPmu": 7,
       "nom": "MIDNIGHT EXPRESS",
-      "cote_live": 7.9,
+      "cote_live": 8.6,
       "cote_reference": 9.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     },
     {
       "numPmu": 8,
@@ -77,25 +77,25 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     },
     {
       "numPmu": 9,
       "nom": "LORKY RED",
-      "cote_live": 92.0,
+      "cote_live": 86.0,
       "cote_reference": 48.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     },
     {
       "numPmu": 10,
       "nom": "LUTECIA ELLIS",
-      "cote_live": 7.2,
+      "cote_live": 7.0,
       "cote_reference": 8.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     },
     {
       "numPmu": 11,
@@ -104,16 +104,16 @@
       "cote_reference": 7.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     },
     {
       "numPmu": 12,
       "nom": "LUTIN VENESI",
-      "cote_live": 8.5,
+      "cote_live": 8.8,
       "cote_reference": 9.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     },
     {
       "numPmu": 13,
@@ -122,16 +122,16 @@
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     },
     {
       "numPmu": 14,
       "nom": "JOOST D'OLERON",
-      "cote_live": 19.0,
+      "cote_live": 21.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798393713000
+      "timestamp_cote": 1798393867000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -194,6 +194,26 @@
         "12": 8.5,
         "13": 23.0,
         "14": 19.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T18:52:50.541869+01:00",
+      "minutes_avant_depart": 9.160600083333332,
+      "cotes": {
+        "1": 33.0,
+        "2": 147.0,
+        "3": 118.0,
+        "4": 2.6,
+        "5": 39.0,
+        "6": 47.0,
+        "7": 8.6,
+        "8": 16.0,
+        "9": 86.0,
+        "10": 7.0,
+        "11": 7.4,
+        "12": 8.8,
+        "13": 23.0,
+        "14": 21.0
       }
     }
   ]
