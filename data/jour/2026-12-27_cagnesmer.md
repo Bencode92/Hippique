@@ -28,23 +28,23 @@
 
 ### 2. PRIX SEDDOUK SUPER
 
-*16h42 · attelé · 2150 m · 13 partants · cotes à T−9:51*
+*16h42 · attelé · 2150 m · 13 partants · cotes à T−3:51*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 4 | NIDILLERO | 2,5 | 3,8 | M. BROUWER |
-| 8 | NEBULO | 5 | 4,3 | D. BEKAERT |
+| 4 | NIDILLERO | 2,9 | 3,8 | M. BROUWER |
 | 1 | NARCISSO BELLO | 6 | 6,6 | LEO ABRIVARD |
-| 3 | NOBEL DE FAEL | 10 | 10 | J.CH. SOREL |
-| 6 | NAMARIO BELLO | 10 | 7,5 | T. LE BELLER |
+| 8 | NEBULO | 6,1 | 4,3 | D. BEKAERT |
+| 3 | NOBEL DE FAEL | 7,8 | 10 | J.CH. SOREL |
+| 6 | NAMARIO BELLO | 7,9 | 7,5 | T. LE BELLER |
 | 10 | NOTRE DEDE | 12 | 12 | TH. BRIAND |
-| 2 | NOTTINGHAM PLACE | 24 | 31 | E. BRIAND |
-| 7 | NIARKOS DE CRENNES | 24 | 27 | P. REPICHET |
-| 5 | NEWTON DE L'AVRE | 27 | 16 | R. MOURICE |
-| 11 | NEMO MARBOULA | 27 | 71 | D. CINIER |
-| 13 | NAZARIO DRY | 61 | 62 | C. DERHAN |
-| 12 | NUMBER ONE BOND | 90 | 55 | N. ENSCH |
-| 9 | NECTAR D'ACADIE | 116 | 100 | LAURENT GOUT |
+| 7 | NIARKOS DE CRENNES | 19 | 27 | P. REPICHET |
+| 11 | NEMO MARBOULA | 20 | 71 | D. CINIER |
+| 2 | NOTTINGHAM PLACE | 21 | 31 | E. BRIAND |
+| 5 | NEWTON DE L'AVRE | 30 | 16 | R. MOURICE |
+| 13 | NAZARIO DRY | 63 | 62 | C. DERHAN |
+| 9 | NECTAR D'ACADIE | 82 | 100 | LAURENT GOUT |
+| 12 | NUMBER ONE BOND | 105 | 55 | N. ENSCH |
 
 ### 3. PRIX MASINA
 
