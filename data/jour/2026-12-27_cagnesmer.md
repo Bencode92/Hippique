@@ -1,6 +1,6 @@
 # CAGNES/MER — 27/12/2026
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -8,23 +8,23 @@
 
 ### 1. PRIX ELAINE RODNEY
 
-*16h09 · attelé · 2700 m · 13 partants · cotes de l'extraction*
+*16h09 · attelé · 2700 m · 13 partants · cotes à T−9:11*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 13 | NACRE DE MOUTIERS | 3,7 | TH. BRIAND |
-| 6 | NOTTINGHAM ROYAL | 5,4 | L. GARCIA |
-| 1 | NIGHT FASHION | 10 | F. TUGEND |
-| 7 | NIMITZ D'HERIPRE | 10 | PIERRICK LE MOEL |
-| 8 | NECTAR DU BOCAGE | 10 | M. GRASSET |
-| 9 | NIRVANA D'HERMES | 10 | S. STEFANO |
-| 5 | NOUMEA D'AMOUR | 12 | S. LALOUM |
-| 4 | NOBLESSE MIKA | 15 | ADRIEN RAFFEGEAU |
-| 11 | NEUVILLOISE | 20 | B. MARIE |
-| 10 | NORTHERN WAY | 26 | R. MOURICE |
-| 3 | NEPTUNE DES ARRIS | 28 | N. CORMY |
-| 2 | NORIA DE BERTRANGE | 52 | LAURENT GOUT |
-| 12 | NORGAFLORE | 153 | P. BUHIGNE |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 6 | NOTTINGHAM ROYAL | 3,9 | 5,4 | L. GARCIA |
+| 13 | NACRE DE MOUTIERS | 3,9 | 3,7 | TH. BRIAND |
+| 1 | NIGHT FASHION | 10 | 10 | F. TUGEND |
+| 8 | NECTAR DU BOCAGE | 10 | 10 | M. GRASSET |
+| 7 | NIMITZ D'HERIPRE | 11 | 10 | PIERRICK LE MOEL |
+| 9 | NIRVANA D'HERMES | 11 | 10 | S. STEFANO |
+| 5 | NOUMEA D'AMOUR | 12 | 12 | S. LALOUM |
+| 4 | NOBLESSE MIKA | 17 | 15 | ADRIEN RAFFEGEAU |
+| 11 | NEUVILLOISE | 21 | 20 | B. MARIE |
+| 3 | NEPTUNE DES ARRIS | 29 | 28 | N. CORMY |
+| 10 | NORTHERN WAY | 32 | 26 | R. MOURICE |
+| 2 | NORIA DE BERTRANGE | 60 | 52 | LAURENT GOUT |
+| 12 | NORGAFLORE | 161 | 153 | P. BUHIGNE |
 
 ### 2. PRIX SEDDOUK SUPER
 
