@@ -146,20 +146,20 @@
 
 ### 8. PRIX VALMIKI
 
-*20h06 · attelé · 2925 m · 13 partants · cotes à T−17:09*
+*20h06 · attelé · 2925 m · 13 partants · cotes à T−13:09*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 9 | MIKADO CASTELETS | 3,7 | 3,2 | TH. BRIAND |
-| 4 | MILORD DARLING | 4,2 | 4,5 | D. BEKAERT |
-| 12 | MORETIME DU CAMPUS | 4,6 | 7 | CH. MARTENS |
-| 10 | MINK BOKO | 6,5 | 9,4 | M. BROUWER |
-| 13 | MY DREAM DU GRAIS | 14 | 15 | M. GRASSET |
-| 5 | MYSTERE DE L'AVRE | 23 | 15 | F. TUGEND |
-| 14 | MISTRAL LOMIG | 26 | 9,8 | LAURENT GOUT |
-| 3 | MERIDA DU GRANIT | 27 | 16 | T. LE BELLER |
-| 7 | MEMORY STAR ELGE | 32 | 78 | L. GOETZ |
-| 6 | MYRTILLE MARBOULA | 37 | 58 | B. MARIE |
-| 11 | MAASAI | 82 | 52 | Y.A. BRIAND |
-| 2 | MAGNIFICAT | 115 | 72 | N. ENSCH |
-| 1 | MALICE BLEUE | 188 | 134 | P. REPICHET |
+| 12 | MORETIME DU CAMPUS | 3,6 | 7 | CH. MARTENS |
+| 9 | MIKADO CASTELETS | 3,9 | 3,2 | TH. BRIAND |
+| 4 | MILORD DARLING | 4,7 | 4,5 | D. BEKAERT |
+| 10 | MINK BOKO | 7,1 | 9,4 | M. BROUWER |
+| 13 | MY DREAM DU GRAIS | 15 | 15 | M. GRASSET |
+| 3 | MERIDA DU GRANIT | 24 | 16 | T. LE BELLER |
+| 5 | MYSTERE DE L'AVRE | 25 | 15 | F. TUGEND |
+| 14 | MISTRAL LOMIG | 29 | 9,8 | LAURENT GOUT |
+| 7 | MEMORY STAR ELGE | 33 | 78 | L. GOETZ |
+| 6 | MYRTILLE MARBOULA | 41 | 58 | B. MARIE |
+| 11 | MAASAI | 84 | 52 | Y.A. BRIAND |
+| 2 | MAGNIFICAT | 133 | 72 | N. ENSCH |
+| 1 | MALICE BLEUE | 222 | 134 | P. REPICHET |
