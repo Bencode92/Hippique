@@ -48,26 +48,26 @@
 
 ### 3. PRIX MASINA
 
-*17h17 · attelé · 2150 m · 16 partants · cotes à T−25:11*
+*17h17 · attelé · 2150 m · 16 partants · cotes à T−21:11*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 1 | KLEMS DE JAVIE | 3,6 | 5,1 | ADRIEN RAFFEGEAU |
-| 6 | KATSUMOTO | 7,6 | 8,4 | G. TUGEND |
-| 7 | JUNIOR DU VIVIER | 8 | 5 | TH. GOUT |
-| 9 | KALAGA DU CADRAN | 9,4 | 7,5 | V. VESCHEMBES |
-| 2 | KOOL GEORGES | 11 | 13 | H. SOREL |
+| 1 | KLEMS DE JAVIE | 3,7 | 5,1 | ADRIEN RAFFEGEAU |
+| 7 | JUNIOR DU VIVIER | 6,6 | 5 | TH. GOUT |
+| 6 | KATSUMOTO | 6,7 | 8,4 | G. TUGEND |
+| 9 | KALAGA DU CADRAN | 10 | 7,5 | V. VESCHEMBES |
 | 4 | JOY FOR EVER | 11 | 17 | H. LE BELLER-ESARTIAL |
+| 2 | KOOL GEORGES | 13 | 13 | H. SOREL |
 | 3 | KEPI DU HOME | 13 | 10 | E. BRIAND |
-| 11 | GAETAN | 20 | 48 | C. TOUSSAINT |
-| 14 | KARBONE CASH | 21 | 16 | A. LAY POTTIER |
-| 8 | IDEAL DU BRIEU | 22 | 17 | P. BUHIGNE |
-| 15 | KELYO DU SOLNAN | 28 | 26 | J.J. BELLEVEAUX |
-| 13 | ISLA | 42 | 33 | Mlle A. VENTURA |
-| 10 | HARMONIA THE BEST | 46 | 53 | N. CORMY |
-| 12 | HAPUNA BEACH | 71 | 53 | Mme L. LECOQ |
-| 5 | INES D'HERMES | 82 | 107 | Mme M.K. DUVAL |
-| 16 | IL PRESIDENTE | 214 | 107 | Mme C. BRECHAND |
+| 8 | IDEAL DU BRIEU | 21 | 17 | P. BUHIGNE |
+| 11 | GAETAN | 23 | 48 | C. TOUSSAINT |
+| 14 | KARBONE CASH | 24 | 16 | A. LAY POTTIER |
+| 15 | KELYO DU SOLNAN | 33 | 26 | J.J. BELLEVEAUX |
+| 13 | ISLA | 45 | 33 | Mlle A. VENTURA |
+| 10 | HARMONIA THE BEST | 49 | 53 | N. CORMY |
+| 5 | INES D'HERMES | 76 | 107 | Mme M.K. DUVAL |
+| 12 | HAPUNA BEACH | 76 | 53 | Mme L. LECOQ |
+| 16 | IL PRESIDENTE | 245 | 107 | Mme C. BRECHAND |
 
 ### 4. PRIX TIKI R
 
