@@ -146,20 +146,20 @@
 
 ### 8. PRIX VALMIKI
 
-*20h06 · attelé · 2925 m · 13 partants · cotes à T−1:09*
+*20h06 · attelé · 2925 m · 13 partants · cotes à T−0:29*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
 | 4 | MILORD DARLING | 3,7 | 4,5 | D. BEKAERT |
-| 9 | MIKADO CASTELETS | 3,8 | 3,2 | TH. BRIAND |
-| 12 | MORETIME DU CAMPUS | 5,1 | 7 | CH. MARTENS |
-| 10 | MINK BOKO | 7,2 | 9,4 | M. BROUWER |
-| 13 | MY DREAM DU GRAIS | 12 | 15 | M. GRASSET |
-| 3 | MERIDA DU GRANIT | 23 | 16 | T. LE BELLER |
-| 5 | MYSTERE DE L'AVRE | 23 | 15 | F. TUGEND |
-| 7 | MEMORY STAR ELGE | 30 | 78 | L. GOETZ |
+| 9 | MIKADO CASTELETS | 3,7 | 3,2 | TH. BRIAND |
+| 12 | MORETIME DU CAMPUS | 5,3 | 7 | CH. MARTENS |
+| 10 | MINK BOKO | 6,6 | 9,4 | M. BROUWER |
+| 13 | MY DREAM DU GRAIS | 13 | 15 | M. GRASSET |
+| 5 | MYSTERE DE L'AVRE | 24 | 15 | F. TUGEND |
+| 3 | MERIDA DU GRANIT | 25 | 16 | T. LE BELLER |
+| 7 | MEMORY STAR ELGE | 29 | 78 | L. GOETZ |
+| 6 | MYRTILLE MARBOULA | 35 | 58 | B. MARIE |
 | 14 | MISTRAL LOMIG | 36 | 9,8 | LAURENT GOUT |
-| 6 | MYRTILLE MARBOULA | 37 | 58 | B. MARIE |
-| 11 | MAASAI | 78 | 52 | Y.A. BRIAND |
-| 2 | MAGNIFICAT | 169 | 72 | N. ENSCH |
-| 1 | MALICE BLEUE | 203 | 134 | P. REPICHET |
+| 11 | MAASAI | 77 | 52 | Y.A. BRIAND |
+| 2 | MAGNIFICAT | 190 | 72 | N. ENSCH |
+| 1 | MALICE BLEUE | 225 | 134 | P. REPICHET |
