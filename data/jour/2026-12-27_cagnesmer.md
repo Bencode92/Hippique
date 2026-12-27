@@ -48,26 +48,26 @@
 
 ### 3. PRIX MASINA
 
-*17h17 · attelé · 2150 m · 16 partants · cotes à T−9:31*
+*17h17 · attelé · 2150 m · 16 partants · cotes à T−4:11*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 1 | KLEMS DE JAVIE | 3,3 | 5,1 | ADRIEN RAFFEGEAU |
-| 7 | JUNIOR DU VIVIER | 6,8 | 5 | TH. GOUT |
-| 6 | KATSUMOTO | 7,2 | 8,4 | G. TUGEND |
-| 4 | JOY FOR EVER | 9,5 | 17 | H. LE BELLER-ESARTIAL |
-| 2 | KOOL GEORGES | 12 | 13 | H. SOREL |
-| 9 | KALAGA DU CADRAN | 13 | 7,5 | V. VESCHEMBES |
-| 3 | KEPI DU HOME | 15 | 10 | E. BRIAND |
-| 8 | IDEAL DU BRIEU | 18 | 17 | P. BUHIGNE |
-| 14 | KARBONE CASH | 21 | 16 | A. LAY POTTIER |
-| 11 | GAETAN | 28 | 48 | C. TOUSSAINT |
-| 13 | ISLA | 43 | 33 | Mlle A. VENTURA |
-| 15 | KELYO DU SOLNAN | 43 | 26 | J.J. BELLEVEAUX |
+| 1 | KLEMS DE JAVIE | 3 | 5,1 | ADRIEN RAFFEGEAU |
+| 6 | KATSUMOTO | 5,5 | 8,4 | G. TUGEND |
+| 4 | JOY FOR EVER | 6,6 | 17 | H. LE BELLER-ESARTIAL |
+| 7 | JUNIOR DU VIVIER | 9,4 | 5 | TH. GOUT |
+| 2 | KOOL GEORGES | 11 | 13 | H. SOREL |
+| 8 | IDEAL DU BRIEU | 16 | 17 | P. BUHIGNE |
+| 9 | KALAGA DU CADRAN | 16 | 7,5 | V. VESCHEMBES |
+| 3 | KEPI DU HOME | 19 | 10 | E. BRIAND |
+| 14 | KARBONE CASH | 30 | 16 | A. LAY POTTIER |
 | 10 | HARMONIA THE BEST | 48 | 53 | N. CORMY |
-| 5 | INES D'HERMES | 80 | 107 | Mme M.K. DUVAL |
-| 12 | HAPUNA BEACH | 101 | 53 | Mme L. LECOQ |
-| 16 | IL PRESIDENTE | 321 | 107 | Mme C. BRECHAND |
+| 11 | GAETAN | 52 | 48 | C. TOUSSAINT |
+| 15 | KELYO DU SOLNAN | 66 | 26 | J.J. BELLEVEAUX |
+| 13 | ISLA | 70 | 33 | Mlle A. VENTURA |
+| 5 | INES D'HERMES | 143 | 107 | Mme M.K. DUVAL |
+| 12 | HAPUNA BEACH | 143 | 53 | Mme L. LECOQ |
+| 16 | IL PRESIDENTE | 322 | 107 | Mme C. BRECHAND |
 
 ### 4. PRIX TIKI R
 
