@@ -108,24 +108,24 @@
 
 ### 6. PRIX LUGOLIN
 
-*19h02 · attelé · 2925 m · 14 partants · cotes à T−17:09*
+*19h02 · attelé · 2925 m · 14 partants · cotes à T−13:09*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
 | 4 | LITCHI CASTELETS | 2,7 | 2,7 | TH. BRIAND |
-| 10 | LUTECIA ELLIS | 7,3 | 18 | R. BOUVIER |
-| 11 | LARA CROFT | 7,6 | 6,6 | T. LE BELLER |
-| 7 | MIDNIGHT EXPRESS | 8,3 | 7,6 | N. ENSCH |
-| 12 | LUTIN VENESI | 8,6 | 9,2 | D. BEKAERT |
-| 8 | KOOL CRISTAL | 15 | 21 | Y.A. BRIAND |
-| 14 | JOOST D'OLERON | 20 | 17 | M. GRASSET |
+| 10 | LUTECIA ELLIS | 7,2 | 18 | R. BOUVIER |
+| 11 | LARA CROFT | 7,4 | 6,6 | T. LE BELLER |
+| 7 | MIDNIGHT EXPRESS | 7,9 | 7,6 | N. ENSCH |
+| 12 | LUTIN VENESI | 8,5 | 9,2 | D. BEKAERT |
+| 8 | KOOL CRISTAL | 16 | 21 | Y.A. BRIAND |
+| 14 | JOOST D'OLERON | 19 | 17 | M. GRASSET |
 | 13 | KALENCIO FLAC | 23 | 26 | CH. MARTENS |
-| 5 | LAKARA | 34 | 18 | J.CH. FERON |
-| 1 | LA REINE MARGOT | 36 | 17 | R. MOURICE |
-| 6 | JOLIE MOME CHIC | 43 | 28 | E. BRIAND |
-| 9 | LORKY RED | 87 | 77 | L. GOETZ |
-| 3 | KISS WOOD | 93 | 132 | D. CINIER |
-| 2 | LOOK D'HERMES | 116 | 54 | S. STEFANO |
+| 1 | LA REINE MARGOT | 34 | 17 | R. MOURICE |
+| 5 | LAKARA | 37 | 18 | J.CH. FERON |
+| 6 | JOLIE MOME CHIC | 45 | 28 | E. BRIAND |
+| 9 | LORKY RED | 92 | 77 | L. GOETZ |
+| 3 | KISS WOOD | 106 | 132 | D. CINIER |
+| 2 | LOOK D'HERMES | 133 | 54 | S. STEFANO |
 
 ### 7. PRIX DE LA LAPONIE
 
