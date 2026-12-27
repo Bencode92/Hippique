@@ -129,20 +129,20 @@
 
 ### 7. PRIX DE LA LAPONIE
 
-*19h34 · attelé · 2925 m · 10 partants · cotes à T−8:29*
+*19h34 · attelé · 2925 m · 10 partants · cotes à T−3:49*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 8 | LESLEY ARCTIC | 2,9 | 2 | TH. BRIAND |
-| 1 | LESLIE JUTH | 5,1 | 4,2 | CH. MARTENS |
-| 6 | LEGENDE DU BOULAY | 5,1 | 9,3 | M. GRASSET |
-| 10 | LILLY DE GOUYE | 7,7 | 9 | D. DESBORDES |
-| 9 | LUXY BLUE | 11 | 23 | E. BRIAND |
-| 7 | LOVICTORY WILLIAMS | 12 | 22 | G. TUGEND |
-| 5 | LA BELLE MISS | 14 | 14 | N. ENSCH |
-| 3 | LADY STRYCK | 74 | 71 | V. ROYER |
-| 2 | LA FLEUR | 80 | 39 | L. GOETZ |
-| 4 | LUNE SMILE | 105 | 89 | J.J. BELLEVEAUX |
+| 8 | LESLEY ARCTIC | 2,4 | 2 | TH. BRIAND |
+| 1 | LESLIE JUTH | 4,9 | 4,2 | CH. MARTENS |
+| 6 | LEGENDE DU BOULAY | 6,3 | 9,3 | M. GRASSET |
+| 10 | LILLY DE GOUYE | 8,1 | 9 | D. DESBORDES |
+| 7 | LOVICTORY WILLIAMS | 14 | 22 | G. TUGEND |
+| 9 | LUXY BLUE | 14 | 23 | E. BRIAND |
+| 5 | LA BELLE MISS | 17 | 14 | N. ENSCH |
+| 2 | LA FLEUR | 61 | 39 | L. GOETZ |
+| 3 | LADY STRYCK | 81 | 71 | V. ROYER |
+| 4 | LUNE SMILE | 126 | 89 | J.J. BELLEVEAUX |
 
 ### 8. PRIX VALMIKI
 
