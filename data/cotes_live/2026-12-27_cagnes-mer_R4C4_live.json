@@ -4,8 +4,8 @@
   "reunion": 4,
   "heure_depart": 1798390320000,
   "distance": 2150,
-  "scraped_at": "2026-12-27T17:31:09.163719+01:00",
-  "minutes_avant_depart": 21,
+  "scraped_at": "2026-12-27T17:35:09.166276+01:00",
+  "minutes_avant_depart": 17,
   "participants": [
     {
       "numPmu": 1,
@@ -14,106 +14,106 @@
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798389048000
+      "timestamp_cote": 1798389290000
     },
     {
       "numPmu": 2,
       "nom": "LOTHBROCK",
-      "cote_live": 20.0,
+      "cote_live": 21.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798389048000
+      "timestamp_cote": 1798389290000
     },
     {
       "numPmu": 3,
       "nom": "LAWMAN",
-      "cote_live": 16.0,
+      "cote_live": 17.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798389048000
+      "timestamp_cote": 1798389290000
     },
     {
       "numPmu": 4,
       "nom": "LEADER BOURBON",
-      "cote_live": 3.3,
+      "cote_live": 3.2,
       "cote_reference": 2.9,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798389048000
+      "timestamp_cote": 1798389290000
     },
     {
       "numPmu": 5,
       "nom": "LASKO DES FORGES",
-      "cote_live": 5.6,
+      "cote_live": 5.8,
       "cote_reference": 5.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798389048000
+      "timestamp_cote": 1798389290000
     },
     {
       "numPmu": 6,
       "nom": "L'AVENIR",
-      "cote_live": 34.0,
+      "cote_live": 31.0,
       "cote_reference": 64.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798389048000
+      "timestamp_cote": 1798389290000
     },
     {
       "numPmu": 7,
       "nom": "LOIC BARON",
-      "cote_live": 21.0,
+      "cote_live": 23.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798389048000
+      "timestamp_cote": 1798389290000
     },
     {
       "numPmu": 8,
       "nom": "LYS GEMA",
-      "cote_live": 7.9,
+      "cote_live": 7.8,
       "cote_reference": 9.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798389048000
+      "timestamp_cote": 1798389290000
     },
     {
       "numPmu": 9,
       "nom": "LOTTERIO",
-      "cote_live": 6.3,
+      "cote_live": 6.6,
       "cote_reference": 7.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798389048000
+      "timestamp_cote": 1798389290000
     },
     {
       "numPmu": 10,
       "nom": "LENNON",
-      "cote_live": 16.0,
+      "cote_live": 14.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798389048000
+      "timestamp_cote": 1798389290000
     },
     {
       "numPmu": 11,
       "nom": "LUTIN DE BOISNEY",
-      "cote_live": 39.0,
+      "cote_live": 31.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798389048000
+      "timestamp_cote": 1798389290000
     },
     {
       "numPmu": 12,
       "nom": "LEE ROCK BOND",
-      "cote_live": 76.0,
+      "cote_live": 52.0,
       "cote_reference": 64.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798389048000
+      "timestamp_cote": 1798389290000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -170,6 +170,24 @@
         "10": 16.0,
         "11": 39.0,
         "12": 76.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T17:35:09.166276+01:00",
+      "minutes_avant_depart": 16.850730883333334,
+      "cotes": {
+        "1": 11.0,
+        "2": 21.0,
+        "3": 17.0,
+        "4": 3.2,
+        "5": 5.8,
+        "6": 31.0,
+        "7": 23.0,
+        "8": 7.8,
+        "9": 6.6,
+        "10": 14.0,
+        "11": 31.0,
+        "12": 52.0
       }
     }
   ]
