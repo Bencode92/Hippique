@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T02:10:28.307Z",
+  "date": "2026-12-27T01:20:08.701Z",
   "method": "ZERO_LEAKAGE",
   "allResults": [
     {
@@ -10,10 +10,24 @@
         "corde": 0.2
       },
       "temp": 8,
-      "total": 1399,
-      "top1": 27,
-      "top3": 86.6,
-      "ll": 2.038
+      "total": 1404,
+      "top1": 26.9,
+      "top3": 86.5,
+      "ll": 2.042
+    },
+    {
+      "name": "WALK+FORME t12",
+      "weights": {
+        "walkChevalV": 0.7,
+        "walkJockeyV": 0.3,
+        "walkFormeCheval": 0.5,
+        "walkFormeJockey": 0.2
+      },
+      "temp": 12,
+      "total": 1404,
+      "top1": 21.4,
+      "top3": 82,
+      "ll": 2.264
     },
     {
       "name": "ALL_CLEAN",
@@ -27,24 +41,10 @@
         "walkCombo": 0.1
       },
       "temp": 8,
-      "total": 1399,
-      "top1": 22.3,
-      "top3": 82.3,
+      "total": 1404,
+      "top1": 22.2,
+      "top3": 82.1,
       "ll": 2.444
-    },
-    {
-      "name": "WALK+FORME t12",
-      "weights": {
-        "walkChevalV": 0.7,
-        "walkJockeyV": 0.3,
-        "walkFormeCheval": 0.5,
-        "walkFormeJockey": 0.2
-      },
-      "temp": 12,
-      "total": 1399,
-      "top1": 21.4,
-      "top3": 82.2,
-      "ll": 2.262
     },
     {
       "name": "WALK_VP",
@@ -54,22 +54,24 @@
         "walkJockeyV": 0.5
       },
       "temp": 8,
-      "total": 1399,
-      "top1": 20.8,
-      "top3": 81.9,
-      "ll": 2.169
+      "total": 1404,
+      "top1": 20.4,
+      "top3": 82.1,
+      "ll": 2.175
     },
     {
-      "name": "WALK_V",
+      "name": "WALK+FORME",
       "weights": {
-        "walkChevalV": 1,
-        "walkJockeyV": 0.5
+        "walkChevalV": 0.7,
+        "walkJockeyV": 0.3,
+        "walkFormeCheval": 0.5,
+        "walkFormeJockey": 0.2
       },
       "temp": 8,
-      "total": 1399,
-      "top1": 20.6,
-      "top3": 79.7,
-      "ll": 2.144
+      "total": 1404,
+      "top1": 21.4,
+      "top3": 82,
+      "ll": 2.604
     }
   ],
   "bestConfig": {
@@ -80,19 +82,19 @@
       "corde": 0.2
     },
     "temp": 8,
-    "total": 1399,
-    "top1": 27,
-    "top3": 86.6,
-    "ll": 2.038
+    "total": 1404,
+    "top1": 26.9,
+    "top3": 86.5,
+    "ll": 2.042
   },
   "testResult": {
-    "total": 1399,
-    "top1": 25.2,
+    "total": 1404,
+    "top1": 25.1,
     "top3": 83.6,
-    "ll": 2.093
+    "ll": 2.088
   },
   "baseline": {
     "top1": 9.4,
-    "ll": 2.362
+    "ll": 2.363
   }
 }
