@@ -4,44 +4,44 @@
   "reunion": 4,
   "heure_depart": 1798396440000,
   "distance": 2925,
-  "scraped_at": "2026-12-27T19:30:11.207302+01:00",
-  "minutes_avant_depart": 4,
+  "scraped_at": "2026-12-27T19:32:50.464221+01:00",
+  "minutes_avant_depart": 1,
   "participants": [
     {
       "numPmu": 1,
       "nom": "LESLIE JUTH",
-      "cote_live": 4.9,
+      "cote_live": 4.8,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396188000
+      "timestamp_cote": 1798396360000
     },
     {
       "numPmu": 2,
       "nom": "LA FLEUR",
-      "cote_live": 61.0,
+      "cote_live": 48.0,
       "cote_reference": 53.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396188000
+      "timestamp_cote": 1798396360000
     },
     {
       "numPmu": 3,
       "nom": "LADY STRYCK",
-      "cote_live": 81.0,
+      "cote_live": 88.0,
       "cote_reference": 77.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396188000
+      "timestamp_cote": 1798396360000
     },
     {
       "numPmu": 4,
       "nom": "LUNE SMILE",
-      "cote_live": 126.0,
+      "cote_live": 128.0,
       "cote_reference": 140.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396188000
+      "timestamp_cote": 1798396360000
     },
     {
       "numPmu": 5,
@@ -50,16 +50,16 @@
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396188000
+      "timestamp_cote": 1798396360000
     },
     {
       "numPmu": 6,
       "nom": "LEGENDE DU BOULAY",
-      "cote_live": 6.3,
+      "cote_live": 7.7,
       "cote_reference": 9.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396188000
+      "timestamp_cote": 1798396360000
     },
     {
       "numPmu": 7,
@@ -68,34 +68,34 @@
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396188000
+      "timestamp_cote": 1798396360000
     },
     {
       "numPmu": 8,
       "nom": "LESLEY ARCTIC",
-      "cote_live": 2.4,
+      "cote_live": 2.3,
       "cote_reference": 1.9,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798396188000
+      "timestamp_cote": 1798396360000
     },
     {
       "numPmu": 9,
       "nom": "LUXY BLUE",
-      "cote_live": 14.0,
+      "cote_live": 13.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396188000
+      "timestamp_cote": 1798396360000
     },
     {
       "numPmu": 10,
       "nom": "LILLY DE GOUYE",
-      "cote_live": 8.1,
+      "cote_live": 7.6,
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798396188000
+      "timestamp_cote": 1798396360000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -258,6 +258,70 @@
         "8": 2.4,
         "9": 14.0,
         "10": 8.1
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T19:30:50.437089+01:00",
+      "minutes_avant_depart": 3.16049425,
+      "cotes": {
+        "1": 4.9,
+        "2": 53.0,
+        "3": 83.0,
+        "4": 112.0,
+        "5": 16.0,
+        "6": 6.5,
+        "7": 14.0,
+        "8": 2.4,
+        "9": 14.0,
+        "10": 7.8
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T19:31:30.424459+01:00",
+      "minutes_avant_depart": 2.4938259166666668,
+      "cotes": {
+        "1": 4.8,
+        "2": 50.0,
+        "3": 80.0,
+        "4": 120.0,
+        "5": 17.0,
+        "6": 7.1,
+        "7": 13.0,
+        "8": 2.3,
+        "9": 13.0,
+        "10": 8.1
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T19:32:10.789743+01:00",
+      "minutes_avant_depart": 1.8271566166666666,
+      "cotes": {
+        "1": 4.9,
+        "2": 43.0,
+        "3": 82.0,
+        "4": 123.0,
+        "5": 17.0,
+        "6": 7.0,
+        "7": 13.0,
+        "8": 2.4,
+        "9": 13.0,
+        "10": 7.5
+      }
+    },
+    {
+      "scraped_at": "2026-12-27T19:32:50.464221+01:00",
+      "minutes_avant_depart": 1.1604886166666666,
+      "cotes": {
+        "1": 4.8,
+        "2": 48.0,
+        "3": 88.0,
+        "4": 128.0,
+        "5": 17.0,
+        "6": 7.7,
+        "7": 14.0,
+        "8": 2.3,
+        "9": 13.0,
+        "10": 7.6
       }
     }
   ]
