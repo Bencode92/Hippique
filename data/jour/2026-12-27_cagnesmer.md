@@ -108,24 +108,24 @@
 
 ### 6. PRIX LUGOLIN
 
-*19h02 · attelé · 2925 m · 14 partants · cotes à T−9:09*
+*19h02 · attelé · 2925 m · 14 partants · cotes à T−3:49*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 4 | LITCHI CASTELETS | 2,6 | 2,7 | TH. BRIAND |
-| 10 | LUTECIA ELLIS | 7 | 18 | R. BOUVIER |
-| 11 | LARA CROFT | 7,4 | 6,6 | T. LE BELLER |
-| 7 | MIDNIGHT EXPRESS | 8,6 | 7,6 | N. ENSCH |
-| 12 | LUTIN VENESI | 8,8 | 9,2 | D. BEKAERT |
-| 8 | KOOL CRISTAL | 16 | 21 | Y.A. BRIAND |
-| 14 | JOOST D'OLERON | 21 | 17 | M. GRASSET |
-| 13 | KALENCIO FLAC | 23 | 26 | CH. MARTENS |
-| 1 | LA REINE MARGOT | 33 | 17 | R. MOURICE |
-| 5 | LAKARA | 39 | 18 | J.CH. FERON |
-| 6 | JOLIE MOME CHIC | 47 | 28 | E. BRIAND |
-| 9 | LORKY RED | 86 | 77 | L. GOETZ |
-| 3 | KISS WOOD | 118 | 132 | D. CINIER |
-| 2 | LOOK D'HERMES | 147 | 54 | S. STEFANO |
+| 4 | LITCHI CASTELETS | 2,5 | 2,7 | TH. BRIAND |
+| 11 | LARA CROFT | 5,8 | 6,6 | T. LE BELLER |
+| 10 | LUTECIA ELLIS | 7,2 | 18 | R. BOUVIER |
+| 7 | MIDNIGHT EXPRESS | 9,3 | 7,6 | N. ENSCH |
+| 12 | LUTIN VENESI | 9,8 | 9,2 | D. BEKAERT |
+| 8 | KOOL CRISTAL | 17 | 21 | Y.A. BRIAND |
+| 14 | JOOST D'OLERON | 24 | 17 | M. GRASSET |
+| 13 | KALENCIO FLAC | 28 | 26 | CH. MARTENS |
+| 5 | LAKARA | 40 | 18 | J.CH. FERON |
+| 1 | LA REINE MARGOT | 42 | 17 | R. MOURICE |
+| 6 | JOLIE MOME CHIC | 54 | 28 | E. BRIAND |
+| 9 | LORKY RED | 95 | 77 | L. GOETZ |
+| 2 | LOOK D'HERMES | 142 | 54 | S. STEFANO |
+| 3 | KISS WOOD | 142 | 132 | D. CINIER |
 
 ### 7. PRIX DE LA LAPONIE
 
