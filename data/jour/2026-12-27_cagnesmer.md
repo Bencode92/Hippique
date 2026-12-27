@@ -146,20 +146,20 @@
 
 ### 8. PRIX VALMIKI
 
-*20h06 · attelé · 2925 m · 13 partants · cotes à T−21:09*
+*20h06 · attelé · 2925 m · 13 partants · cotes à T−17:09*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 9 | MIKADO CASTELETS | 3,4 | 3,2 | TH. BRIAND |
-| 4 | MILORD DARLING | 3,9 | 4,5 | D. BEKAERT |
-| 12 | MORETIME DU CAMPUS | 6,7 | 7 | CH. MARTENS |
-| 10 | MINK BOKO | 7 | 9,4 | M. BROUWER |
+| 9 | MIKADO CASTELETS | 3,7 | 3,2 | TH. BRIAND |
+| 4 | MILORD DARLING | 4,2 | 4,5 | D. BEKAERT |
+| 12 | MORETIME DU CAMPUS | 4,6 | 7 | CH. MARTENS |
+| 10 | MINK BOKO | 6,5 | 9,4 | M. BROUWER |
 | 13 | MY DREAM DU GRAIS | 14 | 15 | M. GRASSET |
-| 5 | MYSTERE DE L'AVRE | 20 | 15 | F. TUGEND |
-| 3 | MERIDA DU GRANIT | 22 | 16 | T. LE BELLER |
-| 14 | MISTRAL LOMIG | 22 | 9,8 | LAURENT GOUT |
-| 7 | MEMORY STAR ELGE | 29 | 78 | L. GOETZ |
-| 6 | MYRTILLE MARBOULA | 33 | 58 | B. MARIE |
-| 11 | MAASAI | 69 | 52 | Y.A. BRIAND |
-| 2 | MAGNIFICAT | 87 | 72 | N. ENSCH |
-| 1 | MALICE BLEUE | 144 | 134 | P. REPICHET |
+| 5 | MYSTERE DE L'AVRE | 23 | 15 | F. TUGEND |
+| 14 | MISTRAL LOMIG | 26 | 9,8 | LAURENT GOUT |
+| 3 | MERIDA DU GRANIT | 27 | 16 | T. LE BELLER |
+| 7 | MEMORY STAR ELGE | 32 | 78 | L. GOETZ |
+| 6 | MYRTILLE MARBOULA | 37 | 58 | B. MARIE |
+| 11 | MAASAI | 82 | 52 | Y.A. BRIAND |
+| 2 | MAGNIFICAT | 115 | 72 | N. ENSCH |
+| 1 | MALICE BLEUE | 188 | 134 | P. REPICHET |
