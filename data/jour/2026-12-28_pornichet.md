@@ -177,13 +177,13 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 9. PRIX UP2PLAY (PRIX DU NOUVEL AN)
 
-*21h17 · plat · 2400 m · 6 partants · cotes à T−29:55*
+*21h17 · plat · 2400 m · 6 partants · cotes à T−25:54*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 4 | NOUVELLE REGLE | 1,3 | 1,7 | 1,61 | -19,1 % | H.LEBOUC | 22/229/969/1453 |
-| 1 | NEMO KALEO | 9,8 | 6,8 | 11,26 | -13,0 % | L.POGGIONOVO | 75/76/251/137 |
-| 2 | NODIN DE LENZAC | 11 | 6 | 14,42 | -23,7 % | O.ANDIGNE | 77/76/1669/137 |
-| 5 | NOSTALGIE GAUGAIN | 11 | 9,8 | 12,89 | -14,7 % | J.CLAUDIC | 40/734/2842/3874 |
-| 3 | NO RISK D OR | 12 | 10 | 16,71 | -28,2 % | A.BARON | 38/279/757/874 |
-| 6 | NATURALLY DORRELLS | 33 | 19 | 47,88 | -31,1 % | R.JUTEAU | 144/116/1082/124 |
+| 4 | NOUVELLE REGLE | 1,3 | 1,7 | 1,61 | -19,2 % | H.LEBOUC | 22/229/969/1453 |
+| 1 | NEMO KALEO | 9,8 | 6,8 | 11,30 | -13,3 % | L.POGGIONOVO | 75/76/251/137 |
+| 2 | NODIN DE LENZAC | 11 | 6 | 14,46 | -23,9 % | O.ANDIGNE | 77/76/1669/137 |
+| 5 | NOSTALGIE GAUGAIN | 11 | 9,8 | 12,93 | -14,9 % | J.CLAUDIC | 40/734/2842/3874 |
+| 3 | NO RISK D OR | 12 | 10 | 16,77 | -28,4 % | A.BARON | 38/279/757/874 |
+| 6 | NATURALLY DORRELLS | 30 | 19 | 43,14 | -30,5 % | R.JUTEAU | 144/116/1082/124 |
