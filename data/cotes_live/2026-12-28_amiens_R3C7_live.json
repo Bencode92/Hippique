@@ -4,98 +4,98 @@
   "reunion": 3,
   "heure_depart": 1798484340000,
   "distance": 2400,
-  "scraped_at": "2026-12-28T19:50:25.246889+01:00",
-  "minutes_avant_depart": 9,
+  "scraped_at": "2026-12-28T19:54:25.090078+01:00",
+  "minutes_avant_depart": 5,
   "participants": [
     {
       "numPmu": 1,
       "nom": "ODYSSEE DU CHENE",
-      "cote_live": 12.0,
+      "cote_live": 8.9,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483806000
+      "timestamp_cote": 1798484048000
     },
     {
       "numPmu": 2,
       "nom": "OH MY NAM",
-      "cote_live": 18.0,
+      "cote_live": 16.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483806000
+      "timestamp_cote": 1798484048000
     },
     {
       "numPmu": 3,
       "nom": "OLYMPE DU CHENE",
-      "cote_live": 12.0,
+      "cote_live": 11.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483806000
+      "timestamp_cote": 1798484048000
     },
     {
       "numPmu": 4,
       "nom": "OMEGALO",
-      "cote_live": 21.0,
+      "cote_live": 19.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483806000
+      "timestamp_cote": 1798484048000
     },
     {
       "numPmu": 5,
       "nom": "OSS DE L'ORMERIE",
-      "cote_live": 26.0,
+      "cote_live": 24.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483806000
+      "timestamp_cote": 1798484048000
     },
     {
       "numPmu": 7,
       "nom": "ODYSSEE DU CAIEU",
-      "cote_live": 39.0,
+      "cote_live": 33.0,
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483806000
+      "timestamp_cote": 1798484048000
     },
     {
       "numPmu": 8,
       "nom": "OSWALDO DE BUSSY",
-      "cote_live": 2.5,
+      "cote_live": 2.9,
       "cote_reference": 2.6,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798483806000
+      "timestamp_cote": 1798484048000
     },
     {
       "numPmu": 9,
       "nom": "OKKAIDO FERFAY",
-      "cote_live": 14.0,
+      "cote_live": 10.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483806000
+      "timestamp_cote": 1798484048000
     },
     {
       "numPmu": 10,
       "nom": "OLMETO DU LIAMONE",
-      "cote_live": 4.3,
+      "cote_live": 4.6,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483806000
+      "timestamp_cote": 1798484048000
     },
     {
       "numPmu": 11,
       "nom": "OURSON DE LASTELLE",
-      "cote_live": 8.6,
+      "cote_live": 9.1,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483806000
+      "timestamp_cote": 1798484048000
     }
   ],
   "hippodrome": "AMIENS",
@@ -194,6 +194,54 @@
         "9": 14.0,
         "10": 4.3,
         "11": 8.6
+      }
+    },
+    {
+      "scraped_at": "2026-12-28T19:53:05.540481+01:00",
+      "minutes_avant_depart": 5.916292266666667,
+      "cotes": {
+        "1": 10.0,
+        "2": 15.0,
+        "3": 12.0,
+        "4": 18.0,
+        "5": 23.0,
+        "7": 38.0,
+        "8": 2.8,
+        "9": 10.0,
+        "10": 4.4,
+        "11": 9.8
+      }
+    },
+    {
+      "scraped_at": "2026-12-28T19:53:45.062966+01:00",
+      "minutes_avant_depart": 5.2496234333333325,
+      "cotes": {
+        "1": 9.7,
+        "2": 16.0,
+        "3": 12.0,
+        "4": 19.0,
+        "5": 23.0,
+        "7": 39.0,
+        "8": 2.9,
+        "9": 11.0,
+        "10": 4.5,
+        "11": 8.8
+      }
+    },
+    {
+      "scraped_at": "2026-12-28T19:54:25.090078+01:00",
+      "minutes_avant_depart": 4.5829543,
+      "cotes": {
+        "1": 8.9,
+        "2": 16.0,
+        "3": 11.0,
+        "4": 19.0,
+        "5": 24.0,
+        "7": 33.0,
+        "8": 2.9,
+        "9": 10.0,
+        "10": 4.6,
+        "11": 9.1
       }
     }
   ]
