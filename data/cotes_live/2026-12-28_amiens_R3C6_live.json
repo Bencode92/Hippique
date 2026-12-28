@@ -1,0 +1,125 @@
+{
+  "course": "PRIX D'AMIENS 2050",
+  "numero": 6,
+  "reunion": 3,
+  "heure_depart": 1798482420000,
+  "distance": 2400,
+  "scraped_at": "2026-12-28T19:26:25.048744+01:00",
+  "minutes_avant_depart": 1,
+  "participants": [
+    {
+      "numPmu": 1,
+      "nom": "NOTRE STAR DELO",
+      "cote_live": 2.4,
+      "cote_reference": 2.3,
+      "tendance": "",
+      "favoris": true,
+      "timestamp_cote": 1798482374000
+    },
+    {
+      "numPmu": 2,
+      "nom": "NO LIMIT VICTORY",
+      "cote_live": 7.9,
+      "cote_reference": 6.1,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482374000
+    },
+    {
+      "numPmu": 4,
+      "nom": "NOSTALGIE PIYA",
+      "cote_live": 12.0,
+      "cote_reference": 14.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482374000
+    },
+    {
+      "numPmu": 5,
+      "nom": "NUEE DE TREMONT",
+      "cote_live": 6.4,
+      "cote_reference": 6.8,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482374000
+    },
+    {
+      "numPmu": 6,
+      "nom": "NOVELINA",
+      "cote_live": 17.0,
+      "cote_reference": 17.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482374000
+    },
+    {
+      "numPmu": 7,
+      "nom": "NACRE DU GOUTIER",
+      "cote_live": 4.5,
+      "cote_reference": 6.9,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482374000
+    },
+    {
+      "numPmu": 8,
+      "nom": "NIKITA QUANDO",
+      "cote_live": 29.0,
+      "cote_reference": 16.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482374000
+    },
+    {
+      "numPmu": 9,
+      "nom": "NANTAISE",
+      "cote_live": 19.0,
+      "cote_reference": 18.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482374000
+    },
+    {
+      "numPmu": 10,
+      "nom": "NAPLES DU CHATELET",
+      "cote_live": 132.0,
+      "cote_reference": 53.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482374000
+    }
+  ],
+  "hippodrome": "AMIENS",
+  "releves": [
+    {
+      "scraped_at": "2026-12-28T19:25:45.557803+01:00",
+      "minutes_avant_depart": 1.2414086166666667,
+      "cotes": {
+        "1": 2.4,
+        "2": 8.8,
+        "4": 16.0,
+        "5": 6.0,
+        "6": 16.0,
+        "7": 4.4,
+        "8": 26.0,
+        "9": 18.0,
+        "10": 113.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-28T19:26:25.048744+01:00",
+      "minutes_avant_depart": 0.5830525333333333,
+      "cotes": {
+        "1": 2.4,
+        "2": 7.9,
+        "4": 12.0,
+        "5": 6.4,
+        "6": 17.0,
+        "7": 4.5,
+        "8": 29.0,
+        "9": 19.0,
+        "10": 132.0
+      }
+    }
+  ]
+}

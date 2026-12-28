@@ -1,6 +1,6 @@
 # PORNICHET — 28/12/2026
 
-9 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+9 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -121,21 +121,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX ASSOCIATION ES PORNICHET FOOTBALL
 
-*19h43 · plat · 1700 m · 11 partants · cotes de l'extraction*
+*19h43 · plat · 1700 m · 11 partants · cotes à T−17:14*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 7 | ECLIPSEOFTHEHEART | 3,1 | 3,64 | -14,8 % | E.CORALLO | 59/10/2799/994 |
-| 3 | KEN LIFE | 7,8 | 10,17 | -23,3 % | Y.ROUSSET | 56/241/62/122 |
-| 1 | LADY PATRICK | 8,8 | 11,72 | -24,9 % | J.MOUTARD | 42/154/2549/5036 |
-| 6 | OLYMPIQUE | 9,4 | 11,84 | -20,6 % | J.GUILLOCHON | 61/42/2201/1444 |
-| 9 | DAWIYA | 10 | 13,64 | -26,7 % | H.JOURNIAC | 41/47/64/745 |
-| 2 | LA PIU BELLA | 13 | 17,36 | -25,1 % | H.LEBOUC | 22/47/96/1245 |
-| 10 | SISMIQUE | 13 | 17,36 | -25,1 % | L.ROUSSEL | 18/31/1/2 |
-| 4 | OCEAN DRIVE | 14 | 17,31 | -19,1 % | I.MENDIZABAL | 31/15/86/2679 |
-| 5 | THEMIS | 16 | 22,15 | -27,8 % | C.GROSBOIS | 26/63/1400/712 |
-| 8 | WITHNEY | 19 | 24,70 | -23,1 % | M.MARQUETTE | 51/15/13/354 |
-| 11 | CADUCEE | 22 | 32,08 | -31,4 % | A.BERNARD | 95/233/689/4160 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 7 | ECLIPSEOFTHEHEART | 3,9 | 3,1 | 4,47 | -12,8 % | E.CORALLO | 59/10/2799/994 |
+| 3 | KEN LIFE | 7,1 | 7,8 | 9,11 | -22,1 % | Y.ROUSSET | 56/241/62/122 |
+| 9 | DAWIYA | 7,6 | 10 | 9,07 | -16,2 % | H.JOURNIAC | 41/47/64/745 |
+| 1 | LADY PATRICK | 7,8 | 8,8 | 10,18 | -23,4 % | J.MOUTARD | 42/154/2549/5036 |
+| 6 | OLYMPIQUE | 9,2 | 9,4 | 11,56 | -20,4 % | J.GUILLOCHON | 61/42/2201/1444 |
+| 2 | LA PIU BELLA | 13 | 13 | 17,37 | -25,2 % | H.LEBOUC | 22/47/96/1245 |
+| 10 | SISMIQUE | 13 | 13 | 17,37 | -25,2 % | L.ROUSSEL | 18/31/1/2 |
+| 4 | OCEAN DRIVE | 14 | 14 | 17,33 | -19,2 % | I.MENDIZABAL | 31/15/86/2679 |
+| 5 | THEMIS | 15 | 16 | 20,56 | -27,0 % | C.GROSBOIS | 26/63/1400/712 |
+| 8 | WITHNEY | 20 | 19 | 26,24 | -23,8 % | M.MARQUETTE | 51/15/13/354 |
+| 11 | CADUCEE | 20 | 22 | 28,76 | -30,5 % | A.BERNARD | 95/233/689/4160 |
 
 ### 7. PRIX ASSOCIATION LES CYCLOS DE LA COTE D'AMOUR
 
