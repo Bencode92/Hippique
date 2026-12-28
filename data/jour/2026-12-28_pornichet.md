@@ -121,21 +121,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX ASSOCIATION ES PORNICHET FOOTBALL
 
-*19h43 · plat · 1700 m · 11 partants · cotes à T−7:55*
+*19h43 · plat · 1700 m · 11 partants · cotes à T−4:35*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 7 | ECLIPSEOFTHEHEART | 3,8 | 3,1 | 4,31 | -11,9 % | E.CORALLO | 59/10/2799/994 |
-| 9 | DAWIYA | 6,1 | 10 | 6,97 | -12,5 % | H.JOURNIAC | 41/47/64/745 |
-| 3 | KEN LIFE | 7,5 | 7,8 | 9,63 | -22,1 % | Y.ROUSSET | 56/241/62/122 |
-| 6 | OLYMPIQUE | 8,8 | 9,4 | 10,87 | -19,0 % | J.GUILLOCHON | 61/42/2201/1444 |
-| 1 | LADY PATRICK | 9,1 | 8,8 | 12,10 | -24,8 % | J.MOUTARD | 42/154/2549/5036 |
-| 2 | LA PIU BELLA | 12 | 13 | 15,66 | -23,4 % | H.LEBOUC | 22/47/96/1245 |
-| 4 | OCEAN DRIVE | 14 | 14 | 17,17 | -18,5 % | I.MENDIZABAL | 31/15/86/2679 |
-| 10 | SISMIQUE | 15 | 13 | 20,37 | -26,4 % | L.ROUSSEL | 18/31/1/2 |
-| 5 | THEMIS | 18 | 16 | 25,21 | -28,6 % | C.GROSBOIS | 26/63/1400/712 |
-| 8 | WITHNEY | 21 | 19 | 30,16 | -30,4 % | M.MARQUETTE | 51/15/13/354 |
-| 11 | CADUCEE | 25 | 22 | 36,86 | -32,2 % | A.BERNARD | 95/233/689/4160 |
+| 7 | ECLIPSEOFTHEHEART | 3,8 | 3,1 | 4,34 | -12,4 % | E.CORALLO | 59/10/2799/994 |
+| 9 | DAWIYA | 5,8 | 10 | 6,62 | -12,4 % | H.JOURNIAC | 41/47/64/745 |
+| 3 | KEN LIFE | 6,7 | 7,8 | 8,49 | -21,1 % | Y.ROUSSET | 56/241/62/122 |
+| 6 | OLYMPIQUE | 8,7 | 9,4 | 9,90 | -12,2 % | J.GUILLOCHON | 61/42/2201/1444 |
+| 1 | LADY PATRICK | 10 | 8,8 | 13,61 | -26,5 % | J.MOUTARD | 42/154/2549/5036 |
+| 2 | LA PIU BELLA | 11 | 13 | 14,23 | -22,7 % | H.LEBOUC | 22/47/96/1245 |
+| 4 | OCEAN DRIVE | 15 | 14 | 18,73 | -19,9 % | I.MENDIZABAL | 31/15/86/2679 |
+| 10 | SISMIQUE | 16 | 13 | 22,11 | -27,6 % | L.ROUSSEL | 18/31/1/2 |
+| 5 | THEMIS | 17 | 16 | 23,74 | -28,4 % | C.GROSBOIS | 26/63/1400/712 |
+| 8 | WITHNEY | 24 | 19 | 35,40 | -32,2 % | M.MARQUETTE | 51/15/13/354 |
+| 11 | CADUCEE | 29 | 22 | 41,91 | -30,8 % | A.BERNARD | 95/233/689/4160 |
 
 ### 7. PRIX ASSOCIATION LES CYCLOS DE LA COTE D'AMOUR
 
