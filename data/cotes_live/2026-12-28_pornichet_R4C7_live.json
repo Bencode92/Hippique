@@ -4,80 +4,80 @@
   "reunion": 4,
   "heure_depart": 1798485300000,
   "distance": 1700,
-  "scraped_at": "2026-12-28T19:45:05.267529+01:00",
-  "minutes_avant_depart": 30,
+  "scraped_at": "2026-12-28T19:49:06.039756+01:00",
+  "minutes_avant_depart": 26,
   "participants": [
     {
       "numPmu": 1,
       "nom": "LE TRIOMPHANT",
-      "cote_live": 18.0,
+      "cote_live": 22.0,
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798482638000
+      "timestamp_cote": 1798483736000
     },
     {
       "numPmu": 2,
       "nom": "FLYING FLASH",
-      "cote_live": 10.0,
+      "cote_live": 12.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798482638000
+      "timestamp_cote": 1798483736000
     },
     {
       "numPmu": 3,
       "nom": "SLEMEN",
-      "cote_live": 1.5,
+      "cote_live": 1.4,
       "cote_reference": 1.3,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798482638000
+      "timestamp_cote": 1798483736000
     },
     {
       "numPmu": 4,
       "nom": "ZACHARI",
-      "cote_live": 8.7,
+      "cote_live": 9.4,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798482638000
+      "timestamp_cote": 1798483736000
     },
     {
       "numPmu": 5,
       "nom": "GUIMBRA",
-      "cote_live": 37.0,
+      "cote_live": 30.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798482638000
+      "timestamp_cote": 1798483736000
     },
     {
       "numPmu": 6,
       "nom": "VICTRO",
-      "cote_live": 7.5,
+      "cote_live": 9.6,
       "cote_reference": 9.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798482638000
+      "timestamp_cote": 1798483736000
     },
     {
       "numPmu": 7,
       "nom": "SACRED SONG",
-      "cote_live": 37.0,
+      "cote_live": 45.0,
       "cote_reference": 46.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798482638000
+      "timestamp_cote": 1798483736000
     },
     {
       "numPmu": 8,
       "nom": "FLINTSH DU GROHO",
-      "cote_live": 20.0,
+      "cote_live": 27.0,
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798482638000
+      "timestamp_cote": 1798483736000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -94,6 +94,20 @@
         "6": 7.5,
         "7": 37.0,
         "8": 20.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-28T19:49:06.039756+01:00",
+      "minutes_avant_depart": 25.906960683333335,
+      "cotes": {
+        "1": 22.0,
+        "2": 12.0,
+        "3": 1.4,
+        "4": 9.4,
+        "5": 30.0,
+        "6": 9.6,
+        "7": 45.0,
+        "8": 27.0
       }
     }
   ]
