@@ -1,7 +1,7 @@
 {
   "hippodrome": "PALERMO",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-28T16:52:31.513252",
+  "date_extraction": "2026-12-28T19:18:45.780355",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/28122026/R6",
   "courses": [
     {
@@ -31,7 +31,7 @@
           "nb_courses": 12,
           "nb_victoires": 2,
           "nb_places": 8,
-          "cote": 18.0,
+          "cote": 3.6,
           "cote_tendance": "",
           "cote_reference": 5.8
         },
@@ -54,7 +54,7 @@
           "nb_courses": 6,
           "nb_victoires": 2,
           "nb_places": 4,
-          "cote": 2.9,
+          "cote": 4.6,
           "cote_tendance": "",
           "cote_reference": 1.8
         },
@@ -76,7 +76,9 @@
           "equipement(s)": "",
           "nb_courses": 10,
           "nb_victoires": 2,
-          "nb_places": 3
+          "nb_places": 3,
+          "cote": 30.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -96,7 +98,9 @@
           "equipement(s)": "",
           "nb_courses": 50,
           "nb_victoires": 2,
-          "nb_places": 43
+          "nb_places": 43,
+          "cote": 10.0,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -117,7 +121,7 @@
           "nb_courses": 16,
           "nb_victoires": 1,
           "nb_places": 14,
-          "cote": 1.4,
+          "cote": 3.1,
           "cote_tendance": "",
           "cote_reference": 3.9
         },
@@ -140,7 +144,7 @@
           "nb_courses": 15,
           "nb_victoires": 2,
           "nb_places": 12,
-          "cote": 18.0,
+          "cote": 6.8,
           "cote_tendance": "",
           "cote_reference": 5.8
         },
@@ -162,10 +166,14 @@
           "equipement(s)": "",
           "nb_courses": 17,
           "nb_victoires": 2,
-          "nb_places": 11
+          "nb_places": 11,
+          "cote": 20.0,
+          "cote_tendance": ""
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -194,7 +202,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 5.0,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -215,7 +225,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 2.1,
+          "cote": 6.9,
           "cote_tendance": "",
           "cote_reference": 2.1
         },
@@ -237,7 +247,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 3.0,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -278,7 +290,7 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 3.0,
+          "cote": 4.3,
           "cote_tendance": "",
           "cote_reference": 3.0
         },
@@ -300,7 +312,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 15.0,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -320,7 +334,9 @@
           "equipement(s)": "",
           "nb_courses": 1,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 15.0,
+          "cote_tendance": ""
         },
         {
           "n°": "8",
@@ -421,12 +437,14 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 3.0,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 3.0
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -476,9 +494,9 @@
           "nb_courses": 11,
           "nb_victoires": 2,
           "nb_places": 8,
-          "cote": 2.3,
+          "cote": 4.3,
           "cote_tendance": "",
-          "cote_reference": 1.4
+          "cote_reference": 1.1
         },
         {
           "n°": "3",
@@ -498,7 +516,9 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 2,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 1.8,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -519,7 +539,7 @@
           "nb_courses": 8,
           "nb_victoires": 1,
           "nb_places": 7,
-          "cote": 2.4,
+          "cote": 6.0,
           "cote_tendance": ""
         },
         {
@@ -540,30 +560,9 @@
           "equipement(s)": "",
           "nb_courses": 15,
           "nb_victoires": 2,
-          "nb_places": 12
-        },
-        {
-          "n°": "6",
-          "cheval": "GUIBELA F.PU. 3 a.",
-          "cheval_url": "",
-          "père_mère": "Par: REMOTE et GUIBOLLE (MATTY G)",
-          "corde": "(Corde:06)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261228/PMO/3/20261228-PMO-3-6.png",
-          "propriétaire": "EL KAISER",
-          "entraineur": "GERMAN JOSE KNUTTSEN",
-          "éleveurs": "",
-          "jockey": "MAURICIO E VILLARUEL",
-          "poids": "53 kg",
-          "gains": "1174305000",
-          "musique": "1p4p4p6p",
-          "valeur": "53.0",
-          "equipement(s)": "",
-          "nb_courses": 4,
-          "nb_victoires": 1,
-          "nb_places": 3,
-          "cote": 4.9,
-          "cote_tendance": "",
-          "cote_reference": 3.2
+          "nb_places": 12,
+          "cote": 9.1,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -584,12 +583,14 @@
           "nb_courses": 7,
           "nb_victoires": 2,
           "nb_places": 5,
-          "cote": 9.9,
+          "cote": 12.0,
           "cote_tendance": "",
-          "cote_reference": 6.4
+          "cote_reference": 4.6
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -619,7 +620,7 @@
           "nb_courses": 10,
           "nb_victoires": 3,
           "nb_places": 5,
-          "cote": 22.0,
+          "cote": 5.9,
           "cote_tendance": "",
           "cote_reference": 13.0
         },
@@ -642,7 +643,7 @@
           "nb_courses": 23,
           "nb_victoires": 3,
           "nb_places": 17,
-          "cote": 5.1,
+          "cote": 5.0,
           "cote_tendance": "",
           "cote_reference": 3.1
         },
@@ -685,7 +686,7 @@
           "nb_courses": 20,
           "nb_victoires": 5,
           "nb_places": 13,
-          "cote": 3.7,
+          "cote": 4.1,
           "cote_tendance": "",
           "cote_reference": 6.7
         },
@@ -707,7 +708,9 @@
           "equipement(s)": "",
           "nb_courses": 19,
           "nb_victoires": 5,
-          "nb_places": 14
+          "nb_places": 14,
+          "cote": 10.0,
+          "cote_tendance": ""
         },
         {
           "n°": "6",
@@ -728,12 +731,14 @@
           "nb_courses": 14,
           "nb_victoires": 5,
           "nb_places": 8,
-          "cote": 1.5,
+          "cote": 2.3,
           "cote_tendance": "",
           "cote_reference": 1.6
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -783,7 +788,7 @@
           "nb_courses": 14,
           "nb_victoires": 6,
           "nb_places": 8,
-          "cote": 4.3,
+          "cote": 12.0,
           "cote_tendance": "",
           "cote_reference": 3.9
         },
@@ -805,7 +810,9 @@
           "equipement(s)": "",
           "nb_courses": 36,
           "nb_victoires": 7,
-          "nb_places": 29
+          "nb_places": 29,
+          "cote": 6.9,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -846,7 +853,7 @@
           "nb_courses": 27,
           "nb_victoires": 6,
           "nb_places": 20,
-          "cote": 18.0,
+          "cote": 2.6,
           "cote_tendance": "",
           "cote_reference": 17.0
         },
@@ -888,7 +895,9 @@
           "equipement(s)": "",
           "nb_courses": 13,
           "nb_victoires": 4,
-          "nb_places": 9
+          "nb_places": 9,
+          "cote": 13.0,
+          "cote_tendance": ""
         },
         {
           "n°": "8",
@@ -909,7 +918,7 @@
           "nb_courses": 16,
           "nb_victoires": 5,
           "nb_places": 10,
-          "cote": 9.4,
+          "cote": 27.0,
           "cote_tendance": ""
         },
         {
@@ -931,7 +940,7 @@
           "nb_courses": 18,
           "nb_victoires": 10,
           "nb_places": 7,
-          "cote": 1.5,
+          "cote": 2.5,
           "cote_tendance": "",
           "cote_reference": 1.4
         },
@@ -954,7 +963,7 @@
           "nb_courses": 16,
           "nb_victoires": 4,
           "nb_places": 10,
-          "cote": 9.4,
+          "cote": 27.0,
           "cote_tendance": "",
           "cote_reference": 8.5
         },
@@ -980,6 +989,8 @@
         }
       ],
       "typePiste": "GAZON",
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     }
   ]
