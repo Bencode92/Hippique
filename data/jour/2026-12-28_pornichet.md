@@ -1,6 +1,6 @@
 # PORNICHET — 28/12/2026
 
-9 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+9 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -139,18 +139,18 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX ASSOCIATION LES CYCLOS DE LA COTE D'AMOUR
 
-*20h15 · plat · 1700 m · 8 partants · cotes de l'extraction*
+*20h15 · plat · 1700 m · 8 partants · cotes à T−29:55*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 3 | SLEMEN | 1,5 | 1,85 | -18,9 % | I.MENDIZABAL | 31/36/3237/22 |
-| 4 | ZACHARI | 8,4 | 10,51 | -20,1 % | H.JOURNIAC | 41/41/2373/4059 |
-| 6 | VICTRO | 8,9 | 11,25 | -20,9 % | Y.BARILLE | 81/31/2595/5220 |
-| 2 | FLYING FLASH | 9,9 | 13,05 | -24,2 % | D.SANTIAGO | 19/43/2093/363 |
-| 1 | LE TRIOMPHANT | 17 | 24,08 | -29,4 % | C.GROSBOIS | 26/158/833/2440 |
-| 8 | FLINTSH DU GROHO | 20 | 27,77 | -28,0 % | H.LEBOUC | 22/28/2637/4415 |
-| 7 | SACRED SONG | 33 | 46,94 | -29,7 % | A.SUBIAS | 102/116/298/745 |
-| 5 | GUIMBRA | 34 | 57,29 | -40,7 % | A.BARON | 38/333/39/463 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 3 | SLEMEN | 1,5 | 1,5 | 1,86 | -19,2 % | I.MENDIZABAL | 31/36/3237/22 |
+| 6 | VICTRO | 7,5 | 8,9 | 9,26 | -19,1 % | Y.BARILLE | 81/31/2595/5220 |
+| 4 | ZACHARI | 8,7 | 8,4 | 11,03 | -21,1 % | H.JOURNIAC | 41/41/2373/4059 |
+| 2 | FLYING FLASH | 10 | 9,9 | 13,30 | -24,8 % | D.SANTIAGO | 19/43/2093/363 |
+| 1 | LE TRIOMPHANT | 18 | 17 | 25,92 | -30,5 % | C.GROSBOIS | 26/158/833/2440 |
+| 8 | FLINTSH DU GROHO | 20 | 20 | 27,96 | -28,5 % | H.LEBOUC | 22/28/2637/4415 |
+| 5 | GUIMBRA | 37 | 34 | 63,39 | -41,6 % | A.BARON | 38/333/39/463 |
+| 7 | SACRED SONG | 37 | 33 | 53,69 | -31,1 % | A.SUBIAS | 102/116/298/745 |
 
 ### 8. PRIX ASSOCIATION KARATE DO PORNICHET
 

@@ -4,35 +4,35 @@
   "reunion": 3,
   "heure_depart": 1798484340000,
   "distance": 2400,
-  "scraped_at": "2026-12-28T19:41:45.204509+01:00",
-  "minutes_avant_depart": 17,
+  "scraped_at": "2026-12-28T19:45:45.520914+01:00",
+  "minutes_avant_depart": 13,
   "participants": [
     {
       "numPmu": 1,
       "nom": "ODYSSEE DU CHENE",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483300000
+      "timestamp_cote": 1798483542000
     },
     {
       "numPmu": 2,
       "nom": "OH MY NAM",
-      "cote_live": 18.0,
+      "cote_live": 17.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483300000
+      "timestamp_cote": 1798483542000
     },
     {
       "numPmu": 3,
       "nom": "OLYMPE DU CHENE",
-      "cote_live": 9.3,
+      "cote_live": 9.6,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483300000
+      "timestamp_cote": 1798483542000
     },
     {
       "numPmu": 4,
@@ -41,34 +41,34 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483300000
+      "timestamp_cote": 1798483542000
     },
     {
       "numPmu": 5,
       "nom": "OSS DE L'ORMERIE",
-      "cote_live": 24.0,
+      "cote_live": 21.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483300000
+      "timestamp_cote": 1798483542000
     },
     {
       "numPmu": 7,
       "nom": "ODYSSEE DU CAIEU",
-      "cote_live": 31.0,
+      "cote_live": 32.0,
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483300000
+      "timestamp_cote": 1798483542000
     },
     {
       "numPmu": 8,
       "nom": "OSWALDO DE BUSSY",
-      "cote_live": 2.5,
+      "cote_live": 2.6,
       "cote_reference": 2.6,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798483300000
+      "timestamp_cote": 1798483542000
     },
     {
       "numPmu": 9,
@@ -77,25 +77,25 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483300000
+      "timestamp_cote": 1798483542000
     },
     {
       "numPmu": 10,
       "nom": "OLMETO DU LIAMONE",
-      "cote_live": 5.2,
+      "cote_live": 4.8,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483300000
+      "timestamp_cote": 1798483542000
     },
     {
       "numPmu": 11,
       "nom": "OURSON DE LASTELLE",
-      "cote_live": 12.0,
+      "cote_live": 10.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798483300000
+      "timestamp_cote": 1798483542000
     }
   ],
   "hippodrome": "AMIENS",
@@ -162,6 +162,22 @@
         "9": 11.0,
         "10": 5.2,
         "11": 12.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-28T19:45:45.520914+01:00",
+      "minutes_avant_depart": 13.244450633333335,
+      "cotes": {
+        "1": 11.0,
+        "2": 17.0,
+        "3": 9.6,
+        "4": 20.0,
+        "5": 21.0,
+        "7": 32.0,
+        "8": 2.6,
+        "9": 11.0,
+        "10": 4.8,
+        "11": 10.0
       }
     }
   ]

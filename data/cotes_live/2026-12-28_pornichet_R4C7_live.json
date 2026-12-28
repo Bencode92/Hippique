@@ -1,0 +1,100 @@
+{
+  "course": "PRIX ASSOCIATION LES CYCLOS DE LA COTE D'AMOUR",
+  "numero": 7,
+  "reunion": 4,
+  "heure_depart": 1798485300000,
+  "distance": 1700,
+  "scraped_at": "2026-12-28T19:45:05.267529+01:00",
+  "minutes_avant_depart": 30,
+  "participants": [
+    {
+      "numPmu": 1,
+      "nom": "LE TRIOMPHANT",
+      "cote_live": 18.0,
+      "cote_reference": 26.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482638000
+    },
+    {
+      "numPmu": 2,
+      "nom": "FLYING FLASH",
+      "cote_live": 10.0,
+      "cote_reference": 12.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482638000
+    },
+    {
+      "numPmu": 3,
+      "nom": "SLEMEN",
+      "cote_live": 1.5,
+      "cote_reference": 1.3,
+      "tendance": "",
+      "favoris": true,
+      "timestamp_cote": 1798482638000
+    },
+    {
+      "numPmu": 4,
+      "nom": "ZACHARI",
+      "cote_live": 8.7,
+      "cote_reference": 10.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482638000
+    },
+    {
+      "numPmu": 5,
+      "nom": "GUIMBRA",
+      "cote_live": 37.0,
+      "cote_reference": 29.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482638000
+    },
+    {
+      "numPmu": 6,
+      "nom": "VICTRO",
+      "cote_live": 7.5,
+      "cote_reference": 9.8,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482638000
+    },
+    {
+      "numPmu": 7,
+      "nom": "SACRED SONG",
+      "cote_live": 37.0,
+      "cote_reference": 46.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482638000
+    },
+    {
+      "numPmu": 8,
+      "nom": "FLINTSH DU GROHO",
+      "cote_live": 20.0,
+      "cote_reference": 28.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798482638000
+    }
+  ],
+  "hippodrome": "PORNICHET",
+  "releves": [
+    {
+      "scraped_at": "2026-12-28T19:45:05.267529+01:00",
+      "minutes_avant_depart": 29.916318483333335,
+      "cotes": {
+        "1": 18.0,
+        "2": 10.0,
+        "3": 1.5,
+        "4": 8.7,
+        "5": 37.0,
+        "6": 7.5,
+        "7": 37.0,
+        "8": 20.0
+      }
+    }
+  ]
+}
