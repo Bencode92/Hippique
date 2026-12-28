@@ -125,17 +125,17 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 7 | ECLIPSEOFTHEHEART | 4,3 | 3,1 | 5,08 | -15,3 % | E.CORALLO | 59/10/2799/994 |
-| 9 | DAWIYA | 5,7 | 10 | 6,44 | -11,5 % | H.JOURNIAC | 41/47/64/745 |
-| 1 | LADY PATRICK | 6,4 | 8,8 | 7,98 | -19,8 % | J.MOUTARD | 42/154/2549/5036 |
-| 3 | KEN LIFE | 6,6 | 7,8 | 8,27 | -20,2 % | Y.ROUSSET | 56/241/62/122 |
-| 6 | OLYMPIQUE | 6,6 | 9,4 | 7,14 | -7,6 % | J.GUILLOCHON | 61/42/2201/1444 |
-| 2 | LA PIU BELLA | 11 | 13 | 14,11 | -22,1 % | H.LEBOUC | 22/47/96/1245 |
-| 4 | OCEAN DRIVE | 20 | 14 | 28,45 | -29,7 % | I.MENDIZABAL | 31/15/86/2679 |
-| 8 | WITHNEY | 25 | 19 | 36,80 | -32,1 % | M.MARQUETTE | 51/15/13/354 |
-| 5 | THEMIS | 26 | 16 | 36,72 | -29,2 % | C.GROSBOIS | 26/63/1400/712 |
-| 10 | SISMIQUE | 26 | 13 | 36,72 | -29,2 % | L.ROUSSEL | 18/31/1/2 |
-| 11 | CADUCEE | 46 | 22 | 69,51 | -33,8 % | A.BERNARD | 95/233/689/4160 |
+| 7 | ECLIPSEOFTHEHEART | 4,3 | 2,8 | 5,08 | -15,3 % | E.CORALLO | 59/10/2799/994 |
+| 9 | DAWIYA | 5,7 | 6,5 | 6,44 | -11,5 % | H.JOURNIAC | 41/47/64/745 |
+| 1 | LADY PATRICK | 6,4 | 7,9 | 7,98 | -19,8 % | J.MOUTARD | 42/154/2549/5036 |
+| 6 | OLYMPIQUE | 6,6 | 6,2 | 7,14 | -7,6 % | J.GUILLOCHON | 61/42/2201/1444 |
+| 3 | KEN LIFE | 6,6 | 8,2 | 8,27 | -20,2 % | Y.ROUSSET | 56/241/62/122 |
+| 2 | LA PIU BELLA | 11 | 11 | 14,11 | -22,1 % | H.LEBOUC | 22/47/96/1245 |
+| 4 | OCEAN DRIVE | 20 | 30 | 28,45 | -29,7 % | I.MENDIZABAL | 31/15/86/2679 |
+| 8 | WITHNEY | 25 | 35 | 36,80 | -32,1 % | M.MARQUETTE | 51/15/13/354 |
+| 10 | SISMIQUE | 26 | 31 | 36,72 | -29,2 % | L.ROUSSEL | 18/31/1/2 |
+| 5 | THEMIS | 26 | 34 | 36,72 | -29,2 % | C.GROSBOIS | 26/63/1400/712 |
+| 11 | CADUCEE | 46 | 70 | 69,51 | -33,8 % | A.BERNARD | 95/233/689/4160 |
 
 ### 7. PRIX ASSOCIATION LES CYCLOS DE LA COTE D'AMOUR
 
@@ -143,47 +143,46 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | SLEMEN | 1,6 | 1,5 | 1,90 | -15,9 % | I.MENDIZABAL | 31/36/3237/22 |
-| 6 | VICTRO | 7,1 | 8,9 | 8,41 | -15,5 % | Y.BARILLE | 81/31/2595/5220 |
-| 4 | ZACHARI | 7,3 | 8,4 | 7,98 | -8,6 % | H.JOURNIAC | 41/41/2373/4059 |
-| 2 | FLYING FLASH | 9 | 9,9 | 11,35 | -20,7 % | D.SANTIAGO | 19/43/2093/363 |
-| 1 | LE TRIOMPHANT | 18 | 17 | 25,06 | -28,2 % | C.GROSBOIS | 26/158/833/2440 |
-| 8 | FLINTSH DU GROHO | 28 | 20 | 39,80 | -29,6 % | H.LEBOUC | 22/28/2637/4415 |
-| 5 | GUIMBRA | 44 | 34 | 74,38 | -40,8 % | A.BARON | 38/333/39/463 |
-| 7 | SACRED SONG | 75 | 33 | 122,58 | -38,8 % | A.SUBIAS | 102/116/298/745 |
+| 3 | SLEMEN | 1,6 | 1,7 | 1,90 | -15,9 % | I.MENDIZABAL | 31/36/3237/22 |
+| 6 | VICTRO | 7,1 | 5,9 | 7,73 | -8,2 % | Y.BARILLE | 81/31/2595/5220 |
+| 4 | ZACHARI | 7,3 | 5,9 | 7,98 | -8,6 % | H.JOURNIAC | 41/41/2373/4059 |
+| 2 | FLYING FLASH | 9 | 10 | 10,88 | -17,3 % | D.SANTIAGO | 19/43/2093/363 |
+| 1 | LE TRIOMPHANT | 18 | 16 | 22,88 | -21,3 % | C.GROSBOIS | 26/158/833/2440 |
+| 8 | FLINTSH DU GROHO | 28 | 31 | 41,71 | -32,9 % | H.LEBOUC | 22/28/2637/4415 |
+| 5 | GUIMBRA | 44 | 39 | 70,93 | -38,0 % | A.BARON | 38/333/39/463 |
+| 7 | SACRED SONG | 75 | 104 | 116,86 | -35,8 % | A.SUBIAS | 102/116/298/745 |
 
 ### 8. PRIX ASSOCIATION KARATE DO PORNICHET
 
-*20h47 · plat · 3100 m · 16 partants · cotes à T−0:35*
+*20h49 · plat · 3100 m · 15 partants · cotes à T−0:35*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 14 | VENTOSILLA | 2,3 | 3,5 | 2,18 | **+5,3 %** | L.POGGIONOVO | 75/117/186/1340 |
-| 11 | LA GUERCHE | 7,7 | 9,8 | 9,15 | -15,9 % | R.MANGIONE | 86/42/1017/223 |
-| 1 | AROWN | 7,8 | 12 | 8,54 | -8,7 % | M.JUSTUM | 87/278/1565/357 |
-| 7 | DER SHTERN | 7,8 | 17 | 10,09 | -22,7 % | Y.ROUSSET | 56/188/1034/1799 |
-| 10 | STEWIE DES BOIS | 9,9 | 9,9 | 12,02 | -17,7 % | J.LACROIX | 97/459/1886/1223 |
-| 9 | KALEO CAESAR | 12 | 14 | 17,93 | -33,1 % | O.ANDIGNE | 77/76/251/3151 |
-| 2 | LEMPIRA | 14 | 14 | 18,82 | -25,6 % | X.BERGERON | 71/123/200/2200 |
-| 13 | MADEMOISELLE TINE | 18 | 12 | 23,41 | -23,1 % | M.FOREST | 76/183/52/67 |
-| 16 | BLACK DU MORVAN | 27 | 9,2 | 37,16 | -27,3 % | S.CHUETTE | 170/76/629/2074 |
-| 12 | LADY ANGE WIN | 29 | 18 | 38,56 | -24,8 % | A.SUBIAS | 102/335/4285/– |
-| 4 | GRAND LEON | 37 | 25 | 60,77 | -39,1 % | T.BLANCHOUIN | 89/90/579/2888 |
-| 3 | MISTER DE BEAUM | 70 | 24 | 114,96 | -39,1 % | A.BERNARD | 95/393/2517/4932 |
-| 5 | FALIMAX | 168 | 68 | 228,19 | -26,4 % | A.PIHERY | 327/614/3774/2778 |
-| 6 | OPLONTIS | 235 | 68 | 343,30 | -31,5 % | R.JUTEAU | 144/211/636/951 |
-| 15 | MONA LISA GREY | 241 | 99 | 403,86 | -40,3 % | M.FLEURY | 126/328/2225/1816 |
-| 8 | MIAMI DE GREE | 247 | 178 | 433,34 | -43,0 % | C.POIRIER | 154/554/369/2299 |
+| 14 | VENTOSILLA | 2,3 | 2,6 | 2,05 | **+12,1 %** | L.POGGIONOVO | 75/117/186/1340 |
+| 11 | LA GUERCHE | 7,7 | 5,1 | 7,65 | **+0,6 %** | R.MANGIONE | 86/42/1017/223 |
+| 1 | AROWN | 7,8 | 7,1 | 8,09 | -3,6 % | M.JUSTUM | 87/278/1565/357 |
+| 7 | DER SHTERN | 7,8 | 9,4 | 8,78 | -11,2 % | Y.ROUSSET | 56/188/1034/1799 |
+| 9 | KALEO CAESAR | 12 | 13 | 17,01 | -29,4 % | O.ANDIGNE | 77/76/251/3151 |
+| 2 | LEMPIRA | 14 | 13 | 17,87 | -21,7 % | X.BERGERON | 71/123/200/2200 |
+| 13 | MADEMOISELLE TINE | 18 | 15 | 23,29 | -22,7 % | M.FOREST | 76/183/52/67 |
+| 16 | BLACK DU MORVAN | 27 | 33 | 35,41 | -23,8 % | S.CHUETTE | 170/76/629/2074 |
+| 12 | LADY ANGE WIN | 29 | 28 | 33,52 | -13,5 % | A.SUBIAS | 102/335/4285/– |
+| 4 | GRAND LEON | 37 | 48 | 58,11 | -36,3 % | T.BLANCHOUIN | 89/90/579/2888 |
+| 3 | MISTER DE BEAUM | 70 | 94 | 100,48 | -30,3 % | A.BERNARD | 95/393/2517/4932 |
+| 5 | FALIMAX | 168 | 247 | 210,82 | -20,3 % | A.PIHERY | 327/614/3774/2778 |
+| 6 | OPLONTIS | 235 | 293 | 318,11 | -26,1 % | R.JUTEAU | 144/211/636/951 |
+| 15 | MONA LISA GREY | 241 | 341 | 374,31 | -35,6 % | M.FLEURY | 126/328/2225/1816 |
+| 8 | MIAMI DE GREE | 247 | 232 | 401,71 | -38,5 % | C.POIRIER | 154/554/369/2299 |
 
 ### 9. PRIX UP2PLAY (PRIX DU NOUVEL AN)
 
-*21h17 · plat · 2400 m · 6 partants · cotes à T−0:35*
+*21h19 · plat · 2400 m · 6 partants · cotes à T−0:35*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 4 | NOUVELLE REGLE | 1,9 | 1,7 | 2,07 | -8,2 % | H.LEBOUC | 22/229/969/1453 |
-| 1 | NEMO KALEO | 4,4 | 6,8 | 4,57 | -3,7 % | L.POGGIONOVO | 75/76/251/137 |
-| 2 | NODIN DE LENZAC | 6,8 | 6 | 8,24 | -17,4 % | O.ANDIGNE | 77/76/1669/137 |
-| 5 | NOSTALGIE GAUGAIN | 7,8 | 9,8 | 8,68 | -10,1 % | J.CLAUDIC | 40/734/2842/3874 |
-| 3 | NO RISK D OR | 12 | 10 | 16,79 | -28,5 % | A.BARON | 38/279/757/874 |
-| 6 | NATURALLY DORRELLS | 17 | 19 | 23,57 | -27,9 % | R.JUTEAU | 144/116/1082/124 |
+| 4 | NOUVELLE REGLE | 1,9 | 1,9 | 2,12 | -10,5 % | H.LEBOUC | 22/229/969/1453 |
+| 1 | NEMO KALEO | 4,4 | 3,8 | 4,57 | -3,7 % | L.POGGIONOVO | 75/76/251/137 |
+| 2 | NODIN DE LENZAC | 6,8 | 7,3 | 7,90 | -14,0 % | O.ANDIGNE | 77/76/1669/137 |
+| 5 | NOSTALGIE GAUGAIN | 7,8 | 8,8 | 8,68 | -10,1 % | J.CLAUDIC | 40/734/2842/3874 |
+| 3 | NO RISK D OR | 12 | 12 | 16,79 | -28,5 % | A.BARON | 38/279/757/874 |
+| 6 | NATURALLY DORRELLS | 17 | 25 | 21,52 | -21,0 % | R.JUTEAU | 144/116/1082/124 |

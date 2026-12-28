@@ -1,12 +1,12 @@
 {
   "hippodrome": "PALERMO",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-28T19:18:45.780355",
+  "date_extraction": "2026-12-28T21:35:06.857484",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/28122026/R6",
   "courses": [
     {
       "nom": "FRAZIER (BRZ)",
-      "horaire": "21h15",
+      "horaire": "22h00",
       "numero": "1",
       "type": "Plat",
       "distance": "1200m",
@@ -31,9 +31,9 @@
           "nb_courses": 12,
           "nb_victoires": 2,
           "nb_places": 8,
-          "cote": 3.6,
+          "cote": 3.0,
           "cote_tendance": "",
-          "cote_reference": 5.8
+          "cote_reference": 3.0
         },
         {
           "n°": "2",
@@ -54,9 +54,9 @@
           "nb_courses": 6,
           "nb_victoires": 2,
           "nb_places": 4,
-          "cote": 4.6,
+          "cote": 5.7,
           "cote_tendance": "",
-          "cote_reference": 1.8
+          "cote_reference": 5.7
         },
         {
           "n°": "3",
@@ -77,8 +77,9 @@
           "nb_courses": 10,
           "nb_victoires": 2,
           "nb_places": 3,
-          "cote": 30.0,
-          "cote_tendance": ""
+          "cote": 10.0,
+          "cote_tendance": "",
+          "cote_reference": 10.0
         },
         {
           "n°": "4",
@@ -99,8 +100,9 @@
           "nb_courses": 50,
           "nb_victoires": 2,
           "nb_places": 43,
-          "cote": 10.0,
-          "cote_tendance": ""
+          "cote": 21.0,
+          "cote_tendance": "",
+          "cote_reference": 21.0
         },
         {
           "n°": "5",
@@ -121,9 +123,9 @@
           "nb_courses": 16,
           "nb_victoires": 1,
           "nb_places": 14,
-          "cote": 3.1,
+          "cote": 3.4,
           "cote_tendance": "",
-          "cote_reference": 3.9
+          "cote_reference": 3.3
         },
         {
           "n°": "6",
@@ -144,9 +146,9 @@
           "nb_courses": 15,
           "nb_victoires": 2,
           "nb_places": 12,
-          "cote": 6.8,
+          "cote": 12.0,
           "cote_tendance": "",
-          "cote_reference": 5.8
+          "cote_reference": 12.0
         },
         {
           "n°": "7",
@@ -167,8 +169,9 @@
           "nb_courses": 17,
           "nb_victoires": 2,
           "nb_places": 11,
-          "cote": 20.0,
-          "cote_tendance": ""
+          "cote": 8.7,
+          "cote_tendance": "",
+          "cote_reference": 8.7
         }
       ],
       "typePiste": "GAZON",
@@ -178,7 +181,7 @@
     },
     {
       "nom": "EL MEJOR RECUERDO",
-      "horaire": "21h45",
+      "horaire": "22h30",
       "numero": "2",
       "type": "Plat",
       "distance": "900m",
@@ -203,7 +206,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 5.0,
+          "cote": 11.0,
           "cote_tendance": ""
         },
         {
@@ -225,7 +228,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 6.9,
+          "cote": 6.1,
           "cote_tendance": "",
           "cote_reference": 2.1
         },
@@ -248,7 +251,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 3.0,
+          "cote": 5.4,
           "cote_tendance": ""
         },
         {
@@ -269,7 +272,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 23.0,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -290,7 +295,7 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 4.3,
+          "cote": 6.3,
           "cote_tendance": "",
           "cote_reference": 3.0
         },
@@ -313,7 +318,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 15.0,
+          "cote": 13.0,
           "cote_tendance": ""
         },
         {
@@ -335,7 +340,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 15.0,
+          "cote": 8.4,
           "cote_tendance": ""
         },
         {
@@ -356,7 +361,9 @@
           "equipement(s)": "",
           "nb_courses": 2,
           "nb_victoires": 0,
-          "nb_places": 2
+          "nb_places": 2,
+          "cote": 8.4,
+          "cote_tendance": ""
         },
         {
           "n°": "9",
@@ -396,7 +403,9 @@
           "equipement(s)": "",
           "nb_courses": 1,
           "nb_victoires": 0,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 30.0,
+          "cote_tendance": ""
         },
         {
           "n°": "11",
@@ -437,7 +446,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 10.0,
+          "cote": 6.3,
           "cote_tendance": "",
           "cote_reference": 3.0
         }
@@ -449,7 +458,7 @@
     },
     {
       "nom": "ENDOR RYE",
-      "horaire": "22h15",
+      "horaire": "23h00",
       "numero": "3",
       "type": "Plat",
       "distance": "1200m",
@@ -473,7 +482,9 @@
           "equipement(s)": "",
           "nb_courses": 4,
           "nb_victoires": 2,
-          "nb_places": 1
+          "nb_places": 1,
+          "cote": 4.5,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -494,7 +505,7 @@
           "nb_courses": 11,
           "nb_victoires": 2,
           "nb_places": 8,
-          "cote": 4.3,
+          "cote": 7.2,
           "cote_tendance": "",
           "cote_reference": 1.1
         },
@@ -517,7 +528,7 @@
           "nb_courses": 2,
           "nb_victoires": 2,
           "nb_places": 0,
-          "cote": 1.8,
+          "cote": 3.2,
           "cote_tendance": ""
         },
         {
@@ -539,7 +550,7 @@
           "nb_courses": 8,
           "nb_victoires": 1,
           "nb_places": 7,
-          "cote": 6.0,
+          "cote": 9.7,
           "cote_tendance": ""
         },
         {
@@ -561,7 +572,7 @@
           "nb_courses": 15,
           "nb_victoires": 2,
           "nb_places": 12,
-          "cote": 9.1,
+          "cote": 9.7,
           "cote_tendance": ""
         },
         {
@@ -583,7 +594,7 @@
           "nb_courses": 7,
           "nb_victoires": 2,
           "nb_places": 5,
-          "cote": 12.0,
+          "cote": 3.7,
           "cote_tendance": "",
           "cote_reference": 4.6
         }
@@ -595,7 +606,7 @@
     },
     {
       "nom": "CLASICO AYACUCHO (G3) ( GRADE III )",
-      "horaire": "22h45",
+      "horaire": "23h30",
       "numero": "4",
       "type": "Plat",
       "distance": "2500m",
@@ -620,7 +631,7 @@
           "nb_courses": 10,
           "nb_victoires": 3,
           "nb_places": 5,
-          "cote": 5.9,
+          "cote": 9.5,
           "cote_tendance": "",
           "cote_reference": 13.0
         },
@@ -643,7 +654,7 @@
           "nb_courses": 23,
           "nb_victoires": 3,
           "nb_places": 17,
-          "cote": 5.0,
+          "cote": 5.1,
           "cote_tendance": "",
           "cote_reference": 3.1
         },
@@ -665,7 +676,9 @@
           "equipement(s)": "",
           "nb_courses": 24,
           "nb_victoires": 3,
-          "nb_places": 18
+          "nb_places": 18,
+          "cote": 7.5,
+          "cote_tendance": ""
         },
         {
           "n°": "4",
@@ -686,7 +699,7 @@
           "nb_courses": 20,
           "nb_victoires": 5,
           "nb_places": 13,
-          "cote": 4.1,
+          "cote": 5.2,
           "cote_tendance": "",
           "cote_reference": 6.7
         },
@@ -709,7 +722,7 @@
           "nb_courses": 19,
           "nb_victoires": 5,
           "nb_places": 14,
-          "cote": 10.0,
+          "cote": 6.5,
           "cote_tendance": ""
         },
         {
@@ -731,7 +744,7 @@
           "nb_courses": 14,
           "nb_victoires": 5,
           "nb_places": 8,
-          "cote": 2.3,
+          "cote": 2.7,
           "cote_tendance": "",
           "cote_reference": 1.6
         }
@@ -743,7 +756,7 @@
     },
     {
       "nom": "CLASICO JORGE A. RICARDO",
-      "horaire": "23h15",
+      "horaire": "23h59",
       "numero": "5",
       "type": "Plat",
       "distance": "1200m",
@@ -767,7 +780,9 @@
           "equipement(s)": "",
           "nb_courses": 54,
           "nb_victoires": 9,
-          "nb_places": 44
+          "nb_places": 44,
+          "cote": 17.0,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -788,7 +803,7 @@
           "nb_courses": 14,
           "nb_victoires": 6,
           "nb_places": 8,
-          "cote": 12.0,
+          "cote": 7.2,
           "cote_tendance": "",
           "cote_reference": 3.9
         },
@@ -811,7 +826,7 @@
           "nb_courses": 36,
           "nb_victoires": 7,
           "nb_places": 29,
-          "cote": 6.9,
+          "cote": 14.0,
           "cote_tendance": ""
         },
         {
@@ -832,7 +847,9 @@
           "equipement(s)": "",
           "nb_courses": 52,
           "nb_victoires": 3,
-          "nb_places": 45
+          "nb_places": 45,
+          "cote": 88.0,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -853,7 +870,7 @@
           "nb_courses": 27,
           "nb_victoires": 6,
           "nb_places": 20,
-          "cote": 2.6,
+          "cote": 4.3,
           "cote_tendance": "",
           "cote_reference": 17.0
         },
@@ -875,7 +892,9 @@
           "equipement(s)": "",
           "nb_courses": 13,
           "nb_victoires": 3,
-          "nb_places": 9
+          "nb_places": 9,
+          "cote": 8.8,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -896,7 +915,7 @@
           "nb_courses": 13,
           "nb_victoires": 4,
           "nb_places": 9,
-          "cote": 13.0,
+          "cote": 8.8,
           "cote_tendance": ""
         },
         {
@@ -918,7 +937,7 @@
           "nb_courses": 16,
           "nb_victoires": 5,
           "nb_places": 10,
-          "cote": 27.0,
+          "cote": 8.8,
           "cote_tendance": ""
         },
         {
@@ -940,7 +959,7 @@
           "nb_courses": 18,
           "nb_victoires": 10,
           "nb_places": 7,
-          "cote": 2.5,
+          "cote": 4.4,
           "cote_tendance": "",
           "cote_reference": 1.4
         },
@@ -963,7 +982,7 @@
           "nb_courses": 16,
           "nb_victoires": 4,
           "nb_places": 10,
-          "cote": 27.0,
+          "cote": 22.0,
           "cote_tendance": "",
           "cote_reference": 8.5
         },
@@ -985,7 +1004,9 @@
           "equipement(s)": "",
           "nb_courses": 16,
           "nb_victoires": 5,
-          "nb_places": 8
+          "nb_places": 8,
+          "cote": 44.0,
+          "cote_tendance": ""
         }
       ],
       "typePiste": "GAZON",
