@@ -4,98 +4,98 @@
   "reunion": 3,
   "heure_depart": 1798484340000,
   "distance": 2400,
-  "scraped_at": "2026-12-28T19:54:25.090078+01:00",
-  "minutes_avant_depart": 5,
+  "scraped_at": "2026-12-28T19:57:05.094046+01:00",
+  "minutes_avant_depart": 2,
   "participants": [
     {
       "numPmu": 1,
       "nom": "ODYSSEE DU CHENE",
-      "cote_live": 8.9,
-      "cote_reference": 10.0,
-      "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798484048000
-    },
-    {
-      "numPmu": 2,
-      "nom": "OH MY NAM",
-      "cote_live": 16.0,
-      "cote_reference": 12.0,
-      "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798484048000
-    },
-    {
-      "numPmu": 3,
-      "nom": "OLYMPE DU CHENE",
       "cote_live": 11.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798484048000
+      "timestamp_cote": 1798484202000
+    },
+    {
+      "numPmu": 2,
+      "nom": "OH MY NAM",
+      "cote_live": 18.0,
+      "cote_reference": 12.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798484202000
+    },
+    {
+      "numPmu": 3,
+      "nom": "OLYMPE DU CHENE",
+      "cote_live": 10.0,
+      "cote_reference": 10.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798484202000
     },
     {
       "numPmu": 4,
       "nom": "OMEGALO",
-      "cote_live": 19.0,
+      "cote_live": 17.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798484048000
+      "timestamp_cote": 1798484202000
     },
     {
       "numPmu": 5,
       "nom": "OSS DE L'ORMERIE",
-      "cote_live": 24.0,
+      "cote_live": 36.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798484048000
+      "timestamp_cote": 1798484202000
     },
     {
       "numPmu": 7,
       "nom": "ODYSSEE DU CAIEU",
-      "cote_live": 33.0,
+      "cote_live": 27.0,
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798484048000
+      "timestamp_cote": 1798484202000
     },
     {
       "numPmu": 8,
       "nom": "OSWALDO DE BUSSY",
-      "cote_live": 2.9,
+      "cote_live": 2.8,
       "cote_reference": 2.6,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798484048000
+      "timestamp_cote": 1798484202000
     },
     {
       "numPmu": 9,
       "nom": "OKKAIDO FERFAY",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798484048000
+      "timestamp_cote": 1798484202000
     },
     {
       "numPmu": 10,
       "nom": "OLMETO DU LIAMONE",
-      "cote_live": 4.6,
+      "cote_live": 4.2,
       "cote_reference": 5.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798484048000
+      "timestamp_cote": 1798484202000
     },
     {
       "numPmu": 11,
       "nom": "OURSON DE LASTELLE",
-      "cote_live": 9.1,
+      "cote_live": 9.8,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798484048000
+      "timestamp_cote": 1798484202000
     }
   ],
   "hippodrome": "AMIENS",
@@ -242,6 +242,70 @@
         "9": 10.0,
         "10": 4.6,
         "11": 9.1
+      }
+    },
+    {
+      "scraped_at": "2026-12-28T19:55:05.475506+01:00",
+      "minutes_avant_depart": 3.916286,
+      "cotes": {
+        "1": 9.1,
+        "2": 17.0,
+        "3": 11.0,
+        "4": 19.0,
+        "5": 27.0,
+        "7": 34.0,
+        "8": 3.0,
+        "9": 11.0,
+        "10": 4.1,
+        "11": 9.6
+      }
+    },
+    {
+      "scraped_at": "2026-12-28T19:55:45.769298+01:00",
+      "minutes_avant_depart": 3.2402460333333334,
+      "cotes": {
+        "1": 10.0,
+        "2": 16.0,
+        "3": 10.0,
+        "4": 19.0,
+        "5": 29.0,
+        "7": 31.0,
+        "8": 2.9,
+        "9": 11.0,
+        "10": 4.3,
+        "11": 9.2
+      }
+    },
+    {
+      "scraped_at": "2026-12-28T19:56:25.068840+01:00",
+      "minutes_avant_depart": 2.5829490333333336,
+      "cotes": {
+        "1": 10.0,
+        "2": 16.0,
+        "3": 11.0,
+        "4": 19.0,
+        "5": 31.0,
+        "7": 27.0,
+        "8": 3.1,
+        "9": 11.0,
+        "10": 3.8,
+        "11": 9.5
+      }
+    },
+    {
+      "scraped_at": "2026-12-28T19:57:05.094046+01:00",
+      "minutes_avant_depart": 1.9162795499999998,
+      "cotes": {
+        "1": 11.0,
+        "2": 18.0,
+        "3": 10.0,
+        "4": 17.0,
+        "5": 36.0,
+        "7": 27.0,
+        "8": 2.8,
+        "9": 11.0,
+        "10": 4.2,
+        "11": 9.8
       }
     }
   ]
