@@ -10,26 +10,26 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX DE LA SAINT SYLVESTRE
 
-*16h52 · plat · 2400 m · 16 partants · cotes à T−9:56*
+*16h52 · plat · 2400 m · 16 partants · cotes à T−5:17*
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 6 | RIVER DAVEN | 4,8 | 6,13 | -21,7 % | J.CLAUDIC | 40/296/1100/566 |
-| 7 | SPINNING MIST | 6,9 | 8,16 | -15,4 % | H.LEBOUC | 22/116/3201/124 |
-| 9 | JACK'S SON | 7,2 | 9,15 | -21,3 % | R.JUTEAU | 144/414/21/946 |
-| 12 | PENNYWELL | 7,2 | 6,98 | **+3,1 %** | L.BOISSEAU | 37/413/2707/1163 |
-| 2 | MATCH BALL | 13 | 17,16 | -24,3 % | C.GROSBOIS | 26/116/367/4686 |
-| 4 | NATH SHOW | 13 | 13,77 | -5,6 % | A.BERNARD | 95/147/40/1676 |
-| 1 | RAYO DE LUZ | 14 | 15,00 | -6,7 % | L.POGGIONOVO | 75/318/–/2115 |
-| 16 | MR GOODNIGHT | 14 | 18,73 | -25,2 % | J.GUILLOCHON | 61/130/232/424 |
-| 10 | MONTE CINTO | 19 | 24,41 | -22,2 % | A.BARON | 38/435/4069/1066 |
-| 8 | COMTESSE VERA | 24 | 31,95 | -24,9 % | L.ROUSSEL | 18/353/237/42 |
-| 13 | DEPENDE | 34 | 52,08 | -34,7 % | P.REMOUE | 35/158/1371/– |
-| 5 | PLUIE D'ARAIZE | 37 | 57,24 | -35,4 % | Y.BARILLE | 81/116/2430/1117 |
-| 14 | QUEEN LADY GOLD | 47 | 64,93 | -27,6 % | A.SUBIAS | 102/116/684/3444 |
-| 15 | BRAMANTE | 49 | 83,89 | -41,6 % | G.ANTON | 402/259/604/1325 |
-| 3 | KNIGHTOFTHEFOREST | 57 | 91,84 | -37,9 % | S.CHUETTE | 170/413/119/1163 |
-| 11 | GOLD CURTAIN | 104 | 149,69 | -30,5 % | S.JUST | 153/116/78/5104 |
+| 6 | RIVER DAVEN | 5,6 | 7,39 | -24,2 % | J.CLAUDIC | 40/296/1100/566 |
+| 7 | SPINNING MIST | 6 | 7,01 | -14,4 % | H.LEBOUC | 22/116/3201/124 |
+| 9 | JACK'S SON | 7,3 | 9,39 | -22,2 % | R.JUTEAU | 144/414/21/946 |
+| 2 | MATCH BALL | 7,6 | 9,21 | -17,5 % | C.GROSBOIS | 26/116/367/4686 |
+| 4 | NATH SHOW | 10 | 10,25 | -2,5 % | A.BERNARD | 95/147/40/1676 |
+| 12 | PENNYWELL | 10 | 10,25 | -2,5 % | L.BOISSEAU | 37/413/2707/1163 |
+| 16 | MR GOODNIGHT | 13 | 17,32 | -25,0 % | J.GUILLOCHON | 61/130/232/424 |
+| 1 | RAYO DE LUZ | 18 | 20,25 | -11,1 % | L.POGGIONOVO | 75/318/–/2115 |
+| 8 | COMTESSE VERA | 20 | 26,14 | -23,5 % | L.ROUSSEL | 18/353/237/42 |
+| 10 | MONTE CINTO | 22 | 29,18 | -24,6 % | A.BARON | 38/435/4069/1066 |
+| 5 | PLUIE D'ARAIZE | 31 | 47,36 | -34,5 % | Y.BARILLE | 81/116/2430/1117 |
+| 13 | DEPENDE | 40 | 62,97 | -36,5 % | P.REMOUE | 35/158/1371/– |
+| 14 | QUEEN LADY GOLD | 44 | 60,94 | -27,8 % | A.SUBIAS | 102/116/684/3444 |
+| 15 | BRAMANTE | 64 | 112,77 | -43,2 % | G.ANTON | 402/259/604/1325 |
+| 3 | KNIGHTOFTHEFOREST | 101 | 168,32 | -40,0 % | S.CHUETTE | 170/413/119/1163 |
+| 11 | GOLD CURTAIN | 109 | 158,20 | -31,1 % | S.JUST | 153/116/78/5104 |
 
 ### 2. PRIX OFFICE MUNICIPAL DE PORNICHET
 
