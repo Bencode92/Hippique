@@ -154,26 +154,26 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX ASSOCIATION KARATE DO PORNICHET
 
-*20h47 · plat · 3100 m · 16 partants · cotes à T−1:14*
+*20h47 · plat · 3100 m · 16 partants · cotes à T−0:35*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 14 | VENTOSILLA | 2,8 | 3,5 | 2,94 | -4,7 % | L.POGGIONOVO | 75/117/186/1340 |
-| 11 | LA GUERCHE | 6,8 | 9,8 | 7,86 | -13,4 % | R.MANGIONE | 86/42/1017/223 |
-| 1 | AROWN | 7 | 12 | 7,47 | -6,3 % | M.JUSTUM | 87/278/1565/357 |
-| 7 | DER SHTERN | 7,7 | 17 | 9,84 | -21,7 % | Y.ROUSSET | 56/188/1034/1799 |
-| 10 | STEWIE DES BOIS | 9,9 | 9,9 | 11,90 | -16,8 % | J.LACROIX | 97/459/1886/1223 |
-| 9 | KALEO CAESAR | 11 | 14 | 16,02 | -31,3 % | O.ANDIGNE | 77/76/251/3151 |
-| 2 | LEMPIRA | 13 | 14 | 17,09 | -23,9 % | X.BERGERON | 71/123/200/2200 |
-| 13 | MADEMOISELLE TINE | 16 | 12 | 20,23 | -20,9 % | M.FOREST | 76/183/52/67 |
-| 12 | LADY ANGE WIN | 24 | 18 | 30,85 | -22,2 % | A.SUBIAS | 102/335/4285/– |
-| 16 | BLACK DU MORVAN | 24 | 9,2 | 32,21 | -25,5 % | S.CHUETTE | 170/76/629/2074 |
-| 4 | GRAND LEON | 37 | 25 | 60,19 | -38,5 % | T.BLANCHOUIN | 89/90/579/2888 |
-| 3 | MISTER DE BEAUM | 70 | 24 | 113,94 | -38,6 % | A.BERNARD | 95/393/2517/4932 |
-| 5 | FALIMAX | 149 | 68 | 201,78 | -26,2 % | A.PIHERY | 327/614/3774/2778 |
-| 6 | OPLONTIS | 196 | 68 | 288,01 | -31,9 % | R.JUTEAU | 144/211/636/951 |
-| 8 | MIAMI DE GREE | 201 | 178 | 355,64 | -43,5 % | C.POIRIER | 154/554/369/2299 |
-| 15 | MONA LISA GREY | 318 | 99 | 513,89 | -38,1 % | M.FLEURY | 126/328/2225/1816 |
+| 14 | VENTOSILLA | 2,3 | 3,5 | 2,18 | **+5,3 %** | L.POGGIONOVO | 75/117/186/1340 |
+| 11 | LA GUERCHE | 7,7 | 9,8 | 9,15 | -15,9 % | R.MANGIONE | 86/42/1017/223 |
+| 1 | AROWN | 7,8 | 12 | 8,54 | -8,7 % | M.JUSTUM | 87/278/1565/357 |
+| 7 | DER SHTERN | 7,8 | 17 | 10,09 | -22,7 % | Y.ROUSSET | 56/188/1034/1799 |
+| 10 | STEWIE DES BOIS | 9,9 | 9,9 | 12,02 | -17,7 % | J.LACROIX | 97/459/1886/1223 |
+| 9 | KALEO CAESAR | 12 | 14 | 17,93 | -33,1 % | O.ANDIGNE | 77/76/251/3151 |
+| 2 | LEMPIRA | 14 | 14 | 18,82 | -25,6 % | X.BERGERON | 71/123/200/2200 |
+| 13 | MADEMOISELLE TINE | 18 | 12 | 23,41 | -23,1 % | M.FOREST | 76/183/52/67 |
+| 16 | BLACK DU MORVAN | 27 | 9,2 | 37,16 | -27,3 % | S.CHUETTE | 170/76/629/2074 |
+| 12 | LADY ANGE WIN | 29 | 18 | 38,56 | -24,8 % | A.SUBIAS | 102/335/4285/– |
+| 4 | GRAND LEON | 37 | 25 | 60,77 | -39,1 % | T.BLANCHOUIN | 89/90/579/2888 |
+| 3 | MISTER DE BEAUM | 70 | 24 | 114,96 | -39,1 % | A.BERNARD | 95/393/2517/4932 |
+| 5 | FALIMAX | 168 | 68 | 228,19 | -26,4 % | A.PIHERY | 327/614/3774/2778 |
+| 6 | OPLONTIS | 235 | 68 | 343,30 | -31,5 % | R.JUTEAU | 144/211/636/951 |
+| 15 | MONA LISA GREY | 241 | 99 | 403,86 | -40,3 % | M.FLEURY | 126/328/2225/1816 |
+| 8 | MIAMI DE GREE | 247 | 178 | 433,34 | -43,0 % | C.POIRIER | 154/554/369/2299 |
 
 ### 9. PRIX UP2PLAY (PRIX DU NOUVEL AN)
 
