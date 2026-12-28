@@ -1,0 +1,120 @@
+{
+  "course": "PRIX DE LA VALLEE DE LA SOMME",
+  "numero": 7,
+  "reunion": 3,
+  "heure_depart": 1798484340000,
+  "distance": 2400,
+  "scraped_at": "2026-12-28T19:29:07.098206+01:00",
+  "minutes_avant_depart": 30,
+  "participants": [
+    {
+      "numPmu": 1,
+      "nom": "ODYSSEE DU CHENE",
+      "cote_live": 10.0,
+      "cote_reference": 10.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798481756000
+    },
+    {
+      "numPmu": 2,
+      "nom": "OH MY NAM",
+      "cote_live": 18.0,
+      "cote_reference": 12.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798481756000
+    },
+    {
+      "numPmu": 3,
+      "nom": "OLYMPE DU CHENE",
+      "cote_live": 8.9,
+      "cote_reference": 10.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798481756000
+    },
+    {
+      "numPmu": 4,
+      "nom": "OMEGALO",
+      "cote_live": 13.0,
+      "cote_reference": 14.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798481756000
+    },
+    {
+      "numPmu": 5,
+      "nom": "OSS DE L'ORMERIE",
+      "cote_live": 20.0,
+      "cote_reference": 24.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798481756000
+    },
+    {
+      "numPmu": 7,
+      "nom": "ODYSSEE DU CAIEU",
+      "cote_live": 23.0,
+      "cote_reference": 27.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798481756000
+    },
+    {
+      "numPmu": 8,
+      "nom": "OSWALDO DE BUSSY",
+      "cote_live": 2.7,
+      "cote_reference": 2.6,
+      "tendance": "",
+      "favoris": true,
+      "timestamp_cote": 1798481756000
+    },
+    {
+      "numPmu": 9,
+      "nom": "OKKAIDO FERFAY",
+      "cote_live": 12.0,
+      "cote_reference": 14.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798481756000
+    },
+    {
+      "numPmu": 10,
+      "nom": "OLMETO DU LIAMONE",
+      "cote_live": 4.7,
+      "cote_reference": 5.6,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798481756000
+    },
+    {
+      "numPmu": 11,
+      "nom": "OURSON DE LASTELLE",
+      "cote_live": 19.0,
+      "cote_reference": 12.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798481756000
+    }
+  ],
+  "hippodrome": "AMIENS",
+  "releves": [
+    {
+      "scraped_at": "2026-12-28T19:29:07.098206+01:00",
+      "minutes_avant_depart": 29.905021033333334,
+      "cotes": {
+        "1": 10.0,
+        "2": 18.0,
+        "3": 8.9,
+        "4": 13.0,
+        "5": 20.0,
+        "7": 23.0,
+        "8": 2.7,
+        "9": 12.0,
+        "10": 4.7,
+        "11": 19.0
+      }
+    }
+  ]
+}

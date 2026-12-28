@@ -121,21 +121,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX ASSOCIATION ES PORNICHET FOOTBALL
 
-*19h43 · plat · 1700 m · 11 partants · cotes à T−17:14*
+*19h43 · plat · 1700 m · 11 partants · cotes à T−12:34*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 7 | ECLIPSEOFTHEHEART | 3,9 | 3,1 | 4,47 | -12,8 % | E.CORALLO | 59/10/2799/994 |
-| 3 | KEN LIFE | 7,1 | 7,8 | 9,11 | -22,1 % | Y.ROUSSET | 56/241/62/122 |
-| 9 | DAWIYA | 7,6 | 10 | 9,07 | -16,2 % | H.JOURNIAC | 41/47/64/745 |
-| 1 | LADY PATRICK | 7,8 | 8,8 | 10,18 | -23,4 % | J.MOUTARD | 42/154/2549/5036 |
-| 6 | OLYMPIQUE | 9,2 | 9,4 | 11,56 | -20,4 % | J.GUILLOCHON | 61/42/2201/1444 |
-| 2 | LA PIU BELLA | 13 | 13 | 17,37 | -25,2 % | H.LEBOUC | 22/47/96/1245 |
-| 10 | SISMIQUE | 13 | 13 | 17,37 | -25,2 % | L.ROUSSEL | 18/31/1/2 |
-| 4 | OCEAN DRIVE | 14 | 14 | 17,33 | -19,2 % | I.MENDIZABAL | 31/15/86/2679 |
-| 5 | THEMIS | 15 | 16 | 20,56 | -27,0 % | C.GROSBOIS | 26/63/1400/712 |
-| 8 | WITHNEY | 20 | 19 | 26,24 | -23,8 % | M.MARQUETTE | 51/15/13/354 |
-| 11 | CADUCEE | 20 | 22 | 28,76 | -30,5 % | A.BERNARD | 95/233/689/4160 |
+| 7 | ECLIPSEOFTHEHEART | 4,4 | 3,1 | 5,22 | -15,8 % | E.CORALLO | 59/10/2799/994 |
+| 9 | DAWIYA | 6,5 | 10 | 7,50 | -13,4 % | H.JOURNIAC | 41/47/64/745 |
+| 3 | KEN LIFE | 7,6 | 7,8 | 9,79 | -22,4 % | Y.ROUSSET | 56/241/62/122 |
+| 1 | LADY PATRICK | 7,8 | 8,8 | 10,10 | -22,7 % | J.MOUTARD | 42/154/2549/5036 |
+| 6 | OLYMPIQUE | 9 | 9,4 | 11,18 | -19,5 % | J.GUILLOCHON | 61/42/2201/1444 |
+| 2 | LA PIU BELLA | 13 | 13 | 17,24 | -24,6 % | H.LEBOUC | 22/47/96/1245 |
+| 4 | OCEAN DRIVE | 14 | 14 | 17,19 | -18,6 % | I.MENDIZABAL | 31/15/86/2679 |
+| 10 | SISMIQUE | 14 | 13 | 18,81 | -25,6 % | L.ROUSSEL | 18/31/1/2 |
+| 5 | THEMIS | 15 | 16 | 20,40 | -26,5 % | C.GROSBOIS | 26/63/1400/712 |
+| 8 | WITHNEY | 17 | 19 | 21,56 | -21,2 % | M.MARQUETTE | 51/15/13/354 |
+| 11 | CADUCEE | 19 | 22 | 26,89 | -29,3 % | A.BERNARD | 95/233/689/4160 |
 
 ### 7. PRIX ASSOCIATION LES CYCLOS DE LA COTE D'AMOUR
 
