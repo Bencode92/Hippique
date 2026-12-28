@@ -4,80 +4,80 @@
   "reunion": 3,
   "heure_depart": 1798486260000,
   "distance": 2900,
-  "scraped_at": "2026-12-28T20:29:05.271039+01:00",
-  "minutes_avant_depart": 2,
+  "scraped_at": "2026-12-28T20:30:25.522094+01:00",
+  "minutes_avant_depart": 1,
   "participants": [
     {
       "numPmu": 1,
       "nom": "KAPTAIN DE CRISTAL",
-      "cote_live": 26.0,
+      "cote_live": 30.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798486136000
+      "timestamp_cote": 1798486216000
     },
     {
       "numPmu": 2,
       "nom": "JULIANO DE GLANE",
-      "cote_live": 38.0,
+      "cote_live": 47.0,
       "cote_reference": 71.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798486136000
+      "timestamp_cote": 1798486216000
     },
     {
       "numPmu": 3,
       "nom": "KATUDI",
-      "cote_live": 5.8,
+      "cote_live": 6.8,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798486136000
+      "timestamp_cote": 1798486216000
     },
     {
       "numPmu": 4,
       "nom": "KISS ME MENCOURT",
-      "cote_live": 4.3,
+      "cote_live": 3.5,
       "cote_reference": 4.3,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798486136000
+      "favoris": true,
+      "timestamp_cote": 1798486216000
     },
     {
       "numPmu": 5,
       "nom": "JACKARY D'OCQUE",
-      "cote_live": 72.0,
+      "cote_live": 70.0,
       "cote_reference": 37.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798486136000
+      "timestamp_cote": 1798486216000
     },
     {
       "numPmu": 6,
       "nom": "HASHTAG DU LION",
-      "cote_live": 34.0,
+      "cote_live": 43.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798486136000
+      "timestamp_cote": 1798486216000
     },
     {
       "numPmu": 7,
       "nom": "IROKO DU NORD",
-      "cote_live": 26.0,
+      "cote_live": 34.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798486136000
+      "timestamp_cote": 1798486216000
     },
     {
       "numPmu": 9,
       "nom": "INSTIGATEUR",
-      "cote_live": 23.0,
+      "cote_live": 27.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798486136000
+      "timestamp_cote": 1798486216000
     },
     {
       "numPmu": 10,
@@ -86,16 +86,16 @@
       "cote_reference": 5.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798486136000
+      "timestamp_cote": 1798486216000
     },
     {
       "numPmu": 11,
       "nom": "IDEAL D'AUCHY",
-      "cote_live": 4.1,
+      "cote_live": 4.0,
       "cote_reference": 4.0,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1798486136000
+      "favoris": false,
+      "timestamp_cote": 1798486216000
     },
     {
       "numPmu": 12,
@@ -104,7 +104,7 @@
       "cote_reference": 7.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798486136000
+      "timestamp_cote": 1798486216000
     }
   ],
   "hippodrome": "AMIENS",
@@ -327,6 +327,40 @@
         "9": 23.0,
         "10": 4.6,
         "11": 4.1,
+        "12": 11.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-28T20:29:45.214102+01:00",
+      "minutes_avant_depart": 1.2495060166666667,
+      "cotes": {
+        "1": 28.0,
+        "2": 42.0,
+        "3": 6.5,
+        "4": 3.6,
+        "5": 72.0,
+        "6": 37.0,
+        "7": 30.0,
+        "9": 24.0,
+        "10": 4.9,
+        "11": 4.1,
+        "12": 10.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-28T20:30:25.522094+01:00",
+      "minutes_avant_depart": 0.5828378666666667,
+      "cotes": {
+        "1": 30.0,
+        "2": 47.0,
+        "3": 6.8,
+        "4": 3.5,
+        "5": 70.0,
+        "6": 43.0,
+        "7": 34.0,
+        "9": 27.0,
+        "10": 4.6,
+        "11": 4.0,
         "12": 11.0
       }
     }
