@@ -4,8 +4,8 @@
   "reunion": 4,
   "heure_depart": 1798473120000,
   "distance": 2400,
-  "scraped_at": "2026-12-28T16:35:23.063000+01:00",
-  "minutes_avant_depart": 17,
+  "scraped_at": "2026-12-28T16:39:23.079391+01:00",
+  "minutes_avant_depart": 13,
   "participants": [
     {
       "numPmu": 1,
@@ -14,34 +14,34 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 2,
       "nom": "MATCH BALL",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 9.1,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 3,
       "nom": "KNIGHTOFTHEFOREST",
-      "cote_live": 45.0,
+      "cote_live": 48.0,
       "cote_reference": 51.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 4,
       "nom": "NATH SHOW",
-      "cote_live": 16.0,
+      "cote_live": 15.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 5,
@@ -50,34 +50,34 @@
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 6,
       "nom": "RIVER DAVEN",
-      "cote_live": 5.2,
+      "cote_live": 5.0,
       "cote_reference": 5.4,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 7,
       "nom": "SPINNING MIST",
-      "cote_live": 8.0,
+      "cote_live": 8.1,
       "cote_reference": 7.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 8,
       "nom": "COMTESSE VERA",
-      "cote_live": 24.0,
+      "cote_live": 22.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 9,
@@ -86,7 +86,7 @@
       "cote_reference": 7.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 10,
@@ -95,16 +95,16 @@
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 11,
       "nom": "GOLD CURTAIN",
-      "cote_live": 90.0,
+      "cote_live": 97.0,
       "cote_reference": 93.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 12,
@@ -113,34 +113,34 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 13,
       "nom": "DEPENDE",
-      "cote_live": 36.0,
+      "cote_live": 35.0,
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 14,
       "nom": "QUEEN LADY GOLD",
-      "cote_live": 39.0,
+      "cote_live": 38.0,
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 15,
       "nom": "BRAMANTE",
-      "cote_live": 55.0,
+      "cote_live": 59.0,
       "cote_reference": 51.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     },
     {
       "numPmu": 16,
@@ -149,7 +149,7 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798472104000
+      "timestamp_cote": 1798472346000
     }
   ],
   "hippodrome": "PORNICHET",
@@ -195,6 +195,28 @@
         "13": 36.0,
         "14": 39.0,
         "15": 55.0,
+        "16": 14.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-28T16:39:23.079391+01:00",
+      "minutes_avant_depart": 12.623625766666667,
+      "cotes": {
+        "1": 13.0,
+        "2": 11.0,
+        "3": 48.0,
+        "4": 15.0,
+        "5": 37.0,
+        "6": 5.0,
+        "7": 8.1,
+        "8": 22.0,
+        "9": 6.7,
+        "10": 18.0,
+        "11": 97.0,
+        "12": 6.7,
+        "13": 35.0,
+        "14": 38.0,
+        "15": 59.0,
         "16": 14.0
       }
     }
