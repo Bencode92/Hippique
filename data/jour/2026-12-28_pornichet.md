@@ -139,18 +139,18 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX ASSOCIATION LES CYCLOS DE LA COTE D'AMOUR
 
-*20h15 · plat · 1700 m · 8 partants · cotes à T−1:55*
+*20h15 · plat · 1700 m · 8 partants · cotes à T−0:35*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | SLEMEN | 1,5 | 1,5 | 1,84 | -18,7 % | I.MENDIZABAL | 31/36/3237/22 |
-| 4 | ZACHARI | 6,7 | 8,4 | 7,40 | -9,4 % | H.JOURNIAC | 41/41/2373/4059 |
-| 6 | VICTRO | 7,9 | 8,9 | 9,74 | -18,9 % | Y.BARILLE | 81/31/2595/5220 |
-| 2 | FLYING FLASH | 10 | 9,9 | 13,16 | -24,0 % | D.SANTIAGO | 19/43/2093/363 |
-| 1 | LE TRIOMPHANT | 20 | 17 | 28,98 | -31,0 % | C.GROSBOIS | 26/158/833/2440 |
-| 8 | FLINTSH DU GROHO | 29 | 20 | 42,33 | -31,5 % | H.LEBOUC | 22/28/2637/4415 |
-| 5 | GUIMBRA | 40 | 34 | 68,40 | -41,5 % | A.BARON | 38/333/39/463 |
-| 7 | SACRED SONG | 86 | 33 | 137,44 | -37,4 % | A.SUBIAS | 102/116/298/745 |
+| 3 | SLEMEN | 1,6 | 1,5 | 1,90 | -15,9 % | I.MENDIZABAL | 31/36/3237/22 |
+| 6 | VICTRO | 7,1 | 8,9 | 8,41 | -15,5 % | Y.BARILLE | 81/31/2595/5220 |
+| 4 | ZACHARI | 7,3 | 8,4 | 7,98 | -8,6 % | H.JOURNIAC | 41/41/2373/4059 |
+| 2 | FLYING FLASH | 9 | 9,9 | 11,35 | -20,7 % | D.SANTIAGO | 19/43/2093/363 |
+| 1 | LE TRIOMPHANT | 18 | 17 | 25,06 | -28,2 % | C.GROSBOIS | 26/158/833/2440 |
+| 8 | FLINTSH DU GROHO | 28 | 20 | 39,80 | -29,6 % | H.LEBOUC | 22/28/2637/4415 |
+| 5 | GUIMBRA | 44 | 34 | 74,38 | -40,8 % | A.BARON | 38/333/39/463 |
+| 7 | SACRED SONG | 75 | 33 | 122,58 | -38,8 % | A.SUBIAS | 102/116/298/745 |
 
 ### 8. PRIX ASSOCIATION KARATE DO PORNICHET
 
