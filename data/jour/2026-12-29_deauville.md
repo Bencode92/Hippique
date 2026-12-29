@@ -70,22 +70,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE GOLD BEACH
 
-*17h42 · plat · 1500 m · 12 partants · cotes à T−25:50*
+*17h42 · plat · 1500 m · 12 partants · cotes à T−21:10*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 8 | SI CAPO SI | 4,5 | 4,7 | 4,60 | -2,1 % | H.BOUTIN | 17/21/19/21 |
-| 10 | MINO PICO | 5,4 | 6 | 6,16 | -12,4 % | D.SANTIAGO | 19/435/3227/1066 |
-| 1 | CERVARO | 7,3 | 7,7 | 8,55 | -14,6 % | M.LEBAS | –/105/120/358 |
-| 4 | OASIS BAY | 8,1 | 7,5 | 8,68 | -6,7 % | C.POIRIER | 154/42/834/141 |
-| 2 | EL MEASTRO | 11 | 12 | 11,85 | -7,2 % | D.PROVOST | 33/149/246/659 |
-| 6 | COPAN | 11 | 10 | 12,34 | -10,8 % | E.GAY LE BRETON | 383/170/8/1869 |
-| 11 | THE CHARM | 14 | 13 | 17,12 | -18,2 % | M.TEVELS | 265/456/1990/1206 |
-| 7 | ELENKA | 16 | 14 | 21,90 | -26,9 % | E.CORALLO | 59/126/74/1070 |
-| 3 | ICALERO | 18 | 19 | 22,94 | -21,5 % | H.LEBOUC | 22/446/95/1068 |
-| 5 | MATCH ANTHEM | 18 | 16 | 21,54 | -16,4 % | J.MARIEN | 165/200/3327/319 |
-| 12 | SENECHALE | 27 | 25 | 38,27 | -29,4 % | G.BON | 39/879/72/3782 |
-| 9 | CLEMENZA | 41 | 38 | 60,05 | -31,7 % | C.CARBONI | 111/700/39/3319 |
+| 8 | SI CAPO SI | 5 | 4,7 | 5,16 | -3,2 % | H.BOUTIN | 17/21/19/21 |
+| 10 | MINO PICO | 5,2 | 6 | 5,92 | -12,1 % | D.SANTIAGO | 19/435/3227/1066 |
+| 4 | OASIS BAY | 6,4 | 7,5 | 6,65 | -3,7 % | C.POIRIER | 154/42/834/141 |
+| 1 | CERVARO | 7,1 | 7,7 | 8,29 | -14,4 % | M.LEBAS | –/105/120/358 |
+| 2 | EL MEASTRO | 12 | 12 | 13,14 | -8,7 % | D.PROVOST | 33/149/246/659 |
+| 6 | COPAN | 13 | 10 | 15,02 | -13,4 % | E.GAY LE BRETON | 383/170/8/1869 |
+| 11 | THE CHARM | 13 | 13 | 15,72 | -17,3 % | M.TEVELS | 265/456/1990/1206 |
+| 7 | ELENKA | 16 | 14 | 21,94 | -27,1 % | E.CORALLO | 59/126/74/1070 |
+| 3 | ICALERO | 19 | 19 | 24,47 | -22,3 % | H.LEBOUC | 22/446/95/1068 |
+| 5 | MATCH ANTHEM | 21 | 16 | 28,25 | -25,7 % | J.MARIEN | 165/200/3327/319 |
+| 12 | SENECHALE | 25 | 25 | 35,11 | -28,8 % | G.BON | 39/879/72/3782 |
+| 9 | CLEMENZA | 35 | 38 | 50,47 | -30,6 % | C.CARBONI | 111/700/39/3319 |
 
 ### 5. PRIX D'UTAH BEACH
 

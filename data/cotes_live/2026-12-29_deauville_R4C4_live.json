@@ -4,62 +4,62 @@
   "reunion": 4,
   "heure_depart": 1798562520000,
   "distance": 1500,
-  "scraped_at": "2026-12-29T17:16:10.184171+01:00",
-  "minutes_avant_depart": 26,
+  "scraped_at": "2026-12-29T17:20:49.675375+01:00",
+  "minutes_avant_depart": 21,
   "participants": [
     {
       "numPmu": 1,
       "nom": "CERVARO",
-      "cote_live": 7.3,
+      "cote_live": 7.1,
       "cote_reference": 7.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798560963000
+      "timestamp_cote": 1798561227000
     },
     {
       "numPmu": 2,
       "nom": "EL MEASTRO",
-      "cote_live": 11.0,
+      "cote_live": 12.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798560963000
+      "timestamp_cote": 1798561227000
     },
     {
       "numPmu": 3,
       "nom": "ICALERO",
-      "cote_live": 18.0,
+      "cote_live": 19.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798560963000
+      "timestamp_cote": 1798561227000
     },
     {
       "numPmu": 4,
       "nom": "OASIS BAY",
-      "cote_live": 8.1,
+      "cote_live": 6.4,
       "cote_reference": 7.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798560963000
+      "timestamp_cote": 1798561227000
     },
     {
       "numPmu": 5,
       "nom": "MATCH ANTHEM",
-      "cote_live": 18.0,
+      "cote_live": 21.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798560963000
+      "timestamp_cote": 1798561227000
     },
     {
       "numPmu": 6,
       "nom": "COPAN",
-      "cote_live": 11.0,
+      "cote_live": 13.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798560963000
+      "timestamp_cote": 1798561227000
     },
     {
       "numPmu": 7,
@@ -68,52 +68,52 @@
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798560963000
+      "timestamp_cote": 1798561227000
     },
     {
       "numPmu": 8,
       "nom": "SI CAPO SI",
-      "cote_live": 4.5,
+      "cote_live": 5.0,
       "cote_reference": 4.4,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798560963000
+      "timestamp_cote": 1798561227000
     },
     {
       "numPmu": 9,
       "nom": "CLEMENZA",
-      "cote_live": 41.0,
+      "cote_live": 35.0,
       "cote_reference": 41.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798560963000
+      "timestamp_cote": 1798561227000
     },
     {
       "numPmu": 10,
       "nom": "MINO PICO",
-      "cote_live": 5.4,
+      "cote_live": 5.2,
       "cote_reference": 5.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798560963000
+      "timestamp_cote": 1798561227000
     },
     {
       "numPmu": 11,
       "nom": "THE CHARM",
-      "cote_live": 14.0,
+      "cote_live": 13.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798560963000
+      "timestamp_cote": 1798561227000
     },
     {
       "numPmu": 12,
       "nom": "SENECHALE",
-      "cote_live": 27.0,
+      "cote_live": 25.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798560963000
+      "timestamp_cote": 1798561227000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -152,6 +152,24 @@
         "10": 5.4,
         "11": 14.0,
         "12": 27.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-29T17:20:49.675375+01:00",
+      "minutes_avant_depart": 21.1749879,
+      "cotes": {
+        "1": 7.1,
+        "2": 12.0,
+        "3": 19.0,
+        "4": 6.4,
+        "5": 21.0,
+        "6": 13.0,
+        "7": 16.0,
+        "8": 5.0,
+        "9": 35.0,
+        "10": 5.2,
+        "11": 13.0,
+        "12": 25.0
       }
     }
   ]
