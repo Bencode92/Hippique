@@ -1,6 +1,6 @@
 # DEAUVILLE — 29/12/2026
 
-8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -51,22 +51,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX D'OMAHA BEACH
 
-*17h11 · plat · 1500 m · 12 partants · cotes de l'extraction*
+*17h11 · plat · 1500 m · 12 partants · cotes à T−0:10*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 12 | MISSOURI | 2,9 | 3,22 | -10,0 % | H.LEBOUC | 22/349/3228/604 |
-| 1 | MISTER JULES | 6,7 | 6,99 | -4,1 % | T.TRULLIER | 24/52/619/1152 |
-| 6 | MICOLEO | 9,2 | 10,47 | -12,2 % | A.CRASTUS | 15/33/24/92 |
-| 4 | KILOECHO | 9,6 | 11,49 | -16,4 % | P.BAZIRE | 57/157/586/135 |
-| 7 | ROYAL SHAKE | 10 | 11,08 | -9,8 % | E.HARDOUIN | 30/220/114/347 |
-| 5 | COUR DU ROI | 11 | 12,91 | -14,8 % | R.MANGIONE | 86/326/56/538 |
-| 8 | MISS YORKSHIRE | 12 | 14,29 | -16,0 % | J.GUILLOCHON | 61/42/35/2295 |
-| 11 | POLO BABY | 20 | 28,40 | -29,6 % | GM.PATTERI | –/48/397/62 |
-| 2 | YELLOW HAWK | 22 | 32,51 | -32,3 % | L.ROUSSEL | 18/278/36/357 |
-| 10 | CALIFANO | 22 | 30,26 | -27,3 % | A.MOLINS | 28/123/35/148 |
-| 3 | CEROS GOLD | 39 | 62,17 | -37,3 % | B.MARIE | 63/647/141/2780 |
-| 9 | LYCKAS | 121 | 173,14 | -30,1 % | J.CLAUDIC | 40/698/3647/3285 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 12 | MISSOURI | 3 | 2,9 | 3,33 | -9,8 % | H.LEBOUC | 22/349/3228/604 |
+| 1 | MISTER JULES | 5,8 | 6,7 | 5,93 | -2,3 % | T.TRULLIER | 24/52/619/1152 |
+| 7 | ROYAL SHAKE | 8,6 | 10 | 9,29 | -7,5 % | E.HARDOUIN | 30/220/114/347 |
+| 6 | MICOLEO | 9,1 | 9,2 | 10,33 | -11,9 % | A.CRASTUS | 15/33/24/92 |
+| 5 | COUR DU ROI | 10 | 11 | 11,53 | -13,3 % | R.MANGIONE | 86/326/56/538 |
+| 8 | MISS YORKSHIRE | 12 | 12 | 14,27 | -15,9 % | J.GUILLOCHON | 61/42/35/2295 |
+| 4 | KILOECHO | 13 | 9,6 | 16,38 | -20,6 % | P.BAZIRE | 57/157/586/135 |
+| 11 | POLO BABY | 22 | 20 | 31,67 | -30,5 % | GM.PATTERI | –/48/397/62 |
+| 10 | CALIFANO | 23 | 22 | 31,81 | -27,7 % | A.MOLINS | 28/123/35/148 |
+| 2 | YELLOW HAWK | 24 | 22 | 35,89 | -33,1 % | L.ROUSSEL | 18/278/36/357 |
+| 3 | CEROS GOLD | 37 | 39 | 58,57 | -36,8 % | B.MARIE | 63/647/141/2780 |
+| 9 | LYCKAS | 200 | 121 | 281,35 | -28,9 % | J.CLAUDIC | 40/698/3647/3285 |
 
 ### 4. PRIX DE GOLD BEACH
 
