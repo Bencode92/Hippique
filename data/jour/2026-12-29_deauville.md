@@ -10,22 +10,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX DE MARTAINVILLE
 
-*15h57 · plat · 1900 m · 13 partants · cotes à T−27:06*
+*15h57 · plat · 1900 m · 13 partants · cotes à T−22:27*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | JE VAIS A RIO | 4,1 | 6,1 | 4,65 | -11,8 % | T.BACHELOT | 16/17/9/32 |
-| 4 | TASHARRAFNA | 4,8 | 1,2 | 5,41 | -11,3 % | S.PASQUIER | 20/36/98/165 |
-| 11 | GEMOZAC | 6,5 | – | 7,02 | -7,5 % | P.BAZIRE | 57/69/403/643 |
-| 6 | REBEL | 7,9 | – | 10,23 | -22,8 % | P.REMOUE | 35/24/10/3846 |
-| 13 | ESPELUY | 11 | 6,1 | 14,12 | -22,1 % | A.VILCHIEN | 98/17/27/244 |
-| 7 | DWIGHT | 12 | – | 15,65 | -23,3 % | E.HARDOUIN | 30/50/32/52 |
-| 14 | GARDI GUEDJ | 12 | – | 16,77 | -28,4 % | A.MOLINS | 28/93/601/3298 |
-| 12 | RUMOURS | 19 | – | 26,81 | -29,1 % | T.TRULLIER | 24/23/4298/91 |
-| 9 | KRAV MAGA | 23 | – | 33,44 | -31,2 % | J.MOUTARD | 42/96/2484/3623 |
-| 2 | LEMUSICIEN | 37 | – | 57,29 | -35,4 % | H.LEBOUC | 22/348/1192/593 |
-| 8 | UN CHOCOLAT | 39 | – | 65,31 | -40,3 % | D.PROVOST | 33/395/14/4068 |
-| 10 | BIG MOVE | 53 | – | 84,96 | -37,6 % | J.CLAUDIC | 40/128/28/1106 |
+| 3 | JE VAIS A RIO | 3,7 | 6,1 | 4,03 | -8,2 % | T.BACHELOT | 16/17/9/32 |
+| 4 | TASHARRAFNA | 4,9 | 1,2 | 5,52 | -11,3 % | S.PASQUIER | 20/36/98/165 |
+| 6 | REBEL | 7,4 | – | 9,44 | -21,6 % | P.REMOUE | 35/24/10/3846 |
+| 11 | GEMOZAC | 7,4 | – | 8,12 | -8,9 % | P.BAZIRE | 57/69/403/643 |
+| 7 | DWIGHT | 12 | – | 15,60 | -23,1 % | E.HARDOUIN | 30/50/32/52 |
+| 13 | ESPELUY | 13 | 6,1 | 17,14 | -24,2 % | A.VILCHIEN | 98/17/27/244 |
+| 14 | GARDI GUEDJ | 13 | – | 18,38 | -29,3 % | A.MOLINS | 28/93/601/3298 |
+| 12 | RUMOURS | 18 | – | 25,10 | -28,3 % | T.TRULLIER | 24/23/4298/91 |
+| 9 | KRAV MAGA | 26 | – | 38,37 | -32,2 % | J.MOUTARD | 42/96/2484/3623 |
+| 8 | UN CHOCOLAT | 32 | – | 52,20 | -38,7 % | D.PROVOST | 33/395/14/4068 |
+| 2 | LEMUSICIEN | 39 | – | 60,56 | -35,6 % | H.LEBOUC | 22/348/1192/593 |
+| 10 | BIG MOVE | 45 | – | 70,91 | -36,5 % | J.CLAUDIC | 40/128/28/1106 |
 | 5 | MITIARO | – | – | – |  | C.BELMONT | 146/128/1310/2739 |
 
 ### 2. PRIX D'EPREVILLE
