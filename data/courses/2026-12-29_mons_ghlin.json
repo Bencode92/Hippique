@@ -1,7 +1,7 @@
 {
   "hippodrome": "MONS (GHLIN)",
   "type_reunion": "ATTELE",
-  "date_extraction": "2026-12-29T03:52:22.105560",
+  "date_extraction": "2026-12-29T04:10:46.053365",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/29122026/R5",
   "courses": [
     {
@@ -30,7 +30,9 @@
           "equipement(s)": "",
           "nb_courses": 27,
           "nb_victoires": 2,
-          "nb_places": 14
+          "nb_places": 14,
+          "cote": 2.6,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -130,7 +132,9 @@
           "equipement(s)": "",
           "nb_courses": 22,
           "nb_victoires": 1,
-          "nb_places": 17
+          "nb_places": 17,
+          "cote": 2.6,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -211,7 +215,7 @@
           "nb_courses": 48,
           "nb_victoires": 1,
           "nb_places": 23,
-          "cote": 1.1,
+          "cote": 2.6,
           "cote_tendance": ""
         },
         {
@@ -1116,7 +1120,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 1.1,
+          "cote_tendance": ""
         }
       ]
     },

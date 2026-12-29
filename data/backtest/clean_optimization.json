@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28T02:00:34.518Z",
+  "date": "2026-12-29T04:11:14.409Z",
   "method": "ZERO_LEAKAGE",
   "allResults": [
     {
@@ -10,10 +10,10 @@
         "corde": 0.2
       },
       "temp": 8,
-      "total": 1408,
-      "top1": 26.9,
-      "top3": 86.3,
-      "ll": 2.043
+      "total": 1412,
+      "top1": 27.1,
+      "top3": 86.4,
+      "ll": 2.042
     },
     {
       "name": "WALK+FORME t12",
@@ -24,10 +24,10 @@
         "walkFormeJockey": 0.2
       },
       "temp": 12,
-      "total": 1408,
-      "top1": 21.2,
-      "top3": 81.9,
-      "ll": 2.263
+      "total": 1412,
+      "top1": 21.4,
+      "top3": 82.2,
+      "ll": 2.257
     },
     {
       "name": "ALL_CLEAN",
@@ -41,10 +41,10 @@
         "walkCombo": 0.1
       },
       "temp": 8,
-      "total": 1408,
-      "top1": 21.9,
-      "top3": 82,
-      "ll": 2.443
+      "total": 1412,
+      "top1": 22,
+      "top3": 82.3,
+      "ll": 2.435
     },
     {
       "name": "WALK_VP",
@@ -54,22 +54,24 @@
         "walkJockeyV": 0.5
       },
       "temp": 8,
-      "total": 1408,
-      "top1": 20.5,
-      "top3": 82,
-      "ll": 2.174
+      "total": 1412,
+      "top1": 20.7,
+      "top3": 82.1,
+      "ll": 2.172
     },
     {
-      "name": "WALK_V",
+      "name": "WALK+FORME",
       "weights": {
-        "walkChevalV": 1,
-        "walkJockeyV": 0.5
+        "walkChevalV": 0.7,
+        "walkJockeyV": 0.3,
+        "walkFormeCheval": 0.5,
+        "walkFormeJockey": 0.2
       },
       "temp": 8,
-      "total": 1408,
-      "top1": 20.2,
-      "top3": 79.5,
-      "ll": 2.149
+      "total": 1412,
+      "top1": 21.4,
+      "top3": 82.2,
+      "ll": 2.592
     }
   ],
   "bestConfig": {
@@ -80,19 +82,19 @@
       "corde": 0.2
     },
     "temp": 8,
-    "total": 1408,
-    "top1": 26.9,
-    "top3": 86.3,
-    "ll": 2.043
+    "total": 1412,
+    "top1": 27.1,
+    "top3": 86.4,
+    "ll": 2.042
   },
   "testResult": {
-    "total": 1408,
-    "top1": 24.9,
-    "top3": 84,
-    "ll": 2.089
+    "total": 1413,
+    "top1": 25,
+    "top3": 84.1,
+    "ll": 2.086
   },
   "baseline": {
     "top1": 9.4,
-    "ll": 2.365
+    "ll": 2.367
   }
 }
