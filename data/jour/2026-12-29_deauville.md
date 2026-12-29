@@ -1,6 +1,6 @@
 # DEAUVILLE — 29/12/2026
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -10,23 +10,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX DE MARTAINVILLE
 
-*15h57 · plat · 1900 m · 13 partants · cotes de l'extraction*
+*15h57 · plat · 1900 m · 13 partants · cotes à T−27:06*
 
-| n° | cheval | cote | jockey | jk/ent/él/pr |
-|--:|:--|--:|:--|--:|
-| 4 | TASHARRAFNA | 1,2 | S.PASQUIER | 20/36/98/165 |
-| 3 | JE VAIS A RIO | 6,1 | T.BACHELOT | 16/17/9/32 |
-| 13 | ESPELUY | 6,1 | A.VILCHIEN | 98/17/27/244 |
-| 2 | LEMUSICIEN | – | H.LEBOUC | 22/348/1192/593 |
-| 5 | MITIARO | – | C.BELMONT | 146/128/1310/2739 |
-| 6 | REBEL | – | P.REMOUE | 35/24/10/3846 |
-| 7 | DWIGHT | – | E.HARDOUIN | 30/50/32/52 |
-| 8 | UN CHOCOLAT | – | D.PROVOST | 33/395/14/4068 |
-| 9 | KRAV MAGA | – | J.MOUTARD | 42/96/2484/3623 |
-| 10 | BIG MOVE | – | J.CLAUDIC | 40/128/28/1106 |
-| 11 | GEMOZAC | – | P.BAZIRE | 57/69/403/643 |
-| 12 | RUMOURS | – | T.TRULLIER | 24/23/4298/91 |
-| 14 | GARDI GUEDJ | – | A.MOLINS | 28/93/601/3298 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 3 | JE VAIS A RIO | 4,1 | 6,1 | 4,65 | -11,8 % | T.BACHELOT | 16/17/9/32 |
+| 4 | TASHARRAFNA | 4,8 | 1,2 | 5,41 | -11,3 % | S.PASQUIER | 20/36/98/165 |
+| 11 | GEMOZAC | 6,5 | – | 7,02 | -7,5 % | P.BAZIRE | 57/69/403/643 |
+| 6 | REBEL | 7,9 | – | 10,23 | -22,8 % | P.REMOUE | 35/24/10/3846 |
+| 13 | ESPELUY | 11 | 6,1 | 14,12 | -22,1 % | A.VILCHIEN | 98/17/27/244 |
+| 7 | DWIGHT | 12 | – | 15,65 | -23,3 % | E.HARDOUIN | 30/50/32/52 |
+| 14 | GARDI GUEDJ | 12 | – | 16,77 | -28,4 % | A.MOLINS | 28/93/601/3298 |
+| 12 | RUMOURS | 19 | – | 26,81 | -29,1 % | T.TRULLIER | 24/23/4298/91 |
+| 9 | KRAV MAGA | 23 | – | 33,44 | -31,2 % | J.MOUTARD | 42/96/2484/3623 |
+| 2 | LEMUSICIEN | 37 | – | 57,29 | -35,4 % | H.LEBOUC | 22/348/1192/593 |
+| 8 | UN CHOCOLAT | 39 | – | 65,31 | -40,3 % | D.PROVOST | 33/395/14/4068 |
+| 10 | BIG MOVE | 53 | – | 84,96 | -37,6 % | J.CLAUDIC | 40/128/28/1106 |
+| 5 | MITIARO | – | – | – |  | C.BELMONT | 146/128/1310/2739 |
 
 ### 2. PRIX D'EPREVILLE
 
