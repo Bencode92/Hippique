@@ -148,14 +148,14 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX DES ROUGES BARRES
 
-*19h59 · plat · 3400 m · 7 partants · cotes à T−5:21*
+*19h59 · plat · 3400 m · 7 partants · cotes à T−2:41*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 5 | WAYKIKI | 3,3 | 4,8 | 3,86 | -14,5 % | E.HARDOUIN | 30/119/400/957 |
-| 2 | LALLYBROCH | 3,6 | 2,9 | 3,88 | -7,2 % | S.PASQUIER | 20/40/138/352 |
-| 7 | AUSTRALIAN ROMANCE | 5,7 | 4,9 | 6,54 | -12,9 % | T.TRULLIER | 24/254/106/4020 |
-| 3 | MICKAEL D'OO | 6,1 | 6,7 | 6,91 | -11,8 % | J.GUILLOCHON | 61/42/270/223 |
-| 1 | MOONEY VISION | 12 | 13 | 14,92 | -19,6 % | F.LEFEBVRE | 46/319/3307/516 |
-| 6 | FANTASTIC FIGHTER | 12 | 11 | 14,55 | -17,5 % | D.SANTIAGO | 19/155/628/572 |
-| 4 | EDEN ROC | 15 | 11 | 19,78 | -24,2 % | H.BOUTIN | 17/424/3233/986 |
+| 5 | WAYKIKI | 3,4 | 4,8 | 3,96 | -14,1 % | E.HARDOUIN | 30/119/400/957 |
+| 2 | LALLYBROCH | 3,8 | 2,9 | 4,08 | -7,0 % | S.PASQUIER | 20/40/138/352 |
+| 7 | AUSTRALIAN ROMANCE | 6,3 | 4,9 | 7,29 | -13,6 % | T.TRULLIER | 24/254/106/4020 |
+| 3 | MICKAEL D'OO | 6,8 | 6,7 | 7,79 | -12,7 % | J.GUILLOCHON | 61/42/270/223 |
+| 4 | EDEN ROC | 7,7 | 11 | 8,27 | -6,9 % | H.BOUTIN | 17/424/3233/986 |
+| 1 | MOONEY VISION | 12 | 13 | 14,83 | -19,1 % | F.LEFEBVRE | 46/319/3307/516 |
+| 6 | FANTASTIC FIGHTER | 14 | 11 | 17,33 | -19,2 % | D.SANTIAGO | 19/155/628/572 |
