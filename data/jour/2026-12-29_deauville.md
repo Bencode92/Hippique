@@ -55,76 +55,76 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 12 | MISSOURI | 3 | 2,9 | 3,33 | -9,8 % | H.LEBOUC | 22/349/3228/604 |
-| 1 | MISTER JULES | 5,8 | 6,7 | 5,93 | -2,3 % | T.TRULLIER | 24/52/619/1152 |
-| 7 | ROYAL SHAKE | 8,6 | 10 | 9,29 | -7,5 % | E.HARDOUIN | 30/220/114/347 |
-| 6 | MICOLEO | 9,1 | 9,2 | 10,33 | -11,9 % | A.CRASTUS | 15/33/24/92 |
+| 12 | MISSOURI | 3 | 3,5 | 3,33 | -9,8 % | H.LEBOUC | 22/349/3228/604 |
+| 1 | MISTER JULES | 5,8 | 6,1 | 5,93 | -2,3 % | T.TRULLIER | 24/52/619/1152 |
+| 7 | ROYAL SHAKE | 8,6 | 9,4 | 9,29 | -7,5 % | E.HARDOUIN | 30/220/114/347 |
+| 6 | MICOLEO | 9,1 | 9,7 | 10,33 | -11,9 % | A.CRASTUS | 15/33/24/92 |
 | 5 | COUR DU ROI | 10 | 11 | 11,53 | -13,3 % | R.MANGIONE | 86/326/56/538 |
-| 8 | MISS YORKSHIRE | 12 | 12 | 14,27 | -15,9 % | J.GUILLOCHON | 61/42/35/2295 |
-| 4 | KILOECHO | 13 | 9,6 | 16,38 | -20,6 % | P.BAZIRE | 57/157/586/135 |
-| 11 | POLO BABY | 22 | 20 | 31,67 | -30,5 % | GM.PATTERI | –/48/397/62 |
-| 10 | CALIFANO | 23 | 22 | 31,81 | -27,7 % | A.MOLINS | 28/123/35/148 |
-| 2 | YELLOW HAWK | 24 | 22 | 35,89 | -33,1 % | L.ROUSSEL | 18/278/36/357 |
-| 3 | CEROS GOLD | 37 | 39 | 58,57 | -36,8 % | B.MARIE | 63/647/141/2780 |
-| 9 | LYCKAS | 200 | 121 | 281,35 | -28,9 % | J.CLAUDIC | 40/698/3647/3285 |
+| 8 | MISS YORKSHIRE | 12 | 9 | 14,27 | -15,9 % | J.GUILLOCHON | 61/42/35/2295 |
+| 4 | KILOECHO | 13 | 18 | 16,38 | -20,6 % | P.BAZIRE | 57/157/586/135 |
+| 11 | POLO BABY | 22 | 30 | 31,67 | -30,5 % | GM.PATTERI | –/48/397/62 |
+| 10 | CALIFANO | 23 | 23 | 31,81 | -27,7 % | A.MOLINS | 28/123/35/148 |
+| 2 | YELLOW HAWK | 24 | 10 | 35,89 | -33,1 % | L.ROUSSEL | 18/278/36/357 |
+| 3 | CEROS GOLD | 37 | 17 | 58,57 | -36,8 % | B.MARIE | 63/647/141/2780 |
+| 9 | LYCKAS | 200 | 268 | 281,35 | -28,9 % | J.CLAUDIC | 40/698/3647/3285 |
 
 ### 4. PRIX DE GOLD BEACH
 
-*17h42 · plat · 1500 m · 12 partants · cotes à T−0:30*
+*17h46 · plat · 1500 m · 12 partants · cotes à T−0:30*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 4 | OASIS BAY | 5,4 | 7,5 | 5,61 | -3,7 % | C.POIRIER | 154/42/834/141 |
-| 10 | MINO PICO | 5,7 | 6 | 6,55 | -13,0 % | D.SANTIAGO | 19/435/3227/1066 |
-| 11 | THE CHARM | 5,7 | 13 | 6,05 | -5,7 % | M.TEVELS | 265/456/1990/1206 |
-| 1 | CERVARO | 7,3 | 7,7 | 8,55 | -14,6 % | M.LEBAS | –/105/120/358 |
-| 8 | SI CAPO SI | 8,9 | 4,7 | 9,68 | -8,0 % | H.BOUTIN | 17/21/19/21 |
-| 2 | EL MEASTRO | 12 | 12 | 13,11 | -8,5 % | D.PROVOST | 33/149/246/659 |
-| 12 | SENECHALE | 12 | 25 | 14,29 | -16,0 % | G.BON | 39/879/72/3782 |
-| 7 | ELENKA | 16 | 14 | 21,89 | -26,9 % | E.CORALLO | 59/126/74/1070 |
-| 5 | MATCH ANTHEM | 21 | 16 | 28,19 | -25,5 % | J.MARIEN | 165/200/3327/319 |
-| 3 | ICALERO | 24 | 19 | 31,95 | -24,9 % | H.LEBOUC | 22/446/95/1068 |
-| 6 | COPAN | 31 | 10 | 40,72 | -23,9 % | E.GAY LE BRETON | 383/170/8/1869 |
-| 9 | CLEMENZA | 51 | 38 | 72,66 | -29,8 % | C.CARBONI | 111/700/39/3319 |
+| 4 | OASIS BAY | 5,4 | 4,9 | 5,61 | -3,7 % | C.POIRIER | 154/42/834/141 |
+| 10 | MINO PICO | 5,7 | 6,7 | 6,55 | -13,0 % | D.SANTIAGO | 19/435/3227/1066 |
+| 11 | THE CHARM | 5,7 | 6,1 | 6,05 | -5,7 % | M.TEVELS | 265/456/1990/1206 |
+| 1 | CERVARO | 7,3 | 7,6 | 9,30 | -21,5 % | M.LEBAS | –/105/120/358 |
+| 8 | SI CAPO SI | 8,9 | 8,3 | 9,27 | -4,0 % | H.BOUTIN | 17/21/19/21 |
+| 12 | SENECHALE | 12 | 8,5 | 14,29 | -16,0 % | G.BON | 39/879/72/3782 |
+| 2 | EL MEASTRO | 12 | 13 | 13,71 | -12,4 % | D.PROVOST | 33/149/246/659 |
+| 7 | ELENKA | 16 | 19 | 21,89 | -26,9 % | E.CORALLO | 59/126/74/1070 |
+| 5 | MATCH ANTHEM | 21 | 21 | 28,19 | -25,5 % | J.MARIEN | 165/200/3327/319 |
+| 3 | ICALERO | 24 | 30 | 33,44 | -28,2 % | H.LEBOUC | 22/446/95/1068 |
+| 6 | COPAN | 31 | 28 | 40,72 | -23,9 % | E.GAY LE BRETON | 383/170/8/1869 |
+| 9 | CLEMENZA | 51 | 76 | 76,20 | -33,1 % | C.CARBONI | 111/700/39/3319 |
 
 ### 5. PRIX D'UTAH BEACH
 
-*18h20 · plat · 1500 m · 13 partants · cotes à T−0:30*
+*18h22 · plat · 1500 m · 13 partants · cotes à T−0:30*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 9 | REKHALE | 4,1 | 7,4 | 4,16 | -1,4 % | T.BACHELOT | 16/36/471/1168 |
-| 7 | OUT OF THE BLUE | 5,2 | 10 | 5,45 | -4,6 % | L.GALLO | 47/21/19/43 |
-| 1 | SPRING HEART | 6,4 | 6,5 | 6,62 | -3,4 % | J.MOUTARD | 42/137/114/694 |
-| 3 | SIGNOR GALLI | 8,1 | 12 | 9,63 | -15,9 % | H.BOUTIN | 17/33/24/92 |
-| 13 | HIGH VIOLET | 11 | 5,6 | 11,83 | -7,0 % | F.VALLE SKAR | 32/566/3320/2085 |
-| 11 | MONARCH HUNZA | 12 | 11 | 14,25 | -15,8 % | C.BELMONT | 146/172/1170/186 |
-| 4 | FASTER | 16 | 11 | 20,88 | -23,4 % | D.SANTIAGO | 19/137/1347/216 |
-| 6 | GRIGNETTE | 21 | 9,9 | 25,03 | -16,1 % | A.MOLINS | 28/123/51/148 |
-| 8 | KNOSSINGTON | 21 | 18 | 27,36 | -23,3 % | T.TRULLIER | 24/254/21/797 |
-| 12 | PAINT IT BLACK | 26 | 16 | 33,33 | -22,0 % | M.JUSTUM | 87/550/2221/1970 |
-| 10 | GRAN HABANO | 36 | 27 | 50,43 | -28,6 % | E.VERHESTRAETEN | 50/13/3262/2011 |
-| 5 | ITAEWON | 48 | 27 | 67,94 | -29,3 % | A.ANDRIANTSOA RATSIMIHAH | –/33/203/51 |
-| 2 | BEST LOOKING | 51 | 32 | 69,27 | -26,4 % | C.CARBONI | 111/155/648/763 |
+| 9 | REKHALE | 4,1 | 4,9 | 4,16 | -1,4 % | T.BACHELOT | 16/36/471/1168 |
+| 7 | OUT OF THE BLUE | 5,2 | 5,9 | 5,45 | -4,6 % | L.GALLO | 47/21/19/43 |
+| 1 | SPRING HEART | 6,4 | 5,2 | 6,62 | -3,4 % | J.MOUTARD | 42/137/114/694 |
+| 3 | SIGNOR GALLI | 8,1 | 6,4 | 9,63 | -15,9 % | H.BOUTIN | 17/33/24/92 |
+| 13 | HIGH VIOLET | 11 | 11 | 11,83 | -7,0 % | F.VALLE SKAR | 32/566/3320/2085 |
+| 11 | MONARCH HUNZA | 12 | 10 | 14,25 | -15,8 % | C.BELMONT | 146/172/1170/186 |
+| 4 | FASTER | 16 | 21 | 20,88 | -23,4 % | D.SANTIAGO | 19/137/1347/216 |
+| 6 | GRIGNETTE | 21 | 29 | 25,03 | -16,1 % | A.MOLINS | 28/123/51/148 |
+| 8 | KNOSSINGTON | 21 | 22 | 30,00 | -30,0 % | T.TRULLIER | 24/254/21/797 |
+| 12 | PAINT IT BLACK | 26 | 24 | 33,33 | -22,0 % | M.JUSTUM | 87/550/2221/1970 |
+| 10 | GRAN HABANO | 36 | 26 | 55,37 | -35,0 % | E.VERHESTRAETEN | 50/13/3262/2011 |
+| 5 | ITAEWON | 48 | 64 | 67,94 | -29,3 % | A.ANDRIANTSOA RATSIMIHAH | –/33/203/51 |
+| 2 | BEST LOOKING | 51 | 73 | 72,55 | -29,7 % | C.CARBONI | 111/155/648/763 |
 
 ### 6. PRIX DE JUNO BEACH
 
-*18h55 · plat · 1500 m · 12 partants · cotes à T−16:50*
+*18h57 · plat · 1500 m · 12 partants · cotes à T−16:50*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | GO WITH THE ROSES | 2,8 | 10 | 2,78 | **+0,8 %** | L.ROUSSEL | 18/28/1001/86 |
-| 10 | GIN GEMBRE | 6,3 | 7,1 | 7,81 | -19,3 % | E.HARDOUIN | 30/220/21/347 |
-| 3 | ZIPPERE | 7,2 | 6,1 | 8,19 | -12,1 % | T.TRULLIER | 24/348/1192/593 |
-| 6 | CIACCINO | 8 | 8 | 9,48 | -15,6 % | H.BOUTIN | 17/21/19/43 |
-| 9 | LOUVE PRECIEUSE | 8,7 | 5,6 | 10,66 | -18,4 % | F.VALLE SKAR | 32/103/101/1479 |
-| 5 | ADWAN | 11 | 7,1 | 11,81 | -6,9 % | L.GROSSO | 134/745/3704/4064 |
-| 4 | GOLD SHIVA | 22 | 31 | 28,83 | -23,7 % | A.MOLINS | 28/103/4/1479 |
-| 8 | KAVAKNEY | 33 | 14 | 51,44 | -35,9 % | C.CARBONI | 111/430/3350/1013 |
-| 7 | ZAAHIR | 34 | 17 | 47,22 | -28,0 % | H.LEBOUC | 22/349/64/604 |
-| 12 | MADRAS | 36 | 16 | 50,37 | -28,5 % | C.GROSBOIS | 26/703/3229/3411 |
-| 1 | PINYA | 54 | 24 | 82,28 | -34,4 % | S.CHUETTE | 170/879/492/4542 |
-| 11 | CAP SKIRRING | 63 | 35 | 97,03 | -35,1 % | J.CLAUDIC | 40/414/40/946 |
+| 2 | GO WITH THE ROSES | 2,8 | 3,1 | 2,78 | **+0,8 %** | L.ROUSSEL | 18/28/1001/86 |
+| 10 | GIN GEMBRE | 6,3 | 6,6 | 7,49 | -15,9 % | E.HARDOUIN | 30/220/21/347 |
+| 3 | ZIPPERE | 7,2 | 7,1 | 8,55 | -15,8 % | T.TRULLIER | 24/348/1192/593 |
+| 6 | CIACCINO | 8 | 7,8 | 10,33 | -22,5 % | H.BOUTIN | 17/21/19/43 |
+| 9 | LOUVE PRECIEUSE | 8,7 | 8,3 | 10,66 | -18,4 % | F.VALLE SKAR | 32/103/101/1479 |
+| 5 | ADWAN | 11 | 9,4 | 11,81 | -6,9 % | L.GROSSO | 134/745/3704/4064 |
+| 4 | GOLD SHIVA | 22 | 24 | 28,83 | -23,7 % | A.MOLINS | 28/103/4/1479 |
+| 8 | KAVAKNEY | 33 | 35 | 51,44 | -35,9 % | C.CARBONI | 111/430/3350/1013 |
+| 7 | ZAAHIR | 34 | 30 | 45,04 | -24,5 % | H.LEBOUC | 22/349/64/604 |
+| 12 | MADRAS | 36 | 24 | 55,30 | -34,9 % | C.GROSBOIS | 26/703/3229/3411 |
+| 1 | PINYA | 54 | 54 | 82,28 | -34,4 % | S.CHUETTE | 170/879/492/4542 |
+| 11 | CAP SKIRRING | 63 | 65 | 97,03 | -35,1 % | J.CLAUDIC | 40/414/40/946 |
 
 ### 7. PRIX DE MOULINES - FINALE DU CHALLENGE BARRIERE LE ROYAL DEAUVILLE
 
@@ -132,19 +132,19 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 8 | L'OR MONSEIGNOR | 4,1 | 4,42 | -7,1 % | A.FERLAND | –/632/2270/2635 |
-| 1 | FIRST CREATION | 5,8 | 6,43 | -9,7 % | F.GUY | –/314/47/1086 |
-| 4 | KEEN LADY | 8,2 | 9,18 | -10,7 % | JD.MANCEAU | –/62/15/25 |
-| 10 | LUNATICOS | 8,8 | 10,86 | -18,9 % | T.GUINEHEUX | –/145/380/5374 |
-| 6 | LAZHER | 9,2 | 9,65 | -4,7 % | MAX .DENUAULT | –/241/524/1671 |
-| 5 | RUE DAGUERRE | 10 | 10,18 | -1,8 % | R.LEMIERE | –/203/186/1485 |
-| 7 | MILORD DU LEMO | 13 | 17,19 | -24,4 % | A.PELTIER | –/393/566/2947 |
-| 13 | KIROZ | 15 | 18,58 | -19,3 % | N.GUARNIERI | –/435/3109/1066 |
-| 3 | MARACAMAYA | 18 | 21,02 | -14,4 % | M.LEBAS | –/241/949/3656 |
-| 9 | ANTAIOS | 19 | 27,47 | -30,8 % | S.CASTELA | –/354/145/2760 |
-| 2 | BECQUANIENTE | 37 | 43,35 | -14,7 % | P.LOTOUT | –/125/567/1239 |
-| 12 | VALIABAD | 63 | 109,95 | -42,7 % | C.AELBRECHT | –/400/2/2653 |
-| 11 | LUCIOLE ROQUE | 379 | 437,65 | -13,4 % | TH.LIMAYRAC | –/467/1403/1565 |
+| 1 | FIRST CREATION | 4,5 | 5,52 | -18,5 % | F.GUY | –/314/47/1086 |
+| 5 | RUE DAGUERRE | 7,6 | 7,38 | **+2,9 %** | R.LEMIERE | –/203/186/1485 |
+| 7 | MILORD DU LEMO | 7,9 | 8,72 | -9,4 % | A.PELTIER | –/393/566/2947 |
+| 8 | L'OR MONSEIGNOR | 8,1 | 8,47 | -4,4 % | A.FERLAND | –/632/2270/2635 |
+| 6 | LAZHER | 8,4 | 8,62 | -2,6 % | MAX .DENUAULT | –/241/524/1671 |
+| 4 | KEEN LADY | 9,7 | 11,07 | -12,4 % | JD.MANCEAU | –/62/15/25 |
+| 10 | LUNATICOS | 10 | 12,52 | -20,1 % | T.GUINEHEUX | –/145/380/5374 |
+| 13 | KIROZ | 14 | 17,01 | -17,7 % | N.GUARNIERI | –/435/3109/1066 |
+| 3 | MARACAMAYA | 20 | 23,56 | -15,1 % | M.LEBAS | –/241/949/3656 |
+| 9 | ANTAIOS | 24 | 35,71 | -32,8 % | S.CASTELA | –/354/145/2760 |
+| 2 | BECQUANIENTE | 27 | 30,25 | -10,7 % | P.LOTOUT | –/125/567/1239 |
+| 12 | VALIABAD | 55 | 94,40 | -41,7 % | C.AELBRECHT | –/400/2/2653 |
+| 11 | LUCIOLE ROQUE | 167 | 215,45 | -22,5 % | TH.LIMAYRAC | –/467/1403/1565 |
 
 ### 8. PRIX DES ROUGES BARRES
 
@@ -152,10 +152,10 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 2 | LALLYBROCH | 2,8 | 3,34 | -16,2 % | S.PASQUIER | 20/40/138/352 |
-| 5 | WAYKIKI | 4,7 | 5,12 | -8,2 % | E.HARDOUIN | 30/119/400/957 |
-| 3 | MICKAEL D'OO | 5,9 | 6,72 | -12,2 % | J.GUILLOCHON | 61/42/270/223 |
-| 7 | AUSTRALIAN ROMANCE | 6,7 | 7,95 | -15,7 % | T.TRULLIER | 24/254/106/4020 |
-| 6 | FANTASTIC FIGHTER | 10 | 11,86 | -15,7 % | D.SANTIAGO | 19/155/628/572 |
-| 4 | EDEN ROC | 11 | 12,70 | -13,4 % | H.BOUTIN | 17/424/3233/986 |
-| 1 | MOONEY VISION | 12 | 15,06 | -20,3 % | F.LEFEBVRE | 46/319/3307/516 |
+| 2 | LALLYBROCH | 2,9 | 3,47 | -16,4 % | S.PASQUIER | 20/40/138/352 |
+| 5 | WAYKIKI | 4,8 | 5,25 | -8,6 % | E.HARDOUIN | 30/119/400/957 |
+| 7 | AUSTRALIAN ROMANCE | 4,9 | 5,58 | -12,2 % | T.TRULLIER | 24/254/106/4020 |
+| 3 | MICKAEL D'OO | 6,7 | 7,79 | -14,0 % | J.GUILLOCHON | 61/42/270/223 |
+| 4 | EDEN ROC | 11 | 12,73 | -13,6 % | H.BOUTIN | 17/424/3233/986 |
+| 6 | FANTASTIC FIGHTER | 11 | 13,30 | -17,3 % | D.SANTIAGO | 19/155/628/572 |
+| 1 | MOONEY VISION | 13 | 18,14 | -28,3 % | F.LEFEBVRE | 46/319/3307/516 |
