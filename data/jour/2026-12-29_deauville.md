@@ -70,22 +70,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE GOLD BEACH
 
-*17h42 · plat · 1500 m · 12 partants · cotes à T−5:10*
+*17h42 · plat · 1500 m · 12 partants · cotes à T−2:30*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 4 | OASIS BAY | 3,5 | 7,5 | 3,45 | **+1,4 %** | C.POIRIER | 154/42/834/141 |
-| 10 | MINO PICO | 5,1 | 6 | 5,79 | -12,0 % | D.SANTIAGO | 19/435/3227/1066 |
-| 8 | SI CAPO SI | 7,2 | 4,7 | 7,60 | -5,3 % | H.BOUTIN | 17/21/19/21 |
-| 1 | CERVARO | 9 | 7,7 | 11,93 | -24,6 % | M.LEBAS | –/105/120/358 |
-| 7 | ELENKA | 11 | 14 | 12,94 | -15,0 % | E.CORALLO | 59/126/74/1070 |
-| 2 | EL MEASTRO | 12 | 12 | 13,14 | -8,7 % | D.PROVOST | 33/149/246/659 |
-| 11 | THE CHARM | 14 | 13 | 17,16 | -18,4 % | M.TEVELS | 265/456/1990/1206 |
-| 3 | ICALERO | 19 | 19 | 24,48 | -22,4 % | H.LEBOUC | 22/446/95/1068 |
-| 12 | SENECHALE | 25 | 25 | 35,13 | -28,8 % | G.BON | 39/879/72/3782 |
-| 6 | COPAN | 26 | 10 | 33,47 | -22,3 % | E.GAY LE BRETON | 383/170/8/1869 |
-| 5 | MATCH ANTHEM | 35 | 16 | 48,16 | -27,3 % | J.MARIEN | 165/200/3327/319 |
-| 9 | CLEMENZA | 47 | 38 | 66,66 | -29,5 % | C.CARBONI | 111/700/39/3319 |
+| 4 | OASIS BAY | 4,3 | 7,5 | 4,37 | -1,7 % | C.POIRIER | 154/42/834/141 |
+| 10 | MINO PICO | 4,8 | 6 | 5,39 | -11,0 % | D.SANTIAGO | 19/435/3227/1066 |
+| 1 | CERVARO | 7,7 | 7,7 | 9,08 | -15,2 % | M.LEBAS | –/105/120/358 |
+| 8 | SI CAPO SI | 7,7 | 4,7 | 8,18 | -5,9 % | H.BOUTIN | 17/21/19/21 |
+| 2 | EL MEASTRO | 9,9 | 12 | 10,94 | -9,5 % | D.PROVOST | 33/149/246/659 |
+| 7 | ELENKA | 12 | 14 | 15,59 | -23,0 % | E.CORALLO | 59/126/74/1070 |
+| 11 | THE CHARM | 13 | 13 | 15,67 | -17,0 % | M.TEVELS | 265/456/1990/1206 |
+| 3 | ICALERO | 17 | 19 | 21,43 | -20,7 % | H.LEBOUC | 22/446/95/1068 |
+| 12 | SENECHALE | 24 | 25 | 33,40 | -28,1 % | G.BON | 39/879/72/3782 |
+| 6 | COPAN | 27 | 10 | 34,80 | -22,4 % | E.GAY LE BRETON | 383/170/8/1869 |
+| 9 | CLEMENZA | 34 | 38 | 48,70 | -30,2 % | C.CARBONI | 111/700/39/3319 |
+| 5 | MATCH ANTHEM | 39 | 16 | 54,11 | -27,9 % | J.MARIEN | 165/200/3327/319 |
 
 ### 5. PRIX D'UTAH BEACH
 
