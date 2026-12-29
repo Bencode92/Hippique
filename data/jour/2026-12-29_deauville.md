@@ -1,6 +1,6 @@
 # DEAUVILLE — 29/12/2026
 
-8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -109,42 +109,42 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DE JUNO BEACH
 
-*18h57 · plat · 1500 m · 12 partants · cotes à T−1:21*
+*18h57 · plat · 1500 m · 12 partants · cotes à T−0:01*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 5 | ADWAN | 4,8 | 9,4 | 4,88 | -1,7 % | L.GROSSO | 134/745/3704/4064 |
-| 6 | CIACCINO | 6 | 7,8 | 7,33 | -18,1 % | H.BOUTIN | 17/21/19/43 |
-| 3 | ZIPPERE | 6,3 | 7,1 | 7,27 | -13,4 % | T.TRULLIER | 24/348/1192/593 |
-| 10 | GIN GEMBRE | 6,4 | 6,6 | 7,57 | -15,5 % | E.HARDOUIN | 30/220/21/347 |
-| 2 | GO WITH THE ROSES | 6,8 | 3,1 | 6,75 | **+0,7 %** | L.ROUSSEL | 18/28/1001/86 |
-| 9 | LOUVE PRECIEUSE | 7,1 | 8,3 | 8,35 | -15,0 % | F.VALLE SKAR | 32/103/101/1479 |
-| 8 | KAVAKNEY | 23 | 35 | 35,49 | -35,2 % | C.CARBONI | 111/430/3350/1013 |
-| 12 | MADRAS | 26 | 24 | 38,03 | -31,6 % | C.GROSBOIS | 26/703/3229/3411 |
-| 7 | ZAAHIR | 31 | 30 | 42,28 | -26,7 % | H.LEBOUC | 22/349/64/604 |
-| 4 | GOLD SHIVA | 35 | 24 | 53,22 | -34,2 % | A.MOLINS | 28/103/4/1479 |
-| 1 | PINYA | 74 | 54 | 114,25 | -35,2 % | S.CHUETTE | 170/879/492/4542 |
-| 11 | CAP SKIRRING | 85 | 65 | 131,97 | -35,6 % | J.CLAUDIC | 40/414/40/946 |
+| 5 | ADWAN | 5 | 9,4 | 5,08 | -1,7 % | L.GROSSO | 134/745/3704/4064 |
+| 6 | CIACCINO | 5,4 | 7,8 | 5,97 | -9,6 % | H.BOUTIN | 17/21/19/43 |
+| 3 | ZIPPERE | 6,1 | 7,1 | 6,98 | -12,6 % | T.TRULLIER | 24/348/1192/593 |
+| 10 | GIN GEMBRE | 6,3 | 6,6 | 7,41 | -14,9 % | E.HARDOUIN | 30/220/21/347 |
+| 2 | GO WITH THE ROSES | 7,4 | 3,1 | 7,40 | 0,0 % | L.ROUSSEL | 18/28/1001/86 |
+| 9 | LOUVE PRECIEUSE | 7,7 | 8,3 | 9,14 | -15,7 % | F.VALLE SKAR | 32/103/101/1479 |
+| 8 | KAVAKNEY | 23 | 35 | 35,35 | -34,9 % | C.CARBONI | 111/430/3350/1013 |
+| 12 | MADRAS | 26 | 24 | 37,87 | -31,4 % | C.GROSBOIS | 26/703/3229/3411 |
+| 7 | ZAAHIR | 29 | 30 | 39,05 | -25,7 % | H.LEBOUC | 22/349/64/604 |
+| 4 | GOLD SHIVA | 35 | 24 | 53,01 | -34,0 % | A.MOLINS | 28/103/4/1479 |
+| 1 | PINYA | 79 | 54 | 121,87 | -35,2 % | S.CHUETTE | 170/879/492/4542 |
+| 11 | CAP SKIRRING | 88 | 65 | 136,27 | -35,4 % | J.CLAUDIC | 40/414/40/946 |
 
 ### 7. PRIX DE MOULINES - FINALE DU CHALLENGE BARRIERE LE ROYAL DEAUVILLE
 
-*19h27 · plat · 3400 m · 13 partants · cotes de l'extraction*
+*19h27 · plat · 3400 m · 13 partants · cotes à T−29:21*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 1 | FIRST CREATION | 4,5 | 5,52 | -18,5 % | F.GUY | –/314/47/1086 |
-| 5 | RUE DAGUERRE | 7,6 | 7,38 | **+2,9 %** | R.LEMIERE | –/203/186/1485 |
-| 7 | MILORD DU LEMO | 7,9 | 8,72 | -9,4 % | A.PELTIER | –/393/566/2947 |
-| 8 | L'OR MONSEIGNOR | 8,1 | 8,47 | -4,4 % | A.FERLAND | –/632/2270/2635 |
-| 6 | LAZHER | 8,4 | 8,62 | -2,6 % | MAX .DENUAULT | –/241/524/1671 |
-| 4 | KEEN LADY | 9,7 | 11,07 | -12,4 % | JD.MANCEAU | –/62/15/25 |
-| 10 | LUNATICOS | 10 | 12,52 | -20,1 % | T.GUINEHEUX | –/145/380/5374 |
-| 13 | KIROZ | 14 | 17,01 | -17,7 % | N.GUARNIERI | –/435/3109/1066 |
-| 3 | MARACAMAYA | 20 | 23,56 | -15,1 % | M.LEBAS | –/241/949/3656 |
-| 9 | ANTAIOS | 24 | 35,71 | -32,8 % | S.CASTELA | –/354/145/2760 |
-| 2 | BECQUANIENTE | 27 | 30,25 | -10,7 % | P.LOTOUT | –/125/567/1239 |
-| 12 | VALIABAD | 55 | 94,40 | -41,7 % | C.AELBRECHT | –/400/2/2653 |
-| 11 | LUCIOLE ROQUE | 167 | 215,45 | -22,5 % | TH.LIMAYRAC | –/467/1403/1565 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 1 | FIRST CREATION | 4,8 | 4,5 | 5,96 | -19,4 % | F.GUY | –/314/47/1086 |
+| 6 | LAZHER | 5,8 | 8,4 | 5,93 | -2,2 % | MAX .DENUAULT | –/241/524/1671 |
+| 7 | MILORD DU LEMO | 6,3 | 7,9 | 6,75 | -6,7 % | A.PELTIER | –/393/566/2947 |
+| 4 | KEEN LADY | 8,5 | 9,7 | 9,53 | -10,8 % | JD.MANCEAU | –/62/15/25 |
+| 8 | L'OR MONSEIGNOR | 9,4 | 8,1 | 10,09 | -6,9 % | A.FERLAND | –/632/2270/2635 |
+| 5 | RUE DAGUERRE | 10 | 7,6 | 10,14 | -1,4 % | R.LEMIERE | –/203/186/1485 |
+| 10 | LUNATICOS | 13 | 10 | 16,36 | -20,5 % | T.GUINEHEUX | –/145/380/5374 |
+| 13 | KIROZ | 13 | 14 | 15,65 | -17,0 % | N.GUARNIERI | –/435/3109/1066 |
+| 3 | MARACAMAYA | 23 | 20 | 27,76 | -17,1 % | M.LEBAS | –/241/949/3656 |
+| 9 | ANTAIOS | 26 | 24 | 39,29 | -33,8 % | S.CASTELA | –/354/145/2760 |
+| 2 | BECQUANIENTE | 31 | 27 | 35,46 | -12,6 % | P.LOTOUT | –/125/567/1239 |
+| 12 | VALIABAD | 61 | 55 | 105,85 | -42,4 % | C.AELBRECHT | –/400/2/2653 |
+| 11 | LUCIOLE ROQUE | 167 | 167 | 216,11 | -22,7 % | TH.LIMAYRAC | –/467/1403/1565 |
 
 ### 8. PRIX DES ROUGES BARRES
 
