@@ -128,23 +128,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DE MOULINES - FINALE DU CHALLENGE BARRIERE LE ROYAL DEAUVILLE
 
-*19h27 · plat · 3400 m · 13 partants · cotes à T−9:01*
+*19h27 · plat · 3400 m · 13 partants · cotes à T−4:21*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | FIRST CREATION | 3,8 | 4,5 | 4,47 | -15,0 % | F.GUY | –/314/47/1086 |
-| 4 | KEEN LADY | 6,8 | 9,7 | 7,40 | -8,1 % | JD.MANCEAU | –/62/15/25 |
-| 6 | LAZHER | 7 | 8,4 | 7,06 | -0,8 % | MAX .DENUAULT | –/241/524/1671 |
-| 7 | MILORD DU LEMO | 7,2 | 7,9 | 7,90 | -8,8 % | A.PELTIER | –/393/566/2947 |
-| 10 | LUNATICOS | 11 | 10 | 13,50 | -18,5 % | T.GUINEHEUX | –/145/380/5374 |
-| 13 | KIROZ | 13 | 14 | 15,72 | -17,3 % | N.GUARNIERI | –/435/3109/1066 |
-| 8 | L'OR MONSEIGNOR | 14 | 8,1 | 16,11 | -13,1 % | A.FERLAND | –/632/2270/2635 |
-| 5 | RUE DAGUERRE | 16 | 7,6 | 19,20 | -16,7 % | R.LEMIERE | –/203/186/1485 |
-| 12 | VALIABAD | 21 | 55 | 32,32 | -35,0 % | C.AELBRECHT | –/400/2/2653 |
-| 2 | BECQUANIENTE | 26 | 27 | 29,20 | -11,0 % | P.LOTOUT | –/125/567/1239 |
-| 3 | MARACAMAYA | 26 | 20 | 32,04 | -18,9 % | M.LEBAS | –/241/949/3656 |
-| 9 | ANTAIOS | 33 | 24 | 51,66 | -36,1 % | S.CASTELA | –/354/145/2760 |
-| 11 | LUCIOLE ROQUE | 109 | 167 | 142,56 | -23,5 % | TH.LIMAYRAC | –/467/1403/1565 |
+| 1 | FIRST CREATION | 3,7 | 4,5 | 4,34 | -14,8 % | F.GUY | –/314/47/1086 |
+| 4 | KEEN LADY | 6,5 | 9,7 | 7,02 | -7,4 % | JD.MANCEAU | –/62/15/25 |
+| 6 | LAZHER | 6,6 | 8,4 | 6,60 | **+0,1 %** | MAX .DENUAULT | –/241/524/1671 |
+| 7 | MILORD DU LEMO | 8,2 | 7,9 | 9,17 | -10,5 % | A.PELTIER | –/393/566/2947 |
+| 10 | LUNATICOS | 10 | 10 | 12,60 | -20,6 % | T.GUINEHEUX | –/145/380/5374 |
+| 13 | KIROZ | 13 | 14 | 15,70 | -17,2 % | N.GUARNIERI | –/435/3109/1066 |
+| 8 | L'OR MONSEIGNOR | 14 | 8,1 | 16,09 | -13,0 % | A.FERLAND | –/632/2270/2635 |
+| 12 | VALIABAD | 18 | 55 | 26,98 | -33,3 % | C.AELBRECHT | –/400/2/2653 |
+| 5 | RUE DAGUERRE | 20 | 7,6 | 24,83 | -19,5 % | R.LEMIERE | –/203/186/1485 |
+| 2 | BECQUANIENTE | 27 | 27 | 30,44 | -11,3 % | P.LOTOUT | –/125/567/1239 |
+| 3 | MARACAMAYA | 30 | 20 | 37,63 | -20,3 % | M.LEBAS | –/241/949/3656 |
+| 9 | ANTAIOS | 39 | 24 | 62,19 | -37,3 % | S.CASTELA | –/354/145/2760 |
+| 11 | LUCIOLE ROQUE | 109 | 167 | 142,42 | -23,5 % | TH.LIMAYRAC | –/467/1403/1565 |
 
 ### 8. PRIX DES ROUGES BARRES
 
