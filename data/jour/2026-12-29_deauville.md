@@ -1,6 +1,6 @@
 # DEAUVILLE — 29/12/2026
 
-8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 7 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -128,34 +128,34 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DE MOULINES - FINALE DU CHALLENGE BARRIERE LE ROYAL DEAUVILLE
 
-*19h27 · plat · 3400 m · 13 partants · cotes à T−4:21*
+*19h27 · plat · 3400 m · 13 partants · cotes à T−1:41*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | FIRST CREATION | 3,7 | 4,5 | 4,34 | -14,8 % | F.GUY | –/314/47/1086 |
-| 4 | KEEN LADY | 6,5 | 9,7 | 7,02 | -7,4 % | JD.MANCEAU | –/62/15/25 |
-| 6 | LAZHER | 6,6 | 8,4 | 6,60 | **+0,1 %** | MAX .DENUAULT | –/241/524/1671 |
-| 7 | MILORD DU LEMO | 8,2 | 7,9 | 9,17 | -10,5 % | A.PELTIER | –/393/566/2947 |
-| 10 | LUNATICOS | 10 | 10 | 12,60 | -20,6 % | T.GUINEHEUX | –/145/380/5374 |
-| 13 | KIROZ | 13 | 14 | 15,70 | -17,2 % | N.GUARNIERI | –/435/3109/1066 |
-| 8 | L'OR MONSEIGNOR | 14 | 8,1 | 16,09 | -13,0 % | A.FERLAND | –/632/2270/2635 |
-| 12 | VALIABAD | 18 | 55 | 26,98 | -33,3 % | C.AELBRECHT | –/400/2/2653 |
-| 5 | RUE DAGUERRE | 20 | 7,6 | 24,83 | -19,5 % | R.LEMIERE | –/203/186/1485 |
-| 2 | BECQUANIENTE | 27 | 27 | 30,44 | -11,3 % | P.LOTOUT | –/125/567/1239 |
-| 3 | MARACAMAYA | 30 | 20 | 37,63 | -20,3 % | M.LEBAS | –/241/949/3656 |
-| 9 | ANTAIOS | 39 | 24 | 62,19 | -37,3 % | S.CASTELA | –/354/145/2760 |
-| 11 | LUCIOLE ROQUE | 109 | 167 | 142,42 | -23,5 % | TH.LIMAYRAC | –/467/1403/1565 |
+| 1 | FIRST CREATION | 4 | 4,5 | 4,86 | -17,7 % | F.GUY | –/314/47/1086 |
+| 6 | LAZHER | 5,2 | 8,4 | 5,25 | -1,0 % | MAX .DENUAULT | –/241/524/1671 |
+| 4 | KEEN LADY | 7,5 | 9,7 | 8,24 | -9,0 % | JD.MANCEAU | –/62/15/25 |
+| 7 | MILORD DU LEMO | 8,6 | 7,9 | 9,66 | -11,0 % | A.PELTIER | –/393/566/2947 |
+| 10 | LUNATICOS | 9,5 | 10 | 11,83 | -19,7 % | T.GUINEHEUX | –/145/380/5374 |
+| 8 | L'OR MONSEIGNOR | 10 | 8,1 | 10,84 | -7,8 % | A.FERLAND | –/632/2270/2635 |
+| 13 | KIROZ | 13 | 14 | 15,65 | -16,9 % | N.GUARNIERI | –/435/3109/1066 |
+| 2 | BECQUANIENTE | 19 | 27 | 21,29 | -10,7 % | P.LOTOUT | –/125/567/1239 |
+| 5 | RUE DAGUERRE | 25 | 7,6 | 30,52 | -18,1 % | R.LEMIERE | –/203/186/1485 |
+| 12 | VALIABAD | 27 | 55 | 42,98 | -37,2 % | C.AELBRECHT | –/400/2/2653 |
+| 3 | MARACAMAYA | 40 | 20 | 51,70 | -22,6 % | M.LEBAS | –/241/949/3656 |
+| 9 | ANTAIOS | 55 | 24 | 90,29 | -39,1 % | S.CASTELA | –/354/145/2760 |
+| 11 | LUCIOLE ROQUE | 150 | 167 | 194,77 | -23,0 % | TH.LIMAYRAC | –/467/1403/1565 |
 
 ### 8. PRIX DES ROUGES BARRES
 
-*19h59 · plat · 3400 m · 7 partants · cotes de l'extraction*
+*19h59 · plat · 3400 m · 7 partants · cotes à T−29:20*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 2 | LALLYBROCH | 2,9 | 3,47 | -16,4 % | S.PASQUIER | 20/40/138/352 |
-| 5 | WAYKIKI | 4,8 | 5,25 | -8,6 % | E.HARDOUIN | 30/119/400/957 |
-| 7 | AUSTRALIAN ROMANCE | 4,9 | 5,58 | -12,2 % | T.TRULLIER | 24/254/106/4020 |
-| 3 | MICKAEL D'OO | 6,7 | 7,79 | -14,0 % | J.GUILLOCHON | 61/42/270/223 |
-| 4 | EDEN ROC | 11 | 12,73 | -13,6 % | H.BOUTIN | 17/424/3233/986 |
-| 6 | FANTASTIC FIGHTER | 11 | 13,30 | -17,3 % | D.SANTIAGO | 19/155/628/572 |
-| 1 | MOONEY VISION | 13 | 18,14 | -28,3 % | F.LEFEBVRE | 46/319/3307/516 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 5 | WAYKIKI | 3,3 | 4,8 | 3,85 | -14,3 % | E.HARDOUIN | 30/119/400/957 |
+| 2 | LALLYBROCH | 3,5 | 2,9 | 3,76 | -7,0 % | S.PASQUIER | 20/40/138/352 |
+| 7 | AUSTRALIAN ROMANCE | 6 | 4,9 | 6,92 | -13,3 % | T.TRULLIER | 24/254/106/4020 |
+| 6 | FANTASTIC FIGHTER | 6,6 | 11 | 7,55 | -12,6 % | D.SANTIAGO | 19/155/628/572 |
+| 3 | MICKAEL D'OO | 8 | 6,7 | 9,04 | -11,5 % | J.GUILLOCHON | 61/42/270/223 |
+| 4 | EDEN ROC | 15 | 11 | 19,74 | -24,0 % | H.BOUTIN | 17/424/3233/986 |
+| 1 | MOONEY VISION | 19 | 13 | 27,92 | -31,9 % | F.LEFEBVRE | 46/319/3307/516 |
