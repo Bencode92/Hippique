@@ -4,44 +4,44 @@
   "reunion": 4,
   "heure_depart": 1798568820000,
   "distance": 3400,
-  "scraped_at": "2026-12-29T18:57:39.099876+01:00",
-  "minutes_avant_depart": 29,
+  "scraped_at": "2026-12-29T19:02:18.802594+01:00",
+  "minutes_avant_depart": 25,
   "participants": [
     {
       "numPmu": 1,
       "nom": "FIRST CREATION",
-      "cote_live": 4.8,
+      "cote_live": 5.0,
       "cote_reference": 5.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798566346000
+      "timestamp_cote": 1798567330000
     },
     {
       "numPmu": 2,
       "nom": "BECQUANIENTE",
-      "cote_live": 31.0,
+      "cote_live": 21.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798566346000
+      "timestamp_cote": 1798567330000
     },
     {
       "numPmu": 3,
       "nom": "MARACAMAYA",
-      "cote_live": 23.0,
+      "cote_live": 25.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798566346000
+      "timestamp_cote": 1798567330000
     },
     {
       "numPmu": 4,
       "nom": "KEEN LADY",
-      "cote_live": 8.5,
+      "cote_live": 7.8,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798566346000
+      "timestamp_cote": 1798567330000
     },
     {
       "numPmu": 5,
@@ -50,79 +50,79 @@
       "cote_reference": 9.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798566346000
+      "timestamp_cote": 1798567330000
     },
     {
       "numPmu": 6,
       "nom": "LAZHER",
-      "cote_live": 5.8,
+      "cote_live": 5.9,
       "cote_reference": 6.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798566346000
+      "timestamp_cote": 1798567330000
     },
     {
       "numPmu": 7,
       "nom": "MILORD DU LEMO",
-      "cote_live": 6.3,
+      "cote_live": 7.1,
       "cote_reference": 6.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798566346000
+      "timestamp_cote": 1798567330000
     },
     {
       "numPmu": 8,
       "nom": "L'OR MONSEIGNOR",
-      "cote_live": 9.4,
+      "cote_live": 9.5,
       "cote_reference": 9.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798566346000
+      "timestamp_cote": 1798567330000
     },
     {
       "numPmu": 9,
       "nom": "ANTAIOS",
-      "cote_live": 26.0,
+      "cote_live": 23.0,
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798566346000
+      "timestamp_cote": 1798567330000
     },
     {
       "numPmu": 10,
       "nom": "LUNATICOS",
-      "cote_live": 13.0,
+      "cote_live": 12.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798566346000
+      "timestamp_cote": 1798567330000
     },
     {
       "numPmu": 11,
       "nom": "LUCIOLE ROQUE",
-      "cote_live": 167.0,
+      "cote_live": 181.0,
       "cote_reference": 192.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798566346000
+      "timestamp_cote": 1798567330000
     },
     {
       "numPmu": 12,
       "nom": "VALIABAD",
-      "cote_live": 61.0,
+      "cote_live": 55.0,
       "cote_reference": 58.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798566346000
+      "timestamp_cote": 1798567330000
     },
     {
       "numPmu": 13,
       "nom": "KIROZ",
-      "cote_live": 13.0,
+      "cote_live": 14.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798566346000
+      "timestamp_cote": 1798567330000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -144,6 +144,25 @@
         "11": 167.0,
         "12": 61.0,
         "13": 13.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-29T19:02:18.802594+01:00",
+      "minutes_avant_depart": 24.6888889,
+      "cotes": {
+        "1": 5.0,
+        "2": 21.0,
+        "3": 25.0,
+        "4": 7.8,
+        "5": 10.0,
+        "6": 5.9,
+        "7": 7.1,
+        "8": 9.5,
+        "9": 23.0,
+        "10": 12.0,
+        "11": 181.0,
+        "12": 55.0,
+        "13": 14.0
       }
     }
   ]
