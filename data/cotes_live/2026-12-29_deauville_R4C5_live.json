@@ -2,73 +2,73 @@
   "course": "PRIX D'UTAH BEACH",
   "numero": 5,
   "reunion": 4,
-  "heure_depart": 1798564800000,
+  "heure_depart": 1798564920000,
   "distance": 1500,
-  "scraped_at": "2026-12-29T18:02:50.078092+01:00",
-  "minutes_avant_depart": 17,
+  "scraped_at": "2026-12-29T18:07:29.903515+01:00",
+  "minutes_avant_depart": 15,
   "participants": [
     {
       "numPmu": 1,
       "nom": "SPRING HEART",
-      "cote_live": 6.1,
+      "cote_live": 5.0,
       "cote_reference": 5.7,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798563761000
+      "timestamp_cote": 1798564036000
     },
     {
       "numPmu": 2,
       "nom": "BEST LOOKING",
-      "cote_live": 28.0,
+      "cote_live": 31.0,
       "cote_reference": 32.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798563761000
+      "timestamp_cote": 1798564036000
     },
     {
       "numPmu": 3,
       "nom": "SIGNOR GALLI",
-      "cote_live": 11.0,
+      "cote_live": 9.2,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798563761000
+      "timestamp_cote": 1798564036000
     },
     {
       "numPmu": 4,
       "nom": "FASTER",
-      "cote_live": 13.0,
+      "cote_live": 12.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798563761000
+      "timestamp_cote": 1798564036000
     },
     {
       "numPmu": 5,
       "nom": "ITAEWON",
-      "cote_live": 32.0,
+      "cote_live": 33.0,
       "cote_reference": 30.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798563761000
+      "timestamp_cote": 1798564036000
     },
     {
       "numPmu": 6,
       "nom": "GRIGNETTE",
-      "cote_live": 12.0,
+      "cote_live": 13.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798563761000
+      "timestamp_cote": 1798564036000
     },
     {
       "numPmu": 7,
       "nom": "OUT OF THE BLUE",
-      "cote_live": 7.0,
+      "cote_live": 7.9,
       "cote_reference": 8.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798563761000
+      "timestamp_cote": 1798564036000
     },
     {
       "numPmu": 8,
@@ -77,16 +77,16 @@
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798563761000
+      "timestamp_cote": 1798564036000
     },
     {
       "numPmu": 9,
       "nom": "REKHALE",
-      "cote_live": 6.4,
+      "cote_live": 7.3,
       "cote_reference": 7.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798563761000
+      "timestamp_cote": 1798564036000
     },
     {
       "numPmu": 10,
@@ -95,7 +95,7 @@
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798563761000
+      "timestamp_cote": 1798564036000
     },
     {
       "numPmu": 11,
@@ -104,25 +104,25 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798563761000
+      "timestamp_cote": 1798564036000
     },
     {
       "numPmu": 12,
       "nom": "PAINT IT BLACK",
-      "cote_live": 17.0,
+      "cote_live": 18.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798563761000
+      "timestamp_cote": 1798564036000
     },
     {
       "numPmu": 13,
       "nom": "HIGH VIOLET",
-      "cote_live": 7.5,
+      "cote_live": 8.3,
       "cote_reference": 6.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798563761000
+      "timestamp_cote": 1798564036000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -201,6 +201,25 @@
         "11": 11.0,
         "12": 17.0,
         "13": 7.5
+      }
+    },
+    {
+      "scraped_at": "2026-12-29T18:07:29.903515+01:00",
+      "minutes_avant_depart": 14.508182983333334,
+      "cotes": {
+        "1": 5.0,
+        "2": 31.0,
+        "3": 9.2,
+        "4": 12.0,
+        "5": 33.0,
+        "6": 13.0,
+        "7": 7.9,
+        "8": 19.0,
+        "9": 7.3,
+        "10": 27.0,
+        "11": 11.0,
+        "12": 18.0,
+        "13": 8.3
       }
     }
   ]
