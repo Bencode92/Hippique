@@ -70,22 +70,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE GOLD BEACH
 
-*17h42 · plat · 1500 m · 12 partants · cotes à T−2:30*
+*17h42 · plat · 1500 m · 12 partants · cotes à T−0:30*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 4 | OASIS BAY | 4,3 | 7,5 | 4,37 | -1,7 % | C.POIRIER | 154/42/834/141 |
-| 10 | MINO PICO | 4,8 | 6 | 5,39 | -11,0 % | D.SANTIAGO | 19/435/3227/1066 |
-| 1 | CERVARO | 7,7 | 7,7 | 9,08 | -15,2 % | M.LEBAS | –/105/120/358 |
-| 8 | SI CAPO SI | 7,7 | 4,7 | 8,18 | -5,9 % | H.BOUTIN | 17/21/19/21 |
-| 2 | EL MEASTRO | 9,9 | 12 | 10,94 | -9,5 % | D.PROVOST | 33/149/246/659 |
-| 7 | ELENKA | 12 | 14 | 15,59 | -23,0 % | E.CORALLO | 59/126/74/1070 |
-| 11 | THE CHARM | 13 | 13 | 15,67 | -17,0 % | M.TEVELS | 265/456/1990/1206 |
-| 3 | ICALERO | 17 | 19 | 21,43 | -20,7 % | H.LEBOUC | 22/446/95/1068 |
-| 12 | SENECHALE | 24 | 25 | 33,40 | -28,1 % | G.BON | 39/879/72/3782 |
-| 6 | COPAN | 27 | 10 | 34,80 | -22,4 % | E.GAY LE BRETON | 383/170/8/1869 |
-| 9 | CLEMENZA | 34 | 38 | 48,70 | -30,2 % | C.CARBONI | 111/700/39/3319 |
-| 5 | MATCH ANTHEM | 39 | 16 | 54,11 | -27,9 % | J.MARIEN | 165/200/3327/319 |
+| 4 | OASIS BAY | 5,4 | 7,5 | 5,61 | -3,7 % | C.POIRIER | 154/42/834/141 |
+| 10 | MINO PICO | 5,7 | 6 | 6,55 | -13,0 % | D.SANTIAGO | 19/435/3227/1066 |
+| 11 | THE CHARM | 5,7 | 13 | 6,05 | -5,7 % | M.TEVELS | 265/456/1990/1206 |
+| 1 | CERVARO | 7,3 | 7,7 | 8,55 | -14,6 % | M.LEBAS | –/105/120/358 |
+| 8 | SI CAPO SI | 8,9 | 4,7 | 9,68 | -8,0 % | H.BOUTIN | 17/21/19/21 |
+| 2 | EL MEASTRO | 12 | 12 | 13,11 | -8,5 % | D.PROVOST | 33/149/246/659 |
+| 12 | SENECHALE | 12 | 25 | 14,29 | -16,0 % | G.BON | 39/879/72/3782 |
+| 7 | ELENKA | 16 | 14 | 21,89 | -26,9 % | E.CORALLO | 59/126/74/1070 |
+| 5 | MATCH ANTHEM | 21 | 16 | 28,19 | -25,5 % | J.MARIEN | 165/200/3327/319 |
+| 3 | ICALERO | 24 | 19 | 31,95 | -24,9 % | H.LEBOUC | 22/446/95/1068 |
+| 6 | COPAN | 31 | 10 | 40,72 | -23,9 % | E.GAY LE BRETON | 383/170/8/1869 |
+| 9 | CLEMENZA | 51 | 38 | 72,66 | -29,8 % | C.CARBONI | 111/700/39/3319 |
 
 ### 5. PRIX D'UTAH BEACH
 
