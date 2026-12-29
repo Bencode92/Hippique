@@ -89,23 +89,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX D'UTAH BEACH
 
-*18h20 · plat · 1500 m · 13 partants · cotes à T−29:50*
+*18h20 · plat · 1500 m · 13 partants · cotes à T−25:10*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | SPRING HEART | 5,9 | 6,5 | 6,70 | -11,9 % | J.MOUTARD | 42/137/114/694 |
-| 13 | HIGH VIOLET | 6,5 | 5,6 | 6,47 | **+0,5 %** | F.VALLE SKAR | 32/566/3320/2085 |
-| 9 | REKHALE | 7,2 | 7,4 | 6,97 | **+3,2 %** | T.BACHELOT | 16/36/471/1168 |
-| 7 | OUT OF THE BLUE | 9,5 | 10 | 10,85 | -12,5 % | L.GALLO | 47/21/19/43 |
-| 6 | GRIGNETTE | 10 | 9,9 | 10,59 | -5,6 % | A.MOLINS | 28/123/51/148 |
-| 3 | SIGNOR GALLI | 11 | 12 | 13,79 | -20,2 % | H.BOUTIN | 17/33/24/92 |
-| 11 | MONARCH HUNZA | 11 | 11 | 12,87 | -14,5 % | C.BELMONT | 146/172/1170/186 |
-| 4 | FASTER | 12 | 11 | 14,90 | -19,5 % | D.SANTIAGO | 19/137/1347/216 |
-| 12 | PAINT IT BLACK | 15 | 16 | 18,50 | -18,9 % | M.JUSTUM | 87/550/2221/1970 |
-| 8 | KNOSSINGTON | 20 | 18 | 25,86 | -22,7 % | T.TRULLIER | 24/254/21/797 |
-| 10 | GRAN HABANO | 26 | 27 | 34,95 | -25,6 % | E.VERHESTRAETEN | 50/13/3262/2011 |
-| 5 | ITAEWON | 29 | 27 | 38,83 | -25,3 % | A.ANDRIANTSOA RATSIMIHAH | –/33/203/51 |
-| 2 | BEST LOOKING | 31 | 32 | 39,99 | -22,5 % | C.CARBONI | 111/155/648/763 |
+| 1 | SPRING HEART | 5,5 | 6,5 | 6,14 | -10,4 % | J.MOUTARD | 42/137/114/694 |
+| 7 | OUT OF THE BLUE | 6,7 | 10 | 7,19 | -6,8 % | L.GALLO | 47/21/19/43 |
+| 13 | HIGH VIOLET | 7,2 | 5,6 | 7,20 | -0,1 % | F.VALLE SKAR | 32/566/3320/2085 |
+| 9 | REKHALE | 7,4 | 7,4 | 7,14 | **+3,7 %** | T.BACHELOT | 16/36/471/1168 |
+| 3 | SIGNOR GALLI | 11 | 12 | 13,68 | -19,6 % | H.BOUTIN | 17/33/24/92 |
+| 11 | MONARCH HUNZA | 11 | 11 | 12,77 | -13,8 % | C.BELMONT | 146/172/1170/186 |
+| 6 | GRIGNETTE | 12 | 9,9 | 12,98 | -7,5 % | A.MOLINS | 28/123/51/148 |
+| 4 | FASTER | 14 | 11 | 17,71 | -20,9 % | D.SANTIAGO | 19/137/1347/216 |
+| 12 | PAINT IT BLACK | 17 | 16 | 21,23 | -19,9 % | M.JUSTUM | 87/550/2221/1970 |
+| 8 | KNOSSINGTON | 22 | 18 | 28,63 | -23,2 % | T.TRULLIER | 24/254/21/797 |
+| 2 | BEST LOOKING | 26 | 32 | 32,52 | -20,0 % | C.CARBONI | 111/155/648/763 |
+| 10 | GRAN HABANO | 30 | 27 | 40,78 | -26,4 % | E.VERHESTRAETEN | 50/13/3262/2011 |
+| 5 | ITAEWON | 35 | 27 | 47,59 | -26,4 % | A.ANDRIANTSOA RATSIMIHAH | –/33/203/51 |
 
 ### 6. PRIX DE JUNO BEACH
 
