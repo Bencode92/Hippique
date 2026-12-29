@@ -1,6 +1,6 @@
 # DEAUVILLE — 29/12/2026
 
-8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -89,23 +89,23 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX D'UTAH BEACH
 
-*18h20 · plat · 1500 m · 13 partants · cotes de l'extraction*
+*18h20 · plat · 1500 m · 13 partants · cotes à T−29:50*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 13 | HIGH VIOLET | 5,6 | 6,33 | -11,5 % | F.VALLE SKAR | 32/566/3320/2085 |
-| 1 | SPRING HEART | 6,5 | 6,76 | -3,8 % | J.MOUTARD | 42/137/114/694 |
-| 9 | REKHALE | 7,4 | 7,21 | **+2,6 %** | T.BACHELOT | 16/36/471/1168 |
-| 6 | GRIGNETTE | 9,9 | 10,50 | -5,7 % | A.MOLINS | 28/123/51/148 |
-| 7 | OUT OF THE BLUE | 10 | 11,55 | -13,4 % | L.GALLO | 47/21/19/43 |
-| 4 | FASTER | 11 | 14,11 | -22,0 % | D.SANTIAGO | 19/137/1347/216 |
-| 11 | MONARCH HUNZA | 11 | 12,91 | -14,8 % | C.BELMONT | 146/172/1170/186 |
-| 3 | SIGNOR GALLI | 12 | 15,32 | -21,7 % | H.BOUTIN | 17/33/24/92 |
-| 12 | PAINT IT BLACK | 16 | 20,00 | -20,0 % | M.JUSTUM | 87/550/2221/1970 |
-| 8 | KNOSSINGTON | 18 | 22,95 | -21,6 % | T.TRULLIER | 24/254/21/797 |
-| 5 | ITAEWON | 27 | 37,63 | -28,2 % | A.ANDRIANTSOA RATSIMIHAH | –/33/203/51 |
-| 10 | GRAN HABANO | 27 | 36,58 | -26,2 % | E.VERHESTRAETEN | 50/13/3262/2011 |
-| 2 | BEST LOOKING | 32 | 41,55 | -23,0 % | C.CARBONI | 111/155/648/763 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 1 | SPRING HEART | 5,9 | 6,5 | 6,70 | -11,9 % | J.MOUTARD | 42/137/114/694 |
+| 13 | HIGH VIOLET | 6,5 | 5,6 | 6,47 | **+0,5 %** | F.VALLE SKAR | 32/566/3320/2085 |
+| 9 | REKHALE | 7,2 | 7,4 | 6,97 | **+3,2 %** | T.BACHELOT | 16/36/471/1168 |
+| 7 | OUT OF THE BLUE | 9,5 | 10 | 10,85 | -12,5 % | L.GALLO | 47/21/19/43 |
+| 6 | GRIGNETTE | 10 | 9,9 | 10,59 | -5,6 % | A.MOLINS | 28/123/51/148 |
+| 3 | SIGNOR GALLI | 11 | 12 | 13,79 | -20,2 % | H.BOUTIN | 17/33/24/92 |
+| 11 | MONARCH HUNZA | 11 | 11 | 12,87 | -14,5 % | C.BELMONT | 146/172/1170/186 |
+| 4 | FASTER | 12 | 11 | 14,90 | -19,5 % | D.SANTIAGO | 19/137/1347/216 |
+| 12 | PAINT IT BLACK | 15 | 16 | 18,50 | -18,9 % | M.JUSTUM | 87/550/2221/1970 |
+| 8 | KNOSSINGTON | 20 | 18 | 25,86 | -22,7 % | T.TRULLIER | 24/254/21/797 |
+| 10 | GRAN HABANO | 26 | 27 | 34,95 | -25,6 % | E.VERHESTRAETEN | 50/13/3262/2011 |
+| 5 | ITAEWON | 29 | 27 | 38,83 | -25,3 % | A.ANDRIANTSOA RATSIMIHAH | –/33/203/51 |
+| 2 | BEST LOOKING | 31 | 32 | 39,99 | -22,5 % | C.CARBONI | 111/155/648/763 |
 
 ### 6. PRIX DE JUNO BEACH
 
