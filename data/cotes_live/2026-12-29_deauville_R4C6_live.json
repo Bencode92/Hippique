@@ -4,116 +4,116 @@
   "reunion": 4,
   "heure_depart": 1798566900000,
   "distance": 1500,
-  "scraped_at": "2026-12-29T18:29:30.458294+01:00",
-  "minutes_avant_depart": 25,
+  "scraped_at": "2026-12-29T18:34:09.948353+01:00",
+  "minutes_avant_depart": 21,
   "participants": [
     {
       "numPmu": 1,
       "nom": "PINYA",
-      "cote_live": 41.0,
+      "cote_live": 55.0,
       "cote_reference": 41.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798565365000
+      "timestamp_cote": 1798565629000
     },
     {
       "numPmu": 2,
       "nom": "GO WITH THE ROSES",
-      "cote_live": 5.3,
+      "cote_live": 2.6,
       "cote_reference": 4.4,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798565365000
+      "favoris": true,
+      "timestamp_cote": 1798565629000
     },
     {
       "numPmu": 3,
       "nom": "ZIPPERE",
-      "cote_live": 7.4,
+      "cote_live": 8.5,
       "cote_reference": 7.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798565365000
+      "timestamp_cote": 1798565629000
     },
     {
       "numPmu": 4,
       "nom": "GOLD SHIVA",
-      "cote_live": 24.0,
+      "cote_live": 25.0,
       "cote_reference": 34.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798565365000
+      "timestamp_cote": 1798565629000
     },
     {
       "numPmu": 5,
       "nom": "ADWAN",
-      "cote_live": 8.0,
+      "cote_live": 10.0,
       "cote_reference": 8.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798565365000
+      "timestamp_cote": 1798565629000
     },
     {
       "numPmu": 6,
       "nom": "CIACCINO",
-      "cote_live": 7.2,
+      "cote_live": 8.7,
       "cote_reference": 7.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798565365000
+      "timestamp_cote": 1798565629000
     },
     {
       "numPmu": 7,
       "nom": "ZAAHIR",
-      "cote_live": 27.0,
+      "cote_live": 39.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798565365000
+      "timestamp_cote": 1798565629000
     },
     {
       "numPmu": 8,
       "nom": "KAVAKNEY",
-      "cote_live": 19.0,
+      "cote_live": 33.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798565365000
+      "timestamp_cote": 1798565629000
     },
     {
       "numPmu": 9,
       "nom": "LOUVE PRECIEUSE",
-      "cote_live": 7.0,
+      "cote_live": 8.7,
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798565365000
+      "timestamp_cote": 1798565629000
     },
     {
       "numPmu": 10,
       "nom": "GIN GEMBRE",
-      "cote_live": 4.8,
+      "cote_live": 6.3,
       "cote_reference": 4.6,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1798565365000
+      "favoris": false,
+      "timestamp_cote": 1798565629000
     },
     {
       "numPmu": 11,
       "nom": "CAP SKIRRING",
-      "cote_live": 41.0,
+      "cote_live": 62.0,
       "cote_reference": 38.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798565365000
+      "timestamp_cote": 1798565629000
     },
     {
       "numPmu": 12,
       "nom": "MADRAS",
-      "cote_live": 35.0,
+      "cote_live": 38.0,
       "cote_reference": 30.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798565365000
+      "timestamp_cote": 1798565629000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -152,6 +152,24 @@
         "10": 4.8,
         "11": 41.0,
         "12": 35.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-29T18:34:09.948353+01:00",
+      "minutes_avant_depart": 20.841440766666665,
+      "cotes": {
+        "1": 55.0,
+        "2": 2.6,
+        "3": 8.5,
+        "4": 25.0,
+        "5": 10.0,
+        "6": 8.7,
+        "7": 39.0,
+        "8": 33.0,
+        "9": 8.7,
+        "10": 6.3,
+        "11": 62.0,
+        "12": 38.0
       }
     }
   ]
