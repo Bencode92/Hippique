@@ -1,6 +1,6 @@
 # DEAUVILLE — 29/12/2026
 
-8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -109,22 +109,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DE JUNO BEACH
 
-*18h55 · plat · 1500 m · 12 partants · cotes de l'extraction*
+*18h55 · plat · 1500 m · 12 partants · cotes à T−29:30*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 9 | LOUVE PRECIEUSE | 5,6 | 6,49 | -13,7 % | F.VALLE SKAR | 32/103/101/1479 |
-| 3 | ZIPPERE | 6,1 | 6,72 | -9,2 % | T.TRULLIER | 24/348/1192/593 |
-| 5 | ADWAN | 7,1 | 7,08 | **+0,3 %** | L.GROSSO | 134/745/3704/4064 |
-| 10 | GIN GEMBRE | 7,1 | 8,90 | -20,2 % | E.HARDOUIN | 30/220/21/347 |
-| 6 | CIACCINO | 8 | 9,40 | -14,9 % | H.BOUTIN | 17/21/19/43 |
-| 2 | GO WITH THE ROSES | 10 | 10,05 | -0,5 % | L.ROUSSEL | 18/28/1001/86 |
-| 8 | KAVAKNEY | 14 | 18,96 | -26,2 % | C.CARBONI | 111/430/3350/1013 |
-| 12 | MADRAS | 16 | 19,77 | -19,1 % | C.GROSBOIS | 26/703/3229/3411 |
-| 7 | ZAAHIR | 17 | 19,36 | -12,2 % | H.LEBOUC | 22/349/64/604 |
-| 1 | PINYA | 24 | 34,65 | -30,7 % | S.CHUETTE | 170/879/492/4542 |
-| 4 | GOLD SHIVA | 31 | 46,37 | -33,1 % | A.MOLINS | 28/103/4/1479 |
-| 11 | CAP SKIRRING | 35 | 50,69 | -31,0 % | J.CLAUDIC | 40/414/40/946 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 2 | GO WITH THE ROSES | 4,5 | 10 | 4,54 | -0,9 % | L.ROUSSEL | 18/28/1001/86 |
+| 10 | GIN GEMBRE | 4,6 | 7,1 | 5,00 | -8,1 % | E.HARDOUIN | 30/220/21/347 |
+| 3 | ZIPPERE | 7,4 | 6,1 | 8,37 | -11,6 % | T.TRULLIER | 24/348/1192/593 |
+| 6 | CIACCINO | 7,5 | 8 | 8,71 | -13,9 % | H.BOUTIN | 17/21/19/43 |
+| 5 | ADWAN | 8,4 | 7,1 | 8,56 | -1,9 % | L.GROSSO | 134/745/3704/4064 |
+| 9 | LOUVE PRECIEUSE | 8,9 | 5,6 | 10,84 | -17,9 % | F.VALLE SKAR | 32/103/101/1479 |
+| 8 | KAVAKNEY | 22 | 14 | 32,09 | -31,4 % | C.CARBONI | 111/430/3350/1013 |
+| 7 | ZAAHIR | 25 | 17 | 30,12 | -17,0 % | H.LEBOUC | 22/349/64/604 |
+| 4 | GOLD SHIVA | 28 | 31 | 41,26 | -32,1 % | A.MOLINS | 28/103/4/1479 |
+| 12 | MADRAS | 31 | 16 | 42,19 | -26,5 % | C.GROSBOIS | 26/703/3229/3411 |
+| 11 | CAP SKIRRING | 38 | 35 | 55,48 | -31,5 % | J.CLAUDIC | 40/414/40/946 |
+| 1 | PINYA | 42 | 24 | 61,98 | -32,2 % | S.CHUETTE | 170/879/492/4542 |
 
 ### 7. PRIX DE MOULINES - FINALE DU CHALLENGE BARRIERE LE ROYAL DEAUVILLE
 
