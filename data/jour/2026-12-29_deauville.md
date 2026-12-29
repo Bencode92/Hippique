@@ -1,6 +1,6 @@
 # DEAUVILLE — 29/12/2026
 
-8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -70,22 +70,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE GOLD BEACH
 
-*17h42 · plat · 1500 m · 12 partants · cotes de l'extraction*
+*17h42 · plat · 1500 m · 12 partants · cotes à T−29:50*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 8 | SI CAPO SI | 4,7 | 4,82 | -2,4 % | H.BOUTIN | 17/21/19/21 |
-| 10 | MINO PICO | 6 | 6,95 | -13,6 % | D.SANTIAGO | 19/435/3227/1066 |
-| 4 | OASIS BAY | 7,5 | 7,95 | -5,6 % | C.POIRIER | 154/42/834/141 |
-| 1 | CERVARO | 7,7 | 9,09 | -15,3 % | M.LEBAS | –/105/120/358 |
-| 6 | COPAN | 10 | 11,04 | -9,4 % | E.GAY LE BRETON | 383/170/8/1869 |
-| 2 | EL MEASTRO | 12 | 13,11 | -8,5 % | D.PROVOST | 33/149/246/659 |
-| 11 | THE CHARM | 13 | 15,69 | -17,1 % | M.TEVELS | 265/456/1990/1206 |
-| 7 | ELENKA | 14 | 18,72 | -25,2 % | E.CORALLO | 59/126/74/1070 |
-| 5 | MATCH ANTHEM | 16 | 18,78 | -14,8 % | J.MARIEN | 165/200/3327/319 |
-| 3 | ICALERO | 19 | 24,41 | -22,2 % | H.LEBOUC | 22/446/95/1068 |
-| 12 | SENECHALE | 25 | 35,04 | -28,6 % | G.BON | 39/879/72/3782 |
-| 9 | CLEMENZA | 38 | 55,19 | -31,1 % | C.CARBONI | 111/700/39/3319 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 8 | SI CAPO SI | 4,4 | 4,7 | 4,52 | -2,7 % | H.BOUTIN | 17/21/19/21 |
+| 10 | MINO PICO | 5,8 | 6 | 6,74 | -13,9 % | D.SANTIAGO | 19/435/3227/1066 |
+| 4 | OASIS BAY | 7,6 | 7,5 | 8,13 | -6,6 % | C.POIRIER | 154/42/834/141 |
+| 1 | CERVARO | 7,9 | 7,7 | 9,45 | -16,4 % | M.LEBAS | –/105/120/358 |
+| 6 | COPAN | 10 | 10 | 11,13 | -10,2 % | E.GAY LE BRETON | 383/170/8/1869 |
+| 2 | EL MEASTRO | 13 | 12 | 14,51 | -10,4 % | D.PROVOST | 33/149/246/659 |
+| 11 | THE CHARM | 13 | 13 | 15,82 | -17,8 % | M.TEVELS | 265/456/1990/1206 |
+| 3 | ICALERO | 15 | 19 | 18,70 | -19,8 % | H.LEBOUC | 22/446/95/1068 |
+| 7 | ELENKA | 16 | 14 | 22,08 | -27,5 % | E.CORALLO | 59/126/74/1070 |
+| 5 | MATCH ANTHEM | 17 | 16 | 20,32 | -16,3 % | J.MARIEN | 165/200/3327/319 |
+| 12 | SENECHALE | 25 | 25 | 35,33 | -29,2 % | G.BON | 39/879/72/3782 |
+| 9 | CLEMENZA | 41 | 38 | 60,51 | -32,2 % | C.CARBONI | 111/700/39/3319 |
 
 ### 5. PRIX D'UTAH BEACH
 
