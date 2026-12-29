@@ -4,8 +4,8 @@
   "reunion": 4,
   "heure_depart": 1798556220000,
   "distance": 1900,
-  "scraped_at": "2026-12-29T15:38:32.533472+01:00",
-  "minutes_avant_depart": 18,
+  "scraped_at": "2026-12-29T15:42:32.496024+01:00",
+  "minutes_avant_depart": 14,
   "participants": [
     {
       "numPmu": 2,
@@ -14,7 +14,7 @@
       "cote_reference": 41.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798555087000
+      "timestamp_cote": 1798555329000
     },
     {
       "numPmu": 3,
@@ -23,7 +23,7 @@
       "cote_reference": 4.0,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798555087000
+      "timestamp_cote": 1798555329000
     },
     {
       "numPmu": 4,
@@ -32,16 +32,16 @@
       "cote_reference": 4.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798555087000
+      "timestamp_cote": 1798555329000
     },
     {
       "numPmu": 6,
       "nom": "REBEL",
-      "cote_live": 7.8,
+      "cote_live": 7.6,
       "cote_reference": 7.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798555087000
+      "timestamp_cote": 1798555329000
     },
     {
       "numPmu": 7,
@@ -50,7 +50,7 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798555087000
+      "timestamp_cote": 1798555329000
     },
     {
       "numPmu": 8,
@@ -59,7 +59,7 @@
       "cote_reference": 44.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798555087000
+      "timestamp_cote": 1798555329000
     },
     {
       "numPmu": 9,
@@ -68,25 +68,25 @@
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798555087000
+      "timestamp_cote": 1798555329000
     },
     {
       "numPmu": 10,
       "nom": "BIG MOVE",
-      "cote_live": 43.0,
+      "cote_live": 39.0,
       "cote_reference": 50.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798555087000
+      "timestamp_cote": 1798555329000
     },
     {
       "numPmu": 11,
       "nom": "GEMOZAC",
-      "cote_live": 7.8,
+      "cote_live": 8.2,
       "cote_reference": 6.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798555087000
+      "timestamp_cote": 1798555329000
     },
     {
       "numPmu": 12,
@@ -95,16 +95,16 @@
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798555087000
+      "timestamp_cote": 1798555329000
     },
     {
       "numPmu": 13,
       "nom": "ESPELUY",
-      "cote_live": 12.0,
+      "cote_live": 13.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798555087000
+      "timestamp_cote": 1798555329000
     },
     {
       "numPmu": 14,
@@ -113,7 +113,7 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798555087000
+      "timestamp_cote": 1798555329000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -169,6 +169,24 @@
         "11": 7.8,
         "12": 17.0,
         "13": 12.0,
+        "14": 13.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-29T15:42:32.496024+01:00",
+      "minutes_avant_depart": 14.459809816666667,
+      "cotes": {
+        "2": 39.0,
+        "3": 3.9,
+        "4": 5.0,
+        "6": 7.6,
+        "7": 11.0,
+        "8": 27.0,
+        "9": 21.0,
+        "10": 39.0,
+        "11": 8.2,
+        "12": 17.0,
+        "13": 13.0,
         "14": 13.0
       }
     }
