@@ -4,71 +4,71 @@
   "reunion": 4,
   "heure_depart": 1798570740000,
   "distance": 3400,
-  "scraped_at": "2026-12-29T19:29:39.526619+01:00",
-  "minutes_avant_depart": 29,
+  "scraped_at": "2026-12-29T19:34:19.144078+01:00",
+  "minutes_avant_depart": 25,
   "participants": [
     {
       "numPmu": 1,
       "nom": "MOONEY VISION",
-      "cote_live": 19.0,
+      "cote_live": 17.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798568969000
+      "timestamp_cote": 1798569255000
     },
     {
       "numPmu": 2,
       "nom": "LALLYBROCH",
-      "cote_live": 3.5,
+      "cote_live": 3.2,
       "cote_reference": 3.5,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798568969000
+      "favoris": true,
+      "timestamp_cote": 1798569255000
     },
     {
       "numPmu": 3,
       "nom": "MICKAEL D'OO",
-      "cote_live": 8.0,
+      "cote_live": 8.1,
       "cote_reference": 8.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798568969000
+      "timestamp_cote": 1798569255000
     },
     {
       "numPmu": 4,
       "nom": "EDEN ROC",
-      "cote_live": 15.0,
+      "cote_live": 16.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798568969000
+      "timestamp_cote": 1798569255000
     },
     {
       "numPmu": 5,
       "nom": "WAYKIKI",
-      "cote_live": 3.3,
+      "cote_live": 3.4,
       "cote_reference": 3.3,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1798568969000
+      "favoris": false,
+      "timestamp_cote": 1798569255000
     },
     {
       "numPmu": 6,
       "nom": "FANTASTIC FIGHTER",
-      "cote_live": 6.6,
+      "cote_live": 6.9,
       "cote_reference": 6.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798568969000
+      "timestamp_cote": 1798569255000
     },
     {
       "numPmu": 7,
       "nom": "AUSTRALIAN ROMANCE",
-      "cote_live": 6.0,
+      "cote_live": 6.2,
       "cote_reference": 6.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798568969000
+      "timestamp_cote": 1798569255000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -84,6 +84,19 @@
         "5": 3.3,
         "6": 6.6,
         "7": 6.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-29T19:34:19.144078+01:00",
+      "minutes_avant_depart": 24.688804466666667,
+      "cotes": {
+        "1": 17.0,
+        "2": 3.2,
+        "3": 8.1,
+        "4": 16.0,
+        "5": 3.4,
+        "6": 6.9,
+        "7": 6.2
       }
     }
   ]
