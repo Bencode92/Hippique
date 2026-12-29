@@ -109,22 +109,22 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DE JUNO BEACH
 
-*18h57 · plat · 1500 m · 12 partants · cotes à T−16:50*
+*18h57 · plat · 1500 m · 12 partants · cotes à T−14:01*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 2 | GO WITH THE ROSES | 2,8 | 3,1 | 2,78 | **+0,8 %** | L.ROUSSEL | 18/28/1001/86 |
-| 10 | GIN GEMBRE | 6,3 | 6,6 | 7,49 | -15,9 % | E.HARDOUIN | 30/220/21/347 |
-| 3 | ZIPPERE | 7,2 | 7,1 | 8,55 | -15,8 % | T.TRULLIER | 24/348/1192/593 |
-| 6 | CIACCINO | 8 | 7,8 | 10,33 | -22,5 % | H.BOUTIN | 17/21/19/43 |
-| 9 | LOUVE PRECIEUSE | 8,7 | 8,3 | 10,66 | -18,4 % | F.VALLE SKAR | 32/103/101/1479 |
-| 5 | ADWAN | 11 | 9,4 | 11,81 | -6,9 % | L.GROSSO | 134/745/3704/4064 |
-| 4 | GOLD SHIVA | 22 | 24 | 28,83 | -23,7 % | A.MOLINS | 28/103/4/1479 |
-| 8 | KAVAKNEY | 33 | 35 | 51,44 | -35,9 % | C.CARBONI | 111/430/3350/1013 |
-| 7 | ZAAHIR | 34 | 30 | 45,04 | -24,5 % | H.LEBOUC | 22/349/64/604 |
-| 12 | MADRAS | 36 | 24 | 55,30 | -34,9 % | C.GROSBOIS | 26/703/3229/3411 |
-| 1 | PINYA | 54 | 54 | 82,28 | -34,4 % | S.CHUETTE | 170/879/492/4542 |
-| 11 | CAP SKIRRING | 63 | 65 | 97,03 | -35,1 % | J.CLAUDIC | 40/414/40/946 |
+| 2 | GO WITH THE ROSES | 3,3 | 3,1 | 3,21 | **+2,7 %** | L.ROUSSEL | 18/28/1001/86 |
+| 10 | GIN GEMBRE | 6,8 | 6,6 | 8,09 | -15,9 % | E.HARDOUIN | 30/220/21/347 |
+| 3 | ZIPPERE | 7,3 | 7,1 | 8,59 | -15,0 % | T.TRULLIER | 24/348/1192/593 |
+| 6 | CIACCINO | 7,6 | 7,8 | 9,61 | -20,9 % | H.BOUTIN | 17/21/19/43 |
+| 9 | LOUVE PRECIEUSE | 8,6 | 8,3 | 10,40 | -17,3 % | F.VALLE SKAR | 32/103/101/1479 |
+| 5 | ADWAN | 9,3 | 9,4 | 10,04 | -7,4 % | L.GROSSO | 134/745/3704/4064 |
+| 12 | MADRAS | 18 | 24 | 22,61 | -20,4 % | C.GROSBOIS | 26/703/3229/3411 |
+| 4 | GOLD SHIVA | 24 | 24 | 31,50 | -23,8 % | A.MOLINS | 28/103/4/1479 |
+| 7 | ZAAHIR | 30 | 30 | 40,57 | -26,1 % | H.LEBOUC | 22/349/64/604 |
+| 8 | KAVAKNEY | 30 | 35 | 45,69 | -34,3 % | C.CARBONI | 111/430/3350/1013 |
+| 1 | PINYA | 53 | 54 | 83,67 | -36,7 % | S.CHUETTE | 170/879/492/4542 |
+| 11 | CAP SKIRRING | 61 | 65 | 92,78 | -34,2 % | J.CLAUDIC | 40/414/40/946 |
 
 ### 7. PRIX DE MOULINES - FINALE DU CHALLENGE BARRIERE LE ROYAL DEAUVILLE
 
