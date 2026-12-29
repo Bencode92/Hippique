@@ -1,6 +1,6 @@
 # CONCEPCION — 29/12/2026
 
-6 courses (2 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+6 courses (4 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
 *Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
@@ -12,13 +12,13 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | ASSADI | – | ANYELO GERMAN SOTO GARCES |
+| 1 | ASSADI | 1,7 | ANYELO GERMAN SOTO GARCES |
+| 7 | ASTROAZURRO | 1,7 | GUSTAVO VERA |
 | 2 | DEJAME A UNA | – | NELSON ENRIQUE FIGUEROA |
 | 3 | SHAPOVALOV | – | GABRIEL  URZUA |
 | 4 | GULFO | – | JOSE MANUEL MOYA SEPULVEDA |
 | 5 | ME ENAMORE DE TI | – | LESLY CAROLINA GONZALEZ |
 | 6 | REPUBLIC ANA | – | NICOLAS SANTIBANEZ |
-| 7 | ASTROAZURRO | – | GUSTAVO VERA |
 | 8 | OLIMPIC BLUE | – | ANDRES  VEGA PEREZ JANS |
 
 ### 6. PREMIO CRAZY DANCER
@@ -59,7 +59,7 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | HEY NINA | – | GERSON  PEREDA |
+| 1 | HEY NINA | 1,1 | GERSON  PEREDA |
 | 2 | DANGER IN RIO | – | PIERO IGNACIO REYES PODESTA |
 | 3 | SEKOTI | – | NELSON ENRIQUE FIGUEROA |
 | 4 | DESERT WIN | – | ANYELO GERMAN SOTO GARCES |

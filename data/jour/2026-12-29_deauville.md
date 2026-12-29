@@ -14,10 +14,10 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 3 | JE VAIS A RIO | 1,7 | T.BACHELOT | 16/17/9/32 |
-| 13 | ESPELUY | 1,7 | A.VILCHIEN | 98/17/27/244 |
+| 4 | TASHARRAFNA | 1,2 | S.PASQUIER | 20/36/98/165 |
+| 3 | JE VAIS A RIO | 6,1 | T.BACHELOT | 16/17/9/32 |
+| 13 | ESPELUY | 6,1 | A.VILCHIEN | 98/17/27/244 |
 | 2 | LEMUSICIEN | – | H.LEBOUC | 22/348/1192/593 |
-| 4 | TASHARRAFNA | – | S.PASQUIER | 20/36/98/165 |
 | 5 | MITIARO | – | C.BELMONT | 146/128/1310/2739 |
 | 6 | REBEL | – | P.REMOUE | 35/24/10/3846 |
 | 7 | DWIGHT | – | E.HARDOUIN | 30/50/32/52 |
@@ -34,9 +34,9 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | MOONA FAL | 2,2 | A.CRASTUS | 15/11/67/5 |
-| 6 | GALYFIQUE | 2,2 | R.MANGIONE | 86/41/176/690 |
-| 13 | UPMANIA | 3,8 | H.JOURNIAC | 41/9/1/2 |
+| 13 | UPMANIA | 1,4 | H.JOURNIAC | 41/9/1/2 |
+| 2 | MOONA FAL | 4,4 | A.CRASTUS | 15/11/67/5 |
+| 6 | GALYFIQUE | 4,4 | R.MANGIONE | 86/41/176/690 |
 | 1 | COOPER | – | A.VILCHIEN | 98/63/96/922 |
 | 3 | BLUE DIVINE | – | M.FAVRIAUX | 54/159/3714/164 |
 | 4 | SHOLPANA | – | S.PASQUIER | 20/19/16/18 |
@@ -75,14 +75,14 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 4 | OASIS BAY | 1,2 | C.POIRIER | 154/42/834/141 |
-| 8 | SI CAPO SI | 5,7 | H.BOUTIN | 17/21/19/21 |
-| 10 | MINO PICO | 5,7 | D.SANTIAGO | 19/435/3227/1066 |
+| 6 | COPAN | 2,1 | E.GAY LE BRETON | 383/170/8/1869 |
+| 4 | OASIS BAY | 2,3 | C.POIRIER | 154/42/834/141 |
+| 10 | MINO PICO | 7 | D.SANTIAGO | 19/435/3227/1066 |
+| 8 | SI CAPO SI | 10 | H.BOUTIN | 17/21/19/21 |
 | 1 | CERVARO | – | M.LEBAS | –/105/120/358 |
 | 2 | EL MEASTRO | – | D.PROVOST | 33/149/246/659 |
 | 3 | ICALERO | – | H.LEBOUC | 22/446/95/1068 |
 | 5 | MATCH ANTHEM | – | J.MARIEN | 165/200/3327/319 |
-| 6 | COPAN | – | E.GAY LE BRETON | 383/170/8/1869 |
 | 7 | ELENKA | – | E.CORALLO | 59/126/74/1070 |
 | 9 | CLEMENZA | – | C.CARBONI | 111/700/39/3319 |
 | 11 | THE CHARM | – | M.TEVELS | 265/456/1990/1206 |
@@ -94,14 +94,14 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 1 | SPRING HEART | 1,2 | 1,51 | -20,3 % | J.MOUTARD | 42/137/114/694 |
-| 13 | HIGH VIOLET | 8,4 | 9,47 | -11,3 % | F.VALLE SKAR | 32/566/3320/2085 |
-| 4 | FASTER | 10 | 13,19 | -24,2 % | D.SANTIAGO | 19/137/1347/216 |
-| 7 | OUT OF THE BLUE | 15 | 21,25 | -29,4 % | L.GALLO | 47/21/19/43 |
-| 3 | SIGNOR GALLI | 37 | 64,20 | -42,4 % | H.BOUTIN | 17/33/24/92 |
-| 9 | REKHALE | 37 | 52,05 | -28,9 % | T.BACHELOT | 16/36/471/1168 |
-| 8 | KNOSSINGTON | 75 | 127,75 | -41,3 % | T.TRULLIER | 24/254/21/797 |
-| 11 | MONARCH HUNZA | 75 | 116,14 | -35,4 % | C.BELMONT | 146/172/1170/186 |
+| 1 | SPRING HEART | 1,3 | 1,53 | -15,2 % | J.MOUTARD | 42/137/114/694 |
+| 4 | FASTER | 8,6 | 10,47 | -17,9 % | D.SANTIAGO | 19/137/1347/216 |
+| 13 | HIGH VIOLET | 8,6 | 9,24 | -6,9 % | F.VALLE SKAR | 32/566/3320/2085 |
+| 7 | OUT OF THE BLUE | 15 | 20,16 | -25,6 % | L.GALLO | 47/21/19/43 |
+| 3 | SIGNOR GALLI | 38 | 62,91 | -39,6 % | H.BOUTIN | 17/33/24/92 |
+| 9 | REKHALE | 38 | 51,00 | -25,5 % | T.BACHELOT | 16/36/471/1168 |
+| 8 | KNOSSINGTON | 77 | 125,29 | -38,5 % | T.TRULLIER | 24/254/21/797 |
+| 11 | MONARCH HUNZA | 77 | 113,91 | -32,4 % | C.BELMONT | 146/172/1170/186 |
 | 2 | BEST LOOKING | – | – |  | C.CARBONI | 111/155/648/763 |
 | 5 | ITAEWON | – | – |  | A.ANDRIANTSOA RATSIMIHAH | –/33/203/51 |
 | 6 | GRIGNETTE | – | – |  | A.MOLINS | 28/123/51/148 |
@@ -133,10 +133,10 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | FIRST CREATION | 2,6 | F.GUY | –/314/47/1086 |
-| 7 | MILORD DU LEMO | 2,6 | A.PELTIER | –/393/566/2947 |
-| 8 | L'OR MONSEIGNOR | 2,6 | A.FERLAND | –/632/2270/2635 |
-| 2 | BECQUANIENTE | – | P.LOTOUT | –/125/567/1239 |
+| 1 | FIRST CREATION | 3,5 | F.GUY | –/314/47/1086 |
+| 2 | BECQUANIENTE | 3,5 | P.LOTOUT | –/125/567/1239 |
+| 7 | MILORD DU LEMO | 3,5 | A.PELTIER | –/393/566/2947 |
+| 8 | L'OR MONSEIGNOR | 3,5 | A.FERLAND | –/632/2270/2635 |
 | 3 | MARACAMAYA | – | M.LEBAS | –/241/949/3656 |
 | 4 | KEEN LADY | – | JD.MANCEAU | –/62/15/25 |
 | 5 | RUE DAGUERRE | – | R.LEMIERE | –/203/186/1485 |

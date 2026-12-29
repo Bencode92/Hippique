@@ -1,6 +1,6 @@
 # MONS (GHLIN) — 29/12/2026
 
-8 courses (5 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses (6 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -12,13 +12,13 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 10 | KALIE PIQUENARD | 1,1 | LIEVEN CANNAERT |
-| 1 | LILI DU SOLEIL | – | JULES VAN DEN PUTTE |
+| 1 | LILI DU SOLEIL | 2,6 | JULES VAN DEN PUTTE |
+| 6 | KREOLE LADY | 2,6 | GUNTHER LOIX |
+| 10 | KALIE PIQUENARD | 2,6 | LIEVEN CANNAERT |
 | 2 | LOVELY DE GESTI | – | NICO DHAENENS |
 | 3 | KEZIRA DE LINE | – | LUCKA STAEL |
 | 4 | LYLAS DES CAUX | – | Mme LINDSAY CELIS |
 | 5 | LIZA DE LA COUR | – | GUIDO LAUREYS |
-| 6 | KREOLE LADY | – | GUNTHER LOIX |
 | 7 | LES AMMONITES | – | PHILIPPE FORGET |
 | 8 | LARA DES CAILLONS | – | BJORN DE KONINCK |
 | 9 | LA DESIRADE | – | BERTRAND DE FOLLEVILLE |
@@ -86,13 +86,13 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 7 | UNTOUCHABLE BS | 1,1 | JULES VAN DEN PUTTE |
 | 1 | ULLYSSE DE FOSSES | – | FREDERIC DEHUT |
 | 2 | UNARAGAZZA SB | – | GUNTHER LOIX |
 | 3 | UMILLE TER VELPE | – | Mme ROMY VERBOOMEN |
 | 4 | UNTOUCHABLE DARBY | – | CHRISTOPHE MARTENS |
 | 5 | UNDER PRESSURE | – | ALEXIS PRAT |
 | 6 | ULRIK DE VIKING | – | BJORN VAN GHELEWE |
-| 7 | UNTOUCHABLE BS | – | JULES VAN DEN PUTTE |
 
 ### 6. PRIX AMIENS                             BELGIQUE
 
