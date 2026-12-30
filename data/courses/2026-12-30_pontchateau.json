@@ -1,7 +1,7 @@
 {
   "hippodrome": "PONTCHATEAU",
   "type_reunion": "ATTELE",
-  "date_extraction": "2026-12-30T14:51:12.921873",
+  "date_extraction": "2026-12-30T16:39:15.170463",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/30122026/R3",
   "courses": [
     {
@@ -2477,31 +2477,6 @@
           "arrivee": 1
         },
         {
-          "n°": "12",
-          "cheval": "KIWI DE LAVRIGNAIE H.TR. 6 a.",
-          "cheval_url": "",
-          "père_mère": "Par: BEST OF JETS et NUIT DE LAVRIGNAIE",
-          "corde": "",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261230/PCH/7/20261230-PCH-7-12.png",
-          "propriétaire": "Ph. BOUTIN",
-          "entraineur": "Ph. BOUTIN",
-          "éleveurs": "M. Yvan ROQUAND",
-          "jockey": "C. BATY",
-          "poids": "",
-          "gains": "8226500",
-          "musique": "1a2a5aDa1aDa8a(25)3a1a",
-          "valeur": "",
-          "equipement(s)": "",
-          "nb_courses": 24,
-          "nb_victoires": 6,
-          "nb_places": 14,
-          "cote": 10.0,
-          "cote_tendance": "",
-          "cote_reference": 6.7,
-          "avis_entraineur": "NEUTRE",
-          "arrivee": 2
-        },
-        {
           "n°": "13",
           "cheval": "JULIA DE MARZY F.TR. 7 a.",
           "cheval_url": "",
@@ -2524,6 +2499,31 @@
           "cote_tendance": "",
           "cote_reference": 5.8,
           "avis_entraineur": "POSITIF",
+          "arrivee": 2
+        },
+        {
+          "n°": "12",
+          "cheval": "KIWI DE LAVRIGNAIE H.TR. 6 a.",
+          "cheval_url": "",
+          "père_mère": "Par: BEST OF JETS et NUIT DE LAVRIGNAIE",
+          "corde": "",
+          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261230/PCH/7/20261230-PCH-7-12.png",
+          "propriétaire": "Ph. BOUTIN",
+          "entraineur": "Ph. BOUTIN",
+          "éleveurs": "M. Yvan ROQUAND",
+          "jockey": "C. BATY",
+          "poids": "",
+          "gains": "8226500",
+          "musique": "1a2a5aDa1aDa8a(25)3a1a",
+          "valeur": "",
+          "equipement(s)": "",
+          "nb_courses": 24,
+          "nb_victoires": 6,
+          "nb_places": 14,
+          "cote": 10.0,
+          "cote_tendance": "",
+          "cote_reference": 6.7,
+          "avis_entraineur": "NEUTRE",
           "arrivee": 3
         },
         {
@@ -2794,7 +2794,7 @@
         }
       ],
       "cordeCourse": "CORDE_GAUCHE",
-      "arrivee_definitive": false
+      "arrivee_definitive": true
     }
   ]
 }
