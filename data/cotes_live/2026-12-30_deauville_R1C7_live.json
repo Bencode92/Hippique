@@ -4,53 +4,53 @@
   "reunion": 1,
   "heure_depart": 1798647900000,
   "distance": 1900,
-  "scraped_at": "2026-12-30T16:55:23.785046+01:00",
-  "minutes_avant_depart": 30,
+  "scraped_at": "2026-12-30T16:59:23.997928+01:00",
+  "minutes_avant_depart": 26,
   "participants": [
     {
       "numPmu": 1,
       "nom": "COSMO BEAU",
-      "cote_live": 8.3,
+      "cote_live": 8.1,
       "cote_reference": 8.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645550000
+      "timestamp_cote": 1798646348000
     },
     {
       "numPmu": 2,
       "nom": "MIA JULIA",
-      "cote_live": 8.7,
+      "cote_live": 8.8,
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645550000
+      "timestamp_cote": 1798646348000
     },
     {
       "numPmu": 3,
       "nom": "JACK O'BOY",
-      "cote_live": 31.0,
+      "cote_live": 27.0,
       "cote_reference": 33.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645550000
+      "timestamp_cote": 1798646348000
     },
     {
       "numPmu": 4,
       "nom": "BLUFF",
-      "cote_live": 27.0,
+      "cote_live": 26.0,
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645550000
+      "timestamp_cote": 1798646348000
     },
     {
       "numPmu": 5,
       "nom": "BEETLEJUICE",
-      "cote_live": 14.0,
+      "cote_live": 15.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645550000
+      "timestamp_cote": 1798646348000
     },
     {
       "numPmu": 6,
@@ -59,7 +59,7 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645550000
+      "timestamp_cote": 1798646348000
     },
     {
       "numPmu": 7,
@@ -68,16 +68,16 @@
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645550000
+      "timestamp_cote": 1798646348000
     },
     {
       "numPmu": 8,
       "nom": "BENIMARU",
-      "cote_live": 24.0,
+      "cote_live": 26.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645550000
+      "timestamp_cote": 1798646348000
     },
     {
       "numPmu": 9,
@@ -86,25 +86,25 @@
       "cote_reference": 36.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645550000
+      "timestamp_cote": 1798646348000
     },
     {
       "numPmu": 10,
       "nom": "ATANASIO",
-      "cote_live": 7.6,
+      "cote_live": 6.6,
       "cote_reference": 6.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645550000
+      "timestamp_cote": 1798646348000
     },
     {
       "numPmu": 11,
       "nom": "KALAFA",
-      "cote_live": 28.0,
+      "cote_live": 23.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645550000
+      "timestamp_cote": 1798646348000
     },
     {
       "numPmu": 12,
@@ -113,25 +113,25 @@
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645550000
+      "timestamp_cote": 1798646348000
     },
     {
       "numPmu": 13,
       "nom": "BRAMANS",
-      "cote_live": 5.1,
+      "cote_live": 5.8,
       "cote_reference": 5.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798645550000
+      "timestamp_cote": 1798646348000
     },
     {
       "numPmu": 14,
       "nom": "SEPTIMUS",
-      "cote_live": 5.5,
+      "cote_live": 5.8,
       "cote_reference": 5.7,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798645550000
+      "favoris": true,
+      "timestamp_cote": 1798646348000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -154,6 +154,26 @@
         "12": 27.0,
         "13": 5.1,
         "14": 5.5
+      }
+    },
+    {
+      "scraped_at": "2026-12-30T16:59:23.997928+01:00",
+      "minutes_avant_depart": 25.605856983333336,
+      "cotes": {
+        "1": 8.1,
+        "2": 8.8,
+        "3": 27.0,
+        "4": 26.0,
+        "5": 15.0,
+        "6": 11.0,
+        "7": 30.0,
+        "8": 26.0,
+        "9": 33.0,
+        "10": 6.6,
+        "11": 23.0,
+        "12": 27.0,
+        "13": 5.8,
+        "14": 5.8
       }
     }
   ]
