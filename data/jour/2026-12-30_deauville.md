@@ -10,26 +10,26 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 1. PRIX DE GIVERNY
 
-*13h55 · plat · 1900 m · 16 partants · cotes de l'extraction*
+*13h57 · plat · 1900 m · 16 partants · cotes de l'extraction*
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 4 | FAST RAAJ | 4,9 | 5,56 | -11,9 % | D.PROVOST | 33/9/13/12 |
-| 10 | PIQUOISEAU | 6,5 | 6,60 | -1,6 % | S.PASQUIER | 20/48/1639/62 |
-| 16 | ROCKY RUN | 7,8 | 9,45 | -17,5 % | T.TRULLIER | 24/20/312/108 |
-| 12 | HER CHRISTOPHER | 8,4 | 8,52 | -1,4 % | L.PLOMMEE | 36/79/14/1080 |
-| 1 | STAR OF ARTABAN | 10 | 10,85 | -7,8 % | P.BAZIRE | 57/157/–/135 |
-| 15 | MEMPHIS TENNESSEE | 12 | 12,89 | -6,9 % | L.BOISSEAU | 37/100/100/785 |
-| 3 | OLYMPIC GOAL | 16 | 19,34 | -17,3 % | J.MOUTARD | 42/149/81/301 |
-| 13 | ALMAROMY | 20 | 24,36 | -17,9 % | E.HARDOUIN | 30/119/299/1077 |
-| 8 | LAVENDIN | 24 | 28,81 | -16,7 % | A.CRASTUS | 15/28/43/116 |
-| 7 | JUST JIM | 25 | 30,19 | -17,2 % | O.ANDIGNE | 77/76/860/141 |
-| 14 | HERMES WOOD | 26 | 38,86 | -33,1 % | T.BACHELOT | 16/87/277/410 |
-| 5 | FEVE | 57 | 78,81 | -27,7 % | H.BOUTIN | 17/126/13/257 |
-| 11 | GUILLERETTE | 57 | 86,65 | -34,2 % | A.MOLINS | 28/95/340/72 |
-| 2 | BOTICELLI | 65 | 90,70 | -28,3 % | M.FAVRIAUX | 54/71/22/222 |
-| 6 | TASHANKA | 76 | 102,45 | -25,8 % | F.LEFEBVRE | 46/28/69/1214 |
-| 9 | ABIAT | 76 | 102,45 | -25,8 % | H.LEBOUC | 22/71/89/486 |
+| 12 | HER CHRISTOPHER | 6,4 | 5,22 | **+22,7 %** | L.PLOMMEE | 36/79/14/1080 |
+| 16 | ROCKY RUN | 6,9 | 7,62 | -9,4 % | T.TRULLIER | 24/20/312/108 |
+| 8 | LAVENDIN | 8 | 7,49 | **+6,8 %** | A.CRASTUS | 15/28/43/116 |
+| 3 | OLYMPIC GOAL | 9,2 | 10,22 | -10,0 % | J.MOUTARD | 42/149/81/301 |
+| 7 | JUST JIM | 10 | 10,53 | -5,1 % | O.ANDIGNE | 77/76/860/141 |
+| 4 | FAST RAAJ | 11 | 12,26 | -10,3 % | D.PROVOST | 33/9/13/12 |
+| 10 | PIQUOISEAU | 11 | 12,25 | -10,2 % | S.PASQUIER | 20/48/1639/62 |
+| 15 | MEMPHIS TENNESSEE | 17 | 19,55 | -13,0 % | L.BOISSEAU | 37/100/100/785 |
+| 2 | BOTICELLI | 21 | 23,77 | -11,6 % | M.FAVRIAUX | 54/71/22/222 |
+| 13 | ALMAROMY | 25 | 31,82 | -21,4 % | E.HARDOUIN | 30/119/299/1077 |
+| 14 | HERMES WOOD | 26 | 37,45 | -30,6 % | T.BACHELOT | 16/87/277/410 |
+| 5 | FEVE | 28 | 34,55 | -19,0 % | H.BOUTIN | 17/126/13/257 |
+| 11 | GUILLERETTE | 47 | 67,66 | -30,5 % | A.MOLINS | 28/95/340/72 |
+| 9 | ABIAT | 56 | 74,76 | -25,1 % | H.LEBOUC | 22/71/89/486 |
+| 1 | STAR OF ARTABAN | 63 | 84,45 | -25,4 % | P.BAZIRE | 57/157/–/135 |
+| 6 | TASHANKA | 65 | 87,68 | -25,9 % | F.LEFEBVRE | 46/28/69/1214 |
 
 ### 2. PRIX DE L'HERMERAIE
 
@@ -37,34 +37,33 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 7 | SAINTE MARTHE | 2,2 | 2,29 | -3,9 % | T.TRULLIER | 24/40/11/5 |
-| 9 | THE LITTLE SWAN | 2,9 | 3,09 | -6,3 % | S.PASQUIER | 20/17/50/85 |
-| 5 | STRIKE | 8,8 | 10,45 | -15,8 % | C.CARBONI | 111/85/590/– |
-| 6 | ZOAR | 8,8 | 11,17 | -21,2 % | B.KALYSBEK UULU | 178/73/380/1484 |
-| 8 | NITRO PRECIEUSE | 8,8 | 9,58 | -8,2 % | P.REMOUE | 35/212/263/227 |
-| 1 | MICHEL | – | – |  | A.MOLINS | 28/117/105/3694 |
-| 2 | SUN ROCKET | – | – |  | D.SANTIAGO | 19/73/168/234 |
-| 3 | SANCHUELO | – | – |  | L.ROUSSEL | 18/117/186/1340 |
-| 4 | LITTLE BOB STORY | – | – |  | H.LEBOUC | 22/426/1618/5308 |
-| 10 | OCEANFRONT | – | – |  | J.CLAUDIC | 40/897/1/5204 |
-| 11 | NETILLO DU FENOIR | – | – |  | M.MARQUETTE | 51/159/2353/3584 |
-| 12 | LORD GORDON | – | – |  | E.HARDOUIN | 30/897/14/4894 |
-| 13 | TEO'S VENUS CEN | – | – |  | M.FAVRIAUX | 54/159/23/164 |
+| 9 | THE LITTLE SWAN | 2,7 | 2,98 | -9,3 % | S.PASQUIER | 20/17/50/85 |
+| 7 | SAINTE MARTHE | 5,1 | 5,62 | -9,3 % | T.TRULLIER | 24/40/11/5 |
+| 8 | NITRO PRECIEUSE | 8,9 | 9,78 | -9,0 % | P.REMOUE | 35/212/263/227 |
+| 1 | MICHEL | 9,6 | 11,65 | -17,6 % | A.MOLINS | 28/117/105/3694 |
+| 6 | ZOAR | 10 | 11,99 | -16,6 % | B.KALYSBEK UULU | 178/73/380/1484 |
+| 2 | SUN ROCKET | 10 | 11,20 | -10,7 % | D.SANTIAGO | 19/73/168/234 |
+| 12 | LORD GORDON | 16 | 17,71 | -9,6 % | E.HARDOUIN | 30/897/14/4894 |
+| 13 | TEO'S VENUS CEN | 23 | 31,68 | -27,4 % | M.FAVRIAUX | 54/159/23/164 |
+| 3 | SANCHUELO | 51 | 78,81 | -35,3 % | L.ROUSSEL | 18/117/186/1340 |
+| 10 | OCEANFRONT | 65 | 100,07 | -35,0 % | J.CLAUDIC | 40/897/1/5204 |
+| 5 | STRIKE | 91 | 138,39 | -34,2 % | C.CARBONI | 111/85/590/– |
+| 4 | LITTLE BOB STORY | 95 | 144,61 | -34,3 % | H.LEBOUC | 22/426/1618/5308 |
+| 11 | NETILLO DU FENOIR | 173 | 274,54 | -37,0 % | M.MARQUETTE | 51/159/2353/3584 |
 
 ### 3. PRIX DE LA POMMERAIE
 
-*15h05 · plat · 1400 m · 8 partants · cotes à T−13:56*
+*15h05 · plat · 1400 m · 7 partants · cotes à T−13:56*
 
-| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | NO MERCY | 1,8 | 6,1 | 2,72 | -33,8 % | A.LE LAY MARTIN | 82/1/3432/4053 |
-| 7 | KIMAWAY | 2 | 2 | 3,18 | -37,2 % | T.BACHELOT | 16/17/2238/4326 |
-| 8 | INVINCIBLE SPEL | 5,5 | – | 10,32 | -46,7 % | S.PASQUIER | 20/59/–/4189 |
-| 2 | CAPE BYRON | 6,4 | 6,1 | 12,34 | -48,1 % | H.JOURNIAC | 41/66/247/1803 |
-| 3 | MAVRYX | 12 | 6,1 | 24,14 | -50,3 % | A.CRASTUS | 15/112/156/2001 |
-| 4 | VERTIGO | 13 | – | 26,50 | -50,9 % | G.TROLLEY DE PREVAUX | 43/177/67/340 |
-| 6 | ARTOS | 14 | 6,1 | 28,88 | -51,5 % | M.FAVRIAUX | 54/71/3248/1711 |
-| 5 | KINTARO | 21 | – | 49,39 | -57,5 % | C.GROSBOIS | 26/158/–/371 |
+| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|:--|--:|
+| 1 | NO MERCY | 1,8 | 2,03 | -11,3 % | A.LE LAY MARTIN | 82/1/3432/4053 |
+| 8 | INVINCIBLE SPEL | 5,5 | 6,83 | -19,4 % | S.PASQUIER | 20/59/–/4189 |
+| 2 | CAPE BYRON | 6,4 | 7,48 | -14,5 % | H.JOURNIAC | 41/66/247/1803 |
+| 3 | MAVRYX | 12 | 15,92 | -24,6 % | A.CRASTUS | 15/112/156/2001 |
+| 4 | VERTIGO | 13 | 17,50 | -25,7 % | G.TROLLEY DE PREVAUX | 43/177/67/340 |
+| 6 | ARTOS | 14 | 19,09 | -26,7 % | M.FAVRIAUX | 54/71/3248/1711 |
+| 5 | KINTARO | 21 | 30,01 | -30,0 % | C.GROSBOIS | 26/158/–/371 |
 
 ### 4. PRIX DE LA CERISERAIE
 
@@ -72,17 +71,17 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 1 | DURGA | 2,4 | 2,50 | -3,8 % | F.VALLE SKAR | 32/12/232/– |
-| 2 | ALPAGA | 9,7 | 11,96 | -18,9 % | E.HARDOUIN | 30/50/3/52 |
-| 4 | CELICE | 9,7 | 11,96 | -18,9 % | A.VILCHIEN | 98/17/9/63 |
-| 6 | QUARAZAIN | 9,7 | 11,96 | -18,9 % | E.VERHESTRAETEN | 50/13/13/5330 |
-| 7 | CHOBE RIVER | 9,7 | 11,96 | -18,9 % | C.GROSBOIS | 26/158/101/371 |
-| 9 | SAKURA BELLE | 9,7 | 12,80 | -24,2 % | T.HAMMER-HANSEN | 280/191/3225/– |
-| 10 | LOONA | 9,7 | 12,80 | -24,2 % | T.BACHELOT | 16/17/10/4326 |
-| 11 | TUTTO BENE | 9,7 | 12,80 | -24,2 % | J.MOUTARD | 42/50/404/1317 |
-| 3 | SANDAGA | – | – |  | A.CRASTUS | 15/25/101/– |
-| 5 | COLONEL'S BLING | – | – |  | R.MANGIONE | 86/36/131/213 |
-| 8 | ALPAZORA | – | – |  | A.LE LAY MARTIN | 82/1/381/– |
+| 2 | ALPAGA | 3 | 3,27 | -8,3 % | E.HARDOUIN | 30/50/3/52 |
+| 10 | LOONA | 4,6 | 5,08 | -9,5 % | T.BACHELOT | 16/17/10/4326 |
+| 8 | ALPAZORA | 5,9 | 6,56 | -10,1 % | A.LE LAY MARTIN | 82/1/381/– |
+| 1 | DURGA | 9,8 | 11,81 | -17,0 % | F.VALLE SKAR | 32/12/232/– |
+| 9 | SAKURA BELLE | 9,9 | 13,37 | -26,0 % | T.HAMMER-HANSEN | 280/191/3225/– |
+| 6 | QUARAZAIN | 11 | 13,52 | -18,7 % | E.VERHESTRAETEN | 50/13/13/5330 |
+| 3 | SANDAGA | 21 | 30,15 | -30,3 % | A.CRASTUS | 15/25/101/– |
+| 11 | TUTTO BENE | 29 | 46,89 | -38,2 % | J.MOUTARD | 42/50/404/1317 |
+| 4 | CELICE | 30 | 45,34 | -33,8 % | A.VILCHIEN | 98/17/9/63 |
+| 5 | COLONEL'S BLING | 56 | 90,26 | -38,0 % | R.MANGIONE | 86/36/131/213 |
+| 7 | CHOBE RIVER | 88 | 132,10 | -33,4 % | C.GROSBOIS | 26/158/101/371 |
 
 ### 5. PRIX DE LA PIERRE AUX FEES
 
@@ -90,19 +89,19 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 2 | LOVELY WARRIOR | 1,9 | 2,08 | -8,8 % | S.PASQUIER | 20/4/5/5 |
-| 6 | ZAKRON | 4,8 | 5,38 | -10,9 % | T.BACHELOT | 16/36/3262/5284 |
-| 14 | ILOVEYOUMIAMOR | 4,8 | 5,38 | -10,9 % | L.BOISSEAU | 37/91/43/104 |
-| 7 | YES OR NO | 9,7 | 12,97 | -25,2 % | A.CRASTUS | 15/42/675/1730 |
-| 8 | ZVETBAC | 9,7 | 11,10 | -12,6 % | D.PROVOST | 33/75/2366/4054 |
-| 1 | DIVO TWO TIMES | – | – |  | T.HAMMER-HANSEN | 280/178/550/608 |
-| 3 | PINS AND NEEDLE | – | – |  | A.MOLINS | 28/42/–/– |
-| 4 | MANUIA | – | – |  | J.MOUTARD | 42/100/35/1758 |
-| 5 | PASSIONE | – | – |  | E.HARDOUIN | 30/71/80/1808 |
-| 10 | MISS RETRO | – | – |  | T.TRULLIER | 24/100/51/1758 |
-| 11 | MARYBAY FAL | – | – |  | M.FAVRIAUX | 54/54/31/35 |
-| 12 | ILEOLA | – | – |  | J.CLAUDIC | 40/739/222/3967 |
-| 13 | HERMES DU HAUT | – | – |  | R.MANGIONE | 86/41/2065/2156 |
+| 2 | LOVELY WARRIOR | 1,8 | 1,86 | -3,4 % | S.PASQUIER | 20/4/5/5 |
+| 5 | PASSIONE | 11 | 14,06 | -21,8 % | E.HARDOUIN | 30/71/80/1808 |
+| 11 | MARYBAY FAL | 11 | 14,06 | -21,8 % | M.FAVRIAUX | 54/54/31/35 |
+| 1 | DIVO TWO TIMES | 13 | 17,12 | -24,0 % | T.HAMMER-HANSEN | 280/178/550/608 |
+| 7 | YES OR NO | 13 | 17,53 | -25,9 % | A.CRASTUS | 15/42/675/1730 |
+| 14 | ILOVEYOUMIAMOR | 15 | 19,34 | -22,5 % | L.BOISSEAU | 37/91/43/104 |
+| 4 | MANUIA | 26 | 34,90 | -25,5 % | J.MOUTARD | 42/100/35/1758 |
+| 6 | ZAKRON | 26 | 36,56 | -28,9 % | T.BACHELOT | 16/36/3262/5284 |
+| 10 | MISS RETRO | 28 | 39,77 | -29,6 % | T.TRULLIER | 24/100/51/1758 |
+| 8 | ZVETBAC | 34 | 43,04 | -21,0 % | D.PROVOST | 33/75/2366/4054 |
+| 3 | PINS AND NEEDLE | 36 | 48,03 | -25,0 % | A.MOLINS | 28/42/–/– |
+| 13 | HERMES DU HAUT | 68 | 110,39 | -38,4 % | R.MANGIONE | 86/41/2065/2156 |
+| 12 | ILEOLA | 88 | 148,15 | -40,6 % | J.CLAUDIC | 40/739/222/3967 |
 
 ### 6. PRIX DU PONT JAPONAIS
 
@@ -110,17 +109,17 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 5 | TIMEA | 2,6 | 3,28 | -20,8 % | L.POGGIONOVO | 75/147/54/791 |
-| 6 | NEUSCHWANSTEIN | 6,6 | 7,69 | -14,2 % | J.MOUTARD | 42/141/655/52 |
-| 10 | TWARAB | 6,6 | 7,69 | -14,2 % | H.LEBOUC | 22/149/19/3206 |
-| 12 | VITESSE | 6,6 | 7,27 | -9,2 % | F.VALLE SKAR | 32/353/7/1913 |
-| 3 | KIEVSKY | 13 | 16,01 | -18,8 % | E.HARDOUIN | 30/271/376/313 |
-| 4 | NOOTKA BAY | 13 | 14,94 | -13,0 % | L.BOISSEAU | 37/121/488/3467 |
-| 7 | WARDAMA | 13 | 15,56 | -16,5 % | A.BARON | 38/98/1978/4236 |
-| 11 | GREAT CHARLIE | 13 | 15,56 | -16,5 % | T.TRULLIER | 24/348/85/593 |
-| 1 | MOON RIDER | – | – |  | C.COLLET-VIDAL | 107/146/40/910 |
-| 8 | VESCO | – | – |  | R.MANGIONE | 86/349/1176/604 |
-| 9 | POLMINHAC | – | – |  | A.VILCHIEN | 98/96/1393/1482 |
+| 10 | TWARAB | 4,5 | 5,32 | -15,4 % | H.LEBOUC | 22/149/19/3206 |
+| 6 | NEUSCHWANSTEIN | 6 | 6,92 | -13,3 % | J.MOUTARD | 42/141/655/52 |
+| 9 | POLMINHAC | 7,7 | 8,49 | -9,3 % | A.VILCHIEN | 98/96/1393/1482 |
+| 5 | TIMEA | 8,2 | 10,62 | -22,8 % | L.POGGIONOVO | 75/147/54/791 |
+| 11 | GREAT CHARLIE | 8,5 | 8,74 | -2,7 % | T.TRULLIER | 24/348/85/593 |
+| 3 | KIEVSKY | 9,3 | 10,85 | -14,3 % | E.HARDOUIN | 30/271/376/313 |
+| 4 | NOOTKA BAY | 14 | 16,35 | -14,4 % | L.BOISSEAU | 37/121/488/3467 |
+| 12 | VITESSE | 15 | 18,99 | -21,0 % | F.VALLE SKAR | 32/353/7/1913 |
+| 8 | VESCO | 17 | 23,41 | -27,4 % | R.MANGIONE | 86/349/1176/604 |
+| 1 | MOON RIDER | 22 | 27,59 | -20,3 % | C.COLLET-VIDAL | 107/146/40/910 |
+| 7 | WARDAMA | 23 | 28,92 | -20,5 % | A.BARON | 38/98/1978/4236 |
 
 ### 7. PRIX DU JARDIN D'EAU
 
@@ -128,20 +127,20 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 10 | ATANASIO | 2,2 | 2,26 | -2,6 % | H.LEBOUC | 22/47/2243/5 |
-| 14 | SEPTIMUS | 4,9 | 5,18 | -5,4 % | C.BELMONT | 146/219/831/1236 |
-| 6 | HAMILTON | 9,9 | 10,83 | -8,6 % | F.VALLE SKAR | 32/152/35/5131 |
-| 13 | BRAMANS | 9,9 | 11,59 | -14,5 % | S.PASQUIER | 20/6/676/1235 |
-| 1 | COSMO BEAU | 13 | 14,88 | -12,6 % | D.PROVOST | 33/105/211/602 |
-| 2 | MIA JULIA | 13 | 15,50 | -16,1 % | J.MOUTARD | 42/82/99/21 |
-| 3 | JACK O'BOY | 19 | 26,46 | -28,2 % | D.SANTIAGO | 19/121/290/405 |
-| 5 | BEETLEJUICE | 39 | 59,98 | -35,0 % | A.MOLINS | 28/89/142/39 |
-| 7 | BELLA MEMORIA | 39 | 59,98 | -35,0 % | L.BOISSEAU | 37/353/87/558 |
-| 9 | DORIANELLO | 39 | 56,21 | -30,6 % | H.BOUTIN | 17/33/539/21 |
-| 4 | BLUFF | – | – |  | A.DUQUESNOY | 122/33/182/2347 |
-| 8 | BENIMARU | – | – |  | M.FAVRIAUX | 54/153/18/979 |
-| 11 | KALAFA | – | – |  | T.BACHELOT | 16/45/2/1529 |
-| 12 | JAGUARE PRECIEUSE | – | – |  | P.REMOUE | 35/212/263/227 |
+| 13 | BRAMANS | 3,6 | 3,61 | -0,2 % | S.PASQUIER | 20/6/676/1235 |
+| 14 | SEPTIMUS | 6,6 | 7,28 | -9,3 % | C.BELMONT | 146/219/831/1236 |
+| 10 | ATANASIO | 7 | 8,25 | -15,2 % | H.LEBOUC | 22/47/2243/5 |
+| 2 | MIA JULIA | 9,4 | 10,67 | -11,9 % | J.MOUTARD | 42/82/99/21 |
+| 6 | HAMILTON | 10 | 11,02 | -9,3 % | F.VALLE SKAR | 32/152/35/5131 |
+| 1 | COSMO BEAU | 13 | 14,97 | -13,1 % | D.PROVOST | 33/105/211/602 |
+| 5 | BEETLEJUICE | 22 | 31,53 | -30,2 % | A.MOLINS | 28/89/142/39 |
+| 12 | JAGUARE PRECIEUSE | 22 | 28,74 | -23,4 % | P.REMOUE | 35/212/263/227 |
+| 7 | BELLA MEMORIA | 24 | 34,85 | -31,1 % | L.BOISSEAU | 37/353/87/558 |
+| 11 | KALAFA | 25 | 36,52 | -31,6 % | T.BACHELOT | 16/45/2/1529 |
+| 8 | BENIMARU | 26 | 29,00 | -10,3 % | M.FAVRIAUX | 54/153/18/979 |
+| 3 | JACK O'BOY | 28 | 39,66 | -29,4 % | D.SANTIAGO | 19/121/290/405 |
+| 9 | DORIANELLO | 30 | 40,20 | -25,4 % | H.BOUTIN | 17/33/539/21 |
+| 4 | BLUFF | 64 | 85,72 | -25,3 % | A.DUQUESNOY | 122/33/182/2347 |
 
 ### 8. PRIX DE L'ATELIER DES NYMPHEAS
 
@@ -149,16 +148,16 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 | n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|:--|--:|
-| 6 | GOWAY | 2,3 | 2,34 | -1,6 % | T.TRULLIER | 24/105/4/205 |
-| 11 | DARI RIVER | 2,8 | 2,80 | **0,0 %** | D.PROVOST | 33/9/1006/2240 |
-| 10 | CEDRUS | 7 | 7,80 | -10,3 % | F.VALLE SKAR | 32/105/440/205 |
-| 3 | MARQUES | 14 | 17,03 | -17,8 % | S.PASQUIER | 20/154/11/1113 |
-| 5 | BABY HARTWOOD | 14 | 20,00 | -30,0 % | L.BOISSEAU | 37/141/512/1052 |
-| 7 | CORONADO | 14 | 16,35 | -14,4 % | L.ROUSSEL | 18/81/108/188 |
-| 1 | EFFIRA | – | – |  | A.MOLINS | 28/117/26/2219 |
-| 4 | HAVE DANCER | – | – |  | M.MARQUETTE | 51/15/10/– |
-| 8 | DRIMYS | – | – |  | R.MANGIONE | 86/349/441/604 |
-| 9 | SIMANCAS | – | – |  | M.FAVRIAUX | 54/165/27/286 |
-| 12 | BALAKOVNA | – | – |  | J.CLAUDIC | 40/117/186/2407 |
-| 13 | MOHYRA | – | – |  | H.LEBOUC | 22/149/1634/1436 |
-| 14 | PRINCESSE BLONDE | – | – |  | J.MOUTARD | 42/107/288/115 |
+| 9 | SIMANCAS | 2,7 | 2,85 | -5,4 % | M.FAVRIAUX | 54/165/27/286 |
+| 11 | DARI RIVER | 5,2 | 4,86 | **+7,0 %** | D.PROVOST | 33/9/1006/2240 |
+| 7 | CORONADO | 5,8 | 5,92 | -2,0 % | L.ROUSSEL | 18/81/108/188 |
+| 1 | EFFIRA | 12 | 11,45 | **+4,8 %** | A.MOLINS | 28/117/26/2219 |
+| 3 | MARQUES | 16 | 19,90 | -19,6 % | S.PASQUIER | 20/154/11/1113 |
+| 5 | BABY HARTWOOD | 18 | 26,86 | -33,0 % | L.BOISSEAU | 37/141/512/1052 |
+| 14 | PRINCESSE BLONDE | 20 | 22,55 | -11,3 % | J.MOUTARD | 42/107/288/115 |
+| 10 | CEDRUS | 21 | 28,08 | -25,2 % | F.VALLE SKAR | 32/105/440/205 |
+| 12 | BALAKOVNA | 26 | 33,39 | -22,1 % | J.CLAUDIC | 40/117/186/2407 |
+| 6 | GOWAY | 30 | 38,46 | -22,0 % | T.TRULLIER | 24/105/4/205 |
+| 8 | DRIMYS | 54 | 75,08 | -28,1 % | R.MANGIONE | 86/349/441/604 |
+| 4 | HAVE DANCER | 59 | 94,80 | -37,8 % | M.MARQUETTE | 51/15/10/– |
+| 13 | MOHYRA | 92 | 150,97 | -39,1 % | H.LEBOUC | 22/149/1634/1436 |

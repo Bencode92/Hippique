@@ -12,101 +12,98 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | LUCERO | 1,4 | GUY FLORENT | –/–/–/1416 |
-| 4 | MIAIMAOU | 5,5 | SWANN CARLIN | –/–/–/730 |
-| 7 | SAPRISTI | 11 | LAQUAI JAQUELINE | –/–/–/– |
-| 8 | LITTLE SAM | 16 | BRAYE KEVIN | –/–/–/– |
-| 10 | PUERTA DEL SOL | 23 | GHYS - DIETEREN LIZE H.W | –/–/–/– |
-| 2 | DABASIR | 33 | DE VRIEZE MATHIS | –/–/–/2604 |
-| 3 | L'ENFANT TERRIBLE | 33 | BERTIAUX ALICE | –/–/–/– |
-| 9 | WINGS OF FIRE | 41 | AELBRECHT CESAR | –/–/–/– |
-| 6 | SMALL FIRES | 82 | STAPPAERTS SASCHA MLLE | –/–/–/– |
+| 1 | LUCERO | 1,5 | GUY FLORENT | –/–/–/1416 |
+| 4 | MIAIMAOU | 8,3 | SWANN CARLIN | –/–/–/730 |
+| 3 | L'ENFANT TERRIBLE | 11 | BERTIAUX ALICE | –/–/–/– |
+| 10 | PUERTA DEL SOL | 12 | GHYS - DIETEREN LIZE H.W | –/–/–/– |
+| 9 | WINGS OF FIRE | 17 | AELBRECHT CESAR | –/–/–/– |
+| 6 | SMALL FIRES | 22 | STAPPAERTS SASCHA MLLE | –/–/–/– |
+| 2 | DABASIR | 27 | DE VRIEZE MATHIS | –/–/–/2604 |
+| 8 | LITTLE SAM | 29 | BRAYE KEVIN | –/–/–/– |
+| 7 | SAPRISTI | 56 | LAQUAI JAQUELINE | –/–/–/– |
 
 ### 2. PRIX MIMOSA
 
-*11h35 · plat · 2100 m · 12 partants · cotes de l'extraction*
+*11h36 · plat · 2100 m · 12 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | SANKA CHOP | 4,4 | CLIJMANS KOEN | –/–/–/1416 |
-| 2 | BALTFOOT FAL | 4,4 | VERBEECK JEF | –/–/–/5763 |
-| 6 | TRACANFIELD | 6,6 | BON GABRIEL | –/–/–/– |
-| 7 | ZELINA | 6,6 | VANDERBEKE KOBE | 192/–/–/1416 |
-| 10 | SILVER CONDOR | 6,6 | VANTHOMME ENDRA | –/–/–/– |
-| 11 | SOHO VICKY | 6,6 | GUILLOTEAU AXIL | –/–/–/– |
-| 12 | VIOLA | 13 | MOISAN JEREMY | –/–/–/– |
-| 3 | BOSPORUS | – | SANNA MIRKO | –/–/–/2604 |
-| 4 | AEGIS POWER | – | SCHMIDT SINA | –/–/–/– |
-| 5 | IL RITORNO | – | TISON SOPHIE | 108/–/–/741 |
-| 8 | MAGIC VATI | – | SAHEBJAN MOHAMMAD ZEESHAAN | –/–/–/– |
-| 9 | SALIMERO | – | FLANDRIN BERTRAND | –/–/–/– |
+| 1 | SANKA CHOP | 2,7 | CLIJMANS KOEN | –/–/–/1416 |
+| 7 | ZELINA | 4,4 | VANDERBEKE KOBE | 192/–/–/1416 |
+| 4 | AEGIS POWER | 7,1 | SCHMIDT SINA | –/–/–/– |
+| 5 | IL RITORNO | 8,6 | TISON SOPHIE | 108/–/–/741 |
+| 6 | TRACANFIELD | 10 | BON GABRIEL | –/–/–/– |
+| 9 | SALIMERO | 18 | FLANDRIN BERTRAND | –/–/–/– |
+| 2 | BALTFOOT FAL | 18 | VERBEECK JEF | –/–/–/5763 |
+| 8 | MAGIC VATI | 26 | SAHEBJAN MOHAMMAD ZEESHAAN | –/–/–/– |
+| 10 | SILVER CONDOR | 40 | VANTHOMME ENDRA | –/–/–/– |
+| 12 | VIOLA | 72 | MOISAN JEREMY | –/–/–/– |
+| 11 | SOHO VICKY | 75 | GUILLOTEAU AXIL | –/–/–/– |
+| 3 | BOSPORUS | 141 | SANNA MIRKO | –/–/–/2604 |
 
 ### 3. PRIX CYCLAMEN
 
-*12h07 · plat · 2100 m · 9 partants · cotes de l'extraction*
+*12h08 · plat · 2100 m · 7 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 6 | WAHRSAGER | 2,6 | BRAYE KEVIN | –/–/–/5047 |
-| 2 | DARINICE | 5,2 | MARIEN JENTE | –/–/–/1416 |
-| 3 | MON SCHATZI | 5,2 | CLIJMANS KOEN | –/–/–/730 |
-| 4 | TAKEO | 5,2 | JOHNSON MATTHEW SEBASTIAN | –/–/–/– |
-| 5 | STEELHAMMER | 5,2 | BON GABRIEL | –/–/–/5150 |
-| 1 | TAUSENDSCHON | – | SCHMIDT SINA | –/–/–/– |
-| 7 | MASAYA | – | VANDERBEKE KOBE | 192/–/–/1416 |
-| 9 | MIZ SWEET | – | DEHENS MORGAN | –/–/–/– |
-| 10 | LORD OF TIME | – | TISON SOPHIE | 108/–/–/– |
+| 3 | MON SCHATZI | 1,6 | CLIJMANS KOEN | –/–/–/730 |
+| 6 | WAHRSAGER | 6,1 | BRAYE KEVIN | –/–/–/5047 |
+| 1 | TAUSENDSCHON | 9,8 | SCHMIDT SINA | –/–/–/– |
+| 4 | TAKEO | 10 | BON GABRIEL | –/–/–/– |
+| 7 | MASAYA | 14 | VANDERBEKE KOBE | 192/–/–/1416 |
+| 10 | LORD OF TIME | 16 | TISON SOPHIE | 108/–/–/– |
+| 2 | DARINICE | 38 | MARIEN JENTE | –/–/–/1416 |
 
 ### 4. PRIX NARCISSE
 
-*12h39 · plat · 1550 m · 13 partants · cotes de l'extraction*
+*12h40 · plat · 1550 m · 13 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 8 | TWO TWO TWO | 5,2 | CLIJMANS KOEN | –/–/–/– |
-| 10 | SWAY WITH ME | 5,2 | VANDERBEKE KOBE | 192/–/–/– |
-| 13 | LAHOMI | 5,2 | GUILLOTEAU AXIL | –/–/–/– |
-| 3 | KATUBA | 10 | VANDERSCHUEREN LAURA | –/–/–/– |
-| 4 | MONSIEUR FANTAISIE | 10 | TEVELS MORGANE | 265/–/–/– |
-| 6 | GOT BLOOM | 10 | BOGAERTS JURICO | –/–/–/– |
-| 9 | INTER | 10 | DEHENS MORGAN | –/–/–/– |
-| 12 | CALIFORNIAGOLDRUSH | 10 | GHYS - DIETEREN LIZE H.W | –/–/–/– |
-| 14 | MADDOX | 10 | SAHEBJAN MOHAMMAD ZEESHAAN | –/–/–/– |
-| 1 | PRINCE GEORGE | – | TISON SOPHIE | 108/–/–/– |
-| 2 | ANASITA | – | VERBEECK JEF | –/–/–/– |
-| 7 | NANISKA PARK | – | BON GABRIEL | –/–/–/– |
-| 11 | TIGRE DORE | – | MOISAN JEREMY | –/–/–/– |
+| 2 | ANASITA | 4,8 | VERBEECK JEF | –/–/–/– |
+| 10 | SWAY WITH ME | 6,3 | VANDERBEKE KOBE | 192/–/–/– |
+| 4 | MONSIEUR FANTAISIE | 6,4 | TEVELS MORGANE | 265/–/–/– |
+| 6 | GOT BLOOM | 6,5 | BOGAERTS JURICO | –/–/–/– |
+| 1 | PRINCE GEORGE | 7,9 | TISON SOPHIE | 108/–/–/– |
+| 13 | LAHOMI | 12 | GUILLOTEAU AXIL | –/–/–/– |
+| 8 | TWO TWO TWO | 16 | CLIJMANS KOEN | –/–/–/– |
+| 11 | TIGRE DORE | 19 | MOISAN JEREMY | –/–/–/– |
+| 3 | KATUBA | 26 | VANDERSCHUEREN LAURA | –/–/–/– |
+| 9 | INTER | 28 | DEHENS MORGAN | –/–/–/– |
+| 14 | MADDOX | 34 | SAHEBJAN MOHAMMAD ZEESHAAN | –/–/–/– |
+| 12 | CALIFORNIAGOLDRUSH | 46 | GHYS - DIETEREN LIZE H.W | –/–/–/– |
+| 7 | NANISKA PARK | 55 | BON GABRIEL | –/–/–/– |
 
 ### 5. PRIX CUVEE RUFFUS
 
-*13h11 · plat · 1550 m · 14 partants · cotes de l'extraction*
+*13h14 · plat · 1550 m · 14 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 14 | TICKET TO ALASKA | 1,7 | DEHENS MORGAN | –/–/–/– |
-| 3 | READY TO RUMBLE | 8,8 | VANDERBEKE KOBE | 192/–/–/– |
-| 5 | SUPER MARCY | 8,8 | BON GABRIEL | –/–/–/– |
-| 6 | BAHIA BLANCA | 8,8 | VANDERSCHUEREN LAURA | –/–/–/– |
-| 8 | BELISAIRE | 8,8 | FLANDRIN BERTRAND | –/–/–/– |
-| 13 | NUGHAYA FAL | 8,8 | GHYS - DIETEREN LIZE H.W | –/–/–/2505 |
-| 1 | ROYAL EMERTHER | – | JOHNSON MATTHEW SEBASTIAN | –/–/–/4435 |
-| 2 | NELSON GAY | – | CLIJMANS KOEN | –/–/–/4435 |
-| 4 | TEX AIR | – | VERBEECK JEF | –/–/–/2604 |
-| 7 | MU MU LAND | – | TEVELS MORGANE | 265/–/–/– |
-| 9 | CHANEL GOLD | – | SANNA MIRKO | –/–/–/– |
-| 10 | STAY AROUND | – | TISON SOPHIE | 108/–/–/– |
-| 11 | HY DREAM | – | MARIEN JENTE | –/–/–/1416 |
-| 12 | VALE RAINBOW | – | MOISAN JEREMY | –/–/–/– |
+| 8 | BELISAIRE | 3 | FLANDRIN BERTRAND | –/–/–/– |
+| 14 | TICKET TO ALASKA | 6,8 | DEHENS MORGAN | –/–/–/– |
+| 5 | SUPER MARCY | 7,4 | BON GABRIEL | –/–/–/– |
+| 3 | READY TO RUMBLE | 8 | VANDERBEKE KOBE | 192/–/–/– |
+| 10 | STAY AROUND | 8,6 | TISON SOPHIE | 108/–/–/– |
+| 12 | VALE RAINBOW | 15 | MOISAN JEREMY | –/–/–/– |
+| 2 | NELSON GAY | 18 | CLIJMANS KOEN | –/–/–/4435 |
+| 13 | NUGHAYA FAL | 22 | GHYS - DIETEREN LIZE H.W | –/–/–/2505 |
+| 11 | HY DREAM | 25 | MARIEN JENTE | –/–/–/1416 |
+| 1 | ROYAL EMERTHER | 31 | JOHNSON MATTHEW SEBASTIAN | –/–/–/4435 |
+| 9 | CHANEL GOLD | 57 | SANNA MIRKO | –/–/–/– |
+| 4 | TEX AIR | 70 | VERBEECK JEF | –/–/–/2604 |
+| 6 | BAHIA BLANCA | 120 | VANDERSCHUEREN LAURA | –/–/–/– |
+| 7 | MU MU LAND | 121 | TEVELS MORGANE | 265/–/–/– |
 
 ### 6. 2026 AHRCB BELGIAN CHAMPIONSHIP
 
-*13h43 · plat · 1550 m · 6 partants · cotes de l'extraction*
+*13h51 · plat · 1550 m · 5 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 2 | FARIDA P | 1,7 | CLIJMANS KOEN | –/–/–/– |
-| 6 | VALENTINA P | 1,7 | TEVELS MORGANE | 265/–/–/– |
-| 1 | TEX D.A. | – | VANDERBEKE KOBE | 192/–/–/– |
-| 3 | EKTOR D.A. | – | BON GABRIEL | –/–/–/– |
-| 4 | CARPO D.A. | – | NON COMMUNIQUÉ | –/–/–/– |
-| 5 | DREAM SEQ | – | MARIEN JENTE | –/–/–/– |
+| 5 | DREAM SEQ | 1,3 | MARIEN JENTE | –/–/–/– |
+| 2 | FARIDA P | 4,7 | CLIJMANS KOEN | –/–/–/– |
+| 1 | TEX D.A. | 10 | VANDERBEKE KOBE | 192/–/–/– |
+| 3 | EKTOR D.A. | 18 | BON GABRIEL | –/–/–/– |
+| 6 | VALENTINA P | 20 | TEVELS MORGANE | 265/–/–/– |
