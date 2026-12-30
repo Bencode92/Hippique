@@ -1,7 +1,7 @@
 {
   "hippodrome": "SAN ISIDRO",
   "type_reunion": "Plat",
-  "date_extraction": "2026-12-30T16:39:46.382685",
+  "date_extraction": "2026-12-30T18:26:55.028944",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/30122026/R7",
   "courses": [
     {
@@ -51,7 +51,7 @@
           "nb_courses": 18,
           "nb_victoires": 3,
           "nb_places": 14,
-          "cote": 2.7,
+          "cote": 6.3,
           "cote_tendance": "",
           "cote_reference": 1.6
         },
@@ -94,7 +94,7 @@
           "nb_courses": 4,
           "nb_victoires": 3,
           "nb_places": 1,
-          "cote": 2.9,
+          "cote": 2.2,
           "cote_tendance": "",
           "cote_reference": 3.6
         },
@@ -117,7 +117,7 @@
           "nb_courses": 15,
           "nb_victoires": 4,
           "nb_places": 11,
-          "cote": 11.0,
+          "cote": 18.0,
           "cote_tendance": ""
         },
         {
@@ -139,7 +139,7 @@
           "nb_courses": 18,
           "nb_victoires": 5,
           "nb_places": 11,
-          "cote": 5.8,
+          "cote": 6.8,
           "cote_tendance": "",
           "cote_reference": 3.6
         },
@@ -162,10 +162,12 @@
           "nb_courses": 20,
           "nb_victoires": 4,
           "nb_places": 14,
-          "cote": 5.8,
+          "cote": 3.0,
           "cote_tendance": ""
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -194,7 +196,9 @@
           "equipement(s)": "",
           "nb_courses": 58,
           "nb_victoires": 4,
-          "nb_places": 44
+          "nb_places": 44,
+          "cote": 17.0,
+          "cote_tendance": ""
         },
         {
           "n°": "2",
@@ -206,7 +210,7 @@
           "propriétaire": "REY DE CORAZONES",
           "entraineur": "JULIAN NEGRINI",
           "éleveurs": "",
-          "jockey": "NON COMMUNIQUE 1",
+          "jockey": "LUIS CORDOBA",
           "poids": "52 kg",
           "gains": "4592280000",
           "musique": "3p5p0p0p",
@@ -215,7 +219,7 @@
           "nb_courses": 36,
           "nb_victoires": 5,
           "nb_places": 27,
-          "cote": 3.1,
+          "cote": 11.0,
           "cote_tendance": "",
           "cote_reference": 2.1
         },
@@ -257,7 +261,9 @@
           "equipement(s)": "",
           "nb_courses": 30,
           "nb_victoires": 3,
-          "nb_places": 18
+          "nb_places": 18,
+          "cote": 3.0,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -278,7 +284,7 @@
           "nb_courses": 22,
           "nb_victoires": 4,
           "nb_places": 17,
-          "cote": 2.7,
+          "cote": 2.6,
           "cote_tendance": "",
           "cote_reference": 4.5
         },
@@ -300,7 +306,9 @@
           "equipement(s)": "",
           "nb_courses": 23,
           "nb_victoires": 6,
-          "nb_places": 17
+          "nb_places": 17,
+          "cote": 17.0,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -312,7 +320,7 @@
           "propriétaire": "AEROPUERTO (AZL)",
           "entraineur": "MARCELO ALBERTO FURRER",
           "éleveurs": "",
-          "jockey": "NON COMMUNIQUE 2",
+          "jockey": "ENRIQUE CARLOS E. WEISHEIM",
           "poids": "64 kg",
           "gains": "7016460000",
           "musique": "5p1p1p3p",
@@ -321,7 +329,7 @@
           "nb_courses": 35,
           "nb_victoires": 9,
           "nb_places": 22,
-          "cote": 6.7,
+          "cote": 17.0,
           "cote_tendance": "",
           "cote_reference": 4.5
         },
@@ -363,7 +371,9 @@
           "equipement(s)": "",
           "nb_courses": 27,
           "nb_victoires": 6,
-          "nb_places": 17
+          "nb_places": 17,
+          "cote": 17.0,
+          "cote_tendance": ""
         },
         {
           "n°": "10",
@@ -383,7 +393,9 @@
           "equipement(s)": "",
           "nb_courses": 14,
           "nb_victoires": 4,
-          "nb_places": 10
+          "nb_places": 10,
+          "cote": 35.0,
+          "cote_tendance": ""
         },
         {
           "n°": "11",
@@ -404,11 +416,13 @@
           "nb_courses": 22,
           "nb_victoires": 7,
           "nb_places": 12,
-          "cote": 3.3,
+          "cote": 11.0,
           "cote_tendance": "",
           "cote_reference": 4.5
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -438,7 +452,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 8.5,
+          "cote": 16.0,
           "cote_tendance": "",
           "cote_reference": 8.0
         },
@@ -461,7 +475,7 @@
           "nb_courses": 1,
           "nb_victoires": 0,
           "nb_places": 1,
-          "cote": 3.9,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 3.7
         },
@@ -475,7 +489,7 @@
           "propriétaire": "EL TUKI",
           "entraineur": "JUAN ALBERTO MARQUEZ",
           "éleveurs": "",
-          "jockey": "OSVALDO ADRIAN ALDERETE",
+          "jockey": "JORGE LUIS PERALTA",
           "poids": "56 kg",
           "gains": "88275000",
           "musique": "0p5p",
@@ -484,7 +498,7 @@
           "nb_courses": 2,
           "nb_victoires": 0,
           "nb_places": 2,
-          "cote": 1.7,
+          "cote": 6.5,
           "cote_tendance": "",
           "cote_reference": 1.6
         },
@@ -498,7 +512,7 @@
           "propriétaire": "PRINCIPE DE ASTURIAS (AR)",
           "entraineur": "HECTOR SANDRO RODRIGUEZ",
           "éleveurs": "",
-          "jockey": "NON COMMUNIQUE 1",
+          "jockey": "EDUARDO ORTEGA PAVON",
           "poids": "56 kg",
           "gains": "",
           "musique": "0p",
@@ -506,7 +520,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 3.0,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -526,7 +542,9 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 3.0,
+          "cote_tendance": ""
         },
         {
           "n°": "6",
@@ -538,7 +556,7 @@
           "propriétaire": "LA SUERTE",
           "entraineur": "JAVIER MARTIN BRUN",
           "éleveurs": "",
-          "jockey": "NON COMMUNIQUE 2",
+          "jockey": "ENRIQUE CARLOS E. WEISHEIM",
           "poids": "56 kg",
           "gains": "48345000",
           "musique": "5p0p5p0p",
@@ -547,7 +565,7 @@
           "nb_courses": 4,
           "nb_victoires": 0,
           "nb_places": 3,
-          "cote": 8.5,
+          "cote": 10.0,
           "cote_tendance": "",
           "cote_reference": 8.0
         },
@@ -570,7 +588,7 @@
           "nb_courses": 0,
           "nb_victoires": 0,
           "nb_places": 0,
-          "cote": 17.0,
+          "cote": 21.0,
           "cote_tendance": ""
         },
         {
@@ -611,9 +629,13 @@
           "equipement(s)": "",
           "nb_courses": 0,
           "nb_victoires": 0,
-          "nb_places": 0
+          "nb_places": 0,
+          "cote": 32.0,
+          "cote_tendance": ""
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -665,7 +687,7 @@
           "nb_places": 8,
           "cote": 3.5,
           "cote_tendance": "",
-          "cote_reference": 2.5
+          "cote_reference": 2.1
         },
         {
           "n°": "3",
@@ -688,7 +710,7 @@
           "nb_places": 4,
           "cote": 7.6,
           "cote_tendance": "",
-          "cote_reference": 5.4
+          "cote_reference": 4.5
         },
         {
           "n°": "4",
@@ -744,7 +766,7 @@
           "propriétaire": "EL GANSO",
           "entraineur": "ROSENDO HONORIO RAVIOL",
           "éleveurs": "",
-          "jockey": "NON COMMUNIQUE",
+          "jockey": "RAMON ARIEL AGUIRRE",
           "poids": "57 kg",
           "gains": "1368840000",
           "musique": "0p1p4p5p",
@@ -753,34 +775,13 @@
           "nb_courses": 14,
           "nb_victoires": 1,
           "nb_places": 10,
-          "cote": 3.8,
+          "cote": 2.5,
           "cote_tendance": "",
-          "cote_reference": 2.7
-        },
-        {
-          "n°": "7",
-          "cheval": "LINDO BENICIO M.PU. 4 a.",
-          "cheval_url": "",
-          "père_mère": "Par: CITYSCAPE et HARLAN'S FANTASTICA (HARLAN'S HOLIDAY)",
-          "corde": "(Corde:07)",
-          "couleurs": "https://assets.racingdata.pmu.fr/silks/20261230/SIO/9/20261230-SIO-9-7.png",
-          "propriétaire": "SI NOS TOCA",
-          "entraineur": "TOMAS DANIEL CARRO",
-          "éleveurs": "",
-          "jockey": "RAMIRO RODOLFO BARRUECO",
-          "poids": "57 kg",
-          "gains": "1369335000",
-          "musique": "0p0p0p5p",
-          "valeur": "57.0",
-          "equipement(s)": "",
-          "nb_courses": 15,
-          "nb_victoires": 1,
-          "nb_places": 12,
-          "cote": 7.6,
-          "cote_tendance": "",
-          "cote_reference": 5.4
+          "cote_reference": 2.2
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     },
     {
@@ -810,7 +811,7 @@
           "nb_courses": 19,
           "nb_victoires": 2,
           "nb_places": 15,
-          "cote": 13.0,
+          "cote": 94.0,
           "cote_tendance": ""
         },
         {
@@ -832,7 +833,7 @@
           "nb_courses": 13,
           "nb_victoires": 2,
           "nb_places": 6,
-          "cote": 3.1,
+          "cote": 21.0,
           "cote_tendance": "",
           "cote_reference": 2.5
         },
@@ -855,7 +856,7 @@
           "nb_courses": 27,
           "nb_victoires": 2,
           "nb_places": 19,
-          "cote": 6.7,
+          "cote": 7.8,
           "cote_tendance": ""
         },
         {
@@ -876,7 +877,9 @@
           "equipement(s)": "",
           "nb_courses": 16,
           "nb_victoires": 2,
-          "nb_places": 12
+          "nb_places": 12,
+          "cote": 4.3,
+          "cote_tendance": ""
         },
         {
           "n°": "5",
@@ -896,7 +899,9 @@
           "equipement(s)": "",
           "nb_courses": 23,
           "nb_victoires": 2,
-          "nb_places": 20
+          "nb_places": 20,
+          "cote": 4.3,
+          "cote_tendance": ""
         },
         {
           "n°": "6",
@@ -908,7 +913,7 @@
           "propriétaire": "SAN ELIGIO (AR)",
           "entraineur": "JORGE ORLANDO PEREZ",
           "éleveurs": "",
-          "jockey": "NON COMMUNIQUE 1",
+          "jockey": "JORGE LUIS PERALTA",
           "poids": "57 kg",
           "gains": "1125960000",
           "musique": "4p0p3p0p",
@@ -916,7 +921,9 @@
           "equipement(s)": "A",
           "nb_courses": 8,
           "nb_victoires": 2,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 47.0,
+          "cote_tendance": ""
         },
         {
           "n°": "7",
@@ -928,7 +935,7 @@
           "propriétaire": "STUD LA FAMILIA (LP)",
           "entraineur": "LEONARDO HERIBERTO AVILA",
           "éleveurs": "",
-          "jockey": "NON COMMUNIQUE 2",
+          "jockey": "MAXIMILIANO HERNAN MACHADO",
           "poids": "57 kg",
           "gains": "793980000",
           "musique": "0p1p5p0p",
@@ -977,7 +984,7 @@
           "nb_courses": 9,
           "nb_victoires": 2,
           "nb_places": 7,
-          "cote": 6.7,
+          "cote": 4.7,
           "cote_tendance": "",
           "cote_reference": 5.4
         },
@@ -999,7 +1006,9 @@
           "equipement(s)": "",
           "nb_courses": 8,
           "nb_victoires": 2,
-          "nb_places": 6
+          "nb_places": 6,
+          "cote": 47.0,
+          "cote_tendance": ""
         },
         {
           "n°": "11",
@@ -1020,7 +1029,7 @@
           "nb_courses": 18,
           "nb_victoires": 2,
           "nb_places": 14,
-          "cote": 6.7,
+          "cote": 47.0,
           "cote_tendance": "",
           "cote_reference": 5.4
         },
@@ -1043,11 +1052,13 @@
           "nb_courses": 12,
           "nb_victoires": 2,
           "nb_places": 9,
-          "cote": 3.3,
+          "cote": 4.7,
           "cote_tendance": "",
           "cote_reference": 2.7
         }
       ],
+      "terrain": "PSF RAPIDE",
+      "penetrometre": "",
       "cordeCourse": "CORDE_GAUCHE"
     }
   ]
