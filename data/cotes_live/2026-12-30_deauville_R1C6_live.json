@@ -4,8 +4,8 @@
   "reunion": 1,
   "heure_depart": 1798645800000,
   "distance": 1900,
-  "scraped_at": "2026-12-30T16:48:03.931720+01:00",
-  "minutes_avant_depart": 2,
+  "scraped_at": "2026-12-30T16:49:23.690524+01:00",
+  "minutes_avant_depart": 1,
   "participants": [
     {
       "numPmu": 1,
@@ -14,7 +14,7 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645682000
+      "timestamp_cote": 1798645752000
     },
     {
       "numPmu": 3,
@@ -23,34 +23,34 @@
       "cote_reference": 6.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645682000
+      "timestamp_cote": 1798645752000
     },
     {
       "numPmu": 4,
       "nom": "NOOTKA BAY",
-      "cote_live": 8.8,
+      "cote_live": 9.7,
       "cote_reference": 9.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645682000
+      "timestamp_cote": 1798645752000
     },
     {
       "numPmu": 5,
       "nom": "TIMEA",
-      "cote_live": 6.0,
+      "cote_live": 5.3,
       "cote_reference": 7.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645682000
+      "timestamp_cote": 1798645752000
     },
     {
       "numPmu": 6,
       "nom": "NEUSCHWANSTEIN",
-      "cote_live": 4.0,
+      "cote_live": 4.2,
       "cote_reference": 6.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798645682000
+      "timestamp_cote": 1798645752000
     },
     {
       "numPmu": 7,
@@ -59,34 +59,34 @@
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645682000
+      "timestamp_cote": 1798645752000
     },
     {
       "numPmu": 8,
       "nom": "VESCO",
-      "cote_live": 28.0,
+      "cote_live": 29.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645682000
+      "timestamp_cote": 1798645752000
     },
     {
       "numPmu": 9,
       "nom": "POLMINHAC",
-      "cote_live": 16.0,
+      "cote_live": 13.0,
       "cote_reference": 9.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645682000
+      "timestamp_cote": 1798645752000
     },
     {
       "numPmu": 10,
       "nom": "TWARAB",
-      "cote_live": 6.3,
+      "cote_live": 6.7,
       "cote_reference": 6.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645682000
+      "timestamp_cote": 1798645752000
     },
     {
       "numPmu": 11,
@@ -95,7 +95,7 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645682000
+      "timestamp_cote": 1798645752000
     },
     {
       "numPmu": 12,
@@ -104,7 +104,7 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645682000
+      "timestamp_cote": 1798645752000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -241,6 +241,40 @@
         "8": 28.0,
         "9": 16.0,
         "10": 6.3,
+        "11": 17.0,
+        "12": 25.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-30T16:48:43.996803+01:00",
+      "minutes_avant_depart": 1.2725528166666666,
+      "cotes": {
+        "1": 17.0,
+        "3": 5.9,
+        "4": 9.0,
+        "5": 5.8,
+        "6": 4.1,
+        "7": 25.0,
+        "8": 27.0,
+        "9": 15.0,
+        "10": 6.6,
+        "11": 18.0,
+        "12": 26.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-30T16:49:23.690524+01:00",
+      "minutes_avant_depart": 0.60588405,
+      "cotes": {
+        "1": 18.0,
+        "3": 5.9,
+        "4": 9.7,
+        "5": 5.3,
+        "6": 4.2,
+        "7": 26.0,
+        "8": 29.0,
+        "9": 13.0,
+        "10": 6.7,
         "11": 17.0,
         "12": 25.0
       }

@@ -105,21 +105,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DU PONT JAPONAIS
 
-*16h50 · plat · 1900 m · 11 partants · cotes à T−1:56*
+*16h50 · plat · 1900 m · 11 partants · cotes à T−0:36*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 6 | NEUSCHWANSTEIN | 4 | 5,3 | 4,49 | -11,0 % | J.MOUTARD | 42/141/655/52 |
-| 3 | KIEVSKY | 5,9 | 4,7 | 6,41 | -7,9 % | E.HARDOUIN | 30/271/376/313 |
-| 5 | TIMEA | 6 | 6,6 | 7,36 | -18,5 % | L.POGGIONOVO | 75/147/54/791 |
-| 10 | TWARAB | 6,3 | 6,5 | 7,30 | -13,7 % | H.LEBOUC | 22/149/19/3206 |
-| 4 | NOOTKA BAY | 8,8 | 11 | 9,50 | -7,3 % | L.BOISSEAU | 37/121/488/3467 |
-| 9 | POLMINHAC | 16 | 11 | 20,79 | -23,0 % | A.VILCHIEN | 98/96/1393/1482 |
-| 11 | GREAT CHARLIE | 17 | 16 | 20,36 | -16,5 % | T.TRULLIER | 24/348/85/593 |
-| 1 | MOON RIDER | 18 | 18 | 20,86 | -13,7 % | C.COLLET-VIDAL | 107/146/40/910 |
-| 12 | VITESSE | 25 | 17 | 32,68 | -23,5 % | F.VALLE SKAR | 32/353/7/1913 |
-| 7 | WARDAMA | 26 | 20 | 33,19 | -21,7 % | A.BARON | 38/98/1978/4236 |
-| 8 | VESCO | 28 | 25 | 39,64 | -29,4 % | R.MANGIONE | 86/349/1176/604 |
+| 6 | NEUSCHWANSTEIN | 4,2 | 5,3 | 4,75 | -11,6 % | J.MOUTARD | 42/141/655/52 |
+| 5 | TIMEA | 5,3 | 6,6 | 5,91 | -10,4 % | L.POGGIONOVO | 75/147/54/791 |
+| 3 | KIEVSKY | 5,9 | 4,7 | 6,43 | -8,2 % | E.HARDOUIN | 30/271/376/313 |
+| 10 | TWARAB | 6,7 | 6,5 | 7,87 | -14,8 % | H.LEBOUC | 22/149/19/3206 |
+| 4 | NOOTKA BAY | 9,7 | 11 | 10,67 | -9,1 % | L.BOISSEAU | 37/121/488/3467 |
+| 9 | POLMINHAC | 13 | 11 | 16,35 | -20,5 % | A.VILCHIEN | 98/96/1393/1482 |
+| 11 | GREAT CHARLIE | 17 | 16 | 20,43 | -16,8 % | T.TRULLIER | 24/348/85/593 |
+| 1 | MOON RIDER | 18 | 18 | 20,93 | -14,0 % | C.COLLET-VIDAL | 107/146/40/910 |
+| 12 | VITESSE | 25 | 17 | 32,78 | -23,7 % | F.VALLE SKAR | 32/353/7/1913 |
+| 7 | WARDAMA | 26 | 20 | 33,30 | -21,9 % | A.BARON | 38/98/1978/4236 |
+| 8 | VESCO | 29 | 25 | 41,38 | -29,9 % | R.MANGIONE | 86/349/1176/604 |
 
 ### 7. PRIX DU JARDIN D'EAU
 
