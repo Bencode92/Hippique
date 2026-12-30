@@ -1,8 +1,8 @@
 # SAN ISIDRO — 30/12/2026
 
-5 courses.
+5 courses (1 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -74,6 +74,7 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 12 | RICCIONE | 1,1 | LEOPOLDO MATEO ARMOHA |
 | 1 | WINNING DANCE | – | IVAN MONASTEROLO |
 | 2 | DON CACIQUE | – | JORGE MARCELINO ORTIZ |
 | 3 | THE GUARDIAN | – | RAMIRO RODOLFO BARRUECO |
@@ -85,4 +86,3 @@
 | 9 | INMATERIAL | – | ENRIQUE CARLOS E. WEISHEIM |
 | 10 | JANO RIM | – | WILSON ROSARIO MOREYRA |
 | 11 | ENGLEDIVE | – | FACUNDO MARCELO CORIA |
-| 12 | RICCIONE | – | LEOPOLDO MATEO ARMOHA |

@@ -1,8 +1,8 @@
 # CAGNES/MER — 30/12/2026
 
-7 courses.
+7 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,18 +12,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 10 | MAN ON FIRE | 1,1 | R. DERIEUX |
+| 11 | MISTER JOHNS | 13 | M. GRASSET |
+| 4 | MARIAGE DUEM | 17 | PIERRICK LE MOEL |
+| 6 | MIRACLE D'ENFER | 26 | TH. GOUT |
+| 2 | MY WAY ENJOY | 52 | R. BOUVIER |
+| 3 | MISTER DE L'ETOILE | 52 | L. GOETZ |
+| 5 | MY BUDDY | 52 | J. GUELPA |
+| 7 | MAB | 52 | E. BRIAND |
+| 8 | MIKTYSON DE VIETTE | 52 | N. PACHA |
+| 12 | MAKEMYDAY | 52 | B. CHAUVE-LAFFAY |
 | 1 | MONTJEU DES FORGES | – | D. DESBORDES |
-| 2 | MY WAY ENJOY | – | R. BOUVIER |
-| 3 | MISTER DE L'ETOILE | – | L. GOETZ |
-| 4 | MARIAGE DUEM | – | PIERRICK LE MOEL |
-| 5 | MY BUDDY | – | J. GUELPA |
-| 6 | MIRACLE D'ENFER | – | TH. GOUT |
-| 7 | MAB | – | E. BRIAND |
-| 8 | MIKTYSON DE VIETTE | – | N. PACHA |
 | 9 | MUSTANG DE REUX | – | D. BEKAERT |
-| 10 | MAN ON FIRE | – | R. DERIEUX |
-| 11 | MISTER JOHNS | – | M. GRASSET |
-| 12 | MAKEMYDAY | – | B. CHAUVE-LAFFAY |
 | 13 | MAJANO | – | TH. BRIAND |
 
 ### 2. PRIX DE SAINT JEANNET
@@ -32,20 +32,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 10 | KHARTOUM DE LA FYE | 4,2 | R. DERIEUX |
+| 13 | KATCHINA | 4,2 | P. REPICHET |
+| 4 | KING KONG SMILE | 7 | N. PACHA |
+| 6 | KAROUZO | 7 | N. ENSCH |
+| 8 | KYLLIAN | 7 | J.CH. SOREL |
+| 3 | KLYDE GALAA | 21 | TH. BRIAND |
+| 5 | KEROZEN | 21 | MICKAEL CORMY |
+| 11 | KOLIBRI | 21 | E. BRIAND |
+| 12 | KAPTA JELOCA | 21 | L. GOETZ |
+| 14 | KARMA TEJY | 21 | CH. CHALON |
 | 1 | KAICHA | – | G. TUGEND |
 | 2 | KHALEESI SMART | – | NICOLAS GERMAIN LEFEVRE |
-| 3 | KLYDE GALAA | – | TH. BRIAND |
-| 4 | KING KONG SMILE | – | N. PACHA |
-| 5 | KEROZEN | – | MICKAEL CORMY |
-| 6 | KAROUZO | – | N. ENSCH |
 | 7 | KISS D'EREVAN | – | J. GUELPA |
-| 8 | KYLLIAN | – | J.CH. SOREL |
 | 9 | KIEFFER D'OURVILLE | – | F. TUGEND |
-| 10 | KHARTOUM DE LA FYE | – | R. DERIEUX |
-| 11 | KOLIBRI | – | E. BRIAND |
-| 12 | KAPTA JELOCA | – | L. GOETZ |
-| 13 | KATCHINA | – | P. REPICHET |
-| 14 | KARMA TEJY | – | CH. CHALON |
 | 15 | KALIE TEJY | – | M. CINIER |
 
 ### 3. PRIX DU BAOU
@@ -54,17 +54,17 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 5 | JESCO DE LA VALLEE | 2,9 | N. CORMY |
+| 6 | KADO DES MOLLES | 3,7 | G. TUGEND |
+| 7 | KADOR DU MONT | 3,7 | C. TOUSSAINT |
+| 10 | KANSAS QUICK | 7,4 | V. VESCHEMBES |
+| 2 | JACK FLAC | 14 | P. BUHIGNE |
+| 11 | KIDNAPPING | 14 | A.A. BOULARD |
 | 1 | KEOPS DU CHATAULT | – | E. BRIAND |
-| 2 | JACK FLAC | – | P. BUHIGNE |
 | 3 | KEL COPAIN | – | TH. GOUT |
 | 4 | INIMITABLE | – | Mlle A. VENTURA |
-| 5 | JESCO DE LA VALLEE | – | N. CORMY |
-| 6 | KADO DES MOLLES | – | G. TUGEND |
-| 7 | KADOR DU MONT | – | C. TOUSSAINT |
 | 8 | KANTISSIME WINNER | – | J.J. BELLEVEAUX |
 | 9 | KIKO JOSSELYN | – | C. TRIBOLET |
-| 10 | KANSAS QUICK | – | V. VESCHEMBES |
-| 11 | KIDNAPPING | – | A.A. BOULARD |
 | 12 | JOLI CHARMEUR | – | CL. FOUQUET |
 | 13 | JURITI | – | M. DEMISSY |
 | 14 | KUNG FU FAMILY | – | M. CINIER |
@@ -77,16 +77,16 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NAHINA DE LA COUR | – | L. GOETZ |
+| 1 | NAHINA DE LA COUR | 3,3 | L. GOETZ |
+| 5 | NEORINE DE GUEZ | 4,4 | M. GRASSET |
+| 8 | NINA OIHANEKO | 4,4 | D. BEKAERT |
+| 3 | NAYA D'HAVAROCHE | 6,6 | PIERRICK LE MOEL |
+| 4 | NIKITA CAP'S | 13 | N. PACHA |
+| 9 | NAPOLITA DE LOU | 13 | LEO ABRIVARD |
+| 10 | NADJA TEJY | 13 | CH. CHALON |
 | 2 | NAGELE DE L'ETOILE | – | TH. GOUT |
-| 3 | NAYA D'HAVAROCHE | – | PIERRICK LE MOEL |
-| 4 | NIKITA CAP'S | – | N. PACHA |
-| 5 | NEORINE DE GUEZ | – | M. GRASSET |
 | 6 | NOISETTE | – | N. JULIEN |
 | 7 | NETERA | – | V. VESCHEMBES |
-| 8 | NINA OIHANEKO | – | D. BEKAERT |
-| 9 | NAPOLITA DE LOU | – | LEO ABRIVARD |
-| 10 | NADJA TEJY | – | CH. CHALON |
 
 ### 5. PRIX DU PLATEAU DE CAUSSOLES
 
@@ -94,18 +94,18 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 7 | LARRE | 4,1 | CH. BOUTEILLER |
+| 8 | LOOKING FOREXPRESS | 4,1 | TH. BRIAND |
+| 11 | LE CLASSIC | 4,1 | N. PACHA |
+| 13 | LUCKY LUMALO | 4,1 | PIERRICK LE MOEL |
+| 12 | LE TAJ MAHAL | 6,1 | J.CH. FERON |
 | 1 | LAURIER D'AIROU | – | R. BOUVIER |
 | 2 | L'ESPOIR DE KYRN | – | R. DERIEUX |
 | 3 | LIGHTNING ARCTIC | – | LEO ABRIVARD |
 | 4 | LOEK DE REUX | – | J. CORBANIE |
 | 5 | LACSAP DREAM | – | E. BRIAND |
 | 6 | LLUC DES BOSC | – | F. TUGEND |
-| 7 | LARRE | – | CH. BOUTEILLER |
-| 8 | LOOKING FOREXPRESS | – | TH. BRIAND |
 | 9 | LABEL D'HERMES | – | H. SOREL |
-| 11 | LE CLASSIC | – | N. PACHA |
-| 12 | LE TAJ MAHAL | – | J.CH. FERON |
-| 13 | LUCKY LUMALO | – | PIERRICK LE MOEL |
 | 14 | L'ECU DALAMEDA | – | G. TUGEND |
 | 15 | LUNDU DE LOU | – | D. BEKAERT |
 
@@ -115,19 +115,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 2 | MONEYPENNY PAN | 3,8 | B. GOETZ |
+| 5 | MY BEACH DUEM | 3,8 | PIERRICK LE MOEL |
+| 12 | MORANE | 3,8 | D. BEKAERT |
+| 13 | MAYA DES BAUX | 3,8 | M. GRASSET |
+| 7 | MON IDYLLE | 11 | J.CH. FERON |
 | 1 | MILADY D'AS | – | N. MORTAGNE |
-| 2 | MONEYPENNY PAN | – | B. GOETZ |
 | 3 | MARGUERITE QUICK | – | J. GUELPA |
 | 4 | MARION DU CHERISAY | – | F. TUGEND |
-| 5 | MY BEACH DUEM | – | PIERRICK LE MOEL |
 | 6 | MILADY SMART | – | D. CINIER |
-| 7 | MON IDYLLE | – | J.CH. FERON |
 | 8 | MOON DES GARENNES | – | N. CORMY |
 | 9 | METALLICA CRISCANI | – | J.CH. SOREL |
 | 10 | MOLLY DE VISAIS | – | G. TUGEND |
 | 11 | MOON DU NOYER | – | M. CINIER |
-| 12 | MORANE | – | D. BEKAERT |
-| 13 | MAYA DES BAUX | – | M. GRASSET |
 | 14 | MONNAIE DE VIETTE | – | N. PACHA |
 
 ### 7. PRIX "IL N'A PLUS D'OBSTACLE"
@@ -136,15 +136,15 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | INO PURPLE | – | Mlle K. FRESNEAU |
-| 2 | KLIMT MERITE | – | Mme V. BOUDIER-CORMY |
+| 1 | INO PURPLE | 2 | Mlle K. FRESNEAU |
+| 11 | KOBALT APPLE | 3,3 | Mlle B. GRIFT |
+| 6 | KEL PRESTANCE | 6,7 | S. TRIOMPHE |
+| 2 | KLIMT MERITE | 10 | Mme V. BOUDIER-CORMY |
+| 8 | KISS ME DU RUEL | 10 | Mlle S. BLANCHETIERE |
 | 3 | JUST PAT | – | TH. CLAIRET |
 | 4 | JULIA DOCTOR | – | Mme C. CINIER |
 | 5 | KA DEUX TONIQUE | – | A. PACHA |
-| 6 | KEL PRESTANCE | – | S. TRIOMPHE |
 | 7 | IPSOS MARANCOURT | – | N. RIZZO |
-| 8 | KISS ME DU RUEL | – | Mlle S. BLANCHETIERE |
 | 9 | JEU DE PARME | – | Mlle V. BRAUN |
 | 10 | JAM DES LANDES | – | S. SCHEMBRI |
-| 11 | KOBALT APPLE | – | Mlle B. GRIFT |
 | 12 | KALINA VENDEENNE | – | A. OLOFSSON |
