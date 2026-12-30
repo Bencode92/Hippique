@@ -53,18 +53,18 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX DE LA POMMERAIE
 
-*15h05 · plat · 1400 m · 8 partants · cotes à T−21:56*
+*15h05 · plat · 1400 m · 8 partants · cotes à T−17:56*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | NO MERCY | 1,6 | 6,1 | 2,44 | -34,5 % | A.LE LAY MARTIN | 82/1/3432/4053 |
-| 7 | KIMAWAY | 2 | 2 | 3,17 | -36,9 % | T.BACHELOT | 16/17/2238/4326 |
-| 8 | INVINCIBLE SPEL | 6,8 | – | 13,19 | -48,4 % | S.PASQUIER | 20/59/–/4189 |
-| 2 | CAPE BYRON | 9,8 | 6,1 | 20,32 | -51,8 % | H.JOURNIAC | 41/66/247/1803 |
-| 3 | MAVRYX | 10 | 6,1 | 19,40 | -48,5 % | A.CRASTUS | 15/112/156/2001 |
-| 6 | ARTOS | 12 | 6,1 | 24,02 | -50,0 % | M.FAVRIAUX | 54/71/3248/1711 |
-| 4 | VERTIGO | 13 | – | 26,37 | -50,7 % | G.TROLLEY DE PREVAUX | 43/177/67/340 |
-| 5 | KINTARO | 32 | – | 78,55 | -59,3 % | C.GROSBOIS | 26/158/–/371 |
+| 1 | NO MERCY | 1,8 | 6,1 | 2,71 | -33,5 % | A.LE LAY MARTIN | 82/1/3432/4053 |
+| 7 | KIMAWAY | 2 | 2 | 3,17 | -36,8 % | T.BACHELOT | 16/17/2238/4326 |
+| 8 | INVINCIBLE SPEL | 5,3 | – | 9,81 | -46,0 % | S.PASQUIER | 20/59/–/4189 |
+| 2 | CAPE BYRON | 7,3 | 6,1 | 14,32 | -49,0 % | H.JOURNIAC | 41/66/247/1803 |
+| 3 | MAVRYX | 11 | 6,1 | 21,66 | -49,2 % | A.CRASTUS | 15/112/156/2001 |
+| 4 | VERTIGO | 13 | – | 26,33 | -50,6 % | G.TROLLEY DE PREVAUX | 43/177/67/340 |
+| 6 | ARTOS | 15 | 6,1 | 31,07 | -51,7 % | M.FAVRIAUX | 54/71/3248/1711 |
+| 5 | KINTARO | 21 | – | 49,07 | -57,2 % | C.GROSBOIS | 26/158/–/371 |
 
 ### 4. PRIX DE LA CERISERAIE
 

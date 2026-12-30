@@ -73,20 +73,20 @@
 
 ### 4. PRIX DE MONTALEIGNE
 
-*15h05 · attelé · 2925 m · 10 partants · cotes à T−21:56*
+*15h05 · attelé · 2925 m · 10 partants · cotes à T−17:56*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 10 | NADJA TEJY | 4,4 | 13 | CH. CHALON |
-| 9 | NAPOLITA DE LOU | 6 | 13 | LEO ABRIVARD |
-| 8 | NINA OIHANEKO | 6,5 | 4,4 | D. BEKAERT |
-| 4 | NIKITA CAP'S | 7,4 | 13 | N. PACHA |
-| 1 | NAHINA DE LA COUR | 7,6 | 3,3 | L. GOETZ |
-| 5 | NEORINE DE GUEZ | 9,4 | 4,4 | M. GRASSET |
-| 3 | NAYA D'HAVAROCHE | 12 | 6,6 | PIERRICK LE MOEL |
-| 6 | NOISETTE | 18 | – | N. JULIEN |
-| 7 | NETERA | 18 | – | V. VESCHEMBES |
-| 2 | NAGELE DE L'ETOILE | 34 | – | TH. GOUT |
+| 9 | NAPOLITA DE LOU | 4,3 | 13 | LEO ABRIVARD |
+| 10 | NADJA TEJY | 5,5 | 13 | CH. CHALON |
+| 8 | NINA OIHANEKO | 6 | 4,4 | D. BEKAERT |
+| 1 | NAHINA DE LA COUR | 6,3 | 3,3 | L. GOETZ |
+| 4 | NIKITA CAP'S | 9,6 | 13 | N. PACHA |
+| 5 | NEORINE DE GUEZ | 11 | 4,4 | M. GRASSET |
+| 7 | NETERA | 13 | – | V. VESCHEMBES |
+| 3 | NAYA D'HAVAROCHE | 14 | 6,6 | PIERRICK LE MOEL |
+| 6 | NOISETTE | 23 | – | N. JULIEN |
+| 2 | NAGELE DE L'ETOILE | 39 | – | TH. GOUT |
 
 ### 5. PRIX DU PLATEAU DE CAUSSOLES
 
