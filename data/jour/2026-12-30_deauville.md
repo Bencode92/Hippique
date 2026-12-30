@@ -1,6 +1,6 @@
 # DEAUVILLE — 30/12/2026
 
-8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -144,20 +144,20 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX DE L'ATELIER DES NYMPHEAS
 
-*18h00 · plat · 1900 m · 13 partants · cotes de l'extraction*
+*18h00 · plat · 1900 m · 13 partants · cotes à T−29:56*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 1 | EFFIRA | 4,6 | 4,36 | **+5,6 %** | A.MOLINS | 28/117/26/2219 |
-| 11 | DARI RIVER | 4,6 | 4,70 | -2,0 % | D.PROVOST | 33/9/1006/2240 |
-| 9 | SIMANCAS | 4,8 | 4,63 | **+3,6 %** | M.FAVRIAUX | 54/165/27/286 |
-| 7 | CORONADO | 8,8 | 9,13 | -3,6 % | L.ROUSSEL | 18/81/108/188 |
-| 6 | GOWAY | 15 | 17,38 | -13,7 % | T.TRULLIER | 24/105/4/205 |
-| 3 | MARQUES | 16 | 19,92 | -19,7 % | S.PASQUIER | 20/154/11/1113 |
-| 10 | CEDRUS | 17 | 22,00 | -22,7 % | F.VALLE SKAR | 32/105/440/205 |
-| 8 | DRIMYS | 20 | 22,59 | -11,5 % | R.MANGIONE | 86/349/441/604 |
-| 5 | BABY HARTWOOD | 22 | 33,96 | -35,2 % | L.BOISSEAU | 37/141/512/1052 |
-| 14 | PRINCESSE BLONDE | 22 | 25,18 | -12,6 % | J.MOUTARD | 42/107/288/115 |
-| 12 | BALAKOVNA | 26 | 33,43 | -22,2 % | J.CLAUDIC | 40/117/186/2407 |
-| 4 | HAVE DANCER | 62 | 100,06 | -38,0 % | M.MARQUETTE | 51/15/10/– |
-| 13 | MOHYRA | 76 | 112,85 | -32,7 % | H.LEBOUC | 22/149/1634/1436 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 11 | DARI RIVER | 4 | 4,6 | 4,05 | -1,3 % | D.PROVOST | 33/9/1006/2240 |
+| 1 | EFFIRA | 5,1 | 4,6 | 4,43 | **+15,2 %** | A.MOLINS | 28/117/26/2219 |
+| 9 | SIMANCAS | 6,1 | 4,8 | 6,03 | **+1,2 %** | M.FAVRIAUX | 54/165/27/286 |
+| 7 | CORONADO | 9,4 | 8,8 | 9,86 | -4,7 % | L.ROUSSEL | 18/81/108/188 |
+| 6 | GOWAY | 14 | 15 | 16,06 | -12,8 % | T.TRULLIER | 24/105/4/205 |
+| 3 | MARQUES | 15 | 16 | 18,51 | -18,9 % | S.PASQUIER | 20/154/11/1113 |
+| 14 | PRINCESSE BLONDE | 17 | 22 | 18,75 | -9,3 % | J.MOUTARD | 42/107/288/115 |
+| 8 | DRIMYS | 18 | 20 | 20,04 | -10,2 % | R.MANGIONE | 86/349/441/604 |
+| 10 | CEDRUS | 18 | 17 | 23,55 | -23,6 % | F.VALLE SKAR | 32/105/440/205 |
+| 5 | BABY HARTWOOD | 19 | 22 | 28,69 | -33,8 % | L.BOISSEAU | 37/141/512/1052 |
+| 12 | BALAKOVNA | 23 | 26 | 26,55 | -13,4 % | J.CLAUDIC | 40/117/186/2407 |
+| 4 | HAVE DANCER | 53 | 62 | 84,68 | -37,4 % | M.MARQUETTE | 51/15/10/– |
+| 13 | MOHYRA | 65 | 76 | 95,87 | -32,2 % | H.LEBOUC | 22/149/1634/1436 |
