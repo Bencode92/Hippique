@@ -1,6 +1,6 @@
 # DEAUVILLE — 30/12/2026
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -53,18 +53,18 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX DE LA POMMERAIE
 
-*15h05 · plat · 1400 m · 8 partants · cotes de l'extraction*
+*15h05 · plat · 1400 m · 8 partants · cotes à T−26:36*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 7 | KIMAWAY | 2 | 2,18 | -8,1 % | T.BACHELOT | 16/17/2238/4326 |
-| 1 | NO MERCY | 6,1 | 7,10 | -14,1 % | A.LE LAY MARTIN | 82/1/3432/4053 |
-| 2 | CAPE BYRON | 6,1 | 7,57 | -19,4 % | H.JOURNIAC | 41/66/247/1803 |
-| 3 | MAVRYX | 6,1 | 7,10 | -14,1 % | A.CRASTUS | 15/112/156/2001 |
-| 6 | ARTOS | 6,1 | 7,10 | -14,1 % | M.FAVRIAUX | 54/71/3248/1711 |
-| 4 | VERTIGO | – | – |  | G.TROLLEY DE PREVAUX | 43/177/67/340 |
-| 5 | KINTARO | – | – |  | C.GROSBOIS | 26/158/–/371 |
-| 8 | INVINCIBLE SPEL | – | – |  | S.PASQUIER | 20/59/–/4189 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 1 | NO MERCY | 1,5 | 6,1 | 2,34 | -35,9 % | A.LE LAY MARTIN | 82/1/3432/4053 |
+| 7 | KIMAWAY | 2 | 2 | 3,21 | -37,8 % | T.BACHELOT | 16/17/2238/4326 |
+| 8 | INVINCIBLE SPEL | 6,2 | – | 12,02 | -48,4 % | S.PASQUIER | 20/59/–/4189 |
+| 3 | MAVRYX | 10 | 6,1 | 19,73 | -49,3 % | A.CRASTUS | 15/112/156/2001 |
+| 4 | VERTIGO | 12 | – | 24,42 | -50,9 % | G.TROLLEY DE PREVAUX | 43/177/67/340 |
+| 2 | CAPE BYRON | 13 | 6,1 | 28,78 | -54,8 % | H.JOURNIAC | 41/66/247/1803 |
+| 6 | ARTOS | 15 | 6,1 | 31,64 | -52,6 % | M.FAVRIAUX | 54/71/3248/1711 |
+| 5 | KINTARO | 29 | – | 71,61 | -59,5 % | C.GROSBOIS | 26/158/–/371 |
 
 ### 4. PRIX DE LA CERISERAIE
 

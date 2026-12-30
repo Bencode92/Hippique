@@ -1,6 +1,6 @@
 # CAGNES/MER — 30/12/2026
 
-7 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+7 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -73,20 +73,20 @@
 
 ### 4. PRIX DE MONTALEIGNE
 
-*15h05 · attelé · 2925 m · 10 partants · cotes de l'extraction*
+*15h05 · attelé · 2925 m · 10 partants · cotes à T−26:36*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 1 | NAHINA DE LA COUR | 3,3 | L. GOETZ |
-| 5 | NEORINE DE GUEZ | 4,4 | M. GRASSET |
-| 8 | NINA OIHANEKO | 4,4 | D. BEKAERT |
-| 3 | NAYA D'HAVAROCHE | 6,6 | PIERRICK LE MOEL |
-| 4 | NIKITA CAP'S | 13 | N. PACHA |
-| 9 | NAPOLITA DE LOU | 13 | LEO ABRIVARD |
-| 10 | NADJA TEJY | 13 | CH. CHALON |
-| 2 | NAGELE DE L'ETOILE | – | TH. GOUT |
-| 6 | NOISETTE | – | N. JULIEN |
-| 7 | NETERA | – | V. VESCHEMBES |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 10 | NADJA TEJY | 3,9 | 13 | CH. CHALON |
+| 8 | NINA OIHANEKO | 6 | 4,4 | D. BEKAERT |
+| 4 | NIKITA CAP'S | 6,7 | 13 | N. PACHA |
+| 9 | NAPOLITA DE LOU | 6,8 | 13 | LEO ABRIVARD |
+| 1 | NAHINA DE LA COUR | 7,7 | 3,3 | L. GOETZ |
+| 5 | NEORINE DE GUEZ | 10 | 4,4 | M. GRASSET |
+| 3 | NAYA D'HAVAROCHE | 13 | 6,6 | PIERRICK LE MOEL |
+| 6 | NOISETTE | 17 | – | N. JULIEN |
+| 7 | NETERA | 24 | – | V. VESCHEMBES |
+| 2 | NAGELE DE L'ETOILE | 35 | – | TH. GOUT |
 
 ### 5. PRIX DU PLATEAU DE CAUSSOLES
 
