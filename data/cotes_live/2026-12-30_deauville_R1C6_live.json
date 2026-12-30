@@ -4,8 +4,8 @@
   "reunion": 1,
   "heure_depart": 1798645800000,
   "distance": 1900,
-  "scraped_at": "2026-12-30T16:45:23.769439+01:00",
-  "minutes_avant_depart": 5,
+  "scraped_at": "2026-12-30T16:48:03.931720+01:00",
+  "minutes_avant_depart": 2,
   "participants": [
     {
       "numPmu": 1,
@@ -14,97 +14,97 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645506000
+      "timestamp_cote": 1798645682000
     },
     {
       "numPmu": 3,
       "nom": "KIEVSKY",
-      "cote_live": 4.7,
+      "cote_live": 5.9,
       "cote_reference": 6.9,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1798645506000
+      "favoris": false,
+      "timestamp_cote": 1798645682000
     },
     {
       "numPmu": 4,
       "nom": "NOOTKA BAY",
-      "cote_live": 12.0,
+      "cote_live": 8.8,
       "cote_reference": 9.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645506000
+      "timestamp_cote": 1798645682000
     },
     {
       "numPmu": 5,
       "nom": "TIMEA",
-      "cote_live": 5.1,
+      "cote_live": 6.0,
       "cote_reference": 7.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645506000
+      "timestamp_cote": 1798645682000
     },
     {
       "numPmu": 6,
       "nom": "NEUSCHWANSTEIN",
-      "cote_live": 6.2,
+      "cote_live": 4.0,
       "cote_reference": 6.1,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798645506000
+      "favoris": true,
+      "timestamp_cote": 1798645682000
     },
     {
       "numPmu": 7,
       "nom": "WARDAMA",
-      "cote_live": 21.0,
+      "cote_live": 26.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645506000
+      "timestamp_cote": 1798645682000
     },
     {
       "numPmu": 8,
       "nom": "VESCO",
-      "cote_live": 23.0,
+      "cote_live": 28.0,
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645506000
+      "timestamp_cote": 1798645682000
     },
     {
       "numPmu": 9,
       "nom": "POLMINHAC",
-      "cote_live": 14.0,
+      "cote_live": 16.0,
       "cote_reference": 9.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645506000
+      "timestamp_cote": 1798645682000
     },
     {
       "numPmu": 10,
       "nom": "TWARAB",
-      "cote_live": 6.0,
+      "cote_live": 6.3,
       "cote_reference": 6.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645506000
+      "timestamp_cote": 1798645682000
     },
     {
       "numPmu": 11,
       "nom": "GREAT CHARLIE",
-      "cote_live": 14.0,
+      "cote_live": 17.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645506000
+      "timestamp_cote": 1798645682000
     },
     {
       "numPmu": 12,
       "nom": "VITESSE",
-      "cote_live": 20.0,
+      "cote_live": 25.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798645506000
+      "timestamp_cote": 1798645682000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -175,6 +175,74 @@
         "10": 6.0,
         "11": 14.0,
         "12": 20.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-30T16:46:03.898898+01:00",
+      "minutes_avant_depart": 3.9392275666666667,
+      "cotes": {
+        "1": 19.0,
+        "3": 4.7,
+        "4": 12.0,
+        "5": 5.2,
+        "6": 6.4,
+        "7": 21.0,
+        "8": 23.0,
+        "9": 14.0,
+        "10": 5.6,
+        "11": 15.0,
+        "12": 21.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-30T16:46:44.236764+01:00",
+      "minutes_avant_depart": 3.2697066500000003,
+      "cotes": {
+        "1": 18.0,
+        "3": 4.8,
+        "4": 12.0,
+        "5": 5.1,
+        "6": 6.4,
+        "7": 22.0,
+        "8": 24.0,
+        "9": 14.0,
+        "10": 5.6,
+        "11": 15.0,
+        "12": 22.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-30T16:47:23.822936+01:00",
+      "minutes_avant_depart": 2.605890066666667,
+      "cotes": {
+        "1": 17.0,
+        "3": 4.9,
+        "4": 12.0,
+        "5": 5.2,
+        "6": 6.1,
+        "7": 23.0,
+        "8": 25.0,
+        "9": 14.0,
+        "10": 5.4,
+        "11": 15.0,
+        "12": 23.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-30T16:48:03.931720+01:00",
+      "minutes_avant_depart": 1.9392215,
+      "cotes": {
+        "1": 18.0,
+        "3": 5.9,
+        "4": 8.8,
+        "5": 6.0,
+        "6": 4.0,
+        "7": 26.0,
+        "8": 28.0,
+        "9": 16.0,
+        "10": 6.3,
+        "11": 17.0,
+        "12": 25.0
       }
     }
   ]
