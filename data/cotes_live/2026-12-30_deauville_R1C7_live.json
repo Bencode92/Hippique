@@ -4,8 +4,8 @@
   "reunion": 1,
   "heure_depart": 1798647900000,
   "distance": 1900,
-  "scraped_at": "2026-12-30T16:59:23.997928+01:00",
-  "minutes_avant_depart": 26,
+  "scraped_at": "2026-12-30T17:03:24.026489+01:00",
+  "minutes_avant_depart": 22,
   "participants": [
     {
       "numPmu": 1,
@@ -14,25 +14,25 @@
       "cote_reference": 8.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798646348000
+      "timestamp_cote": 1798646590000
     },
     {
       "numPmu": 2,
       "nom": "MIA JULIA",
-      "cote_live": 8.8,
+      "cote_live": 9.3,
       "cote_reference": 8.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798646348000
+      "timestamp_cote": 1798646590000
     },
     {
       "numPmu": 3,
       "nom": "JACK O'BOY",
-      "cote_live": 27.0,
+      "cote_live": 29.0,
       "cote_reference": 33.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798646348000
+      "timestamp_cote": 1798646590000
     },
     {
       "numPmu": 4,
@@ -41,7 +41,7 @@
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798646348000
+      "timestamp_cote": 1798646590000
     },
     {
       "numPmu": 5,
@@ -50,88 +50,88 @@
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798646348000
+      "timestamp_cote": 1798646590000
     },
     {
       "numPmu": 6,
       "nom": "HAMILTON",
-      "cote_live": 11.0,
+      "cote_live": 9.5,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798646348000
+      "timestamp_cote": 1798646590000
     },
     {
       "numPmu": 7,
       "nom": "BELLA MEMORIA",
-      "cote_live": 30.0,
+      "cote_live": 33.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798646348000
+      "timestamp_cote": 1798646590000
     },
     {
       "numPmu": 8,
       "nom": "BENIMARU",
-      "cote_live": 26.0,
+      "cote_live": 29.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798646348000
+      "timestamp_cote": 1798646590000
     },
     {
       "numPmu": 9,
       "nom": "DORIANELLO",
-      "cote_live": 33.0,
+      "cote_live": 36.0,
       "cote_reference": 36.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798646348000
+      "timestamp_cote": 1798646590000
     },
     {
       "numPmu": 10,
       "nom": "ATANASIO",
-      "cote_live": 6.6,
+      "cote_live": 6.2,
       "cote_reference": 6.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798646348000
+      "timestamp_cote": 1798646590000
     },
     {
       "numPmu": 11,
       "nom": "KALAFA",
-      "cote_live": 23.0,
+      "cote_live": 22.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798646348000
+      "timestamp_cote": 1798646590000
     },
     {
       "numPmu": 12,
       "nom": "JAGUARE PRECIEUSE",
-      "cote_live": 27.0,
+      "cote_live": 28.0,
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798646348000
+      "timestamp_cote": 1798646590000
     },
     {
       "numPmu": 13,
       "nom": "BRAMANS",
-      "cote_live": 5.8,
+      "cote_live": 5.6,
       "cote_reference": 5.1,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798646348000
+      "timestamp_cote": 1798646590000
     },
     {
       "numPmu": 14,
       "nom": "SEPTIMUS",
-      "cote_live": 5.8,
+      "cote_live": 6.4,
       "cote_reference": 5.7,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1798646348000
+      "favoris": false,
+      "timestamp_cote": 1798646590000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -174,6 +174,26 @@
         "12": 27.0,
         "13": 5.8,
         "14": 5.8
+      }
+    },
+    {
+      "scraped_at": "2026-12-30T17:03:24.026489+01:00",
+      "minutes_avant_depart": 21.600072633333333,
+      "cotes": {
+        "1": 8.1,
+        "2": 9.3,
+        "3": 29.0,
+        "4": 26.0,
+        "5": 15.0,
+        "6": 9.5,
+        "7": 33.0,
+        "8": 29.0,
+        "9": 36.0,
+        "10": 6.2,
+        "11": 22.0,
+        "12": 28.0,
+        "13": 5.6,
+        "14": 6.4
       }
     }
   ]
