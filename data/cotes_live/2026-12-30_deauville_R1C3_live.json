@@ -4,26 +4,26 @@
   "reunion": 1,
   "heure_depart": 1798639500000,
   "distance": 1400,
-  "scraped_at": "2026-12-30T14:38:23.971848+01:00",
-  "minutes_avant_depart": 27,
+  "scraped_at": "2026-12-30T14:43:03.886473+01:00",
+  "minutes_avant_depart": 22,
   "participants": [
     {
       "numPmu": 1,
       "nom": "NO MERCY",
-      "cote_live": 1.5,
+      "cote_live": 1.6,
       "cote_reference": 1.5,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798637899000
+      "timestamp_cote": 1798638163000
     },
     {
       "numPmu": 2,
       "nom": "CAPE BYRON",
-      "cote_live": 13.0,
+      "cote_live": 9.8,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798637899000
+      "timestamp_cote": 1798638163000
     },
     {
       "numPmu": 3,
@@ -32,43 +32,43 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798637899000
+      "timestamp_cote": 1798638163000
     },
     {
       "numPmu": 4,
       "nom": "VERTIGO",
-      "cote_live": 12.0,
+      "cote_live": 13.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798637899000
+      "timestamp_cote": 1798638163000
     },
     {
       "numPmu": 5,
       "nom": "KINTARO",
-      "cote_live": 29.0,
+      "cote_live": 32.0,
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798637899000
+      "timestamp_cote": 1798638163000
     },
     {
       "numPmu": 6,
       "nom": "ARTOS",
-      "cote_live": 15.0,
+      "cote_live": 12.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798637899000
+      "timestamp_cote": 1798638163000
     },
     {
       "numPmu": 8,
       "nom": "INVINCIBLE SPEL",
-      "cote_live": 6.2,
+      "cote_live": 6.8,
       "cote_reference": 6.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798637899000
+      "timestamp_cote": 1798638163000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -84,6 +84,19 @@
         "5": 29.0,
         "6": 15.0,
         "8": 6.2
+      }
+    },
+    {
+      "scraped_at": "2026-12-30T14:43:03.886473+01:00",
+      "minutes_avant_depart": 21.945099566666666,
+      "cotes": {
+        "1": 1.6,
+        "2": 9.8,
+        "3": 10.0,
+        "4": 13.0,
+        "5": 32.0,
+        "6": 12.0,
+        "8": 6.8
       }
     }
   ]
