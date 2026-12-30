@@ -4,26 +4,26 @@
   "reunion": 1,
   "heure_depart": 1798650000000,
   "distance": 1900,
-  "scraped_at": "2026-12-30T17:42:43.826230+01:00",
-  "minutes_avant_depart": 17,
+  "scraped_at": "2026-12-30T17:46:44.216265+01:00",
+  "minutes_avant_depart": 13,
   "participants": [
     {
       "numPmu": 1,
       "nom": "EFFIRA",
-      "cote_live": 7.1,
+      "cote_live": 7.2,
       "cote_reference": 5.5,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798648942000
+      "timestamp_cote": 1798649184000
     },
     {
       "numPmu": 3,
       "nom": "MARQUES",
-      "cote_live": 9.4,
+      "cote_live": 9.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798648942000
+      "timestamp_cote": 1798649184000
     },
     {
       "numPmu": 4,
@@ -32,7 +32,7 @@
       "cote_reference": 41.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798648942000
+      "timestamp_cote": 1798649184000
     },
     {
       "numPmu": 5,
@@ -41,25 +41,25 @@
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798648942000
+      "timestamp_cote": 1798649184000
     },
     {
       "numPmu": 6,
       "nom": "GOWAY",
-      "cote_live": 13.0,
+      "cote_live": 14.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798648942000
+      "timestamp_cote": 1798649184000
     },
     {
       "numPmu": 7,
       "nom": "CORONADO",
-      "cote_live": 9.1,
+      "cote_live": 8.7,
       "cote_reference": 9.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798648942000
+      "timestamp_cote": 1798649184000
     },
     {
       "numPmu": 8,
@@ -68,61 +68,61 @@
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798648942000
+      "timestamp_cote": 1798649184000
     },
     {
       "numPmu": 9,
       "nom": "SIMANCAS",
-      "cote_live": 9.3,
+      "cote_live": 9.6,
       "cote_reference": 6.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798648942000
+      "timestamp_cote": 1798649184000
     },
     {
       "numPmu": 10,
       "nom": "CEDRUS",
-      "cote_live": 18.0,
+      "cote_live": 15.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798648942000
+      "timestamp_cote": 1798649184000
     },
     {
       "numPmu": 11,
       "nom": "DARI RIVER",
-      "cote_live": 3.5,
+      "cote_live": 3.7,
       "cote_reference": 3.7,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798648942000
+      "timestamp_cote": 1798649184000
     },
     {
       "numPmu": 12,
       "nom": "BALAKOVNA",
-      "cote_live": 20.0,
+      "cote_live": 19.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798648942000
+      "timestamp_cote": 1798649184000
     },
     {
       "numPmu": 13,
       "nom": "MOHYRA",
-      "cote_live": 57.0,
+      "cote_live": 55.0,
       "cote_reference": 62.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798648942000
+      "timestamp_cote": 1798649184000
     },
     {
       "numPmu": 14,
       "nom": "PRINCESSE BLONDE",
-      "cote_live": 16.0,
+      "cote_live": 17.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798648942000
+      "timestamp_cote": 1798649184000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -201,6 +201,25 @@
         "12": 20.0,
         "13": 57.0,
         "14": 16.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-30T17:46:44.216265+01:00",
+      "minutes_avant_depart": 13.265595083333332,
+      "cotes": {
+        "1": 7.2,
+        "3": 9.0,
+        "4": 32.0,
+        "5": 20.0,
+        "6": 14.0,
+        "7": 8.7,
+        "8": 16.0,
+        "9": 9.6,
+        "10": 15.0,
+        "11": 3.7,
+        "12": 19.0,
+        "13": 55.0,
+        "14": 17.0
       }
     }
   ]
