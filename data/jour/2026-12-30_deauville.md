@@ -123,24 +123,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DU JARDIN D'EAU
 
-*17h25 · plat · 1900 m · 14 partants · cotes à T−2:16*
+*17h25 · plat · 1900 m · 14 partants · cotes à T−0:16*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 10 | ATANASIO | 6,2 | 7,2 | 6,12 | **+1,2 %** | H.LEBOUC | 22/47/2243/5 |
-| 13 | BRAMANS | 6,3 | 4,5 | 6,89 | -8,5 % | S.PASQUIER | 20/6/676/1235 |
-| 2 | MIA JULIA | 7,3 | 9,6 | 7,31 | -0,2 % | J.MOUTARD | 42/82/99/21 |
-| 6 | HAMILTON | 7,9 | 11 | 7,70 | **+2,6 %** | F.VALLE SKAR | 32/152/35/5131 |
-| 1 | COSMO BEAU | 8 | 9 | 7,81 | **+2,4 %** | D.PROVOST | 33/105/211/602 |
-| 14 | SEPTIMUS | 8,4 | 5,9 | 9,19 | -8,6 % | C.BELMONT | 146/219/831/1236 |
-| 5 | BEETLEJUICE | 15 | 14 | 18,40 | -18,5 % | A.MOLINS | 28/89/142/39 |
-| 11 | KALAFA | 18 | 26 | 24,92 | -27,8 % | T.BACHELOT | 16/45/2/1529 |
-| 9 | DORIANELLO | 26 | 31 | 34,10 | -23,8 % | H.BOUTIN | 17/33/539/21 |
-| 4 | BLUFF | 27 | 34 | 31,66 | -14,7 % | A.DUQUESNOY | 122/33/182/2347 |
-| 12 | JAGUARE PRECIEUSE | 28 | 28 | 37,76 | -25,8 % | P.REMOUE | 35/212/263/227 |
-| 8 | BENIMARU | 29 | 29 | 32,73 | -11,4 % | M.FAVRIAUX | 54/153/18/979 |
-| 3 | JACK O'BOY | 31 | 28 | 44,39 | -30,2 % | D.SANTIAGO | 19/121/290/405 |
-| 7 | BELLA MEMORIA | 48 | 30 | 72,07 | -33,4 % | L.BOISSEAU | 37/353/87/558 |
+| 1 | COSMO BEAU | 6,1 | 9 | 4,94 | **+23,4 %** | D.PROVOST | 33/105/211/602 |
+| 10 | ATANASIO | 6,8 | 7,2 | 7,92 | -14,1 % | H.LEBOUC | 22/47/2243/5 |
+| 13 | BRAMANS | 6,9 | 4,5 | 7,60 | -9,3 % | S.PASQUIER | 20/6/676/1235 |
+| 2 | MIA JULIA | 7,9 | 9,6 | 8,66 | -8,7 % | J.MOUTARD | 42/82/99/21 |
+| 14 | SEPTIMUS | 8,1 | 5,9 | 8,77 | -7,6 % | C.BELMONT | 146/219/831/1236 |
+| 6 | HAMILTON | 8,6 | 11 | 8,44 | **+1,9 %** | F.VALLE SKAR | 32/152/35/5131 |
+| 5 | BEETLEJUICE | 14 | 14 | 16,89 | -17,1 % | A.MOLINS | 28/89/142/39 |
+| 11 | KALAFA | 18 | 26 | 24,80 | -27,4 % | T.BACHELOT | 16/45/2/1529 |
+| 9 | DORIANELLO | 25 | 31 | 34,00 | -26,5 % | H.BOUTIN | 17/33/539/21 |
+| 8 | BENIMARU | 26 | 29 | 28,79 | -9,7 % | M.FAVRIAUX | 54/153/18/979 |
+| 4 | BLUFF | 27 | 34 | 31,51 | -14,3 % | A.DUQUESNOY | 122/33/182/2347 |
+| 12 | JAGUARE PRECIEUSE | 32 | 28 | 41,68 | -23,2 % | P.REMOUE | 35/212/263/227 |
+| 3 | JACK O'BOY | 36 | 28 | 52,24 | -31,1 % | D.SANTIAGO | 19/121/290/405 |
+| 7 | BELLA MEMORIA | 50 | 30 | 75,00 | -33,3 % | L.BOISSEAU | 37/353/87/558 |
 
 ### 8. PRIX DE L'ATELIER DES NYMPHEAS
 
