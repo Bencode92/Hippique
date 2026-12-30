@@ -144,20 +144,20 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX DE L'ATELIER DES NYMPHEAS
 
-*18h00 · plat · 1900 m · 13 partants · cotes à T−8:36*
+*18h00 · plat · 1900 m · 13 partants · cotes à T−5:16*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 11 | DARI RIVER | 3,6 | 4,6 | 3,53 | **+2,1 %** | D.PROVOST | 33/9/1006/2240 |
-| 7 | CORONADO | 7,7 | 8,8 | 7,81 | -1,4 % | L.ROUSSEL | 18/81/108/188 |
-| 1 | EFFIRA | 7,8 | 4,6 | 7,00 | **+11,4 %** | A.MOLINS | 28/117/26/2219 |
-| 3 | MARQUES | 9,3 | 16 | 9,67 | -3,9 % | S.PASQUIER | 20/154/11/1113 |
-| 9 | SIMANCAS | 11 | 4,8 | 11,78 | -6,7 % | M.FAVRIAUX | 54/165/27/286 |
-| 6 | GOWAY | 12 | 15 | 13,37 | -10,2 % | T.TRULLIER | 24/105/4/205 |
-| 8 | DRIMYS | 15 | 20 | 16,17 | -7,2 % | R.MANGIONE | 86/349/441/604 |
-| 10 | CEDRUS | 16 | 17 | 20,45 | -21,8 % | F.VALLE SKAR | 32/105/440/205 |
-| 14 | PRINCESSE BLONDE | 17 | 22 | 18,67 | -9,0 % | J.MOUTARD | 42/107/288/115 |
-| 12 | BALAKOVNA | 19 | 26 | 21,25 | -10,6 % | J.CLAUDIC | 40/117/186/2407 |
-| 5 | BABY HARTWOOD | 21 | 22 | 32,10 | -34,6 % | L.BOISSEAU | 37/141/512/1052 |
-| 4 | HAVE DANCER | 35 | 62 | 48,69 | -28,1 % | M.MARQUETTE | 51/15/10/– |
-| 13 | MOHYRA | 61 | 76 | 89,29 | -31,7 % | H.LEBOUC | 22/149/1634/1436 |
+| 11 | DARI RIVER | 3,5 | 4,6 | 3,41 | **+2,6 %** | D.PROVOST | 33/9/1006/2240 |
+| 7 | CORONADO | 7,5 | 8,8 | 7,53 | -0,4 % | L.ROUSSEL | 18/81/108/188 |
+| 1 | EFFIRA | 8,2 | 4,6 | 7,36 | **+11,4 %** | A.MOLINS | 28/117/26/2219 |
+| 3 | MARQUES | 9,7 | 16 | 10,09 | -3,9 % | S.PASQUIER | 20/154/11/1113 |
+| 6 | GOWAY | 12 | 15 | 13,28 | -9,6 % | T.TRULLIER | 24/105/4/205 |
+| 9 | SIMANCAS | 12 | 4,8 | 12,96 | -7,4 % | M.FAVRIAUX | 54/165/27/286 |
+| 8 | DRIMYS | 15 | 20 | 16,07 | -6,6 % | R.MANGIONE | 86/349/441/604 |
+| 10 | CEDRUS | 15 | 17 | 17,22 | -12,9 % | F.VALLE SKAR | 32/105/440/205 |
+| 14 | PRINCESSE BLONDE | 16 | 22 | 17,30 | -7,5 % | J.MOUTARD | 42/107/288/115 |
+| 12 | BALAKOVNA | 20 | 26 | 22,39 | -10,7 % | J.CLAUDIC | 40/117/186/2407 |
+| 5 | BABY HARTWOOD | 23 | 22 | 35,43 | -35,1 % | L.BOISSEAU | 37/141/512/1052 |
+| 4 | HAVE DANCER | 35 | 62 | 48,40 | -27,7 % | M.MARQUETTE | 51/15/10/– |
+| 13 | MOHYRA | 63 | 76 | 91,87 | -31,4 % | H.LEBOUC | 22/149/1634/1436 |
