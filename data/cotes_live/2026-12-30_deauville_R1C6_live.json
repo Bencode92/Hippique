@@ -1,0 +1,181 @@
+{
+  "course": "PRIX DU PONT JAPONAIS",
+  "numero": 6,
+  "reunion": 1,
+  "heure_depart": 1798645800000,
+  "distance": 1900,
+  "scraped_at": "2026-12-30T16:45:23.769439+01:00",
+  "minutes_avant_depart": 5,
+  "participants": [
+    {
+      "numPmu": 1,
+      "nom": "MOON RIDER",
+      "cote_live": 18.0,
+      "cote_reference": 12.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798645506000
+    },
+    {
+      "numPmu": 3,
+      "nom": "KIEVSKY",
+      "cote_live": 4.7,
+      "cote_reference": 6.9,
+      "tendance": "",
+      "favoris": true,
+      "timestamp_cote": 1798645506000
+    },
+    {
+      "numPmu": 4,
+      "nom": "NOOTKA BAY",
+      "cote_live": 12.0,
+      "cote_reference": 9.2,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798645506000
+    },
+    {
+      "numPmu": 5,
+      "nom": "TIMEA",
+      "cote_live": 5.1,
+      "cote_reference": 7.4,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798645506000
+    },
+    {
+      "numPmu": 6,
+      "nom": "NEUSCHWANSTEIN",
+      "cote_live": 6.2,
+      "cote_reference": 6.1,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798645506000
+    },
+    {
+      "numPmu": 7,
+      "nom": "WARDAMA",
+      "cote_live": 21.0,
+      "cote_reference": 18.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798645506000
+    },
+    {
+      "numPmu": 8,
+      "nom": "VESCO",
+      "cote_live": 23.0,
+      "cote_reference": 20.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798645506000
+    },
+    {
+      "numPmu": 9,
+      "nom": "POLMINHAC",
+      "cote_live": 14.0,
+      "cote_reference": 9.5,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798645506000
+    },
+    {
+      "numPmu": 10,
+      "nom": "TWARAB",
+      "cote_live": 6.0,
+      "cote_reference": 6.5,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798645506000
+    },
+    {
+      "numPmu": 11,
+      "nom": "GREAT CHARLIE",
+      "cote_live": 14.0,
+      "cote_reference": 13.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798645506000
+    },
+    {
+      "numPmu": 12,
+      "nom": "VITESSE",
+      "cote_live": 20.0,
+      "cote_reference": 13.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798645506000
+    }
+  ],
+  "hippodrome": "DEAUVILLE",
+  "releves": [
+    {
+      "scraped_at": "2026-12-30T16:43:24.493259+01:00",
+      "minutes_avant_depart": 6.597746216666667,
+      "cotes": {
+        "1": 17.0,
+        "3": 4.8,
+        "4": 13.0,
+        "5": 5.4,
+        "6": 5.2,
+        "7": 25.0,
+        "8": 24.0,
+        "9": 13.0,
+        "10": 6.9,
+        "11": 13.0,
+        "12": 19.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-30T16:44:03.771848+01:00",
+      "minutes_avant_depart": 5.939233766666666,
+      "cotes": {
+        "1": 18.0,
+        "3": 4.6,
+        "4": 13.0,
+        "5": 5.3,
+        "6": 5.6,
+        "7": 27.0,
+        "8": 23.0,
+        "9": 14.0,
+        "10": 6.2,
+        "11": 14.0,
+        "12": 20.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-30T16:44:43.913395+01:00",
+      "minutes_avant_depart": 5.272565266666667,
+      "cotes": {
+        "1": 18.0,
+        "3": 4.7,
+        "4": 13.0,
+        "5": 5.2,
+        "6": 5.8,
+        "7": 26.0,
+        "8": 24.0,
+        "9": 14.0,
+        "10": 5.8,
+        "11": 14.0,
+        "12": 21.0
+      }
+    },
+    {
+      "scraped_at": "2026-12-30T16:45:23.769439+01:00",
+      "minutes_avant_depart": 4.60589575,
+      "cotes": {
+        "1": 18.0,
+        "3": 4.7,
+        "4": 12.0,
+        "5": 5.1,
+        "6": 6.2,
+        "7": 21.0,
+        "8": 23.0,
+        "9": 14.0,
+        "10": 6.0,
+        "11": 14.0,
+        "12": 20.0
+      }
+    }
+  ]
+}

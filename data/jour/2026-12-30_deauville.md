@@ -1,6 +1,6 @@
 # DEAUVILLE — 30/12/2026
 
-8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -105,21 +105,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 6. PRIX DU PONT JAPONAIS
 
-*16h50 · plat · 1900 m · 11 partants · cotes de l'extraction*
+*16h50 · plat · 1900 m · 11 partants · cotes à T−4:36*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 3 | KIEVSKY | 4,7 | 5,11 | -8,0 % | E.HARDOUIN | 30/271/376/313 |
-| 6 | NEUSCHWANSTEIN | 5,3 | 6,03 | -12,2 % | J.MOUTARD | 42/141/655/52 |
-| 10 | TWARAB | 6,5 | 7,61 | -14,6 % | H.LEBOUC | 22/149/19/3206 |
-| 5 | TIMEA | 6,6 | 8,27 | -20,2 % | L.POGGIONOVO | 75/147/54/791 |
-| 4 | NOOTKA BAY | 11 | 12,38 | -11,2 % | L.BOISSEAU | 37/121/488/3467 |
-| 9 | POLMINHAC | 11 | 14,09 | -21,9 % | A.VILCHIEN | 98/96/1393/1482 |
-| 11 | GREAT CHARLIE | 16 | 19,98 | -19,9 % | T.TRULLIER | 24/348/85/593 |
-| 12 | VITESSE | 17 | 21,07 | -19,3 % | F.VALLE SKAR | 32/353/7/1913 |
-| 1 | MOON RIDER | 18 | 20,99 | -14,2 % | C.COLLET-VIDAL | 107/146/40/910 |
-| 7 | WARDAMA | 20 | 25,89 | -22,7 % | A.BARON | 38/98/1978/4236 |
-| 8 | VESCO | 25 | 36,72 | -31,9 % | R.MANGIONE | 86/349/1176/604 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 3 | KIEVSKY | 4,7 | 4,7 | 5,13 | -8,4 % | E.HARDOUIN | 30/271/376/313 |
+| 5 | TIMEA | 5,1 | 6,6 | 5,70 | -10,5 % | L.POGGIONOVO | 75/147/54/791 |
+| 10 | TWARAB | 6 | 6,5 | 6,97 | -14,0 % | H.LEBOUC | 22/149/19/3206 |
+| 6 | NEUSCHWANSTEIN | 6,2 | 5,3 | 7,24 | -14,4 % | J.MOUTARD | 42/141/655/52 |
+| 4 | NOOTKA BAY | 12 | 11 | 13,16 | -8,8 % | L.BOISSEAU | 37/121/488/3467 |
+| 9 | POLMINHAC | 14 | 11 | 17,96 | -22,1 % | A.VILCHIEN | 98/96/1393/1482 |
+| 11 | GREAT CHARLIE | 14 | 16 | 17,17 | -18,5 % | T.TRULLIER | 24/348/85/593 |
+| 1 | MOON RIDER | 18 | 18 | 21,08 | -14,6 % | C.COLLET-VIDAL | 107/146/40/910 |
+| 12 | VITESSE | 20 | 17 | 25,55 | -21,7 % | F.VALLE SKAR | 32/353/7/1913 |
+| 7 | WARDAMA | 21 | 20 | 27,50 | -23,6 % | A.BARON | 38/98/1978/4236 |
+| 8 | VESCO | 23 | 25 | 33,51 | -31,4 % | R.MANGIONE | 86/349/1176/604 |
 
 ### 7. PRIX DU JARDIN D'EAU
 
