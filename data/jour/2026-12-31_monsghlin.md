@@ -1,8 +1,8 @@
 # MONS (GHLIN) — 31/12/2026
 
-7 courses.
+7 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,12 +12,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | RATINA HOUBLONNIER | – | DAVID LEROI |
-| 2 | MAYDAYMAYDAY | – | SVEN HOSTE |
-| 3 | RITE ON LINE E | – | Mme BEATRICE DEMOULIN |
-| 4 | SECOND PATAM | – | CHRIST LANNOO |
-| 5 | PATTON SB | – | PIET VAN POLLAERT |
-| 6 | PALMA BASE | – | JEF LAUREYS |
+| 2 | MAYDAYMAYDAY | 1,1 | SVEN HOSTE |
+| 5 | PATTON SB | 13 | PIET VAN POLLAERT |
+| 6 | PALMA BASE | 20 | JEF LAUREYS |
+| 4 | SECOND PATAM | 21 | CHRIST LANNOO |
+| 1 | RATINA HOUBLONNIER | 31 | DAVID LEROI |
+| 3 | RITE ON LINE E | 35 | Mme BEATRICE DEMOULIN |
 
 ### 2. PRIX ETRENNES                           BELGIQUE
 
@@ -25,12 +25,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NACHO VRIJTHOUT | – | DRIES DEVOLDER |
-| 2 | RODDY MOM | – | Mme HANNA HUYGENS |
-| 3 | VASTERBO KISMET | – | GUNTHER LOIX |
-| 4 | TINO BAROSSO | – | Mme LINDSAY CELIS |
-| 5 | MYSTERY S | – | MARC HUYGENS |
-| 6 | SILVER JACK | – | JULES VAN DEN PUTTE |
+| 6 | SILVER JACK | 1,1 | JULES VAN DEN PUTTE |
+| 2 | RODDY MOM | 37 | Mme HANNA HUYGENS |
+| 5 | MYSTERY S | 41 | MARC HUYGENS |
+| 4 | TINO BAROSSO | 42 | Mme LINDSAY CELIS |
+| 1 | NACHO VRIJTHOUT | 80 | DRIES DEVOLDER |
+| 3 | VASTERBO KISMET | 107 | GUNTHER LOIX |
 
 ### 3. CRITERIUM DES 2 ANS                     BELGIQUE
 
@@ -38,63 +38,59 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | VIKING DK | – | JOHAN KINDT |
-| 2 | ONE QUEEN WILLIAMS | – | GILLES WILLEMS |
-| 3 | VIKING DARBY | – | CHRISTOPHE MARTENS |
+| 7 | VEUVE CLICQUOT | 2,1 | MARC HUYGENS |
+| 9 | VELBERT VANHALBEEK | 3,3 | J.R. DECLERCQ |
+| 3 | VIKING DARBY | 6,1 | CHRISTOPHE MARTENS |
+| 5 | VALBUENO FLAC | 11 | DRIES DEVOLDER |
+| 6 | VERMILLON DU YUCCA | 11 | JULES VAN DEN PUTTE |
+| 2 | ONE QUEEN WILLIAMS | 42 | GILLES WILLEMS |
+| 1 | VIKING DK | 135 | JOHAN KINDT |
 | 4 | VIOLA D'HOETSEL | – | LYNUS LANNOO |
-| 5 | VALBUENO FLAC | – | DRIES DEVOLDER |
-| 6 | VERMILLON DU YUCCA | – | JULES VAN DEN PUTTE |
-| 7 | VEUVE CLICQUOT | – | MARC HUYGENS |
 | 8 | OBELIX CARE ELJI | – | LUCKA STAEL |
-| 9 | VELBERT VANHALBEEK | – | J.R. DECLERCQ |
 
 ### 4. PRIX ZETURF - PARIS HIPPIQUES EN LIGNE  BELGIQUE
 
-*17h37 · attelé · 2300 m · 10 partants · cotes de l'extraction*
+*17h37 · attelé · 2300 m · 8 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | LEADER DE VAUVILLE | – | JOS VERBEECK |
-| 2 | JOKER DU NORD | – | GILLES WILLEMS |
+| 10 | KISMIE JOKE | 1,1 | BJORN VAN GHELEWE |
+| 2 | JOKER DU NORD | 14 | GILLES WILLEMS |
+| 5 | LADY LOUISA | 16 | JULES VAN DEN PUTTE |
+| 9 | KOLINE DES PLAINES | 28 | DRIES DEVOLDER |
+| 1 | LEADER DE VAUVILLE | 38 | JOS VERBEECK |
+| 8 | KONDOR D'ATOM | 38 | Mme HANNA HUYGENS |
 | 3 | LANDRE DU CHIFFRES TF | – | BJORN DE KONINCK |
-| 4 | KEROS DE CELLES | – | GUNTHER LOIX |
-| 5 | LADY LOUISA | – | JULES VAN DEN PUTTE |
-| 6 | LIZA DE LA COUR | – | GUIDO LAUREYS |
 | 7 | LYLAS DES CAUX | – | Mme LINDSAY CELIS |
-| 8 | KONDOR D'ATOM | – | Mme HANNA HUYGENS |
-| 9 | KOLINE DES PLAINES | – | DRIES DEVOLDER |
-| 10 | KISMIE JOKE | – | BJORN VAN GHELEWE |
 
 ### 5. PRIX WWW.EUROTIERCE.BE                  BELGIQUE
 
-*18h10 · attelé · 2300 m · 9 partants · cotes de l'extraction*
+*18h10 · attelé · 2300 m · 8 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | FUSAIN | – | LYNUS LANNOO |
-| 2 | HARLEY DU RAFHAY | – | JOHAN KINDT |
-| 3 | JOSIAS | – | JULES VAN DEN PUTTE |
-| 4 | HERVOR JENILOU | – | LIEVEN CANNAERT |
-| 5 | JASON DARK | – | GUNTHER LOIX |
-| 6 | KALINE DE LAHAYE | – | Mme HANNA HUYGENS |
-| 7 | J'ADORE DES FANES | – | JOS VERBEECK |
-| 8 | KING OF L'AUMANCE | – | DRIES DEVOLDER |
-| 9 | MIRTHE DE REUX | – | BJORN DE KONINCK |
+| 9 | MIRTHE DE REUX | 2,5 | BJORN DE KONINCK |
+| 3 | JOSIAS | 4,5 | JULES VAN DEN PUTTE |
+| 6 | KALINE DE LAHAYE | 4,8 | Mme HANNA HUYGENS |
+| 7 | J'ADORE DES FANES | 7 | JOS VERBEECK |
+| 8 | KING OF L'AUMANCE | 12 | DRIES DEVOLDER |
+| 2 | HARLEY DU RAFHAY | 15 | JOHAN KINDT |
+| 1 | FUSAIN | 63 | LYNUS LANNOO |
+| 4 | HERVOR JENILOU | 63 | LIEVEN CANNAERT |
 
 ### 6. PRIX CADEAUX                            BELGIQUE
 
-*18h45 · attelé · 2300 m · 8 partants · cotes de l'extraction*
+*18h45 · attelé · 2300 m · 7 partants · cotes de l'extraction*
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | TECH NICKIE | – | JULES VAN DEN PUTTE |
-| 2 | LUCKY DELCO | – | JOS VERBEECK |
-| 3 | MYSTERE DEELE | – | Mme HANNA HUYGENS |
-| 4 | RISE UP DES ABLENS | – | NILS VANDENBERGHE |
-| 5 | TOTHEMOON D'HUIN | – | GUNTHER LOIX |
-| 6 | TOMMY WILLIAMS | – | LYNUS LANNOO |
-| 7 | GASTOON A. | – | GUIDO LAUREYS |
-| 8 | LADY GES | – | IGNACE D'HAESE |
+| 4 | RISE UP DES ABLENS | 2,9 | NILS VANDENBERGHE |
+| 3 | MYSTERE DEELE | 3,8 | Mme HANNA HUYGENS |
+| 1 | TECH NICKIE | 5,5 | JULES VAN DEN PUTTE |
+| 6 | TOMMY WILLIAMS | 6,4 | LYNUS LANNOO |
+| 2 | LUCKY DELCO | 7,7 | JOS VERBEECK |
+| 8 | LADY GES | 19 | IGNACE D'HAESE |
+| 7 | GASTOON A. | 38 | GUIDO LAUREYS |
 
 ### 7. PRIX CONFETTIS                          BELGIQUE
 
@@ -102,10 +98,10 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | DIGITAL INDY | – | DRIES DEVOLDER |
-| 2 | BLAUER MAX | – | GILLES WILLEMS |
-| 3 | JAMESON K.W. | – | JULES VAN DEN PUTTE |
+| 5 | OVIEDO BASE | 2,7 | JOS VERBEECK |
+| 7 | MIX CASH | 4,3 | LIEVEN CANNAERT |
+| 2 | BLAUER MAX | 5,3 | GILLES WILLEMS |
+| 3 | JAMESON K.W. | 5,9 | JULES VAN DEN PUTTE |
+| 6 | POLIEN DE LILLE | 7,1 | LYNUS LANNOO |
+| 1 | DIGITAL INDY | 21 | DRIES DEVOLDER |
 | 4 | NEVELE HALL GRAUX | – | MARC MOES |
-| 5 | OVIEDO BASE | – | JOS VERBEECK |
-| 6 | POLIEN DE LILLE | – | LYNUS LANNOO |
-| 7 | MIX CASH | – | LIEVEN CANNAERT |
