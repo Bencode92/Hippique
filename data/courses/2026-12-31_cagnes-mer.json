@@ -1,7 +1,7 @@
 {
   "hippodrome": "CAGNES/MER",
   "type_reunion": "HAIE",
-  "date_extraction": "2026-12-31T01:57:03.321681",
+  "date_extraction": "2026-12-31T02:21:56.527675",
   "url_source": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/31122026/R2",
   "courses": [
     {
@@ -132,7 +132,8 @@
           "nb_victoires": 1,
           "nb_places": 8
         }
-      ]
+      ],
+      "typePiste": "HERBE"
     },
     {
       "nom": "PRIX DE BIRMINGHAM",
@@ -402,7 +403,8 @@
           "nb_victoires": 0,
           "nb_places": 5
         }
-      ]
+      ],
+      "typePiste": "HERBE"
     },
     {
       "nom": "PRIX DE LA VENDEE",
@@ -552,7 +554,8 @@
           "nb_victoires": 2,
           "nb_places": 11
         }
-      ]
+      ],
+      "typePiste": "HERBE"
     },
     {
       "nom": "PRIX DU CAP ROUX",
@@ -742,7 +745,8 @@
           "nb_victoires": 0,
           "nb_places": 2
         }
-      ]
+      ],
+      "typePiste": "HERBE"
     },
     {
       "nom": "PRIX REGIS BERTIN",
@@ -972,7 +976,8 @@
           "nb_victoires": 1,
           "nb_places": 12
         }
-      ]
+      ],
+      "typePiste": "HERBE"
     },
     {
       "nom": "PRIX UBU III",
@@ -1202,7 +1207,8 @@
           "nb_victoires": 0,
           "nb_places": 5
         }
-      ]
+      ],
+      "typePiste": "HERBE"
     }
   ]
 }
