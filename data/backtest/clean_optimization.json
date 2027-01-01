@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31T02:22:17.759Z",
+  "date": "2027-01-01T02:34:41.898Z",
   "method": "ZERO_LEAKAGE",
   "allResults": [
     {
@@ -10,10 +10,10 @@
         "corde": 0.2
       },
       "temp": 8,
-      "total": 1416,
-      "top1": 27.2,
-      "top3": 86.5,
-      "ll": 2.044
+      "total": 1418,
+      "top1": 27.1,
+      "top3": 86.2,
+      "ll": 2.045
     },
     {
       "name": "WALK+FORME t12",
@@ -24,10 +24,10 @@
         "walkFormeJockey": 0.2
       },
       "temp": 12,
-      "total": 1416,
-      "top1": 21.1,
-      "top3": 82,
-      "ll": 2.262
+      "total": 1418,
+      "top1": 21.2,
+      "top3": 81.9,
+      "ll": 2.258
     },
     {
       "name": "ALL_CLEAN",
@@ -41,10 +41,10 @@
         "walkCombo": 0.1
       },
       "temp": 8,
-      "total": 1416,
-      "top1": 21.8,
+      "total": 1418,
+      "top1": 21.9,
       "top3": 82.1,
-      "ll": 2.44
+      "ll": 2.435
     },
     {
       "name": "WALK_VP",
@@ -54,10 +54,10 @@
         "walkJockeyV": 0.5
       },
       "temp": 8,
-      "total": 1416,
+      "total": 1418,
       "top1": 20.5,
       "top3": 81.9,
-      "ll": 2.176
+      "ll": 2.174
     },
     {
       "name": "WALK_V",
@@ -66,10 +66,10 @@
         "walkJockeyV": 0.5
       },
       "temp": 8,
-      "total": 1416,
+      "total": 1418,
       "top1": 20.2,
-      "top3": 79.4,
-      "ll": 2.151
+      "top3": 79.5,
+      "ll": 2.15
     }
   ],
   "bestConfig": {
@@ -80,16 +80,16 @@
       "corde": 0.2
     },
     "temp": 8,
-    "total": 1416,
-    "top1": 27.2,
-    "top3": 86.5,
-    "ll": 2.044
+    "total": 1418,
+    "top1": 27.1,
+    "top3": 86.2,
+    "ll": 2.045
   },
   "testResult": {
-    "total": 1417,
+    "total": 1418,
     "top1": 24.7,
-    "top3": 83.7,
-    "ll": 2.09
+    "top3": 83.8,
+    "ll": 2.093
   },
   "baseline": {
     "top1": 9.4,
