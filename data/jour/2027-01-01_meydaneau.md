@@ -93,13 +93,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 3 | CATS BY FIVE | 3,2 | DANIEL TUDHOPE | 460/–/–/– |
-| 1 | EL NASSEEB | 5 | JULES MOBIAN | 213/–/–/– |
-| 5 | SOLDIER'S TREE | 5,7 | OISIN MURPHY | 124/8/–/– |
-| 7 | MESAAFI | 5,9 | JACK MITCHELL | 295/–/–/– |
-| 8 | HONEST DESERT | 9,4 | CONNOR BEASLEY | –/–/–/– |
-| 2 | TUZ | 9,6 | TADHG O'SHEA | –/–/–/– |
-| 4 | MADAKET ROAD | 12 | BERNARDO PINHEIRO | –/–/–/– |
+| 3 | CATS BY FIVE | 2,6 | DANIEL TUDHOPE | 460/–/–/– |
+| 1 | EL NASSEEB | 5,2 | JULES MOBIAN | 213/–/–/– |
+| 5 | SOLDIER'S TREE | 6,1 | OISIN MURPHY | 124/8/–/– |
+| 7 | MESAAFI | 6,4 | JACK MITCHELL | 295/–/–/– |
+| 2 | TUZ | 7,9 | TADHG O'SHEA | –/–/–/– |
+| 8 | HONEST DESERT | 14 | CONNOR BEASLEY | –/–/–/– |
+| 4 | MADAKET ROAD | 18 | BERNARDO PINHEIRO | –/–/–/– |
 
 ### 6. ZABEEL MILE
 
@@ -108,16 +108,16 @@
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
 | 1 | QUDDWAH | 2,9 | OISIN MURPHY | 124/44/–/510 |
-| 7 | TIME TO TURN | 5,7 | BILLY LOUGHNANE | 223/104/–/50 |
-| 8 | FORT PAYNE | 6,1 | ANDREW SLATTERY | 457/23/–/12 |
-| 4 | MALJOOM | 7,3 | CRISTIAN DEMURO | 2/44/–/510 |
-| 5 | SABER STRIKE | 9,6 | JAMES DOYLE | 166/8/–/134 |
-| 6 | REMMOOZ | 13 | WILLIAM BUICK | 171/44/–/510 |
-| 3 | ANDREAS VESALIUS | 17 | CONNOR BEASLEY | –/–/–/– |
-| 9 | AUDIENCE | 27 | DANIEL TUDHOPE | 460/841/–/– |
-| 2 | ELNAJMM | 29 | JACK MITCHELL | 295/44/–/510 |
-| 11 | BLUE TRAIL | 99 | SILVESTRE DE SOUSA | 181/–/–/– |
-| 10 | EMBESTO | 415 | RAY DAWSON | 296/–/–/– |
+| 5 | SABER STRIKE | 3,6 | JAMES DOYLE | 166/8/–/134 |
+| 7 | TIME TO TURN | 4,6 | BILLY LOUGHNANE | 223/104/–/50 |
+| 6 | REMMOOZ | 6,9 | WILLIAM BUICK | 171/44/–/510 |
+| 4 | MALJOOM | 17 | CRISTIAN DEMURO | 2/44/–/510 |
+| 8 | FORT PAYNE | 20 | ANDREW SLATTERY | 457/23/–/12 |
+| 2 | ELNAJMM | 34 | JACK MITCHELL | 295/44/–/510 |
+| 3 | ANDREAS VESALIUS | 71 | CONNOR BEASLEY | –/–/–/– |
+| 9 | AUDIENCE | 108 | DANIEL TUDHOPE | 460/841/–/– |
+| 11 | BLUE TRAIL | 215 | SILVESTRE DE SOUSA | 181/–/–/– |
+| 10 | EMBESTO | 315 | RAY DAWSON | 296/–/–/– |
 
 ### 7. UAE 2000 GUINEAS
 
@@ -125,18 +125,18 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | LYUKHAIF | 3,8 | TADHG O'SHEA | –/–/–/– |
-| 7 | OPS | 3,8 | ALEXIS POUCHIN | 6/–/–/84 |
-| 3 | AL LEITH WARRIOR | 4,2 | SILVESTRE DE SOUSA | 181/–/–/428 |
-| 2 | MOOEADD | 5,8 | OISIN MURPHY | 124/44/–/510 |
-| 10 | BRAVE VEKOMA | 9,3 | HAMED AL BUSAIDI | 419/–/–/– |
-| 6 | NATLY | 15 | GIOVANNI SIAS | 100/–/–/1935 |
-| 8 | RASASI | 46 | RAY DAWSON | 296/–/–/– |
-| 11 | DESERT ARMY | 46 | CONNOR BEASLEY | –/–/–/– |
-| 4 | IRON MICH | – | SULTAN PSHIZOV | –/–/–/– |
-| 5 | MAJD AL LEITH | – | DANIEL TUDHOPE | 460/–/–/428 |
-| 9 | BEYOND DEBATE | – | BERNARDO PINHEIRO | –/–/–/– |
-| 12 | WADDY SINJAR | – | SAMUEL LEGRIX | 216/–/–/– |
+| 2 | MOOEADD | 2,8 | OISIN MURPHY | 124/44/–/510 |
+| 7 | OPS | 3,1 | ALEXIS POUCHIN | 6/–/–/84 |
+| 1 | LYUKHAIF | 4,8 | TADHG O'SHEA | –/–/–/– |
+| 5 | MAJD AL LEITH | 10 | DANIEL TUDHOPE | 460/–/–/428 |
+| 11 | DESERT ARMY | 20 | CONNOR BEASLEY | –/–/–/– |
+| 3 | AL LEITH WARRIOR | 24 | SILVESTRE DE SOUSA | 181/–/–/428 |
+| 9 | BEYOND DEBATE | 25 | BERNARDO PINHEIRO | –/–/–/– |
+| 8 | RASASI | 71 | RAY DAWSON | 296/–/–/– |
+| 6 | NATLY | 94 | GIOVANNI SIAS | 100/–/–/1935 |
+| 4 | IRON MICH | 169 | SULTAN PSHIZOV | –/–/–/– |
+| 10 | BRAVE VEKOMA | 183 | HAMED AL BUSAIDI | 419/–/–/– |
+| 12 | WADDY SINJAR | 291 | SAMUEL LEGRIX | 216/–/–/– |
 
 ### 8. IRISH THOROUGHBRED MARKETING
 
@@ -144,22 +144,22 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | MOOJEED | 4,8 | OISIN MURPHY | 124/44/–/510 |
-| 13 | SWORD MAKER | 4,8 | ANDREW SLATTERY | 457/875/–/50 |
-| 14 | GWEN JOHN | 6,4 | CRISTIAN DEMURO | 2/–/–/– |
-| 6 | DARK SAFFRON | 9,7 | CONNOR BEASLEY | –/–/–/– |
-| 3 | GRAND GREY | 12 | EBRAHIM NADER | –/–/–/– |
-| 10 | FAR ABOVE DREAM | 12 | KIERAN SHOEMARK | 279/288/–/– |
-| 15 | SHAATIR | 12 | JACK MITCHELL | 295/44/–/510 |
-| 4 | ARABIE | 19 | DANIEL TUDHOPE | 460/–/–/– |
-| 7 | ECHO POINT | 19 | JULES MOBIAN | 213/–/–/– |
-| 2 | DUBAI BEACH | 38 | BILLY LOUGHNANE | 223/875/–/50 |
-| 8 | INDIAN SPRINGS | 38 | PATRICK DOBBS | –/–/–/– |
-| 11 | TEN CARAT HARRY | 38 | RAY DAWSON | 296/–/–/– |
-| 12 | EVENING SAIGON | 38 | JAMES DOYLE | 166/192/–/8 |
-| 16 | TWILIGHT CALLS | 38 | SAFFIE OSBORNE | –/–/–/– |
-| 1 | ARAMRAM | – | BERNARDO PINHEIRO | –/–/–/– |
-| 9 | TWO TRIBES | – | SILVESTRE DE SOUSA | 181/–/–/– |
+| 2 | DUBAI BEACH | 6,6 | BILLY LOUGHNANE | 223/875/–/50 |
+| 14 | GWEN JOHN | 7,7 | CRISTIAN DEMURO | 2/–/–/– |
+| 5 | MOOJEED | 7,8 | OISIN MURPHY | 124/44/–/510 |
+| 13 | SWORD MAKER | 8,4 | ANDREW SLATTERY | 457/875/–/50 |
+| 6 | DARK SAFFRON | 9,5 | CONNOR BEASLEY | –/–/–/– |
+| 10 | FAR ABOVE DREAM | 14 | KIERAN SHOEMARK | 279/288/–/– |
+| 16 | TWILIGHT CALLS | 14 | SAFFIE OSBORNE | –/–/–/– |
+| 15 | SHAATIR | 15 | JACK MITCHELL | 295/44/–/510 |
+| 3 | GRAND GREY | 17 | EBRAHIM NADER | –/–/–/– |
+| 12 | EVENING SAIGON | 17 | JAMES DOYLE | 166/192/–/8 |
+| 8 | INDIAN SPRINGS | 19 | PATRICK DOBBS | –/–/–/– |
+| 4 | ARABIE | 26 | DANIEL TUDHOPE | 460/–/–/– |
+| 11 | TEN CARAT HARRY | 26 | RAY DAWSON | 296/–/–/– |
+| 7 | ECHO POINT | 39 | JULES MOBIAN | 213/–/–/– |
+| 9 | TWO TRIBES | 39 | SILVESTRE DE SOUSA | 181/–/–/– |
+| 1 | ARAMRAM | 63 | BERNARDO PINHEIRO | –/–/–/– |
 
 ### 9. AL MARMOOM STAKES
 
@@ -167,11 +167,11 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 5 | RACE TO THE STARS | 3,2 | BILLY LOUGHNANE | 223/104/–/50 |
-| 7 | REYENZI | 3,2 | BERNARDO PINHEIRO | –/–/–/– |
-| 6 | ALPINE TRAIL | 5,7 | CONNOR BEASLEY | –/–/–/428 |
-| 1 | DUBAI FUTURE | 7,6 | KIERAN SHOEMARK | 279/875/–/50 |
-| 3 | REMAADD | 7,6 | OISIN MURPHY | 124/44/–/510 |
-| 4 | GAMRAI | 22 | DANIEL TUDHOPE | 460/8/–/134 |
-| 8 | MR COLONEL | 22 | WILLIAM BUICK | 171/8/–/– |
-| 2 | EPIC POET | – | JAMES DOYLE | 166/841/–/5422 |
+| 5 | RACE TO THE STARS | 3,4 | BILLY LOUGHNANE | 223/104/–/50 |
+| 3 | REMAADD | 4,2 | OISIN MURPHY | 124/44/–/510 |
+| 6 | ALPINE TRAIL | 7,3 | CONNOR BEASLEY | –/–/–/428 |
+| 1 | DUBAI FUTURE | 8,6 | KIERAN SHOEMARK | 279/875/–/50 |
+| 4 | GAMRAI | 9,1 | DANIEL TUDHOPE | 460/8/–/134 |
+| 8 | MR COLONEL | 9,1 | WILLIAM BUICK | 171/8/–/– |
+| 7 | REYENZI | 9,7 | BERNARDO PINHEIRO | –/–/–/– |
+| 2 | EPIC POET | 24 | JAMES DOYLE | 166/841/–/5422 |
