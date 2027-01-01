@@ -1,8 +1,8 @@
 # MEYDAN (E.A.U) — 01/01/2027
 
-9 courses.
+9 courses (4 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Pas de cote juste ici : elle n'est calibrée que sur le plat français.*
 
 ---
 
@@ -39,20 +39,20 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 7 | HYPERCORE | 2 | ANDREW SLATTERY | 457/23/–/1496 |
+| 14 | LION OF ALBA | 3 | JAMIE POWELL | –/230/–/2666 |
+| 3 | RULING DYNASTY | 6,1 | HAMED AL BUSAIDI | 419/–/–/– |
+| 6 | INVOLVEMENT | 6,1 | JACK MITCHELL | 295/44/–/– |
 | 1 | ASMEN WARRIOR | – | KIERAN SHOEMARK | 279/288/–/– |
 | 2 | WIKI | – | WILLIAM BUICK | 171/8/–/134 |
-| 3 | RULING DYNASTY | – | HAMED AL BUSAIDI | 419/–/–/– |
 | 4 | MUTAAWID | – | SAFFIE OSBORNE | –/–/–/– |
 | 5 | DIOPTASE | – | CRISTIAN DEMURO | 2/–/–/– |
-| 6 | INVOLVEMENT | – | JACK MITCHELL | 295/44/–/– |
-| 7 | HYPERCORE | – | ANDREW SLATTERY | 457/23/–/1496 |
 | 8 | FLYING HONOURS | – | CONNOR BEASLEY | –/–/–/– |
 | 9 | NEW CENTURY | – | BERNARDO PINHEIRO | –/–/–/– |
 | 10 | WAVE RIDER | – | JAMES DOYLE | 166/8/–/134 |
 | 11 | HAAYIMM | – | OISIN MURPHY | 124/44/–/510 |
 | 12 | QUAI DE BETHUNE | – | RICHARD MULLEN | –/192/–/8 |
 | 13 | PRIMO LARA | – | SILVESTRE DE SOUSA | 181/668/–/– |
-| 14 | LION OF ALBA | – | JAMIE POWELL | –/230/–/2666 |
 | 15 | PACIFICA PIER | – | RAY DAWSON | 296/–/–/428 |
 
 ### 3. BINGHATTI
@@ -86,13 +86,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 7 | VARZI | 1,1 | WILLIAM BUICK | 171/8/–/134 |
 | 1 | QUEQUEN | – | DANIEL TUDHOPE | 460/–/–/– |
 | 2 | JASSAS | – | BILLY LOUGHNANE | 223/104/–/50 |
 | 3 | ROMANOV | – | CARLOS LOPEZ | –/–/–/– |
 | 4 | VICTORY GOLD | – | JACK MITCHELL | 295/875/–/50 |
 | 5 | SOMMOOD | – | OISIN MURPHY | 124/44/–/510 |
 | 6 | TRIBECA | – | SAFFIE OSBORNE | –/–/–/– |
-| 7 | VARZI | – | WILLIAM BUICK | 171/8/–/134 |
 | 8 | AL MUHALLAB | – | ANDREW SLATTERY | 457/875/–/50 |
 | 9 | DECLARATION DAY | – | CONNOR BEASLEY | –/–/–/– |
 | 10 | FULL LIFE TARIF | – | BERNARDO PINHEIRO | –/185/–/152 |
@@ -104,8 +104,8 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
+| 2 | TUZ | 1,1 | TADHG O'SHEA | –/–/–/– |
 | 1 | EL NASSEEB | – | JULES MOBIAN | 213/–/–/– |
-| 2 | TUZ | – | TADHG O'SHEA | –/–/–/– |
 | 3 | CATS BY FIVE | – | DANIEL TUDHOPE | 460/–/–/– |
 | 4 | MADAKET ROAD | – | BERNARDO PINHEIRO | –/–/–/– |
 | 5 | SOLDIER'S TREE | – | OISIN MURPHY | 124/8/–/– |
@@ -119,13 +119,13 @@
 
 | n° | cheval | cote | jockey | jk/ent/él/pr |
 |--:|:--|--:|:--|--:|
-| 1 | QUDDWAH | – | OISIN MURPHY | 124/44/–/510 |
+| 1 | QUDDWAH | 1,4 | OISIN MURPHY | 124/44/–/510 |
+| 7 | TIME TO TURN | 2,2 | BILLY LOUGHNANE | 223/104/–/50 |
 | 2 | ELNAJMM | – | JACK MITCHELL | 295/44/–/510 |
 | 3 | ANDREAS VESALIUS | – | CONNOR BEASLEY | –/–/–/– |
 | 4 | MALJOOM | – | CRISTIAN DEMURO | 2/44/–/510 |
 | 5 | SABER STRIKE | – | JAMES DOYLE | 166/8/–/134 |
 | 6 | REMMOOZ | – | WILLIAM BUICK | 171/44/–/510 |
-| 7 | TIME TO TURN | – | BILLY LOUGHNANE | 223/104/–/50 |
 | 8 | FORT PAYNE | – | ANDREW SLATTERY | 457/23/–/12 |
 | 9 | AUDIENCE | – | DANIEL TUDHOPE | 460/841/–/– |
 | 10 | EMBESTO | – | RAY DAWSON | 296/–/–/– |

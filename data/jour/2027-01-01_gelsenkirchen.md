@@ -1,8 +1,8 @@
 # GELSENKIRCHEN — 01/01/2027
 
-10 courses.
+10 courses (9 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,12 +12,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 5 | MISSION HAZELAAR | 2,2 | BOT ROBBIN |
+| 6 | ARTFUL HONEY | 2,2 | HAUBER MARCIANO |
+| 4 | SILANDO | 4,4 | HOLZSCHUH JOCHEN |
 | 1 | GUYA DI GIRIFALCO | – | FEELDERS REINIER |
 | 2 | KENZO FAMILY | – | NIMCZYK MICHAEL |
 | 3 | JEZEBEL DREAM | – | BRUSTEN DIETER |
-| 4 | SILANDO | – | HOLZSCHUH JOCHEN |
-| 5 | MISSION HAZELAAR | – | BOT ROBBIN |
-| 6 | ARTFUL HONEY | – | HAUBER MARCIANO |
 
 ### 2. PERFECT DU GRENAT-RENNEN                ALLEMAGNE
 
@@ -25,12 +25,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | CAST IRON | 1,1 | ELKENDORF RODEGANG |
 | 1 | RAJAH | – | Mme KRAMER KATHARINA |
 | 2 | MUFASA H BOKO | – | SCHWARMA NICK |
 | 3 | OMANI | – | KLEIN FRANZ |
 | 4 | PAN AM WOOD | – | Mme MARGIES FABIENNE |
 | 5 | RUN OF THE RACE | – | Mme MANZKE JENNIFER |
-| 6 | CAST IRON | – | ELKENDORF RODEGANG |
 | 7 | OBELIX NEWPORT | – | Mme SALEH KIMBERLY |
 | 8 | INO DU VIVIER | – | LOOK JURGEN |
 | 9 | HAUT EN COULEUR | – | BOKER NICO |
@@ -41,8 +41,9 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 2 | GEORGIES SUNSHINE | 1,7 | Mme GARDEMANN JORINA |
+| 11 | SANI BK | 1,7 | KEPINSKI MAIK |
 | 1 | UPTOWN GIRL | – | Mme OPPOLI SARA |
-| 2 | GEORGIES SUNSHINE | – | Mme GARDEMANN JORINA |
 | 3 | AMILLIONDREAM | – | Mme MANZKE JENNIFER |
 | 4 | DER BIKER | – | DAHL STEFAN |
 | 5 | WEST GATE GRIFF | – | Mme KRAMER KATHARINA |
@@ -51,7 +52,6 @@
 | 8 | NYRAS EBBA | – | ZIJLSTRA WILLEM |
 | 9 | CREAMONTOP DIAMANT | – | SCHWARMA NICK |
 | 10 | USTRANAS PIPPO | – | MAABEN THOMAS |
-| 11 | SANI BK | – | KEPINSKI MAIK |
 
 ### 4. MICHAEL NIMCZYK-RENNEN                  ALLEMAGNE
 
@@ -59,6 +59,8 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 12 | VIVA LOS TIOZ | 1,3 | THIRRING JAN |
+| 10 | JESSE | 2,6 | HAUBER MARCIANO |
 | 1 | HELA BR | – | HOLZSCHUH JOCHEN |
 | 2 | PERMISSION TO FLY | – | HETTELING JUN. CEES |
 | 3 | LIMONCELLO | – | BOT ROBBIN |
@@ -68,9 +70,7 @@
 | 7 | TAKAYA VIKING BK | – | NUMMI JOUNI |
 | 8 | LITTLE NELLIE | – | BOCK MARKUS |
 | 9 | I LOVE YOU GAR | – | NIMCZYK MICHAEL |
-| 10 | JESSE | – | HAUBER MARCIANO |
 | 11 | NACHTWIND | – | RAMRATH HEINRICH |
-| 12 | VIVA LOS TIOZ | – | THIRRING JAN |
 
 ### 5. KEVIN ONDERWATER-RENNEN                 ALLEMAGNE
 
@@ -78,10 +78,10 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 4 | VENETO | 1,1 | NIMCZYK MICHAEL |
 | 1 | UNE DE ZEUN | – | WILL BEN |
 | 2 | GRACE PARK | – | MANZKE GERD |
 | 3 | BARCLEY BLUE | – | BOT ROBBIN |
-| 4 | VENETO | – | NIMCZYK MICHAEL |
 | 5 | GRAZIELLA | – | BRUSTEN DIETER |
 | 6 | SARMAT | – | BOCK MARKUS |
 | 7 | QUICK TUESDAY | – | NUMMI JOUNI |
@@ -95,16 +95,16 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 5 | SAVONAROLA | 1,7 | ULLRICH WOLFGANG |
+| 10 | LOCHRAN F.BOKO | 1,7 | BRINK WILLEM TEN |
 | 1 | IROULEGUY | – | Mme SALEH NICOLE |
 | 2 | MACMCMANAMAN | – | MATTEN MARCEL |
 | 3 | BAGALUT SC | – | ELKENDORF RODEGANG |
 | 4 | SIR THEO | – | BOKER TONY |
-| 5 | SAVONAROLA | – | ULLRICH WOLFGANG |
 | 6 | HUGGY MOKO | – | Mme KALLEN KATHARINA |
 | 7 | EAGLE SPAV | – | MAABEN THOMAS |
 | 8 | SKY DANCE | – | KLEIN FRANZ |
 | 9 | STEPPING HARRY | – | Mme HOLZSCHUH JULIA |
-| 10 | LOCHRAN F.BOKO | – | BRINK WILLEM TEN |
 | 11 | ROBERT STREAMLINE | – | Mme KRAMER KATHARINA |
 | 12 | VELTEN VON STEVEN | – | SCHWARMA NICK |
 
@@ -114,8 +114,8 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MAX HAZELAAR | – | HOLZSCHUH JOCHEN |
-| 2 | RONJA BO | – | NIMCZYK MICHAEL |
+| 1 | MAX HAZELAAR | 1,3 | HOLZSCHUH JOCHEN |
+| 2 | RONJA BO | 2,6 | NIMCZYK MICHAEL |
 | 3 | FIRE WISE AS | – | BOT ROBBIN |
 | 4 | MESSI HAZELAAR | – | LOOK JURGEN |
 | 5 | OKURA GREENWOOD | – | BOT ERWIN |
@@ -144,12 +144,12 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 6 | CHARMY CHARLY AS | 1,1 | NIMCZYK MICHAEL |
+| 2 | VILLENEUF | 15 | BOT ROBBIN |
+| 4 | EXPLOIT KRONOS | 15 | HOLZSCHUH JOCHEN |
 | 1 | PURPLE RAIN | – | Mme MARGIES FABIENNE |
-| 2 | VILLENEUF | – | BOT ROBBIN |
 | 3 | KLAUS VON HERTEN | – | BOCK MARKUS |
-| 4 | EXPLOIT KRONOS | – | HOLZSCHUH JOCHEN |
 | 5 | SEVENTH HEAVEN | – | DUBBELDEN DANNY DEN |
-| 6 | CHARMY CHARLY AS | – | NIMCZYK MICHAEL |
 | 7 | TOTO BAROSSO | – | BERGMANN JENS |
 
 ### 10. AUF WIEDERSEHEN AM 21. JANUAR 2027      ALLEMAGNE
@@ -158,9 +158,9 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 3 | NORBERT CHARISMA | 1,1 | SCHWARMA NICK |
 | 1 | MON GENERAL | – | MAABEN THOMAS |
 | 2 | KEEP ON RUNNING | – | BOKER NICO |
-| 3 | NORBERT CHARISMA | – | SCHWARMA NICK |
 | 4 | LIWLIFE | – | HULSHEGER HOLGER |
 | 5 | BISMILLAH FACE | – | ELKENDORF RODEGANG |
 | 6 | JAILBIRD HILLPERON TF | – | Mme HOLZSCHUH JULIA |
