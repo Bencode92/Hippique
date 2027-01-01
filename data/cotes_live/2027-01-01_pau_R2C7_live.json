@@ -4,17 +4,17 @@
   "reunion": 2,
   "heure_depart": 1798814160000,
   "distance": 3500,
-  "scraped_at": "2027-01-01T15:38:00.769831+01:00",
-  "minutes_avant_depart": -2,
+  "scraped_at": "2027-01-01T15:40:40.217754+01:00",
+  "minutes_avant_depart": -5,
   "participants": [
     {
       "numPmu": 1,
       "nom": "PASTOR AND COLLUX",
-      "cote_live": 6.3,
+      "cote_live": 6.6,
       "cote_reference": 2.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     },
     {
       "numPmu": 2,
@@ -23,7 +23,7 @@
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     },
     {
       "numPmu": 4,
@@ -32,7 +32,7 @@
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     },
     {
       "numPmu": 5,
@@ -41,16 +41,16 @@
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     },
     {
       "numPmu": 6,
       "nom": "SHEITAN DE CHAIS",
-      "cote_live": 12.0,
+      "cote_live": 11.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     },
     {
       "numPmu": 7,
@@ -59,7 +59,7 @@
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     },
     {
       "numPmu": 9,
@@ -68,16 +68,16 @@
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     },
     {
       "numPmu": 10,
       "nom": "NECTAR D'AINAY",
-      "cote_live": 3.6,
+      "cote_live": 3.5,
       "cote_reference": 6.7,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     },
     {
       "numPmu": 11,
@@ -86,7 +86,7 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     },
     {
       "numPmu": 12,
@@ -95,25 +95,25 @@
       "cote_reference": 64.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     },
     {
       "numPmu": 13,
       "nom": "NIKITA BELLA",
-      "cote_live": 113.0,
+      "cote_live": 112.0,
       "cote_reference": 39.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     },
     {
       "numPmu": 14,
       "nom": "NYMPHE D'AINAY",
-      "cote_live": 70.0,
+      "cote_live": 66.0,
       "cote_reference": 100.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     },
     {
       "numPmu": 15,
@@ -122,16 +122,16 @@
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     },
     {
       "numPmu": 16,
       "nom": "NEANMOINS",
-      "cote_live": 55.0,
+      "cote_live": 53.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798814269000
+      "timestamp_cote": 1798814290000
     }
   ],
   "hippodrome": "PAU",
@@ -394,6 +394,86 @@
         "14": 70.0,
         "15": 14.0,
         "16": 55.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-01T15:38:40.393965+01:00",
+      "minutes_avant_depart": -2.666627333333333,
+      "cotes": {
+        "1": 6.6,
+        "2": 7.4,
+        "4": 24.0,
+        "5": 11.0,
+        "6": 11.0,
+        "7": 24.0,
+        "9": 7.5,
+        "10": 3.5,
+        "11": 18.0,
+        "12": 52.0,
+        "13": 112.0,
+        "14": 66.0,
+        "15": 14.0,
+        "16": 53.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-01T15:39:20.058187+01:00",
+      "minutes_avant_depart": -3.3332962166666666,
+      "cotes": {
+        "1": 6.6,
+        "2": 7.4,
+        "4": 24.0,
+        "5": 11.0,
+        "6": 11.0,
+        "7": 24.0,
+        "9": 7.5,
+        "10": 3.5,
+        "11": 18.0,
+        "12": 52.0,
+        "13": 112.0,
+        "14": 66.0,
+        "15": 14.0,
+        "16": 53.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-01T15:40:00.302425+01:00",
+      "minutes_avant_depart": -3.9999649,
+      "cotes": {
+        "1": 6.6,
+        "2": 7.4,
+        "4": 24.0,
+        "5": 11.0,
+        "6": 11.0,
+        "7": 24.0,
+        "9": 7.5,
+        "10": 3.5,
+        "11": 18.0,
+        "12": 52.0,
+        "13": 112.0,
+        "14": 66.0,
+        "15": 14.0,
+        "16": 53.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-01T15:40:40.217754+01:00",
+      "minutes_avant_depart": -4.666633516666667,
+      "cotes": {
+        "1": 6.6,
+        "2": 7.4,
+        "4": 24.0,
+        "5": 11.0,
+        "6": 11.0,
+        "7": 24.0,
+        "9": 7.5,
+        "10": 3.5,
+        "11": 18.0,
+        "12": 52.0,
+        "13": 112.0,
+        "14": 66.0,
+        "15": 14.0,
+        "16": 53.0
       }
     }
   ]
