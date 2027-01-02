@@ -2,28 +2,28 @@
   "course": "PRIX DE VEULES-LES-ROSES",
   "numero": 4,
   "reunion": 4,
-  "heure_depart": 1798906860000,
+  "heure_depart": 1798907220000,
   "distance": 2500,
-  "scraped_at": "2027-01-02T17:08:36.470179+01:00",
-  "minutes_avant_depart": 12,
+  "scraped_at": "2027-01-02T17:16:36.840289+01:00",
+  "minutes_avant_depart": 10,
   "participants": [
     {
       "numPmu": 2,
       "nom": "OVER THE CLOUDS",
-      "cote_live": 7.9,
+      "cote_live": 6.9,
       "cote_reference": 6.8,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798906108000
+      "favoris": true,
+      "timestamp_cote": 1798906592000
     },
     {
       "numPmu": 3,
       "nom": "QUEEN D'AUNOU",
-      "cote_live": 26.0,
+      "cote_live": 30.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798906108000
+      "timestamp_cote": 1798906592000
     },
     {
       "numPmu": 4,
@@ -32,25 +32,25 @@
       "cote_reference": 8.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798906108000
+      "timestamp_cote": 1798906592000
     },
     {
       "numPmu": 5,
       "nom": "LOOK OF CECCA",
-      "cote_live": 14.0,
+      "cote_live": 8.8,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798906108000
+      "timestamp_cote": 1798906592000
     },
     {
       "numPmu": 6,
       "nom": "MEDITERRANEA BLUES",
-      "cote_live": 21.0,
+      "cote_live": 17.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798906108000
+      "timestamp_cote": 1798906592000
     },
     {
       "numPmu": 7,
@@ -59,79 +59,79 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798906108000
+      "timestamp_cote": 1798906592000
     },
     {
       "numPmu": 8,
       "nom": "MEXICAN DREAM",
-      "cote_live": 19.0,
+      "cote_live": 15.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798906108000
+      "timestamp_cote": 1798906592000
     },
     {
       "numPmu": 9,
       "nom": "NICK BOUTIQUE",
-      "cote_live": 6.7,
+      "cote_live": 8.3,
       "cote_reference": 6.2,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1798906108000
+      "favoris": false,
+      "timestamp_cote": 1798906592000
     },
     {
       "numPmu": 10,
       "nom": "HERMANO",
-      "cote_live": 11.0,
+      "cote_live": 13.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798906108000
+      "timestamp_cote": 1798906592000
     },
     {
       "numPmu": 11,
       "nom": "COMTE NOIR",
-      "cote_live": 7.2,
+      "cote_live": 7.7,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798906108000
+      "timestamp_cote": 1798906592000
     },
     {
       "numPmu": 13,
       "nom": "KEEN APPROACH",
-      "cote_live": 30.0,
+      "cote_live": 41.0,
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798906108000
+      "timestamp_cote": 1798906592000
     },
     {
       "numPmu": 14,
       "nom": "BIALYSTOK",
-      "cote_live": 8.4,
+      "cote_live": 10.0,
       "cote_reference": 7.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798906108000
+      "timestamp_cote": 1798906592000
     },
     {
       "numPmu": 15,
       "nom": "LADY ACHILLIA",
-      "cote_live": 20.0,
+      "cote_live": 22.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798906108000
+      "timestamp_cote": 1798906592000
     },
     {
       "numPmu": 16,
       "nom": "CATHERINE'S GIFT",
-      "cote_live": 25.0,
+      "cote_live": 24.0,
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798906108000
+      "timestamp_cote": 1798906592000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -234,6 +234,26 @@
         "14": 8.4,
         "15": 20.0,
         "16": 25.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T17:16:36.840289+01:00",
+      "minutes_avant_depart": 10.389219633333333,
+      "cotes": {
+        "2": 6.9,
+        "3": 30.0,
+        "4": 8.5,
+        "5": 8.8,
+        "6": 17.0,
+        "7": 13.0,
+        "8": 15.0,
+        "9": 8.3,
+        "10": 13.0,
+        "11": 7.7,
+        "13": 41.0,
+        "14": 10.0,
+        "15": 22.0,
+        "16": 24.0
       }
     }
   ]
