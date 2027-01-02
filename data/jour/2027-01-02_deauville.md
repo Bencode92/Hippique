@@ -135,37 +135,37 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DE PORT-MULBERRY
 
-*19h05 · plat · 1900 m · 11 partants · cotes à T−3:10*
+*19h05 · plat · 1900 m · 11 partants · cotes à T−0:30*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 5 | VELOURS | 3,6 | 9,3 | 4,07 | -11,6 % | H.JOURNIAC | 41/9/10/1267 |
-| 3 | SEDANO | 5,3 | 3,8 | 5,59 | -5,2 % | B.MARIE | 63/160/140/592 |
-| 8 | CHAUMIERE DE PRE | 5,3 | 5,5 | 5,59 | -5,2 % | T.BACHELOT | 16/59/9/1124 |
-| 4 | FASTER THAN ROCKET | 6 | 9,1 | 7,23 | -17,1 % | G.TROLLEY DE PREVAUX | 43/73/751/234 |
-| 11 | MORGANA GOLD | 10 | 4,7 | 13,13 | -23,9 % | D.PROVOST | 33/9/156/165 |
-| 2 | HARICOT | 16 | 16 | 20,47 | -21,8 % | A.BARON | 38/98/7/2377 |
-| 7 | EUPATOR | 16 | 23 | 21,43 | -25,3 % | S.PASQUIER | 20/96/1076/1482 |
-| 1 | LIVIN | 19 | 19 | 22,25 | -14,6 % | L.BOISSEAU | 37/755/3793/2989 |
-| 10 | PERSIAN IMP CEN | 19 | 19 | 28,58 | -33,5 % | C.BELMONT | 146/739/23/3967 |
-| 6 | DRESSMAN | 31 | 24 | 44,47 | -30,3 % | F.VERON | 25/667/3212/5410 |
-| 9 | CALVADOS DUBOIS | 77 | 46 | 119,03 | -35,3 % | M.FAVRIAUX | 54/385/40/1133 |
+| 8 | CHAUMIERE DE PRE | 4,3 | 5,5 | 4,57 | -5,9 % | T.BACHELOT | 16/59/9/1124 |
+| 3 | SEDANO | 4,4 | 3,8 | 4,59 | -4,1 % | B.MARIE | 63/160/140/592 |
+| 5 | VELOURS | 4,6 | 9,3 | 4,99 | -7,7 % | H.JOURNIAC | 41/9/10/1267 |
+| 4 | FASTER THAN ROCKET | 6,1 | 9,1 | 7,41 | -17,7 % | G.TROLLEY DE PREVAUX | 43/73/751/234 |
+| 11 | MORGANA GOLD | 11 | 4,7 | 14,77 | -25,5 % | D.PROVOST | 33/9/156/165 |
+| 2 | HARICOT | 13 | 16 | 16,15 | -19,5 % | A.BARON | 38/98/7/2377 |
+| 10 | PERSIAN IMP CEN | 18 | 19 | 26,97 | -33,3 % | C.BELMONT | 146/739/23/3967 |
+| 1 | LIVIN | 19 | 19 | 22,36 | -15,0 % | L.BOISSEAU | 37/755/3793/2989 |
+| 7 | EUPATOR | 21 | 23 | 29,51 | -28,8 % | S.PASQUIER | 20/96/1076/1482 |
+| 6 | DRESSMAN | 35 | 24 | 56,18 | -37,7 % | F.VERON | 25/667/3212/5410 |
+| 9 | CALVADOS DUBOIS | 111 | 46 | 173,55 | -36,0 % | M.FAVRIAUX | 54/385/40/1133 |
 
 ### 8. PRIX DE BERVILLE
 
-*19h37 · plat · 1900 m · 12 partants · cotes à T−25:50*
+*19h37 · plat · 1900 m · 12 partants · cotes à T−21:50*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 6 | JISIR | 3,7 | 9,1 | 3,68 | **+0,6 %** | A.BARON | 38/28/3816/505 |
-| 1 | DAME PHEDRE | 6,1 | 5,1 | 6,90 | -11,6 % | T.BACHELOT | 16/17/44/48 |
-| 7 | SOL INDIGES | 7,1 | 8,5 | 8,07 | -12,0 % | E.HARDOUIN | 30/86/86/42 |
-| 2 | GRANDE LUCKY | 7,6 | 6,7 | 8,52 | -10,8 % | H.JOURNIAC | 41/47/265/432 |
-| 8 | COME MAI | 8,6 | 3,9 | 10,27 | -16,3 % | H.LEBOUC | 22/28/4137/5275 |
-| 3 | NAVAJOE | 11 | 37 | 11,50 | -4,4 % | A.CRASTUS | 15/96/28/2451 |
-| 10 | DICANTO | 15 | 12 | 20,23 | -25,8 % | D.SANTIAGO | 19/86/545/42 |
-| 5 | BLACK ECHO TAKE | 18 | 17 | 24,42 | -26,3 % | L.BOISSEAU | 37/755/2927/2989 |
-| 9 | SAINT JIMMY | 24 | 22 | 32,50 | -26,2 % | A.DUQUESNOY | 122/206/1159/1063 |
-| 11 | ULTIMO MINUTO | 24 | 48 | 31,06 | -22,7 % | H.BOUTIN | 17/186/34/154 |
-| 13 | BLUE STAR | 53 | 24 | 78,56 | -32,5 % | X.BERGERON | 71/805/2779/4945 |
-| 12 | NINAO | 64 | 26 | 103,41 | -38,1 % | D.PROVOST | 33/152/1990/2194 |
+| 6 | JISIR | 3,8 | 9,1 | 3,76 | **+1,1 %** | A.BARON | 38/28/3816/505 |
+| 1 | DAME PHEDRE | 6 | 5,1 | 6,73 | -10,9 % | T.BACHELOT | 16/17/44/48 |
+| 7 | SOL INDIGES | 7,3 | 8,5 | 8,28 | -11,8 % | E.HARDOUIN | 30/86/86/42 |
+| 2 | GRANDE LUCKY | 7,9 | 6,7 | 8,86 | -10,8 % | H.JOURNIAC | 41/47/265/432 |
+| 8 | COME MAI | 8,7 | 3,9 | 10,35 | -15,9 % | H.LEBOUC | 22/28/4137/5275 |
+| 3 | NAVAJOE | 12 | 37 | 12,65 | -5,1 % | A.CRASTUS | 15/96/28/2451 |
+| 10 | DICANTO | 15 | 12 | 20,11 | -25,4 % | D.SANTIAGO | 19/86/545/42 |
+| 5 | BLACK ECHO TAKE | 19 | 17 | 25,86 | -26,5 % | L.BOISSEAU | 37/755/2927/2989 |
+| 9 | SAINT JIMMY | 19 | 22 | 24,69 | -23,0 % | A.DUQUESNOY | 122/206/1159/1063 |
+| 11 | ULTIMO MINUTO | 23 | 48 | 29,41 | -21,8 % | H.BOUTIN | 17/186/34/154 |
+| 12 | NINAO | 46 | 26 | 72,04 | -36,2 % | D.PROVOST | 33/152/1990/2194 |
+| 13 | BLUE STAR | 52 | 24 | 76,54 | -32,1 % | X.BERGERON | 71/805/2779/4945 |
