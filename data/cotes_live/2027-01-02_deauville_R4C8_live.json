@@ -2,73 +2,73 @@
   "course": "PRIX DE BERVILLE",
   "numero": 8,
   "reunion": 4,
-  "heure_depart": 1798915020000,
+  "heure_depart": 1798915860000,
   "distance": 1900,
-  "scraped_at": "2027-01-02T19:31:09.624565+01:00",
-  "minutes_avant_depart": 6,
+  "scraped_at": "2027-01-02T19:45:49.545271+01:00",
+  "minutes_avant_depart": 5,
   "participants": [
     {
       "numPmu": 1,
       "nom": "DAME PHEDRE",
-      "cote_live": 4.6,
+      "cote_live": 3.7,
       "cote_reference": 6.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798914649000
+      "timestamp_cote": 1798915528000
     },
     {
       "numPmu": 2,
       "nom": "GRANDE LUCKY",
-      "cote_live": 9.9,
+      "cote_live": 12.0,
       "cote_reference": 7.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914649000
+      "timestamp_cote": 1798915528000
     },
     {
       "numPmu": 3,
       "nom": "NAVAJOE",
-      "cote_live": 17.0,
+      "cote_live": 20.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914649000
+      "timestamp_cote": 1798915528000
     },
     {
       "numPmu": 5,
       "nom": "BLACK ECHO TAKE",
-      "cote_live": 24.0,
+      "cote_live": 27.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914649000
+      "timestamp_cote": 1798915528000
     },
     {
       "numPmu": 6,
       "nom": "JISIR",
-      "cote_live": 4.9,
+      "cote_live": 5.8,
       "cote_reference": 3.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914649000
+      "timestamp_cote": 1798915528000
     },
     {
       "numPmu": 7,
       "nom": "SOL INDIGES",
-      "cote_live": 9.2,
+      "cote_live": 8.4,
       "cote_reference": 6.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914649000
+      "timestamp_cote": 1798915528000
     },
     {
       "numPmu": 8,
       "nom": "COME MAI",
-      "cote_live": 5.5,
+      "cote_live": 5.7,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914649000
+      "timestamp_cote": 1798915528000
     },
     {
       "numPmu": 9,
@@ -77,43 +77,43 @@
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914649000
+      "timestamp_cote": 1798915528000
     },
     {
       "numPmu": 10,
       "nom": "DICANTO",
-      "cote_live": 13.0,
+      "cote_live": 11.0,
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914649000
+      "timestamp_cote": 1798915528000
     },
     {
       "numPmu": 11,
       "nom": "ULTIMO MINUTO",
-      "cote_live": 18.0,
+      "cote_live": 20.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914649000
+      "timestamp_cote": 1798915528000
     },
     {
       "numPmu": 12,
       "nom": "NINAO",
-      "cote_live": 53.0,
+      "cote_live": 43.0,
       "cote_reference": 62.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914649000
+      "timestamp_cote": 1798915528000
     },
     {
       "numPmu": 13,
       "nom": "BLUE STAR",
-      "cote_live": 64.0,
+      "cote_live": 43.0,
       "cote_reference": 81.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914649000
+      "timestamp_cote": 1798915528000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -242,6 +242,42 @@
         "11": 18.0,
         "12": 53.0,
         "13": 64.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T19:45:10.092610+01:00",
+      "minutes_avant_depart": 5.834526933333334,
+      "cotes": {
+        "1": 3.7,
+        "2": 12.0,
+        "3": 19.0,
+        "5": 27.0,
+        "6": 5.9,
+        "7": 8.4,
+        "8": 5.7,
+        "9": 16.0,
+        "10": 11.0,
+        "11": 20.0,
+        "12": 43.0,
+        "13": 42.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T19:45:49.545271+01:00",
+      "minutes_avant_depart": 5.17648215,
+      "cotes": {
+        "1": 3.7,
+        "2": 12.0,
+        "3": 20.0,
+        "5": 27.0,
+        "6": 5.8,
+        "7": 8.4,
+        "8": 5.7,
+        "9": 16.0,
+        "10": 11.0,
+        "11": 20.0,
+        "12": 43.0,
+        "13": 43.0
       }
     }
   ]
