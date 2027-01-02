@@ -74,24 +74,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE VEULES-LES-ROSES
 
-*17h21 · plat · 2500 m · 14 partants · cotes à T−25:43*
+*17h21 · plat · 2500 m · 14 partants · cotes à T−21:03*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 9 | NICK BOUTIQUE | 6,1 | 5,7 | 5,03 | **+21,2 %** | I.MENDIZABAL | 31/85/804/94 |
-| 2 | OVER THE CLOUDS | 7 | 10 | 6,82 | **+2,6 %** | A.BARON | 38/98/45/811 |
-| 14 | BIALYSTOK | 8 | 7,2 | 9,77 | -18,1 % | A.NICCO | 158/213/168/4297 |
-| 4 | LORNE | 8,8 | 9,7 | 10,02 | -12,2 % | A.CRASTUS | 15/28/164/1103 |
-| 10 | HERMANO | 10 | 15 | 11,64 | -14,1 % | M.FAVRIAUX | 54/165/557/4358 |
-| 11 | COMTE NOIR | 11 | 12 | 11,43 | -3,8 % | S.PASQUIER | 20/213/190/191 |
-| 7 | ATHINEOS | 13 | 10 | 16,53 | -21,4 % | L.BOISSEAU | 37/121/641/955 |
-| 8 | MEXICAN DREAM | 15 | 11 | 18,70 | -19,8 % | D.SANTIAGO | 19/262/593/1368 |
-| 15 | LADY ACHILLIA | 16 | 14 | 19,80 | -19,2 % | C.BELMONT | 146/81/1082/211 |
-| 5 | LOOK OF CECCA | 17 | 16 | 20,73 | -18,0 % | A.MOLINS | 28/142/647/1025 |
-| 6 | MEDITERRANEA BLUES | 19 | 14 | 23,48 | -19,1 % | D.PROVOST | 33/446/86/1068 |
-| 3 | QUEEN D'AUNOU | 24 | 20 | 31,61 | -24,1 % | J.CLAUDIC | 40/89/1280/1193 |
-| 13 | KEEN APPROACH | 29 | 53 | 34,85 | -16,8 % | E.CHINCHILLA | 294/145/1246/972 |
-| 16 | CATHERINE'S GIFT | 29 | 40 | 34,83 | -16,7 % | J.GUILLOCHON | 61/42/57/1559 |
+| 9 | NICK BOUTIQUE | 6,6 | 5,7 | 5,46 | **+20,8 %** | I.MENDIZABAL | 31/85/804/94 |
+| 2 | OVER THE CLOUDS | 7,9 | 10 | 8,47 | -6,8 % | A.BARON | 38/98/45/811 |
+| 11 | COMTE NOIR | 8,2 | 12 | 7,48 | **+9,6 %** | S.PASQUIER | 20/213/190/191 |
+| 4 | LORNE | 8,5 | 9,7 | 9,59 | -11,4 % | A.CRASTUS | 15/28/164/1103 |
+| 14 | BIALYSTOK | 8,7 | 7,2 | 10,74 | -19,0 % | A.NICCO | 158/213/168/4297 |
+| 10 | HERMANO | 11 | 15 | 12,97 | -15,2 % | M.FAVRIAUX | 54/165/557/4358 |
+| 7 | ATHINEOS | 12 | 10 | 15,69 | -23,5 % | L.BOISSEAU | 37/121/641/955 |
+| 5 | LOOK OF CECCA | 15 | 16 | 17,86 | -16,0 % | A.MOLINS | 28/142/647/1025 |
+| 8 | MEXICAN DREAM | 15 | 11 | 18,63 | -19,5 % | D.SANTIAGO | 19/262/593/1368 |
+| 15 | LADY ACHILLIA | 18 | 14 | 22,62 | -20,4 % | C.BELMONT | 146/81/1082/211 |
+| 6 | MEDITERRANEA BLUES | 20 | 14 | 24,83 | -19,5 % | D.PROVOST | 33/446/86/1068 |
+| 3 | QUEEN D'AUNOU | 21 | 20 | 28,32 | -25,8 % | J.CLAUDIC | 40/89/1280/1193 |
+| 13 | KEEN APPROACH | 29 | 53 | 34,74 | -16,5 % | E.CHINCHILLA | 294/145/1246/972 |
+| 16 | CATHERINE'S GIFT | 30 | 40 | 36,06 | -16,8 % | J.GUILLOCHON | 61/42/57/1559 |
 
 ### 5. PRIX DES FALAISES
 
