@@ -4,53 +4,53 @@
   "reunion": 4,
   "heure_depart": 1798913100000,
   "distance": 1900,
-  "scraped_at": "2027-01-02T18:53:49.804251+01:00",
-  "minutes_avant_depart": 11,
+  "scraped_at": "2027-01-02T18:57:49.594278+01:00",
+  "minutes_avant_depart": 7,
   "participants": [
     {
       "numPmu": 2,
       "nom": "HARICOT",
-      "cote_live": 11.0,
+      "cote_live": 10.0,
       "cote_reference": 8.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798912428000
+      "timestamp_cote": 1798912649000
     },
     {
       "numPmu": 3,
       "nom": "SEDANO",
-      "cote_live": 4.6,
+      "cote_live": 4.7,
       "cote_reference": 4.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798912428000
+      "timestamp_cote": 1798912649000
     },
     {
       "numPmu": 4,
       "nom": "FASTER THAN ROCKET",
-      "cote_live": 5.0,
+      "cote_live": 5.3,
       "cote_reference": 7.6,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798912428000
+      "timestamp_cote": 1798912649000
     },
     {
       "numPmu": 5,
       "nom": "VELOURS",
-      "cote_live": 6.3,
+      "cote_live": 6.6,
       "cote_reference": 6.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798912428000
+      "timestamp_cote": 1798912649000
     },
     {
       "numPmu": 6,
       "nom": "DRESSMAN",
-      "cote_live": 24.0,
+      "cote_live": 18.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798912428000
+      "timestamp_cote": 1798912649000
     },
     {
       "numPmu": 7,
@@ -59,43 +59,43 @@
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798912428000
+      "timestamp_cote": 1798912649000
     },
     {
       "numPmu": 8,
       "nom": "CHAUMIERE DE PRE",
-      "cote_live": 6.0,
+      "cote_live": 5.9,
       "cote_reference": 4.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798912428000
+      "timestamp_cote": 1798912649000
     },
     {
       "numPmu": 9,
       "nom": "CALVADOS DUBOIS",
-      "cote_live": 61.0,
+      "cote_live": 65.0,
       "cote_reference": 49.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798912428000
+      "timestamp_cote": 1798912649000
     },
     {
       "numPmu": 10,
       "nom": "PERSIAN IMP CEN",
-      "cote_live": 20.0,
+      "cote_live": 16.0,
       "cote_reference": 21.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798912428000
+      "timestamp_cote": 1798912649000
     },
     {
       "numPmu": 11,
       "nom": "MORGANA GOLD",
-      "cote_live": 7.6,
+      "cote_live": 8.2,
       "cote_reference": 7.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798912428000
+      "timestamp_cote": 1798912649000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -146,6 +146,22 @@
         "9": 61.0,
         "10": 20.0,
         "11": 7.6
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T18:57:49.594278+01:00",
+      "minutes_avant_depart": 7.176629083333333,
+      "cotes": {
+        "2": 10.0,
+        "3": 4.7,
+        "4": 5.3,
+        "5": 6.6,
+        "6": 18.0,
+        "7": 13.0,
+        "8": 5.9,
+        "9": 65.0,
+        "10": 16.0,
+        "11": 8.2
       }
     }
   ]
