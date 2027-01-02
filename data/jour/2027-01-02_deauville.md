@@ -135,21 +135,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DE PORT-MULBERRY
 
-*19h05 · plat · 1900 m · 11 partants · cotes à T−5:50*
+*19h05 · plat · 1900 m · 11 partants · cotes à T−3:10*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | SEDANO | 4,3 | 3,8 | 4,96 | -13,2 % | B.MARIE | 63/160/140/592 |
-| 8 | CHAUMIERE DE PRE | 4,5 | 5,5 | 4,39 | **+2,5 %** | T.BACHELOT | 16/59/9/1124 |
-| 5 | VELOURS | 6,5 | 9,3 | 7,39 | -12,0 % | H.JOURNIAC | 41/9/10/1267 |
-| 4 | FASTER THAN ROCKET | 7,2 | 9,1 | 9,04 | -20,3 % | G.TROLLEY DE PREVAUX | 43/73/751/234 |
-| 11 | MORGANA GOLD | 9 | 4,7 | 11,74 | -23,3 % | D.PROVOST | 33/9/156/165 |
-| 2 | HARICOT | 12 | 16 | 14,80 | -18,9 % | A.BARON | 38/98/7/2377 |
-| 7 | EUPATOR | 12 | 23 | 14,17 | -15,3 % | S.PASQUIER | 20/96/1076/1482 |
-| 10 | PERSIAN IMP CEN | 14 | 19 | 20,23 | -30,8 % | C.BELMONT | 146/739/23/3967 |
-| 1 | LIVIN | 19 | 19 | 22,50 | -15,6 % | L.BOISSEAU | 37/755/3793/2989 |
-| 6 | DRESSMAN | 23 | 24 | 32,05 | -28,2 % | F.VERON | 25/667/3212/5410 |
-| 9 | CALVADOS DUBOIS | 62 | 46 | 95,80 | -35,3 % | M.FAVRIAUX | 54/385/40/1133 |
+| 5 | VELOURS | 3,6 | 9,3 | 4,07 | -11,6 % | H.JOURNIAC | 41/9/10/1267 |
+| 3 | SEDANO | 5,3 | 3,8 | 5,59 | -5,2 % | B.MARIE | 63/160/140/592 |
+| 8 | CHAUMIERE DE PRE | 5,3 | 5,5 | 5,59 | -5,2 % | T.BACHELOT | 16/59/9/1124 |
+| 4 | FASTER THAN ROCKET | 6 | 9,1 | 7,23 | -17,1 % | G.TROLLEY DE PREVAUX | 43/73/751/234 |
+| 11 | MORGANA GOLD | 10 | 4,7 | 13,13 | -23,9 % | D.PROVOST | 33/9/156/165 |
+| 2 | HARICOT | 16 | 16 | 20,47 | -21,8 % | A.BARON | 38/98/7/2377 |
+| 7 | EUPATOR | 16 | 23 | 21,43 | -25,3 % | S.PASQUIER | 20/96/1076/1482 |
+| 1 | LIVIN | 19 | 19 | 22,25 | -14,6 % | L.BOISSEAU | 37/755/3793/2989 |
+| 10 | PERSIAN IMP CEN | 19 | 19 | 28,58 | -33,5 % | C.BELMONT | 146/739/23/3967 |
+| 6 | DRESSMAN | 31 | 24 | 44,47 | -30,3 % | F.VERON | 25/667/3212/5410 |
+| 9 | CALVADOS DUBOIS | 77 | 46 | 119,03 | -35,3 % | M.FAVRIAUX | 54/385/40/1133 |
 
 ### 8. PRIX DE BERVILLE
 
