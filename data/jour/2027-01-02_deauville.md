@@ -32,24 +32,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 2. PRIX DE LA VEULES
 
-*16h12 · plat · 2500 m · 14 partants · cotes à T−4:44*
+*16h12 · plat · 2500 m · 14 partants · cotes à T−2:03*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | ZARTOP | 5,6 | 6,6 | 5,64 | -0,7 % | L.BOISSEAU | 37/81/74/434 |
-| 2 | CALLA FONDA | 6,5 | 7,3 | 6,75 | -3,7 % | H.BOUTIN | 17/126/14/965 |
-| 13 | BORN TO WIN | 7,5 | 5,5 | 8,47 | -11,5 % | H.LEBOUC | 22/413/77/1163 |
-| 15 | VESINABA | 8,8 | 10 | 10,83 | -18,7 % | T.BACHELOT | 16/129/384/376 |
-| 4 | LE GARDOLOT | 8,9 | 8 | 10,97 | -18,9 % | A.MOLINS | 28/544/1247/1907 |
-| 11 | AFTERGLOW | 11 | 12 | 12,88 | -14,6 % | H.JOURNIAC 4e | 41/77/177/843 |
-| 8 | CREEKATTEMPS | 14 | 14 | 14,33 | -2,3 % | C.GROSBOIS | 26/217/703/1357 |
-| 16 | MONSIEUR GEORGE | 15 | 16 | 18,52 | -19,0 % | D.PROVOST | 33/170/2585/3853 |
-| 7 | MAHJOUBA | 16 | 13 | 17,49 | -8,5 % | E.CORALLO | 59/100/421/303 |
-| 6 | SALMA | 18 | 19 | 23,56 | -23,6 % | E.HARDOUIN | 30/86/488/2692 |
-| 9 | ZILCOVER | 24 | 27 | 35,01 | -31,5 % | H.TABET | 201/452/–/1293 |
-| 12 | ZAMASIYA | 34 | 59 | 37,61 | -9,6 % | M.MARQUETTE | 51/197/1662/1019 |
-| 5 | MISS BRESIL DELF | 40 | 24 | 55,67 | -28,2 % | J.CLAUDIC | 40/170/2163/393 |
-| 10 | ALYAQUT | 48 | 46 | 66,29 | -27,6 % | A.CRASTUS | 15/100/2212/1030 |
+| 1 | ZARTOP | 6,4 | 6,6 | 5,66 | **+13,1 %** | L.BOISSEAU | 37/81/74/434 |
+| 4 | LE GARDOLOT | 6,8 | 8 | 7,97 | -14,7 % | A.MOLINS | 28/544/1247/1907 |
+| 2 | CALLA FONDA | 7,3 | 7,3 | 7,66 | -4,7 % | H.BOUTIN | 17/126/14/965 |
+| 13 | BORN TO WIN | 7,9 | 5,5 | 8,95 | -11,7 % | H.LEBOUC | 22/413/77/1163 |
+| 15 | VESINABA | 8 | 10 | 8,85 | -9,6 % | T.BACHELOT | 16/129/384/376 |
+| 11 | AFTERGLOW | 13 | 12 | 14,89 | -12,7 % | H.JOURNIAC 4e | 41/77/177/843 |
+| 8 | CREEKATTEMPS | 14 | 14 | 14,25 | -1,8 % | C.GROSBOIS | 26/217/703/1357 |
+| 7 | MAHJOUBA | 15 | 13 | 16,14 | -7,1 % | E.CORALLO | 59/100/421/303 |
+| 16 | MONSIEUR GEORGE | 16 | 16 | 19,86 | -19,4 % | D.PROVOST | 33/170/2585/3853 |
+| 6 | SALMA | 17 | 19 | 20,03 | -15,1 % | E.HARDOUIN | 30/86/488/2692 |
+| 9 | ZILCOVER | 26 | 27 | 38,17 | -31,9 % | H.TABET | 201/452/–/1293 |
+| 12 | ZAMASIYA | 26 | 59 | 27,69 | -6,1 % | M.MARQUETTE | 51/197/1662/1019 |
+| 5 | MISS BRESIL DELF | 41 | 24 | 56,92 | -28,0 % | J.CLAUDIC | 40/170/2163/393 |
+| 10 | ALYAQUT | 48 | 46 | 65,96 | -27,2 % | A.CRASTUS | 15/100/2212/1030 |
 
 ### 3. PRIX DES AIGUILLES
 
