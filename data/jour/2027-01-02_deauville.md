@@ -153,19 +153,19 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX DE BERVILLE
 
-*19h37 · plat · 1900 m · 12 partants · cotes à T−2:30*
+*19h37 · plat · 1900 m · 12 partants · cotes à T−0:30*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | DAME PHEDRE | 2,9 | 5,1 | 3,09 | -6,2 % | T.BACHELOT | 16/17/44/48 |
-| 8 | COME MAI | 6 | 3,9 | 6,24 | -3,9 % | H.LEBOUC | 22/28/4137/5275 |
-| 6 | JISIR | 7,1 | 9,1 | 7,55 | -5,9 % | A.BARON | 38/28/3816/505 |
-| 7 | SOL INDIGES | 8,8 | 8,5 | 11,27 | -21,9 % | E.HARDOUIN | 30/86/86/42 |
-| 2 | GRANDE LUCKY | 11 | 6,7 | 13,10 | -16,0 % | H.JOURNIAC | 41/47/265/432 |
-| 10 | DICANTO | 11 | 12 | 14,03 | -21,6 % | D.SANTIAGO | 19/86/545/42 |
-| 9 | SAINT JIMMY | 19 | 22 | 24,81 | -23,4 % | A.DUQUESNOY | 122/206/1159/1063 |
-| 3 | NAVAJOE | 24 | 37 | 28,28 | -15,1 % | A.CRASTUS | 15/96/28/2451 |
-| 11 | ULTIMO MINUTO | 25 | 48 | 32,51 | -23,1 % | H.BOUTIN | 17/186/34/154 |
-| 5 | BLACK ECHO TAKE | 31 | 17 | 43,43 | -28,6 % | L.BOISSEAU | 37/755/2927/2989 |
-| 12 | NINAO | 52 | 26 | 82,70 | -37,1 % | D.PROVOST | 33/152/1990/2194 |
-| 13 | BLUE STAR | 52 | 24 | 76,88 | -32,4 % | X.BERGERON | 71/805/2779/4945 |
+| 1 | DAME PHEDRE | 3,1 | 5,1 | 3,29 | -5,7 % | T.BACHELOT | 16/17/44/48 |
+| 6 | JISIR | 6,1 | 9,1 | 6,33 | -3,6 % | A.BARON | 38/28/3816/505 |
+| 8 | COME MAI | 6,5 | 3,9 | 6,80 | -4,5 % | H.LEBOUC | 22/28/4137/5275 |
+| 7 | SOL INDIGES | 8,5 | 8,5 | 9,89 | -14,0 % | E.HARDOUIN | 30/86/86/42 |
+| 2 | GRANDE LUCKY | 10 | 6,7 | 11,67 | -14,3 % | H.JOURNIAC | 41/47/265/432 |
+| 10 | DICANTO | 11 | 12 | 13,97 | -21,3 % | D.SANTIAGO | 19/86/545/42 |
+| 9 | SAINT JIMMY | 19 | 22 | 24,70 | -23,1 % | A.DUQUESNOY | 122/206/1159/1063 |
+| 3 | NAVAJOE | 24 | 37 | 28,16 | -14,8 % | A.CRASTUS | 15/96/28/2451 |
+| 11 | ULTIMO MINUTO | 25 | 48 | 32,37 | -22,8 % | H.BOUTIN | 17/186/34/154 |
+| 5 | BLACK ECHO TAKE | 34 | 17 | 47,98 | -29,1 % | L.BOISSEAU | 37/755/2927/2989 |
+| 12 | NINAO | 55 | 26 | 87,52 | -37,2 % | D.PROVOST | 33/152/1990/2194 |
+| 13 | BLUE STAR | 56 | 24 | 82,95 | -32,5 % | X.BERGERON | 71/805/2779/4945 |
