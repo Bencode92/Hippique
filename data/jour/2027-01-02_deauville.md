@@ -1,6 +1,6 @@
 # DEAUVILLE — 02/01/2027
 
-8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 6 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -153,19 +153,19 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX DE BERVILLE
 
-*19h37 · plat · 1900 m · 12 partants · cotes de l'extraction*
+*19h37 · plat · 1900 m · 12 partants · cotes à T−29:50*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 8 | COME MAI | 3,9 | 4,14 | -5,7 % | H.LEBOUC | 22/28/4137/5275 |
-| 1 | DAME PHEDRE | 5,1 | 5,59 | -8,8 % | T.BACHELOT | 16/17/44/48 |
-| 2 | GRANDE LUCKY | 6,7 | 7,62 | -12,0 % | H.JOURNIAC | 41/47/265/432 |
-| 7 | SOL INDIGES | 8,5 | 9,85 | -13,7 % | E.HARDOUIN | 30/86/86/42 |
-| 6 | JISIR | 9,1 | 9,55 | -4,7 % | A.BARON | 38/28/3816/505 |
-| 10 | DICANTO | 12 | 15,42 | -22,2 % | D.SANTIAGO | 19/86/545/42 |
-| 5 | BLACK ECHO TAKE | 17 | 22,64 | -24,9 % | L.BOISSEAU | 37/755/2927/2989 |
-| 9 | SAINT JIMMY | 22 | 29,15 | -24,5 % | A.DUQUESNOY | 122/206/1159/1063 |
-| 13 | BLUE STAR | 24 | 30,78 | -22,0 % | X.BERGERON | 71/805/2779/4945 |
-| 12 | NINAO | 26 | 37,93 | -31,4 % | D.PROVOST | 33/152/1990/2194 |
-| 3 | NAVAJOE | 37 | 45,66 | -19,0 % | A.CRASTUS | 15/96/28/2451 |
-| 11 | ULTIMO MINUTO | 48 | 73,37 | -34,6 % | H.BOUTIN | 17/186/34/154 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 6 | JISIR | 3,9 | 9,1 | 3,86 | **+1,2 %** | A.BARON | 38/28/3816/505 |
+| 1 | DAME PHEDRE | 6,3 | 5,1 | 7,11 | -11,4 % | T.BACHELOT | 16/17/44/48 |
+| 7 | SOL INDIGES | 6,5 | 8,5 | 7,23 | -10,1 % | E.HARDOUIN | 30/86/86/42 |
+| 2 | GRANDE LUCKY | 7,3 | 6,7 | 8,07 | -9,6 % | H.JOURNIAC | 41/47/265/432 |
+| 8 | COME MAI | 8,2 | 3,9 | 9,64 | -15,0 % | H.LEBOUC | 22/28/4137/5275 |
+| 3 | NAVAJOE | 12 | 37 | 12,62 | -4,9 % | A.CRASTUS | 15/96/28/2451 |
+| 10 | DICANTO | 15 | 12 | 20,07 | -25,3 % | D.SANTIAGO | 19/86/545/42 |
+| 5 | BLACK ECHO TAKE | 18 | 17 | 24,24 | -25,7 % | L.BOISSEAU | 37/755/2927/2989 |
+| 9 | SAINT JIMMY | 23 | 22 | 30,72 | -25,1 % | A.DUQUESNOY | 122/206/1159/1063 |
+| 11 | ULTIMO MINUTO | 26 | 48 | 33,77 | -23,0 % | H.BOUTIN | 17/186/34/154 |
+| 12 | NINAO | 57 | 26 | 90,74 | -37,2 % | D.PROVOST | 33/152/1990/2194 |
+| 13 | BLUE STAR | 75 | 24 | 112,81 | -33,5 % | X.BERGERON | 71/805/2779/4945 |
