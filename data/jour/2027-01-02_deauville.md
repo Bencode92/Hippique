@@ -1,6 +1,6 @@
 # DEAUVILLE — 02/01/2027
 
-8 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -53,45 +53,45 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX DES AIGUILLES
 
-*16h45 · plat · 2500 m · 14 partants · cotes à T−1:03*
+*16h45 · plat · 2500 m · 14 partants · cotes à T−0:24*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 3 | DECLA | 4,9 | 9,5 | 5,00 | -1,9 % | A.MENARD-LEDAUPHIN | 159/229/489/623 |
-| 10 | ZOLIA D'OROUX | 6,3 | 5,4 | 7,43 | -15,2 % | T.BACHELOT | 16/31/1547/– |
-| 6 | DONNALUCATA | 7,1 | 7,2 | 8,34 | -14,8 % | H.BOUTIN | 17/96/241/1240 |
-| 1 | NAZGUL BLOU | 7,5 | 6,6 | 8,52 | -11,9 % | S.PASQUIER | 20/40/988/448 |
-| 4 | SYDNEY SUNSET | 7,9 | 13 | 8,68 | -8,9 % | J.CLAUDIC | 40/119/22/1787 |
-| 8 | MARTINVAST | 12 | 11 | 15,13 | -20,7 % | M.PROTTI | 29/150/11/5 |
-| 9 | NEBEK BLAGNY | 15 | 25 | 18,33 | -18,2 % | D.PROVOST | 33/142/1791/997 |
-| 5 | FUN ON THE BAY | 20 | 5,3 | 26,80 | -25,4 % | D.SANTIAGO | 19/432/1139/1021 |
-| 11 | MON COEUR ALLEMAND | 22 | 24 | 31,34 | -29,8 % | B.MARIE | 63/163/1172/1961 |
-| 2 | CODED ELEGANCE | 26 | 34 | 31,54 | -17,6 % | C.COLLET-VIDAL | 107/85/3707/5562 |
-| 13 | ZENAYAH | 30 | 37 | 42,63 | -29,6 % | E.HARDOUIN | 30/96/1562/3611 |
-| 7 | ZANINA | 35 | 44 | 48,37 | -27,6 % | F.VERON | 25/86/1/133 |
-| 12 | MARYCHA | 39 | 29 | 59,95 | -34,9 % | A.CRASTUS | 15/119/99/2464 |
-| 14 | HELL S THREAT | 99 | 46 | 165,80 | -40,3 % | L.BOISSEAU | 37/610/1558/1153 |
+| 3 | DECLA | 5,2 | 9,5 | 5,37 | -3,1 % | A.MENARD-LEDAUPHIN | 159/229/489/623 |
+| 10 | ZOLIA D'OROUX | 6,4 | 5,4 | 7,61 | -15,9 % | T.BACHELOT | 16/31/1547/– |
+| 4 | SYDNEY SUNSET | 7 | 13 | 7,60 | -7,9 % | J.CLAUDIC | 40/119/22/1787 |
+| 6 | DONNALUCATA | 7,1 | 7,2 | 8,39 | -15,4 % | H.BOUTIN | 17/96/241/1240 |
+| 1 | NAZGUL BLOU | 7,5 | 6,6 | 8,57 | -12,5 % | S.PASQUIER | 20/40/988/448 |
+| 8 | MARTINVAST | 11 | 11 | 13,75 | -20,0 % | M.PROTTI | 29/150/11/5 |
+| 9 | NEBEK BLAGNY | 14 | 25 | 17,03 | -17,8 % | D.PROVOST | 33/142/1791/997 |
+| 5 | FUN ON THE BAY | 19 | 5,3 | 25,42 | -25,3 % | D.SANTIAGO | 19/432/1139/1021 |
+| 11 | MON COEUR ALLEMAND | 23 | 24 | 31,70 | -27,4 % | B.MARIE | 63/163/1172/1961 |
+| 2 | CODED ELEGANCE | 28 | 34 | 34,53 | -18,9 % | C.COLLET-VIDAL | 107/85/3707/5562 |
+| 13 | ZENAYAH | 32 | 37 | 46,14 | -30,7 % | E.HARDOUIN | 30/96/1562/3611 |
+| 7 | ZANINA | 38 | 44 | 53,35 | -28,8 % | F.VERON | 25/86/1/133 |
+| 12 | MARYCHA | 41 | 29 | 63,77 | -35,7 % | A.CRASTUS | 15/119/99/2464 |
+| 14 | HELL S THREAT | 99 | 46 | 166,78 | -40,6 % | L.BOISSEAU | 37/610/1558/1153 |
 
 ### 4. PRIX DE VEULES-LES-ROSES
 
-*17h21 · plat · 2500 m · 14 partants · cotes de l'extraction*
+*17h21 · plat · 2500 m · 14 partants · cotes à T−29:43*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 9 | NICK BOUTIQUE | 5,7 | 5,76 | -1,0 % | I.MENDIZABAL | 31/85/804/94 |
-| 14 | BIALYSTOK | 7,2 | 8,58 | -16,1 % | A.NICCO | 158/213/168/4297 |
-| 4 | LORNE | 9,7 | 11,14 | -12,9 % | A.CRASTUS | 15/28/164/1103 |
-| 2 | OVER THE CLOUDS | 10 | 11,09 | -9,9 % | A.BARON | 38/98/45/811 |
-| 7 | ATHINEOS | 10 | 12,61 | -20,7 % | L.BOISSEAU | 37/121/641/955 |
-| 8 | MEXICAN DREAM | 11 | 12,92 | -14,8 % | D.SANTIAGO | 19/262/593/1368 |
-| 11 | COMTE NOIR | 12 | 12,56 | -4,4 % | S.PASQUIER | 20/213/190/191 |
-| 6 | MEDITERRANEA BLUES | 14 | 17,12 | -18,2 % | D.PROVOST | 33/446/86/1068 |
-| 15 | LADY ACHILLIA | 14 | 17,61 | -20,5 % | C.BELMONT | 146/81/1082/211 |
-| 10 | HERMANO | 15 | 20,32 | -26,2 % | M.FAVRIAUX | 54/165/557/4358 |
-| 5 | LOOK OF CECCA | 16 | 19,19 | -16,6 % | A.MOLINS | 28/142/647/1025 |
-| 3 | QUEEN D'AUNOU | 20 | 26,67 | -25,0 % | J.CLAUDIC | 40/89/1280/1193 |
-| 16 | CATHERINE'S GIFT | 40 | 47,22 | -15,3 % | J.GUILLOCHON | 61/42/57/1559 |
-| 13 | KEEN APPROACH | 53 | 67,30 | -21,3 % | E.CHINCHILLA | 294/145/1246/972 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 9 | NICK BOUTIQUE | 5,7 | 5,7 | 5,73 | -0,5 % | I.MENDIZABAL | 31/85/804/94 |
+| 14 | BIALYSTOK | 7,4 | 7,2 | 8,81 | -16,0 % | A.NICCO | 158/213/168/4297 |
+| 2 | OVER THE CLOUDS | 7,5 | 10 | 7,29 | **+2,9 %** | A.BARON | 38/98/45/811 |
+| 4 | LORNE | 8,6 | 9,7 | 9,64 | -10,8 % | A.CRASTUS | 15/28/164/1103 |
+| 11 | COMTE NOIR | 11 | 12 | 11,30 | -2,6 % | S.PASQUIER | 20/213/190/191 |
+| 7 | ATHINEOS | 13 | 10 | 16,33 | -20,4 % | L.BOISSEAU | 37/121/641/955 |
+| 15 | LADY ACHILLIA | 14 | 14 | 17,52 | -20,1 % | C.BELMONT | 146/81/1082/211 |
+| 5 | LOOK OF CECCA | 16 | 16 | 19,09 | -16,2 % | A.MOLINS | 28/142/647/1025 |
+| 8 | MEXICAN DREAM | 16 | 11 | 19,92 | -19,7 % | D.SANTIAGO | 19/262/593/1368 |
+| 6 | MEDITERRANEA BLUES | 17 | 14 | 20,40 | -16,7 % | D.PROVOST | 33/446/86/1068 |
+| 10 | HERMANO | 17 | 15 | 23,41 | -27,4 % | M.FAVRIAUX | 54/165/557/4358 |
+| 3 | QUEEN D'AUNOU | 25 | 20 | 32,73 | -23,6 % | J.CLAUDIC | 40/89/1280/1193 |
+| 13 | KEEN APPROACH | 27 | 53 | 31,78 | -15,0 % | E.CHINCHILLA | 294/145/1246/972 |
+| 16 | CATHERINE'S GIFT | 30 | 40 | 35,76 | -16,1 % | J.GUILLOCHON | 61/42/57/1559 |
 
 ### 5. PRIX DES FALAISES
 
