@@ -49,23 +49,23 @@
 
 ### 3. PRIX RAUBA CAPEU
 
-*14h30 · attelé · 2150 m · 13 partants · cotes à T−29:35*
+*14h30 · attelé · 2150 m · 13 partants · cotes à T−25:35*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
 | 11 | MYSTIC QUICK | 2,2 | 5,2 | R. DERIEUX |
-| 7 | MAGIC SYSTEM | 3,8 | 5,2 | TH. BRIAND |
+| 7 | MAGIC SYSTEM | 3,7 | 5,2 | TH. BRIAND |
 | 2 | MAHATMA | 11 | 10 | N. ENSCH |
 | 6 | MISTRAL D'URZY | 20 | 3,5 | D. BEKAERT |
-| 5 | MORDICUS | 22 | – | MARTIN CORMY |
-| 9 | MISSISSIPI EMGE | 25 | 10 | J.CH. SOREL |
-| 8 | MISTER DE L'ETOILE | 27 | 10 | R. BOUVIER |
-| 4 | MYSTERE DU LEARD | 29 | – | N. PACHA |
-| 10 | MYSTERE DU GERS | 29 | – | M. BARRE |
-| 12 | MORIARTY | 29 | – | M. CINIER |
-| 13 | MANECH HIGHLAND | 33 | 10 | S. CINGLAND |
-| 1 | MOT DOUX | 42 | 10 | S. STEFANO |
-| 3 | MEADOWLANDS | 67 | – | D. CINIER |
+| 5 | MORDICUS | 23 | – | MARTIN CORMY |
+| 9 | MISSISSIPI EMGE | 26 | 10 | J.CH. SOREL |
+| 8 | MISTER DE L'ETOILE | 28 | 10 | R. BOUVIER |
+| 4 | MYSTERE DU LEARD | 31 | – | N. PACHA |
+| 10 | MYSTERE DU GERS | 31 | – | M. BARRE |
+| 12 | MORIARTY | 31 | – | M. CINIER |
+| 13 | MANECH HIGHLAND | 35 | 10 | S. CINGLAND |
+| 1 | MOT DOUX | 44 | 10 | S. STEFANO |
+| 3 | MEADOWLANDS | 71 | – | D. CINIER |
 
 ### 4. PRIX JASMIN DE FLORE
 

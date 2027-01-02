@@ -4,17 +4,17 @@
   "reunion": 6,
   "heure_depart": 1798896600000,
   "distance": 2150,
-  "scraped_at": "2027-01-02T14:00:25.342862+01:00",
-  "minutes_avant_depart": 30,
+  "scraped_at": "2027-01-02T14:04:25.400812+01:00",
+  "minutes_avant_depart": 26,
   "participants": [
     {
       "numPmu": 1,
       "nom": "MOT DOUX",
-      "cote_live": 42.0,
+      "cote_live": 44.0,
       "cote_reference": 42.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798894814000
+      "timestamp_cote": 1798895056000
     },
     {
       "numPmu": 2,
@@ -23,34 +23,34 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798894814000
+      "timestamp_cote": 1798895056000
     },
     {
       "numPmu": 3,
       "nom": "MEADOWLANDS",
-      "cote_live": 67.0,
+      "cote_live": 71.0,
       "cote_reference": 67.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798894814000
+      "timestamp_cote": 1798895056000
     },
     {
       "numPmu": 4,
       "nom": "MYSTERE DU LEARD",
-      "cote_live": 29.0,
+      "cote_live": 31.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798894814000
+      "timestamp_cote": 1798895056000
     },
     {
       "numPmu": 5,
       "nom": "MORDICUS",
-      "cote_live": 22.0,
+      "cote_live": 23.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798894814000
+      "timestamp_cote": 1798895056000
     },
     {
       "numPmu": 6,
@@ -59,43 +59,43 @@
       "cote_reference": 20.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798894814000
+      "timestamp_cote": 1798895056000
     },
     {
       "numPmu": 7,
       "nom": "MAGIC SYSTEM",
-      "cote_live": 3.8,
+      "cote_live": 3.7,
       "cote_reference": 3.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798894814000
+      "timestamp_cote": 1798895056000
     },
     {
       "numPmu": 8,
       "nom": "MISTER DE L'ETOILE",
-      "cote_live": 27.0,
+      "cote_live": 28.0,
       "cote_reference": 26.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798894814000
+      "timestamp_cote": 1798895056000
     },
     {
       "numPmu": 9,
       "nom": "MISSISSIPI EMGE",
-      "cote_live": 25.0,
+      "cote_live": 26.0,
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798894814000
+      "timestamp_cote": 1798895056000
     },
     {
       "numPmu": 10,
       "nom": "MYSTERE DU GERS",
-      "cote_live": 29.0,
+      "cote_live": 31.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798894814000
+      "timestamp_cote": 1798895056000
     },
     {
       "numPmu": 11,
@@ -104,25 +104,25 @@
       "cote_reference": 2.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798894814000
+      "timestamp_cote": 1798895056000
     },
     {
       "numPmu": 12,
       "nom": "MORIARTY",
-      "cote_live": 29.0,
+      "cote_live": 31.0,
       "cote_reference": 29.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798894814000
+      "timestamp_cote": 1798895056000
     },
     {
       "numPmu": 13,
       "nom": "MANECH HIGHLAND",
-      "cote_live": 33.0,
+      "cote_live": 35.0,
       "cote_reference": 33.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798894814000
+      "timestamp_cote": 1798895056000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -144,6 +144,25 @@
         "11": 2.2,
         "12": 29.0,
         "13": 33.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T14:04:25.400812+01:00",
+      "minutes_avant_depart": 25.585129666666667,
+      "cotes": {
+        "1": 44.0,
+        "2": 11.0,
+        "3": 71.0,
+        "4": 31.0,
+        "5": 23.0,
+        "6": 20.0,
+        "7": 3.7,
+        "8": 28.0,
+        "9": 26.0,
+        "10": 31.0,
+        "11": 2.2,
+        "12": 31.0,
+        "13": 35.0
       }
     }
   ]
