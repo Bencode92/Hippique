@@ -4,53 +4,53 @@
   "reunion": 4,
   "heure_depart": 1798907220000,
   "distance": 2500,
-  "scraped_at": "2027-01-02T17:27:16.249113+01:00",
-  "minutes_avant_depart": 0,
+  "scraped_at": "2027-01-02T17:29:56.945603+01:00",
+  "minutes_avant_depart": -3,
   "participants": [
     {
       "numPmu": 2,
       "nom": "OVER THE CLOUDS",
-      "cote_live": 7.3,
+      "cote_live": 8.0,
       "cote_reference": 6.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907226000
+      "timestamp_cote": 1798907270000
     },
     {
       "numPmu": 3,
       "nom": "QUEEN D'AUNOU",
-      "cote_live": 30.0,
+      "cote_live": 37.0,
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907226000
+      "timestamp_cote": 1798907270000
     },
     {
       "numPmu": 4,
       "nom": "LORNE",
-      "cote_live": 9.3,
+      "cote_live": 9.8,
       "cote_reference": 8.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907226000
+      "timestamp_cote": 1798907270000
     },
     {
       "numPmu": 5,
       "nom": "LOOK OF CECCA",
-      "cote_live": 6.0,
+      "cote_live": 6.8,
       "cote_reference": 17.0,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1798907226000
+      "favoris": false,
+      "timestamp_cote": 1798907270000
     },
     {
       "numPmu": 6,
       "nom": "MEDITERRANEA BLUES",
-      "cote_live": 26.0,
+      "cote_live": 29.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907226000
+      "timestamp_cote": 1798907270000
     },
     {
       "numPmu": 7,
@@ -59,70 +59,70 @@
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907226000
+      "timestamp_cote": 1798907270000
     },
     {
       "numPmu": 8,
       "nom": "MEXICAN DREAM",
-      "cote_live": 29.0,
+      "cote_live": 35.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907226000
+      "timestamp_cote": 1798907270000
     },
     {
       "numPmu": 9,
       "nom": "NICK BOUTIQUE",
-      "cote_live": 6.2,
+      "cote_live": 6.4,
       "cote_reference": 6.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907226000
+      "timestamp_cote": 1798907270000
     },
     {
       "numPmu": 10,
       "nom": "HERMANO",
-      "cote_live": 12.0,
+      "cote_live": 10.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907226000
+      "timestamp_cote": 1798907270000
     },
     {
       "numPmu": 11,
       "nom": "COMTE NOIR",
-      "cote_live": 7.3,
+      "cote_live": 5.3,
       "cote_reference": 12.0,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798907226000
+      "favoris": true,
+      "timestamp_cote": 1798907270000
     },
     {
       "numPmu": 13,
       "nom": "KEEN APPROACH",
-      "cote_live": 52.0,
+      "cote_live": 65.0,
       "cote_reference": 27.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907226000
+      "timestamp_cote": 1798907270000
     },
     {
       "numPmu": 14,
       "nom": "BIALYSTOK",
-      "cote_live": 10.0,
+      "cote_live": 9.9,
       "cote_reference": 7.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907226000
+      "timestamp_cote": 1798907270000
     },
     {
       "numPmu": 15,
       "nom": "LADY ACHILLIA",
-      "cote_live": 41.0,
+      "cote_live": 44.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907226000
+      "timestamp_cote": 1798907270000
     },
     {
       "numPmu": 16,
@@ -131,7 +131,7 @@
       "cote_reference": 28.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907226000
+      "timestamp_cote": 1798907270000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -453,6 +453,86 @@
         "13": 52.0,
         "14": 10.0,
         "15": 41.0,
+        "16": 24.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T17:27:56.359583+01:00",
+      "minutes_avant_depart": -0.93654495,
+      "cotes": {
+        "2": 8.0,
+        "3": 37.0,
+        "4": 9.8,
+        "5": 6.8,
+        "6": 29.0,
+        "7": 17.0,
+        "8": 35.0,
+        "9": 6.4,
+        "10": 10.0,
+        "11": 5.3,
+        "13": 65.0,
+        "14": 9.9,
+        "15": 44.0,
+        "16": 24.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T17:28:36.341336+01:00",
+      "minutes_avant_depart": -1.6032132333333335,
+      "cotes": {
+        "2": 8.0,
+        "3": 37.0,
+        "4": 9.8,
+        "5": 6.8,
+        "6": 29.0,
+        "7": 17.0,
+        "8": 35.0,
+        "9": 6.4,
+        "10": 10.0,
+        "11": 5.3,
+        "13": 65.0,
+        "14": 9.9,
+        "15": 44.0,
+        "16": 24.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T17:29:16.686121+01:00",
+      "minutes_avant_depart": -2.2698820833333335,
+      "cotes": {
+        "2": 8.0,
+        "3": 37.0,
+        "4": 9.8,
+        "5": 6.8,
+        "6": 29.0,
+        "7": 17.0,
+        "8": 35.0,
+        "9": 6.4,
+        "10": 10.0,
+        "11": 5.3,
+        "13": 65.0,
+        "14": 9.9,
+        "15": 44.0,
+        "16": 24.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T17:29:56.945603+01:00",
+      "minutes_avant_depart": -2.94354995,
+      "cotes": {
+        "2": 8.0,
+        "3": 37.0,
+        "4": 9.8,
+        "5": 6.8,
+        "6": 29.0,
+        "7": 17.0,
+        "8": 35.0,
+        "9": 6.4,
+        "10": 10.0,
+        "11": 5.3,
+        "13": 65.0,
+        "14": 9.9,
+        "15": 44.0,
         "16": 24.0
       }
     }
