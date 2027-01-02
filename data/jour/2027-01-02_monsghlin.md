@@ -1,8 +1,8 @@
 # MONS (GHLIN) — 02/01/2027
 
-6 courses.
+6 courses (4 avec cotes). Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -31,6 +31,7 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 8 | LIZZY D'YVES | 1,1 | LUDOVIC DEHUT |
 | 1 | LELFEST DES AULNIS | – | ALAIN DENGIS |
 | 2 | MOJITO DU CHATAULT | – | LYNUS LANNOO |
 | 3 | MITSYBOY | – | LUC BAVIER |
@@ -38,7 +39,6 @@
 | 5 | JAGER OVER | – | TIM PELGRIMS |
 | 6 | MYSTERE D'ERPION | – | JULES VAN DEN PUTTE |
 | 7 | LEGENDE DE TALA | – | BJORN VAN GHELEWE |
-| 8 | LIZZY D'YVES | – | LUDOVIC DEHUT |
 | 9 | MALICIO | – | BJORN DE KONINCK |
 | 10 | LANDO | – | KRISTOF DEPUYDT |
 
@@ -48,10 +48,10 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MAGIC CABIRAT | – | KRISTOF DEPUYDT |
+| 4 | OPTIMUS PRIME S | 1,2 | MARCIANO HAUBER |
+| 1 | MAGIC CABIRAT | 3 | KRISTOF DEPUYDT |
 | 2 | LILIA DE NAPPES | – | NICO DHAENENS |
 | 3 | NASHVILLE SMART | – | LIEVEN CANNAERT |
-| 4 | OPTIMUS PRIME S | – | MARCIANO HAUBER |
 | 5 | SWANN TEN DOORN | – | DIRK ROTTY |
 | 6 | LOZANO DE LOU | – | BJORN DE KONINCK |
 | 7 | SILVER DU GRE | – | NICO VERBOOMEN |
@@ -84,10 +84,10 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 4 | FIOBINHO | 1,1 | MARCIANO HAUBER |
 | 1 | RELLINA BALDWIN | – | WIM BOGAERT |
 | 2 | SAM DE SPAGNIE | – | JOS LAEREMANS |
 | 3 | MASTERCLASS | – | JONAS VAN HELLEPUTTE |
-| 4 | FIOBINHO | – | MARCIANO HAUBER |
 | 5 | NOBLE NOVEMBER | – | QUENTIN VERCAMMEN |
 | 6 | MISTRAL GAGNANT | – | PAVEL TAMSIN |
 | 7 | PRINCE CANTHIS | – | MASSIMO ARICKX |
@@ -98,9 +98,9 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 3 | PEBBLES STONE | 1,1 | MARCIANO HAUBER |
+| 4 | ORIGETTI | 5,2 | FRANCIS NEIRINCK |
 | 1 | KOSAK PIEMONT | – | LOWIE NEIRINCK |
 | 2 | MAGICIEN D'OZ | – | ALEXANDER LEYN |
-| 3 | PEBBLES STONE | – | MARCIANO HAUBER |
-| 4 | ORIGETTI | – | FRANCIS NEIRINCK |
 | 5 | EMAIL ADDRESS | – | PIET VAN POLLAERT |
 | 6 | ETTORE ROSS | – | BJORN DE KONINCK |

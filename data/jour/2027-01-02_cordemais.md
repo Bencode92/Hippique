@@ -1,8 +1,8 @@
 # CORDEMAIS — 02/01/2027
 
-8 courses.
+8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,20 +12,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | JALOUSY DU RABUTIN | – | C. CHESNE |
-| 2 | KENNEDY TOUCH | – | C. BATY |
-| 3 | KILL THE BLUES | – | M. PRAT |
-| 4 | JOSS D'ATTAQUE | – | F. TOUCHARD |
-| 5 | JUMP WITH ME | – | A. CLEMENT |
-| 6 | ICK DU VIVIER | – | A. MANTA |
-| 7 | JAGUAR DE MONE | – | J.N. PECCOT |
-| 8 | JABALLA | – | Mme B. GUENET |
+| 8 | JABALLA | 1,9 | Mme B. GUENET |
+| 3 | KILL THE BLUES | 5,2 | M. PRAT |
+| 2 | KENNEDY TOUCH | 8,6 | C. BATY |
+| 5 | JUMP WITH ME | 14 | A. CLEMENT |
+| 11 | ISCO DE CORDAY | 14 | Mlle C. LAVILLE |
+| 10 | JAIN DE JANVILLE | 21 | N. ENAULT |
+| 13 | JOYAU DU GRESSY | 24 | D. GRIMAULT |
+| 6 | ICK DU VIVIER | 28 | A. MANTA |
+| 4 | JOSS D'ATTAQUE | 34 | F. TOUCHARD |
+| 1 | JALOUSY DU RABUTIN | 57 | C. CHESNE |
+| 7 | JAGUAR DE MONE | 173 | J.N. PECCOT |
+| 12 | HIGOUEN | 173 | S. RAFFEGEAU |
+| 14 | GINO DOLUCIO | 173 | H. DENIS |
 | 9 | JACOMO DANICA | – | ST.Y. FOURNIER |
-| 10 | JAIN DE JANVILLE | – | N. ENAULT |
-| 11 | ISCO DE CORDAY | – | Mlle C. LAVILLE |
-| 12 | HIGOUEN | – | S. RAFFEGEAU |
-| 13 | JOYAU DU GRESSY | – | D. GRIMAULT |
-| 14 | GINO DOLUCIO | – | H. DENIS |
 
 ### 2. PRIX FACE TIME BOURBON
 
@@ -33,21 +33,21 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NEW ORLEANS | – | K. PETITJEAN |
-| 2 | NOTRE COSSE | – | A. ANGOT |
-| 3 | NAOMI SNOB | – | Mme A. CONSTANTIN |
-| 4 | NEBULEUSE DARLING | – | A. GENDROT |
-| 5 | NELSON QUICK | – | ALEXANDRE BODIN |
-| 6 | NEPAL DES COTEAUX | – | CHRISTOPHER CORBINEAU |
+| 5 | NELSON QUICK | 2,1 | ALEXANDRE BODIN |
+| 11 | NELYRIA NEMO | 9,1 | M. DURVILLE |
+| 13 | NOUMEA DE TILLARD | 10 | A. REBECHE |
+| 6 | NEPAL DES COTEAUX | 11 | CHRISTOPHER CORBINEAU |
+| 12 | NOLDWIN DE GUEZ | 14 | J.Y. RICART |
+| 14 | NANA MIL | 16 | Mlle M. BEUDARD |
+| 15 | NAGOYA DES MONGES | 20 | F. GENCE |
+| 4 | NEBULEUSE DARLING | 25 | A. GENDROT |
+| 8 | NARCISO D'EVA | 25 | L. JUBLOT |
+| 10 | NYMPHE BLUE | 25 | Mlle E. CROISIC |
+| 1 | NEW ORLEANS | 33 | K. PETITJEAN |
+| 2 | NOTRE COSSE | 33 | A. ANGOT |
+| 3 | NAOMI SNOB | 100 | Mme A. CONSTANTIN |
+| 9 | NANOU VISTA | 100 | R. MARTY |
 | 7 | NORA ANGEL | – | Mlle I. BAUDOUIN |
-| 8 | NARCISO D'EVA | – | L. JUBLOT |
-| 9 | NANOU VISTA | – | R. MARTY |
-| 10 | NYMPHE BLUE | – | Mlle E. CROISIC |
-| 11 | NELYRIA NEMO | – | M. DURVILLE |
-| 12 | NOLDWIN DE GUEZ | – | J.Y. RICART |
-| 13 | NOUMEA DE TILLARD | – | A. REBECHE |
-| 14 | NANA MIL | – | Mlle M. BEUDARD |
-| 15 | NAGOYA DES MONGES | – | F. GENCE |
 
 ### 3. PRIX OURASI
 
@@ -55,19 +55,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MIA SAINT BAR | – | A. ANGOT |
+| 11 | MUSICA D'OMBLAIS | 2,9 | ALEXANDRE BODIN |
+| 12 | MIRAMAR | 2,9 | A. GENDROT |
+| 13 | MISS LUDOISE | 7,5 | J.Y. RICART |
+| 4 | MELODIE DES ARCS | 10 | CHRISTOPHER CORBINEAU |
+| 5 | MAKITA D'OCCAGNES | 13 | K. PETITJEAN |
+| 1 | MIA SAINT BAR | 26 | A. ANGOT |
+| 3 | MYSTIC FISH | 26 | M. DURVILLE |
+| 7 | MERAPI | 26 | A. REBECHE |
+| 6 | MADONETTE | 52 | Mlle E. CROISIC |
+| 10 | MISTER COMMANDERIE | 52 | Mme O. CORBIN |
 | 2 | MY WAY LEBEL | – | R. MARTY |
-| 3 | MYSTIC FISH | – | M. DURVILLE |
-| 4 | MELODIE DES ARCS | – | CHRISTOPHER CORBINEAU |
-| 5 | MAKITA D'OCCAGNES | – | K. PETITJEAN |
-| 6 | MADONETTE | – | Mlle E. CROISIC |
-| 7 | MERAPI | – | A. REBECHE |
 | 8 | MANIFESTO | – | L. JUBLOT |
 | 9 | MAKAO DAIRPET | – | Mme A. CONSTANTIN |
-| 10 | MISTER COMMANDERIE | – | Mme O. CORBIN |
-| 11 | MUSICA D'OMBLAIS | – | ALEXANDRE BODIN |
-| 12 | MIRAMAR | – | A. GENDROT |
-| 13 | MISS LUDOISE | – | J.Y. RICART |
 
 ### 4. PRIX PMU +
 
@@ -75,20 +75,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | OCTOPUSSY WIND | – | TH. DUVALDESTIN |
+| 1 | OCTOPUSSY WIND | 2,9 | TH. DUVALDESTIN |
+| 14 | ONE TEJY | 4,5 | TH. CHALON |
+| 4 | OLYMPIQUE ATHLETE | 5 | J.ET. ABRIVARD |
+| 12 | ORCHESTRA DI PAO | 7,1 | B. LE BELLER |
+| 13 | ORYZA | 10 | A. GENDROT |
+| 3 | OKAY DANICA | 25 | A. ROUSSEAU |
+| 9 | OPALE DELKARLITO | 25 | J.PH. MONCLIN |
+| 5 | OMAHA ANGOT | 50 | C. MEGISSIER |
+| 10 | ODACE DESBOIS | 50 | MAXENCE DUVEAU |
+| 11 | ORCHESTRA HEMCASH | 50 | G. MARIN |
 | 2 | ODAWARA TUILERIE | – | LOIC GROUSSARD |
-| 3 | OKAY DANICA | – | A. ROUSSEAU |
-| 4 | OLYMPIQUE ATHLETE | – | J.ET. ABRIVARD |
-| 5 | OMAHA ANGOT | – | C. MEGISSIER |
 | 6 | OSCAR NIGHT | – | R. LAMY |
 | 7 | OTHER DREAM | – | R. MARTY |
 | 8 | ORYZA DE FELLIERE | – | C. FERRE |
-| 9 | OPALE DELKARLITO | – | J.PH. MONCLIN |
-| 10 | ODACE DESBOIS | – | MAXENCE DUVEAU |
-| 11 | ORCHESTRA HEMCASH | – | G. MARIN |
-| 12 | ORCHESTRA DI PAO | – | B. LE BELLER |
-| 13 | ORYZA | – | A. GENDROT |
-| 14 | ONE TEJY | – | TH. CHALON |
 
 ### 5. PRIX SOCIETE ORS TRAITEUR
 
@@ -96,20 +96,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 11 | NEW LOOK BOSS | 3 | J.PH. MONCLIN |
+| 14 | NOBLE DE LA COUDRE | 5,1 | F. GENCE |
+| 3 | NEUTRON DE BRION | 6,1 | J.ET. ABRIVARD |
+| 10 | NECTAR DE JANZE | 6,1 | L. JUBLOT |
+| 13 | NIRVANA GEMA | 10 | A. GENDROT |
+| 7 | NANATOSSA | 15 | R. LAMY |
+| 5 | NEVERLAND | 20 | S. ERNAULT |
+| 2 | NINA DES APRES | 61 | B.R. PLAIRE |
+| 4 | NEPTUNE DE L'OUEST | 61 | R.R. BOUCAULT |
+| 6 | NUANCE DES APRES | 61 | O. POTIER |
+| 8 | NOSTRA VIA PHEDO | 61 | H. TOUVAIS |
+| 9 | NANILLE DES APRES | 61 | R. SLIMANE |
 | 1 | NAGOYA PIYA | – | H. SIONNEAU |
-| 2 | NINA DES APRES | – | B.R. PLAIRE |
-| 3 | NEUTRON DE BRION | – | J.ET. ABRIVARD |
-| 4 | NEPTUNE DE L'OUEST | – | R.R. BOUCAULT |
-| 5 | NEVERLAND | – | S. ERNAULT |
-| 6 | NUANCE DES APRES | – | O. POTIER |
-| 7 | NANATOSSA | – | R. LAMY |
-| 8 | NOSTRA VIA PHEDO | – | H. TOUVAIS |
-| 9 | NANILLE DES APRES | – | R. SLIMANE |
-| 10 | NECTAR DE JANZE | – | L. JUBLOT |
-| 11 | NEW LOOK BOSS | – | J.PH. MONCLIN |
 | 12 | NIKITA PERRINE | – | L. KOUBICHE |
-| 13 | NIRVANA GEMA | – | A. GENDROT |
-| 14 | NOBLE DE LA COUDRE | – | F. GENCE |
 
 ### 6. PRIX DES SOCIETAIRES
 
@@ -117,20 +117,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MY GIRL DU CEBE | – | A. GENDROT |
-| 2 | MOUFLETTE D'ATOUT | – | R. MARTY |
-| 3 | MANHATTAN JENILOU | – | M. BEAUVAIS |
-| 4 | MYRTILLE DU LUPIN | – | J.PH. MONCLIN |
+| 4 | MYRTILLE DU LUPIN | 1,7 | J.PH. MONCLIN |
+| 14 | MARQUISE DARLING | 5,1 | B. LE BELLER |
+| 2 | MOUFLETTE D'ATOUT | 12 | R. MARTY |
+| 3 | MANHATTAN JENILOU | 12 | M. BEAUVAIS |
+| 1 | MY GIRL DU CEBE | 25 | A. GENDROT |
+| 6 | MOSTRA | 25 | S. ERNAULT |
+| 10 | MATINA D'ORLY | 25 | N. CHEREAU |
+| 11 | MIMI RAUDIERE | 25 | ALEXANDRE BODIN |
+| 12 | MARATA | 25 | L. JUBLOT |
 | 5 | MAYA DE VAU | – | A. MALLET |
-| 6 | MOSTRA | – | S. ERNAULT |
 | 7 | MASSETTA BELLA | – | L. BAUDOUIN |
 | 8 | MARIE LOU DE LARRE | – | N. ROUSSEAU |
 | 9 | MIYA TEJY | – | TH. CHALON |
-| 10 | MATINA D'ORLY | – | N. CHEREAU |
-| 11 | MIMI RAUDIERE | – | ALEXANDRE BODIN |
-| 12 | MARATA | – | L. JUBLOT |
 | 13 | MIRELLA DE LOU | – | D. DELAROCHE |
-| 14 | MARQUISE DARLING | – | B. LE BELLER |
 
 ### 7. PRIX DU PICOTIN
 
@@ -138,20 +138,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | KASSIOPEE | – | A. DE VAUGIRAUD |
+| 14 | KIFF L'OSEILLE | 1,5 | TH. DUVALDESTIN |
+| 9 | HIGH MONEY D'AVRAN | 7,9 | H. LECOQ |
+| 13 | JUSTICE BRICKELL | 7,9 | L. KOUBICHE |
+| 1 | KASSIOPEE | 10 | A. DE VAUGIRAUD |
+| 8 | JEKILL ROCQ | 10 | J.PH. MONCLIN |
+| 4 | INVICTUS LOVE | 31 | A. GENDROT |
+| 11 | IVAN DE L'ERDRE | 31 | L. BAUDOUIN |
 | 2 | KARINE DU DOLLAR | – | J. SEVIN |
 | 3 | KALOGERO SI | – | L. JUBLOT |
-| 4 | INVICTUS LOVE | – | A. GENDROT |
 | 5 | ISA TILLAYE | – | M. MONACO |
 | 6 | KILLY D'IRATY | – | G. MARIN |
 | 7 | JOLIE TEJY | – | TH. CHALON |
-| 8 | JEKILL ROCQ | – | J.PH. MONCLIN |
-| 9 | HIGH MONEY D'AVRAN | – | H. LECOQ |
 | 10 | JOPLIN DES CROUAS | – | H. SIONNEAU |
-| 11 | IVAN DE L'ERDRE | – | L. BAUDOUIN |
 | 12 | KELLY GEDE | – | A. PILLON |
-| 13 | JUSTICE BRICKELL | – | L. KOUBICHE |
-| 14 | KIFF L'OSEILLE | – | TH. DUVALDESTIN |
 
 ### 8. PRIX DES TURFISTES
 
@@ -159,17 +159,17 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 7 | MAESTRO DE FORGAN | 3,5 | N. MARTINEAU |
+| 14 | MANGO DU POMMEREUX | 3,5 | N. ROUSSEAU |
+| 11 | MAESTRO BREKKA | 5 | S. ERNAULT |
+| 12 | MAGNOLIA DES ARRIS | 7 | A. GENDROT |
+| 2 | MANUREVA LOUNA | 17 | J.PH. MONCLIN |
+| 4 | MARCEL D'ANJOU | 17 | R.R. BOUCAULT |
+| 6 | MEMORIAL | 35 | G. MARIN |
+| 9 | MOOGLI HEULINOIS | 35 | PH. BOUTIN |
+| 10 | MIKALAN FLASH | 35 | M. BEAUVAIS |
+| 13 | MAXIMUS DECIMUS | 35 | M. MONACO |
 | 1 | MALICIEUX A JOJO | – | J. SEVIN |
-| 2 | MANUREVA LOUNA | – | J.PH. MONCLIN |
 | 3 | MENDES DE JED | – | Mlle M. DE MEYER |
-| 4 | MARCEL D'ANJOU | – | R.R. BOUCAULT |
 | 5 | MARVINO BELLO | – | L. BAUDOUIN |
-| 6 | MEMORIAL | – | G. MARIN |
-| 7 | MAESTRO DE FORGAN | – | N. MARTINEAU |
 | 8 | MIMOSA DE LARRE | – | ALEXANDRE BODIN |
-| 9 | MOOGLI HEULINOIS | – | PH. BOUTIN |
-| 10 | MIKALAN FLASH | – | M. BEAUVAIS |
-| 11 | MAESTRO BREKKA | – | S. ERNAULT |
-| 12 | MAGNOLIA DES ARRIS | – | A. GENDROT |
-| 13 | MAXIMUS DECIMUS | – | M. MONACO |
-| 14 | MANGO DU POMMEREUX | – | N. ROUSSEAU |

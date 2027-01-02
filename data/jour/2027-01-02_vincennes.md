@@ -1,8 +1,8 @@
 # VINCENNES — 02/01/2027
 
-9 courses.
+9 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
 
-*Le PMU n'a pas encore publié les cotes de cette réunion : ni cote, ni cote juste, ni Optimale. Reviens plus tard dans la matinée.*
+*Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
 ---
 
@@ -12,17 +12,17 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NYSKA | – | M. MOTTIER |
-| 2 | NINIA FOREVER | – | V. SAUSSAYE |
-| 3 | NEPTUNE CHANTE | – | E. RAFFIN |
-| 4 | NIKITA DU BOUFFEY | – | P.Y. VERVA |
-| 5 | NIKALY D'EOLE | – | W. DERSOIR-HABIB |
-| 6 | NIGHT FOR YOU | – | Mme C. LEVESQUE |
-| 7 | NEBULEUSE FLIGNY | – | A. ANDRE |
-| 8 | NINA FOX | – | P.PH. PLOQUIN |
-| 9 | NESTINA | – | G. LENAIN |
-| 10 | NANIKA DU PONT | – | Mme CLEA ROGER |
-| 11 | NEMESIS DU METZ | – | S.E. PASQUIER |
+| 1 | NYSKA | 2,3 | M. MOTTIER |
+| 9 | NESTINA | 7,1 | G. LENAIN |
+| 5 | NIKALY D'EOLE | 8,2 | W. DERSOIR-HABIB |
+| 11 | NEMESIS DU METZ | 9,2 | S.E. PASQUIER |
+| 3 | NEPTUNE CHANTE | 13 | E. RAFFIN |
+| 4 | NIKITA DU BOUFFEY | 14 | P.Y. VERVA |
+| 7 | NEBULEUSE FLIGNY | 15 | A. ANDRE |
+| 2 | NINIA FOREVER | 22 | V. SAUSSAYE |
+| 6 | NIGHT FOR YOU | 26 | Mme C. LEVESQUE |
+| 8 | NINA FOX | 26 | P.PH. PLOQUIN |
+| 10 | NANIKA DU PONT | 78 | Mme CLEA ROGER |
 
 ### 2. PRIX DE FOUGERES
 
@@ -30,19 +30,19 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | NOCE ROYALE | – | A. COLLETTE |
-| 2 | NEPTUNE D'AVE | – | E. RAFFIN |
-| 3 | NUIT MYSTIC | – | D. THOMAIN |
-| 4 | NASHVILLE BLUE | – | L. BAUDRON |
-| 5 | NATHALINA D'ARGENT | – | M. ABRIVARD |
-| 6 | NUANCE CASTELETS | – | G. GELORMINI |
-| 7 | NEW YORK CITY | – | J. MAILLARD |
-| 8 | NAHIA DIBAH | – | Y. LEBOURGEOIS |
-| 9 | NALA FAB | – | F. LAGADEUC |
-| 10 | NEW FAIRY | – | A. ABRIVARD |
-| 11 | NEUILLY | – | A. ANDRE |
-| 12 | NACHYMA BERRY | – | R. CONGARD |
-| 13 | NELLY DE CLARAFLOR | – | E. DE JESUS |
+| 2 | NEPTUNE D'AVE | 1,5 | E. RAFFIN |
+| 5 | NATHALINA D'ARGENT | 6,5 | M. ABRIVARD |
+| 9 | NALA FAB | 8,5 | F. LAGADEUC |
+| 1 | NOCE ROYALE | 14 | A. COLLETTE |
+| 4 | NASHVILLE BLUE | 31 | L. BAUDRON |
+| 8 | NAHIA DIBAH | 31 | Y. LEBOURGEOIS |
+| 3 | NUIT MYSTIC | 74 | D. THOMAIN |
+| 6 | NUANCE CASTELETS | 74 | G. GELORMINI |
+| 10 | NEW FAIRY | 74 | A. ABRIVARD |
+| 7 | NEW YORK CITY | 111 | J. MAILLARD |
+| 12 | NACHYMA BERRY | 111 | R. CONGARD |
+| 13 | NELLY DE CLARAFLOR | 111 | E. DE JESUS |
+| 11 | NEUILLY | 223 | A. ANDRE |
 
 ### 3. PRIX DE LIMERMONT
 
@@ -50,15 +50,15 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | GREENDAY I.T. | – | Mme E. LEO |
-| 2 | MAORI NUEVO | – | A. COLLETTE |
-| 3 | MADAME CHENU | – | Mme CL. VERVA |
-| 4 | MEMPHIS ELLIS | – | P.PH. PLOQUIN |
+| 3 | MADAME CHENU | 1,8 | Mme CL. VERVA |
+| 8 | MAINTENANTOUJAMAIS | 4,6 | A. BARRIER |
+| 9 | MARINELLA VRIE | 8 | M. MOTTIER |
+| 7 | MARIO DE LA VALLEE | 11 | GUILLAUME MARTIN |
+| 1 | GREENDAY I.T. | 16 | Mme E. LEO |
+| 4 | MEMPHIS ELLIS | 16 | P.PH. PLOQUIN |
+| 6 | MISSY DE JIEL | 36 | M. LELIEVRE |
+| 2 | MAORI NUEVO | 92 | A. COLLETTE |
 | 5 | MAGNOLIADARCHE | – | A. ANDRE |
-| 6 | MISSY DE JIEL | – | M. LELIEVRE |
-| 7 | MARIO DE LA VALLEE | – | GUILLAUME MARTIN |
-| 8 | MAINTENANTOUJAMAIS | – | A. BARRIER |
-| 9 | MARINELLA VRIE | – | M. MOTTIER |
 
 ### 4. PRIX DE NOZAY
 
@@ -66,24 +66,24 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | HOKITOLOVE | – | P.PH. PLOQUIN |
-| 2 | ORLANDO YOUNG | – | M.T. GUNDERSEN |
-| 3 | ISEA DU QUENNE | – | A. BARRIER |
-| 4 | ZENATO | – | R. BERGH |
-| 5 | ISSI TOP | – | G. LANNOO |
-| 6 | IDEAL MOSSA | – | J. VANMEERBECK |
-| 7 | HOPE YOU | – | Y. LEBOURGEOIS |
-| 8 | ITALICA | – | L.J. LEGROS |
-| 9 | HORSERIS | – | J.F. SENET |
-| 10 | INDY DE MAI | – | A. COLLETTE |
+| 15 | IMPERATUR AM | 2,4 | G. GELORMINI |
+| 18 | IN LOVE D'ECAJEUL | 2,8 | F. LAGADEUC |
+| 10 | INDY DE MAI | 10 | A. COLLETTE |
+| 8 | ITALICA | 13 | L.J. LEGROS |
+| 7 | HOPE YOU | 28 | Y. LEBOURGEOIS |
+| 16 | INSTINCTIF | 44 | B. ROBIN |
+| 5 | ISSI TOP | 50 | G. LANNOO |
+| 1 | HOKITOLOVE | 66 | P.PH. PLOQUIN |
+| 2 | ORLANDO YOUNG | 66 | M.T. GUNDERSEN |
+| 13 | ADAMO DIPA | 80 | E. RAFFIN |
+| 3 | ISEA DU QUENNE | 100 | A. BARRIER |
+| 6 | IDEAL MOSSA | 133 | J. VANMEERBECK |
+| 12 | IDEFIX DHELPA | 133 | M. ABRIVARD |
+| 9 | HORSERIS | 200 | J.F. SENET |
+| 14 | HELALI DE MONTCEAU | 200 | G.A. POU POU |
+| 17 | ISOLEE DU BOUILLON | 200 | M. LEGROS |
+| 4 | ZENATO | 401 | R. BERGH |
 | 11 | ROSSI GARLINE | – | D. THOMAIN |
-| 12 | IDEFIX DHELPA | – | M. ABRIVARD |
-| 13 | ADAMO DIPA | – | E. RAFFIN |
-| 14 | HELALI DE MONTCEAU | – | G.A. POU POU |
-| 15 | IMPERATUR AM | – | G. GELORMINI |
-| 16 | INSTINCTIF | – | B. ROBIN |
-| 17 | ISOLEE DU BOUILLON | – | M. LEGROS |
-| 18 | IN LOVE D'ECAJEUL | – | F. LAGADEUC |
 
 ### 5. PRIX DE TENCE
 
@@ -91,21 +91,21 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | MASTERS DUNDERBEDA | – | R. BERGH |
-| 2 | JOELYNN | – | CH. MARTENS |
+| 13 | FLORIDA BI | 2,1 | E. RAFFIN |
+| 9 | LOUNA DU LOCHEUR | 4,6 | D. BROHIER |
+| 14 | LITTLE STAR FLEURY | 7,7 | M. MOTTIER |
+| 15 | LOUVE DE DAIDOU | 8,7 | A. ABRIVARD |
+| 2 | JOELYNN | 17 | CH. MARTENS |
+| 10 | LOU DU DONJON | 23 | P. BELLOCHE |
+| 4 | FUNNY GIRL | 34 | A. COLLETTE |
+| 8 | LAREDO BAY | 34 | Y. LEBOURGEOIS |
+| 1 | MASTERS DUNDERBEDA | 69 | R. BERGH |
+| 5 | FEDORA KEY COL | 69 | G. PACILEO |
+| 11 | LIBERTINE DJOB | 69 | F. GUERINEAU |
+| 12 | LOUISA D'ATOUT | 69 | M. ABRIVARD |
 | 3 | FOTOFINISH GIOVI | – | F. LAGADEUC |
-| 4 | FUNNY GIRL | – | A. COLLETTE |
-| 5 | FEDORA KEY COL | – | G. PACILEO |
 | 6 | FAHARAJAH ONE | – | G. GELORMINI |
 | 7 | OFFICIAL SOX | – | B. GOOP |
-| 8 | LAREDO BAY | – | Y. LEBOURGEOIS |
-| 9 | LOUNA DU LOCHEUR | – | D. BROHIER |
-| 10 | LOU DU DONJON | – | P. BELLOCHE |
-| 11 | LIBERTINE DJOB | – | F. GUERINEAU |
-| 12 | LOUISA D'ATOUT | – | M. ABRIVARD |
-| 13 | FLORIDA BI | – | E. RAFFIN |
-| 14 | LITTLE STAR FLEURY | – | M. MOTTIER |
-| 15 | LOUVE DE DAIDOU | – | A. ABRIVARD |
 
 ### 6. PRIX YVONNICK BODIN
 
@@ -113,20 +113,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | JEZABELLE BIE | – | J. MAILLARD |
-| 2 | KATCHINA FOR CLARA | – | Mlle M. MENDIBOURE |
-| 3 | JOKER DE FROULAY | – | Mlle E. BOUCLET |
-| 4 | JANE AIMEE | – | P. MAUGENDRE-LE MEUR |
-| 5 | IMPERATOR D'ELA | – | A. LAY POTTIER |
+| 14 | KELLY DE BANVILLE | 2,7 | Mlle E. LACOMBLEZ |
+| 3 | JOKER DE FROULAY | 4,7 | Mlle E. BOUCLET |
+| 9 | JE REVE DU BOIS | 5,7 | L. CHEVROLLIER |
+| 7 | JUPITER DE PLAY | 11 | TH. ROULLIER |
+| 8 | JONGLEUSE DE LUNE | 14 | Mme CL. VERVA |
+| 1 | JEZABELLE BIE | 19 | J. MAILLARD |
+| 4 | JANE AIMEE | 19 | P. MAUGENDRE-LE MEUR |
+| 11 | HEDEN CRUZ | 28 | M. POTIER |
+| 2 | KATCHINA FOR CLARA | 57 | Mlle M. MENDIBOURE |
+| 5 | IMPERATOR D'ELA | 57 | A. LAY POTTIER |
+| 10 | GO OR NOT | 57 | R. VILAULT |
+| 12 | GRANIT MESLOIS | 57 | Mme CH. L. DAVID |
+| 13 | HIDALGO DES NOES | 57 | Mlle L.A. LECOQ |
 | 6 | ILTON ROYAL | – | Mlle A. POULAIN |
-| 7 | JUPITER DE PLAY | – | TH. ROULLIER |
-| 8 | JONGLEUSE DE LUNE | – | Mme CL. VERVA |
-| 9 | JE REVE DU BOIS | – | L. CHEVROLLIER |
-| 10 | GO OR NOT | – | R. VILAULT |
-| 11 | HEDEN CRUZ | – | M. POTIER |
-| 12 | GRANIT MESLOIS | – | Mme CH. L. DAVID |
-| 13 | HIDALGO DES NOES | – | Mlle L.A. LECOQ |
-| 14 | KELLY DE BANVILLE | – | Mlle E. LACOMBLEZ |
 
 ### 7. PRIX DE CHATEAUPONSAC
 
@@ -134,20 +134,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
-| 1 | KISS ME DE MADKER | – | E. RAFFIN |
+| 5 | KAROLENE D'ETANG | 2,7 | D. THOMAIN |
+| 1 | KISS ME DE MADKER | 3 | E. RAFFIN |
+| 6 | KALAMITY DE CHENU | 8,3 | G. GELORMINI |
+| 10 | KATYLAND | 11 | M. ABRIVARD |
+| 3 | KARA DE PIERREPONT | 16 | A. ABRIVARD |
+| 7 | KATE DU RIL | 16 | F. OUVRIE |
+| 12 | KATELINE DE BRY | 16 | M. MOTTIER |
+| 13 | KAMTCHATKA | 33 | F. DESMIGNEUX |
+| 14 | KELOWA STARDUST | 33 | J.F. SENET |
 | 2 | KRONA VIKING | – | D. BROHIER |
-| 3 | KARA DE PIERREPONT | – | A. ABRIVARD |
 | 4 | KELLISIA GIRL | – | P.Y. VERVA |
-| 5 | KAROLENE D'ETANG | – | D. THOMAIN |
-| 6 | KALAMITY DE CHENU | – | G. GELORMINI |
-| 7 | KATE DU RIL | – | F. OUVRIE |
 | 8 | KATINKA COTON | – | P.PH. PLOQUIN |
 | 9 | KELOMA DREAM | – | A. COLLETTE |
-| 10 | KATYLAND | – | M. ABRIVARD |
 | 11 | KOTKITA GIRL | – | A. BOURGOIN-TIMBERT |
-| 12 | KATELINE DE BRY | – | M. MOTTIER |
-| 13 | KAMTCHATKA | – | F. DESMIGNEUX |
-| 14 | KELOWA STARDUST | – | J.F. SENET |
 
 ### 8. PRIX DE BAR-LE-DUC
 
@@ -155,16 +155,16 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 3 | LORD DELO | 1,2 | J.M. BAZIRE |
+| 5 | LAROZE DU GERS | 5,6 | M. ABRIVARD |
+| 10 | IDEAL DU ROCHER | 17 | CL. DUVALDESTIN |
+| 4 | EDIBEAR | 35 | B. GOOP |
+| 2 | LAREDO BOKO | 53 | R. BERGH |
+| 7 | LUCIANO MENUET | 53 | D. LOCQUENEUX |
+| 9 | IBISCUS MAN | 53 | M. MOTTIER |
+| 6 | KELLE BEAUTE | 107 | F. LAGADEUC |
+| 8 | L'ECRIN D'OR | 107 | A. ABRIVARD |
 | 1 | HUMANITY PELLINI | – | E. RAFFIN |
-| 2 | LAREDO BOKO | – | R. BERGH |
-| 3 | LORD DELO | – | J.M. BAZIRE |
-| 4 | EDIBEAR | – | B. GOOP |
-| 5 | LAROZE DU GERS | – | M. ABRIVARD |
-| 6 | KELLE BEAUTE | – | F. LAGADEUC |
-| 7 | LUCIANO MENUET | – | D. LOCQUENEUX |
-| 8 | L'ECRIN D'OR | – | A. ABRIVARD |
-| 9 | IBISCUS MAN | – | M. MOTTIER |
-| 10 | IDEAL DU ROCHER | – | CL. DUVALDESTIN |
 
 ### 9. PRIX DE LA TOURAINE
 
@@ -172,20 +172,20 @@
 
 | n° | cheval | cote | jockey |
 |--:|:--|--:|:--|
+| 7 | MYKONOS | 2,9 | CL. DUVALDESTIN |
+| 16 | PAPILLON BOKO | 3,8 | R. BAKKER |
+| 18 | MOZART SAUTONNE | 4,8 | M. ABRIVARD |
+| 8 | MYAGO CAYENNAIS | 7,7 | N. BAZIRE |
+| 13 | MON PRESTIGE NEMO | 12 | GUILLAUME MARTIN |
+| 10 | MAMBO DRY | 19 | E. RAFFIN |
+| 4 | SECRET VENUS | 38 | CH. SCHWARZ |
+| 9 | MIGHTY DREAM | 38 | E. DE JESUS |
+| 14 | MALABAR MAGO | 38 | F. NIVARD |
 | 2 | GOLD | – | M. MOTTIER |
 | 3 | ORLANDO PALADINO | – | D. THOMAIN |
-| 4 | SECRET VENUS | – | CH. SCHWARZ |
 | 5 | IDLE SEABROOK | – | R. BERGH |
 | 6 | GIFT GIO | – | G. GELORMINI |
-| 7 | MYKONOS | – | CL. DUVALDESTIN |
-| 8 | MYAGO CAYENNAIS | – | N. BAZIRE |
-| 9 | MIGHTY DREAM | – | E. DE JESUS |
-| 10 | MAMBO DRY | – | E. RAFFIN |
 | 11 | GOELICHER ST | – | M. STEFANI |
 | 12 | MISTER SMARTFACE | – | A. KOLGJINI |
-| 13 | MON PRESTIGE NEMO | – | GUILLAUME MARTIN |
-| 14 | MALABAR MAGO | – | F. NIVARD |
 | 15 | MAVERICK | – | B. GOOP |
-| 16 | PAPILLON BOKO | – | R. BAKKER |
 | 17 | MAGELLANO SUN | – | A. COLLETTE |
-| 18 | MOZART SAUTONNE | – | M. ABRIVARD |
