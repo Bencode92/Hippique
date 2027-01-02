@@ -95,24 +95,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 5. PRIX DES FALAISES
 
-*17h57 · plat · 2500 m · 14 partants · cotes à T−25:43*
+*17h57 · plat · 2500 m · 14 partants · cotes à T−21:03*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 1 | SAINT MONCHIK | 5,7 | 5,5 | 6,94 | -17,9 % | A.CRASTUS | 15/112/146/296 |
-| 3 | PACIFIC SKY | 8,1 | 11 | 8,22 | -1,4 % | C.COLLET-VIDAL | 107/146/5/17 |
-| 5 | EXELMANS | 8,5 | 5,2 | 9,45 | -10,1 % | E.CORALLO | 59/7/144/387 |
-| 14 | GOLDEN FRIEND | 8,7 | 10 | 10,59 | -17,8 % | E.HARDOUIN | 30/17/39/32 |
-| 8 | BABOSHKA | 9,5 | 8,2 | 11,23 | -15,4 % | D.PROVOST | 33/152/3219/2221 |
-| 11 | ARKENSTONE | 10 | 7,7 | 10,93 | -8,5 % | A.MOLINS | 28/67/37/1318 |
-| 6 | IAKOVOS | 13 | 12 | 18,21 | -28,6 % | J.GUILLOCHON | 61/42/57/111 |
-| 7 | BOURBON MOON | 15 | 18 | 21,56 | -30,4 % | S.PASQUIER | 20/24/177/119 |
-| 9 | SORELINO | 15 | 36 | 18,36 | -18,3 % | L.PLOMMEE | 36/77/1/1384 |
-| 10 | EX ANIMO | 16 | 21 | 19,80 | -19,2 % | T.BACHELOT | 16/59/3542/2470 |
-| 12 | NELSONN | 20 | 25 | 25,65 | -22,0 % | F.VERON | 25/76/204/2484 |
-| 4 | NOVA MOON | 22 | 21 | 29,96 | -26,6 % | I.MENDIZABAL | 31/204/1709/564 |
-| 2 | NAGIKHTAAL | 37 | 56 | 55,45 | -33,3 % | H.LEBOUC | 22/212/901/1386 |
-| 13 | GREY WOLF | 68 | 70 | 99,78 | -31,8 % | H.BOUTIN | 17/186/515/154 |
+| 1 | SAINT MONCHIK | 5,5 | 5,5 | 6,69 | -17,8 % | A.CRASTUS | 15/112/146/296 |
+| 3 | PACIFIC SKY | 8,6 | 11 | 8,83 | -2,6 % | C.COLLET-VIDAL | 107/146/5/17 |
+| 5 | EXELMANS | 8,8 | 5,2 | 9,87 | -10,9 % | E.CORALLO | 59/7/144/387 |
+| 14 | GOLDEN FRIEND | 8,8 | 10 | 10,77 | -18,3 % | E.HARDOUIN | 30/17/39/32 |
+| 8 | BABOSHKA | 9,8 | 8,2 | 11,69 | -16,2 % | D.PROVOST | 33/152/3219/2221 |
+| 11 | ARKENSTONE | 10 | 7,7 | 10,97 | -8,8 % | A.MOLINS | 28/67/37/1318 |
+| 7 | BOURBON MOON | 13 | 18 | 18,27 | -28,9 % | S.PASQUIER | 20/24/177/119 |
+| 6 | IAKOVOS | 14 | 12 | 19,94 | -29,8 % | J.GUILLOCHON | 61/42/57/111 |
+| 9 | SORELINO | 15 | 36 | 18,43 | -18,6 % | L.PLOMMEE | 36/77/1/1384 |
+| 10 | EX ANIMO | 15 | 21 | 18,43 | -18,6 % | T.BACHELOT | 16/59/3542/2470 |
+| 12 | NELSONN | 18 | 25 | 22,78 | -21,0 % | F.VERON | 25/76/204/2484 |
+| 4 | NOVA MOON | 24 | 21 | 33,22 | -27,8 % | I.MENDIZABAL | 31/204/1709/564 |
+| 2 | NAGIKHTAAL | 34 | 56 | 50,62 | -32,8 % | H.LEBOUC | 22/212/901/1386 |
+| 13 | GREY WOLF | 70 | 70 | 103,18 | -32,2 % | H.BOUTIN | 17/186/515/154 |
 
 ### 6. PRIX DE HIEVILLE
 
