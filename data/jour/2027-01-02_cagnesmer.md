@@ -126,16 +126,16 @@
 
 ### 7. PRIX DES ALBIZIAS
 
-*16h30 · attelé · 2925 m · 9 partants · cotes à T−12:04*
+*16h30 · attelé · 2925 m · 9 partants · cotes à T−8:03*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 2 | NAHINA DE LA COUR | 4,3 | 4,7 | R. BOUVIER |
-| 10 | NOTRE DAME D'ELCE | 5,5 | 4,9 | LEO ABRIVARD |
-| 9 | NOBLESSE PERRIERE | 5,8 | 4,2 | P. BUHIGNE |
-| 5 | NEED TO ENJOY | 7 | 10 | J. GUELPA |
-| 8 | NEW ACE GIRL | 7,2 | 11 | D. BEKAERT |
-| 4 | NIKITA CAP'S | 11 | 13 | N. PACHA |
-| 7 | NOUMEA DE NIMES | 12 | 8,7 | N. JULIEN |
-| 6 | NAYA LORRAINE | 14 | 15 | J.CH. SOREL |
-| 1 | NAGELE DE L'ETOILE | 27 | 19 | TH. GOUT |
+| 10 | NOTRE DAME D'ELCE | 2,9 | 4,9 | LEO ABRIVARD |
+| 2 | NAHINA DE LA COUR | 3,4 | 4,7 | R. BOUVIER |
+| 9 | NOBLESSE PERRIERE | 8 | 4,2 | P. BUHIGNE |
+| 5 | NEED TO ENJOY | 10 | 10 | J. GUELPA |
+| 8 | NEW ACE GIRL | 11 | 11 | D. BEKAERT |
+| 6 | NAYA LORRAINE | 15 | 15 | J.CH. SOREL |
+| 7 | NOUMEA DE NIMES | 15 | 8,7 | N. JULIEN |
+| 4 | NIKITA CAP'S | 20 | 13 | N. PACHA |
+| 1 | NAGELE DE L'ETOILE | 43 | 19 | TH. GOUT |
