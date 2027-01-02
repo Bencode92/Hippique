@@ -4,80 +4,80 @@
   "reunion": 4,
   "heure_depart": 1798915020000,
   "distance": 1900,
-  "scraped_at": "2027-01-02T19:28:30.152793+01:00",
-  "minutes_avant_depart": 8,
+  "scraped_at": "2027-01-02T19:31:09.624565+01:00",
+  "minutes_avant_depart": 6,
   "participants": [
     {
       "numPmu": 1,
       "nom": "DAME PHEDRE",
-      "cote_live": 5.7,
+      "cote_live": 4.6,
       "cote_reference": 6.2,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798914505000
+      "favoris": true,
+      "timestamp_cote": 1798914649000
     },
     {
       "numPmu": 2,
       "nom": "GRANDE LUCKY",
-      "cote_live": 9.0,
+      "cote_live": 9.9,
       "cote_reference": 7.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914505000
+      "timestamp_cote": 1798914649000
     },
     {
       "numPmu": 3,
       "nom": "NAVAJOE",
-      "cote_live": 16.0,
+      "cote_live": 17.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914505000
+      "timestamp_cote": 1798914649000
     },
     {
       "numPmu": 5,
       "nom": "BLACK ECHO TAKE",
-      "cote_live": 21.0,
+      "cote_live": 24.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914505000
+      "timestamp_cote": 1798914649000
     },
     {
       "numPmu": 6,
       "nom": "JISIR",
-      "cote_live": 4.5,
+      "cote_live": 4.9,
       "cote_reference": 3.7,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1798914505000
+      "favoris": false,
+      "timestamp_cote": 1798914649000
     },
     {
       "numPmu": 7,
       "nom": "SOL INDIGES",
-      "cote_live": 8.8,
+      "cote_live": 9.2,
       "cote_reference": 6.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914505000
+      "timestamp_cote": 1798914649000
     },
     {
       "numPmu": 8,
       "nom": "COME MAI",
-      "cote_live": 5.1,
+      "cote_live": 5.5,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914505000
+      "timestamp_cote": 1798914649000
     },
     {
       "numPmu": 9,
       "nom": "SAINT JIMMY",
-      "cote_live": 17.0,
+      "cote_live": 16.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914505000
+      "timestamp_cote": 1798914649000
     },
     {
       "numPmu": 10,
@@ -86,7 +86,7 @@
       "cote_reference": 14.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914505000
+      "timestamp_cote": 1798914649000
     },
     {
       "numPmu": 11,
@@ -95,25 +95,25 @@
       "cote_reference": 25.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914505000
+      "timestamp_cote": 1798914649000
     },
     {
       "numPmu": 12,
       "nom": "NINAO",
-      "cote_live": 64.0,
+      "cote_live": 53.0,
       "cote_reference": 62.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914505000
+      "timestamp_cote": 1798914649000
     },
     {
       "numPmu": 13,
       "nom": "BLUE STAR",
-      "cote_live": 59.0,
+      "cote_live": 64.0,
       "cote_reference": 81.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798914505000
+      "timestamp_cote": 1798914649000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -224,6 +224,24 @@
         "11": 18.0,
         "12": 64.0,
         "13": 59.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T19:31:09.624565+01:00",
+      "minutes_avant_depart": 5.843195233333334,
+      "cotes": {
+        "1": 4.6,
+        "2": 9.9,
+        "3": 17.0,
+        "5": 24.0,
+        "6": 4.9,
+        "7": 9.2,
+        "8": 5.5,
+        "9": 16.0,
+        "10": 13.0,
+        "11": 18.0,
+        "12": 53.0,
+        "13": 64.0
       }
     }
   ]
