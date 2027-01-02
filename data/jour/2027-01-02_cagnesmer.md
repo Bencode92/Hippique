@@ -49,23 +49,23 @@
 
 ### 3. PRIX RAUBA CAPEU
 
-*14h30 · attelé · 2150 m · 13 partants · cotes à T−21:35*
+*14h30 · attelé · 2150 m · 13 partants · cotes à T−16:55*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 11 | MYSTIC QUICK | 2,1 | 5,2 | R. DERIEUX |
-| 7 | MAGIC SYSTEM | 3,9 | 5,2 | TH. BRIAND |
-| 2 | MAHATMA | 10 | 10 | N. ENSCH |
-| 6 | MISTRAL D'URZY | 13 | 3,5 | D. BEKAERT |
-| 5 | MORDICUS | 22 | – | MARTIN CORMY |
-| 9 | MISSISSIPI EMGE | 29 | 10 | J.CH. SOREL |
-| 8 | MISTER DE L'ETOILE | 30 | 10 | R. BOUVIER |
+| 11 | MYSTIC QUICK | 2,3 | 5,2 | R. DERIEUX |
+| 7 | MAGIC SYSTEM | 5,1 | 5,2 | TH. BRIAND |
+| 2 | MAHATMA | 7,3 | 10 | N. ENSCH |
+| 6 | MISTRAL D'URZY | 8,9 | 3,5 | D. BEKAERT |
+| 9 | MISSISSIPI EMGE | 19 | 10 | J.CH. SOREL |
+| 5 | MORDICUS | 25 | – | MARTIN CORMY |
+| 12 | MORIARTY | 29 | – | M. CINIER |
 | 4 | MYSTERE DU LEARD | 33 | – | N. PACHA |
-| 10 | MYSTERE DU GERS | 33 | – | M. BARRE |
-| 12 | MORIARTY | 33 | – | M. CINIER |
+| 8 | MISTER DE L'ETOILE | 34 | 10 | R. BOUVIER |
 | 13 | MANECH HIGHLAND | 38 | 10 | S. CINGLAND |
-| 1 | MOT DOUX | 50 | 10 | S. STEFANO |
-| 3 | MEADOWLANDS | 80 | – | D. CINIER |
+| 10 | MYSTERE DU GERS | 39 | – | M. BARRE |
+| 1 | MOT DOUX | 48 | 10 | S. STEFANO |
+| 3 | MEADOWLANDS | 79 | – | D. CINIER |
 
 ### 4. PRIX JASMIN DE FLORE
 
