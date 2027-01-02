@@ -4,71 +4,71 @@
   "reunion": 4,
   "heure_depart": 1798902720000,
   "distance": 2500,
-  "scraped_at": "2027-01-02T16:09:57.039546+01:00",
-  "minutes_avant_depart": 2,
+  "scraped_at": "2027-01-02T16:12:36.430052+01:00",
+  "minutes_avant_depart": -1,
   "participants": [
     {
       "numPmu": 1,
       "nom": "ZARTOP",
-      "cote_live": 6.4,
+      "cote_live": 6.6,
       "cote_reference": 7.2,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798902596000
+      "timestamp_cote": 1798902756000
     },
     {
       "numPmu": 2,
       "nom": "CALLA FONDA",
-      "cote_live": 7.3,
+      "cote_live": 8.2,
       "cote_reference": 5.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902596000
+      "timestamp_cote": 1798902756000
     },
     {
       "numPmu": 4,
       "nom": "LE GARDOLOT",
-      "cote_live": 6.8,
+      "cote_live": 6.6,
       "cote_reference": 7.4,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798902596000
+      "favoris": true,
+      "timestamp_cote": 1798902756000
     },
     {
       "numPmu": 5,
       "nom": "MISS BRESIL DELF",
-      "cote_live": 41.0,
+      "cote_live": 33.0,
       "cote_reference": 23.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902596000
+      "timestamp_cote": 1798902756000
     },
     {
       "numPmu": 6,
       "nom": "SALMA",
-      "cote_live": 17.0,
+      "cote_live": 21.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902596000
+      "timestamp_cote": 1798902756000
     },
     {
       "numPmu": 7,
       "nom": "MAHJOUBA",
-      "cote_live": 15.0,
+      "cote_live": 13.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902596000
+      "timestamp_cote": 1798902756000
     },
     {
       "numPmu": 8,
       "nom": "CREEKATTEMPS",
-      "cote_live": 14.0,
+      "cote_live": 12.0,
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902596000
+      "timestamp_cote": 1798902756000
     },
     {
       "numPmu": 9,
@@ -77,16 +77,16 @@
       "cote_reference": 24.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902596000
+      "timestamp_cote": 1798902756000
     },
     {
       "numPmu": 10,
       "nom": "ALYAQUT",
-      "cote_live": 48.0,
+      "cote_live": 51.0,
       "cote_reference": 39.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902596000
+      "timestamp_cote": 1798902756000
     },
     {
       "numPmu": 11,
@@ -95,43 +95,43 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902596000
+      "timestamp_cote": 1798902756000
     },
     {
       "numPmu": 12,
       "nom": "ZAMASIYA",
-      "cote_live": 26.0,
+      "cote_live": 30.0,
       "cote_reference": 59.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902596000
+      "timestamp_cote": 1798902756000
     },
     {
       "numPmu": 13,
       "nom": "BORN TO WIN",
-      "cote_live": 7.9,
+      "cote_live": 7.8,
       "cote_reference": 8.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902596000
+      "timestamp_cote": 1798902756000
     },
     {
       "numPmu": 15,
       "nom": "VESINABA",
-      "cote_live": 8.0,
+      "cote_live": 7.1,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902596000
+      "timestamp_cote": 1798902756000
     },
     {
       "numPmu": 16,
       "nom": "MONSIEUR GEORGE",
-      "cote_live": 16.0,
+      "cote_live": 19.0,
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902596000
+      "timestamp_cote": 1798902756000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -294,6 +294,86 @@
         "13": 7.9,
         "15": 8.0,
         "16": 16.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T16:10:36.578677+01:00",
+      "minutes_avant_depart": 1.3970008500000002,
+      "cotes": {
+        "1": 6.7,
+        "2": 7.4,
+        "4": 6.7,
+        "5": 36.0,
+        "6": 17.0,
+        "7": 14.0,
+        "8": 14.0,
+        "9": 24.0,
+        "10": 43.0,
+        "11": 14.0,
+        "12": 26.0,
+        "13": 8.0,
+        "15": 7.8,
+        "16": 16.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T16:11:16.377430+01:00",
+      "minutes_avant_depart": 0.7303324333333333,
+      "cotes": {
+        "1": 6.9,
+        "2": 7.7,
+        "4": 6.5,
+        "5": 30.0,
+        "6": 18.0,
+        "7": 14.0,
+        "8": 15.0,
+        "9": 25.0,
+        "10": 44.0,
+        "11": 14.0,
+        "12": 26.0,
+        "13": 7.9,
+        "15": 7.4,
+        "16": 17.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T16:11:56.542426+01:00",
+      "minutes_avant_depart": 0.06366308333333333,
+      "cotes": {
+        "1": 6.9,
+        "2": 8.1,
+        "4": 6.8,
+        "5": 31.0,
+        "6": 19.0,
+        "7": 13.0,
+        "8": 14.0,
+        "9": 24.0,
+        "10": 47.0,
+        "11": 13.0,
+        "12": 27.0,
+        "13": 7.7,
+        "15": 6.9,
+        "16": 18.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T16:12:36.430052+01:00",
+      "minutes_avant_depart": -0.6030046666666667,
+      "cotes": {
+        "1": 6.6,
+        "2": 8.2,
+        "4": 6.6,
+        "5": 33.0,
+        "6": 21.0,
+        "7": 13.0,
+        "8": 12.0,
+        "9": 26.0,
+        "10": 51.0,
+        "11": 13.0,
+        "12": 30.0,
+        "13": 7.8,
+        "15": 7.1,
+        "16": 19.0
       }
     }
   ]
