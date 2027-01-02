@@ -1,6 +1,6 @@
 # CAGNES/MER — 02/01/2027
 
-7 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+7 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -106,36 +106,36 @@
 
 ### 6. PRIX DE ILONSE
 
-*16h02 · attelé · 2150 m · 13 partants · cotes de l'extraction*
+*16h02 · attelé · 2150 m · 13 partants · cotes à T−0:04*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 7 | MEFIANCE DU NOYER | 3 | TH. BRIAND |
-| 6 | MIRETTE | 3,2 | PIERRICK LE MOEL |
-| 1 | MASSILIA ENJOY | 9,2 | J. GUELPA |
-| 8 | MAGALI DU CHERISAY | 13 | F. TUGEND |
-| 14 | MAGUY DE GOUYE | 15 | D. DESBORDES |
-| 2 | MA BELLE AVENTURE | 16 | N. PACHA |
-| 5 | MANOU DU CHIFFRES | 19 | M. BROUWER |
-| 4 | MONEYPENNY PAN | 25 | B. GOETZ |
-| 3 | MA BICHETTE | 29 | Y.A. BRIAND |
-| 12 | MAYENNE DU BOCAGE | 39 | J. UROZ |
-| 10 | MESSINE JIHAIME | 55 | MARTIN CORMY |
-| 9 | MAFRA JELOCA | 67 | NICOLAS GERMAIN LEFEVRE |
-| 13 | MOONLIGHT LADY | 130 | S. STEFANO |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 7 | MEFIANCE DU NOYER | 2,6 | 3 | TH. BRIAND |
+| 6 | MIRETTE | 4,9 | 3,2 | PIERRICK LE MOEL |
+| 8 | MAGALI DU CHERISAY | 9,2 | 13 | F. TUGEND |
+| 1 | MASSILIA ENJOY | 10 | 9,2 | J. GUELPA |
+| 5 | MANOU DU CHIFFRES | 10 | 19 | M. BROUWER |
+| 14 | MAGUY DE GOUYE | 10 | 15 | D. DESBORDES |
+| 2 | MA BELLE AVENTURE | 16 | 16 | N. PACHA |
+| 4 | MONEYPENNY PAN | 29 | 25 | B. GOETZ |
+| 3 | MA BICHETTE | 39 | 29 | Y.A. BRIAND |
+| 12 | MAYENNE DU BOCAGE | 68 | 39 | J. UROZ |
+| 10 | MESSINE JIHAIME | 69 | 55 | MARTIN CORMY |
+| 9 | MAFRA JELOCA | 101 | 67 | NICOLAS GERMAIN LEFEVRE |
+| 13 | MOONLIGHT LADY | 173 | 130 | S. STEFANO |
 
 ### 7. PRIX DES ALBIZIAS
 
-*16h30 · attelé · 2925 m · 9 partants · cotes de l'extraction*
+*16h30 · attelé · 2925 m · 9 partants · cotes à T−29:23*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 9 | NOBLESSE PERRIERE | 4,2 | P. BUHIGNE |
-| 2 | NAHINA DE LA COUR | 4,7 | R. BOUVIER |
-| 10 | NOTRE DAME D'ELCE | 4,9 | LEO ABRIVARD |
-| 7 | NOUMEA DE NIMES | 8,7 | N. JULIEN |
-| 5 | NEED TO ENJOY | 10 | J. GUELPA |
-| 8 | NEW ACE GIRL | 11 | D. BEKAERT |
-| 4 | NIKITA CAP'S | 13 | N. PACHA |
-| 6 | NAYA LORRAINE | 15 | J.CH. SOREL |
-| 1 | NAGELE DE L'ETOILE | 19 | TH. GOUT |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 9 | NOBLESSE PERRIERE | 4,7 | 4,2 | P. BUHIGNE |
+| 10 | NOTRE DAME D'ELCE | 4,9 | 4,9 | LEO ABRIVARD |
+| 2 | NAHINA DE LA COUR | 5,4 | 4,7 | R. BOUVIER |
+| 7 | NOUMEA DE NIMES | 8,5 | 8,7 | N. JULIEN |
+| 5 | NEED TO ENJOY | 10 | 10 | J. GUELPA |
+| 8 | NEW ACE GIRL | 10 | 11 | D. BEKAERT |
+| 4 | NIKITA CAP'S | 11 | 13 | N. PACHA |
+| 6 | NAYA LORRAINE | 11 | 15 | J.CH. SOREL |
+| 1 | NAGELE DE L'ETOILE | 19 | 19 | TH. GOUT |

@@ -1,6 +1,6 @@
 # DEAUVILLE — 02/01/2027
 
-8 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+8 courses. 1 a un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -32,24 +32,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 2. PRIX DE LA VEULES
 
-*16h12 · plat · 2500 m · 14 partants · cotes de l'extraction*
+*16h12 · plat · 2500 m · 14 partants · cotes à T−12:03*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 13 | BORN TO WIN | 5,5 | 5,90 | -6,7 % | H.LEBOUC | 22/413/77/1163 |
-| 1 | ZARTOP | 6,6 | 6,89 | -4,2 % | L.BOISSEAU | 37/81/74/434 |
-| 2 | CALLA FONDA | 7,3 | 7,73 | -5,5 % | H.BOUTIN | 17/126/14/965 |
-| 4 | LE GARDOLOT | 8 | 9,72 | -17,7 % | A.MOLINS | 28/544/1247/1907 |
-| 15 | VESINABA | 10 | 12,63 | -20,9 % | T.BACHELOT | 16/129/384/376 |
-| 11 | AFTERGLOW | 12 | 14,32 | -16,2 % | H.JOURNIAC 4e | 41/77/177/843 |
-| 7 | MAHJOUBA | 13 | 12,64 | **+2,8 %** | E.CORALLO | 59/100/421/303 |
-| 8 | CREEKATTEMPS | 14 | 14,38 | -2,7 % | C.GROSBOIS | 26/217/703/1357 |
-| 16 | MONSIEUR GEORGE | 16 | 20,04 | -20,2 % | D.PROVOST | 33/170/2585/3853 |
-| 6 | SALMA | 19 | 25,18 | -24,6 % | E.HARDOUIN | 30/86/488/2692 |
-| 5 | MISS BRESIL DELF | 24 | 32,96 | -27,2 % | J.CLAUDIC | 40/170/2163/393 |
-| 9 | ZILCOVER | 27 | 40,21 | -32,9 % | H.TABET | 201/452/–/1293 |
-| 10 | ALYAQUT | 46 | 63,52 | -27,6 % | A.CRASTUS | 15/100/2212/1030 |
-| 12 | ZAMASIYA | 59 | 75,57 | -21,9 % | M.MARQUETTE | 51/197/1662/1019 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 2 | CALLA FONDA | 5,1 | 7,3 | 5,52 | -7,7 % | H.BOUTIN | 17/126/14/965 |
+| 13 | BORN TO WIN | 6,2 | 5,5 | 6,31 | -1,8 % | H.LEBOUC | 22/413/77/1163 |
+| 1 | ZARTOP | 6,9 | 6,6 | 7,26 | -4,9 % | L.BOISSEAU | 37/81/74/434 |
+| 4 | LE GARDOLOT | 8,4 | 8 | 10,31 | -18,5 % | A.MOLINS | 28/544/1247/1907 |
+| 11 | AFTERGLOW | 11 | 12 | 12,95 | -15,1 % | H.JOURNIAC 4e | 41/77/177/843 |
+| 15 | VESINABA | 11 | 10 | 14,16 | -22,3 % | T.BACHELOT | 16/129/384/376 |
+| 7 | MAHJOUBA | 15 | 13 | 16,32 | -8,1 % | E.CORALLO | 59/100/421/303 |
+| 8 | CREEKATTEMPS | 15 | 14 | 15,60 | -3,8 % | C.GROSBOIS | 26/217/703/1357 |
+| 6 | SALMA | 16 | 19 | 18,87 | -15,2 % | E.HARDOUIN | 30/86/488/2692 |
+| 16 | MONSIEUR GEORGE | 18 | 16 | 23,02 | -21,8 % | D.PROVOST | 33/170/2585/3853 |
+| 5 | MISS BRESIL DELF | 27 | 24 | 37,76 | -28,5 % | J.CLAUDIC | 40/170/2163/393 |
+| 9 | ZILCOVER | 30 | 27 | 45,38 | -33,9 % | H.TABET | 201/452/–/1293 |
+| 10 | ALYAQUT | 46 | 46 | 63,60 | -27,7 % | A.CRASTUS | 15/100/2212/1030 |
+| 12 | ZAMASIYA | 70 | 59 | 90,67 | -22,8 % | M.MARQUETTE | 51/197/1662/1019 |
 
 ### 3. PRIX DES AIGUILLES
 

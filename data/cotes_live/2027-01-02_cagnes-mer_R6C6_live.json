@@ -1,0 +1,207 @@
+{
+  "course": "PRIX DE ILONSE",
+  "numero": 6,
+  "reunion": 6,
+  "heure_depart": 1798902120000,
+  "distance": 2150,
+  "scraped_at": "2027-01-02T16:01:56.378248+01:00",
+  "minutes_avant_depart": 0,
+  "participants": [
+    {
+      "numPmu": 1,
+      "nom": "MASSILIA ENJOY",
+      "cote_live": 10.0,
+      "cote_reference": 6.8,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798902104000
+    },
+    {
+      "numPmu": 2,
+      "nom": "MA BELLE AVENTURE",
+      "cote_live": 16.0,
+      "cote_reference": 14.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798902104000
+    },
+    {
+      "numPmu": 3,
+      "nom": "MA BICHETTE",
+      "cote_live": 39.0,
+      "cote_reference": 11.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798902104000
+    },
+    {
+      "numPmu": 4,
+      "nom": "MONEYPENNY PAN",
+      "cote_live": 29.0,
+      "cote_reference": 18.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798902104000
+    },
+    {
+      "numPmu": 5,
+      "nom": "MANOU DU CHIFFRES",
+      "cote_live": 10.0,
+      "cote_reference": 6.9,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798902104000
+    },
+    {
+      "numPmu": 6,
+      "nom": "MIRETTE",
+      "cote_live": 4.9,
+      "cote_reference": 6.8,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798902104000
+    },
+    {
+      "numPmu": 7,
+      "nom": "MEFIANCE DU NOYER",
+      "cote_live": 2.6,
+      "cote_reference": 7.0,
+      "tendance": "",
+      "favoris": true,
+      "timestamp_cote": 1798902104000
+    },
+    {
+      "numPmu": 8,
+      "nom": "MAGALI DU CHERISAY",
+      "cote_live": 9.2,
+      "cote_reference": 15.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798902104000
+    },
+    {
+      "numPmu": 9,
+      "nom": "MAFRA JELOCA",
+      "cote_live": 101.0,
+      "cote_reference": 37.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798902104000
+    },
+    {
+      "numPmu": 10,
+      "nom": "MESSINE JIHAIME",
+      "cote_live": 69.0,
+      "cote_reference": 33.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798902104000
+    },
+    {
+      "numPmu": 12,
+      "nom": "MAYENNE DU BOCAGE",
+      "cote_live": 68.0,
+      "cote_reference": 10.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798902104000
+    },
+    {
+      "numPmu": 13,
+      "nom": "MOONLIGHT LADY",
+      "cote_live": 173.0,
+      "cote_reference": 83.0,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798902104000
+    },
+    {
+      "numPmu": 14,
+      "nom": "MAGUY DE GOUYE",
+      "cote_live": 10.0,
+      "cote_reference": 8.6,
+      "tendance": "",
+      "favoris": false,
+      "timestamp_cote": 1798902104000
+    }
+  ],
+  "hippodrome": "CAGNES/MER",
+  "releves": [
+    {
+      "scraped_at": "2027-01-02T15:59:57.386451+01:00",
+      "minutes_avant_depart": 2.0532467,
+      "cotes": {
+        "1": 11.0,
+        "2": 14.0,
+        "3": 29.0,
+        "4": 28.0,
+        "5": 11.0,
+        "6": 3.7,
+        "7": 2.8,
+        "8": 11.0,
+        "9": 85.0,
+        "10": 58.0,
+        "12": 45.0,
+        "13": 159.0,
+        "14": 16.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T16:00:36.352945+01:00",
+      "minutes_avant_depart": 1.3970300166666665,
+      "cotes": {
+        "1": 12.0,
+        "2": 16.0,
+        "3": 30.0,
+        "4": 31.0,
+        "5": 12.0,
+        "6": 4.3,
+        "7": 2.3,
+        "8": 12.0,
+        "9": 90.0,
+        "10": 67.0,
+        "12": 50.0,
+        "13": 184.0,
+        "14": 19.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T16:01:16.484865+01:00",
+      "minutes_avant_depart": 0.7303613999999999,
+      "cotes": {
+        "1": 13.0,
+        "2": 18.0,
+        "3": 40.0,
+        "4": 35.0,
+        "5": 10.0,
+        "6": 4.8,
+        "7": 2.5,
+        "8": 9.5,
+        "9": 119.0,
+        "10": 65.0,
+        "12": 63.0,
+        "13": 215.0,
+        "14": 9.3
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T16:01:56.378248+01:00",
+      "minutes_avant_depart": 0.06369278333333334,
+      "cotes": {
+        "1": 10.0,
+        "2": 16.0,
+        "3": 39.0,
+        "4": 29.0,
+        "5": 10.0,
+        "6": 4.9,
+        "7": 2.6,
+        "8": 9.2,
+        "9": 101.0,
+        "10": 69.0,
+        "12": 68.0,
+        "13": 173.0,
+        "14": 10.0
+      }
+    }
+  ]
+}
