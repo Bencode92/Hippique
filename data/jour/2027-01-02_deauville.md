@@ -153,19 +153,19 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 8. PRIX DE BERVILLE
 
-*19h37 · plat · 1900 m · 12 partants · cotes à T−21:50*
+*19h37 · plat · 1900 m · 12 partants · cotes à T−17:10*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 6 | JISIR | 3,8 | 9,1 | 3,76 | **+1,1 %** | A.BARON | 38/28/3816/505 |
-| 1 | DAME PHEDRE | 6 | 5,1 | 6,73 | -10,9 % | T.BACHELOT | 16/17/44/48 |
-| 7 | SOL INDIGES | 7,3 | 8,5 | 8,28 | -11,8 % | E.HARDOUIN | 30/86/86/42 |
-| 2 | GRANDE LUCKY | 7,9 | 6,7 | 8,86 | -10,8 % | H.JOURNIAC | 41/47/265/432 |
-| 8 | COME MAI | 8,7 | 3,9 | 10,35 | -15,9 % | H.LEBOUC | 22/28/4137/5275 |
+| 6 | JISIR | 3,8 | 9,1 | 3,76 | **+1,0 %** | A.BARON | 38/28/3816/505 |
+| 1 | DAME PHEDRE | 6,2 | 5,1 | 6,99 | -11,3 % | T.BACHELOT | 16/17/44/48 |
+| 7 | SOL INDIGES | 7,3 | 8,5 | 8,28 | -11,9 % | E.HARDOUIN | 30/86/86/42 |
+| 2 | GRANDE LUCKY | 7,9 | 6,7 | 8,86 | -10,9 % | H.JOURNIAC | 41/47/265/432 |
+| 8 | COME MAI | 8,7 | 3,9 | 10,35 | -16,0 % | H.LEBOUC | 22/28/4137/5275 |
 | 3 | NAVAJOE | 12 | 37 | 12,65 | -5,1 % | A.CRASTUS | 15/96/28/2451 |
-| 10 | DICANTO | 15 | 12 | 20,11 | -25,4 % | D.SANTIAGO | 19/86/545/42 |
-| 5 | BLACK ECHO TAKE | 19 | 17 | 25,86 | -26,5 % | L.BOISSEAU | 37/755/2927/2989 |
-| 9 | SAINT JIMMY | 19 | 22 | 24,69 | -23,0 % | A.DUQUESNOY | 122/206/1159/1063 |
-| 11 | ULTIMO MINUTO | 23 | 48 | 29,41 | -21,8 % | H.BOUTIN | 17/186/34/154 |
-| 12 | NINAO | 46 | 26 | 72,04 | -36,2 % | D.PROVOST | 33/152/1990/2194 |
-| 13 | BLUE STAR | 52 | 24 | 76,54 | -32,1 % | X.BERGERON | 71/805/2779/4945 |
+| 10 | DICANTO | 14 | 12 | 18,55 | -24,5 % | D.SANTIAGO | 19/86/545/42 |
+| 9 | SAINT JIMMY | 18 | 22 | 23,20 | -22,4 % | A.DUQUESNOY | 122/206/1159/1063 |
+| 5 | BLACK ECHO TAKE | 20 | 17 | 27,45 | -27,1 % | L.BOISSEAU | 37/755/2927/2989 |
+| 11 | ULTIMO MINUTO | 22 | 48 | 27,96 | -21,3 % | H.BOUTIN | 17/186/34/154 |
+| 12 | NINAO | 48 | 26 | 75,50 | -36,4 % | D.PROVOST | 33/152/1990/2194 |
+| 13 | BLUE STAR | 53 | 24 | 78,16 | -32,2 % | X.BERGERON | 71/805/2779/4945 |
