@@ -126,16 +126,16 @@
 
 ### 7. PRIX DES ALBIZIAS
 
-*16h30 · attelé · 2925 m · 9 partants · cotes à T−29:23*
+*16h30 · attelé · 2925 m · 9 partants · cotes à T−25:23*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 9 | NOBLESSE PERRIERE | 4,7 | 4,2 | P. BUHIGNE |
+| 2 | NAHINA DE LA COUR | 4,4 | 4,7 | R. BOUVIER |
 | 10 | NOTRE DAME D'ELCE | 4,9 | 4,9 | LEO ABRIVARD |
-| 2 | NAHINA DE LA COUR | 5,4 | 4,7 | R. BOUVIER |
-| 7 | NOUMEA DE NIMES | 8,5 | 8,7 | N. JULIEN |
+| 9 | NOBLESSE PERRIERE | 5 | 4,2 | P. BUHIGNE |
+| 7 | NOUMEA DE NIMES | 9,2 | 8,7 | N. JULIEN |
 | 5 | NEED TO ENJOY | 10 | 10 | J. GUELPA |
-| 8 | NEW ACE GIRL | 10 | 11 | D. BEKAERT |
-| 4 | NIKITA CAP'S | 11 | 13 | N. PACHA |
 | 6 | NAYA LORRAINE | 11 | 15 | J.CH. SOREL |
-| 1 | NAGELE DE L'ETOILE | 19 | 19 | TH. GOUT |
+| 8 | NEW ACE GIRL | 11 | 11 | D. BEKAERT |
+| 4 | NIKITA CAP'S | 12 | 13 | N. PACHA |
+| 1 | NAGELE DE L'ETOILE | 20 | 19 | TH. GOUT |

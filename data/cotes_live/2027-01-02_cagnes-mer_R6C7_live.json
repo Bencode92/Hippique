@@ -4,35 +4,35 @@
   "reunion": 6,
   "heure_depart": 1798903800000,
   "distance": 2925,
-  "scraped_at": "2027-01-02T16:00:36.520497+01:00",
-  "minutes_avant_depart": 29,
+  "scraped_at": "2027-01-02T16:04:36.890631+01:00",
+  "minutes_avant_depart": 25,
   "participants": [
     {
       "numPmu": 1,
       "nom": "NAGELE DE L'ETOILE",
-      "cote_live": 19.0,
+      "cote_live": 20.0,
       "cote_reference": 18.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902024000
+      "timestamp_cote": 1798902266000
     },
     {
       "numPmu": 2,
       "nom": "NAHINA DE LA COUR",
-      "cote_live": 5.4,
+      "cote_live": 4.4,
       "cote_reference": 5.4,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798902024000
+      "favoris": true,
+      "timestamp_cote": 1798902266000
     },
     {
       "numPmu": 4,
       "nom": "NIKITA CAP'S",
-      "cote_live": 11.0,
+      "cote_live": 12.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902024000
+      "timestamp_cote": 1798902266000
     },
     {
       "numPmu": 5,
@@ -41,7 +41,7 @@
       "cote_reference": 10.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902024000
+      "timestamp_cote": 1798902266000
     },
     {
       "numPmu": 6,
@@ -50,34 +50,34 @@
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902024000
+      "timestamp_cote": 1798902266000
     },
     {
       "numPmu": 7,
       "nom": "NOUMEA DE NIMES",
-      "cote_live": 8.5,
+      "cote_live": 9.2,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902024000
+      "timestamp_cote": 1798902266000
     },
     {
       "numPmu": 8,
       "nom": "NEW ACE GIRL",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902024000
+      "timestamp_cote": 1798902266000
     },
     {
       "numPmu": 9,
       "nom": "NOBLESSE PERRIERE",
-      "cote_live": 4.7,
+      "cote_live": 5.0,
       "cote_reference": 4.6,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1798902024000
+      "favoris": false,
+      "timestamp_cote": 1798902266000
     },
     {
       "numPmu": 10,
@@ -86,7 +86,7 @@
       "cote_reference": 4.8,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798902024000
+      "timestamp_cote": 1798902266000
     }
   ],
   "hippodrome": "CAGNES/MER",
@@ -103,6 +103,21 @@
         "7": 8.5,
         "8": 10.0,
         "9": 4.7,
+        "10": 4.9
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T16:04:36.890631+01:00",
+      "minutes_avant_depart": 25.397018600000003,
+      "cotes": {
+        "1": 20.0,
+        "2": 4.4,
+        "4": 12.0,
+        "5": 10.0,
+        "6": 11.0,
+        "7": 9.2,
+        "8": 11.0,
+        "9": 5.0,
         "10": 4.9
       }
     }
