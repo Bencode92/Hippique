@@ -1,6 +1,6 @@
 # DEAUVILLE — 02/01/2027
 
-8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 5 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -135,21 +135,21 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 7. PRIX DE PORT-MULBERRY
 
-*19h05 · plat · 1900 m · 11 partants · cotes de l'extraction*
+*19h05 · plat · 1900 m · 11 partants · cotes à T−19:50*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 3 | SEDANO | 3,8 | 3,99 | -4,8 % | B.MARIE | 63/160/140/592 |
-| 11 | MORGANA GOLD | 4,7 | 4,86 | -3,3 % | D.PROVOST | 33/9/156/165 |
-| 8 | CHAUMIERE DE PRE | 5,5 | 5,57 | -1,3 % | T.BACHELOT | 16/59/9/1124 |
-| 4 | FASTER THAN ROCKET | 9,1 | 10,73 | -15,2 % | G.TROLLEY DE PREVAUX | 43/73/751/234 |
-| 5 | VELOURS | 9,3 | 11,50 | -19,1 % | H.JOURNIAC | 41/9/10/1267 |
-| 2 | HARICOT | 16 | 19,53 | -18,1 % | A.BARON | 38/98/7/2377 |
-| 1 | LIVIN | 19 | 21,24 | -10,5 % | L.BOISSEAU | 37/755/3793/2989 |
-| 10 | PERSIAN IMP CEN | 19 | 27,27 | -30,3 % | C.BELMONT | 146/739/23/3967 |
-| 7 | EUPATOR | 23 | 31,13 | -26,1 % | S.PASQUIER | 20/96/1076/1482 |
-| 6 | DRESSMAN | 24 | 31,77 | -24,5 % | F.VERON | 25/667/3212/5410 |
-| 9 | CALVADOS DUBOIS | 46 | 65,84 | -30,1 % | M.FAVRIAUX | 54/385/40/1133 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 3 | SEDANO | 4,4 | 3,8 | 5,06 | -13,1 % | B.MARIE | 63/160/140/592 |
+| 8 | CHAUMIERE DE PRE | 4,7 | 5,5 | 4,58 | **+2,7 %** | T.BACHELOT | 16/59/9/1124 |
+| 5 | VELOURS | 6,4 | 9,3 | 7,23 | -11,4 % | H.JOURNIAC | 41/9/10/1267 |
+| 4 | FASTER THAN ROCKET | 7,1 | 9,1 | 8,85 | -19,8 % | G.TROLLEY DE PREVAUX | 43/73/751/234 |
+| 11 | MORGANA GOLD | 8,3 | 4,7 | 10,63 | -21,9 % | D.PROVOST | 33/9/156/165 |
+| 2 | HARICOT | 9,2 | 16 | 11,29 | -18,5 % | A.BARON | 38/98/7/2377 |
+| 7 | EUPATOR | 14 | 23 | 16,88 | -17,1 % | S.PASQUIER | 20/96/1076/1482 |
+| 1 | LIVIN | 19 | 19 | 22,41 | -15,2 % | L.BOISSEAU | 37/755/3793/2989 |
+| 10 | PERSIAN IMP CEN | 19 | 19 | 28,78 | -34,0 % | C.BELMONT | 146/739/23/3967 |
+| 6 | DRESSMAN | 24 | 24 | 33,51 | -28,4 % | F.VERON | 25/667/3212/5410 |
+| 9 | CALVADOS DUBOIS | 50 | 46 | 75,82 | -34,1 % | M.FAVRIAUX | 54/385/40/1133 |
 
 ### 8. PRIX DE BERVILLE
 
