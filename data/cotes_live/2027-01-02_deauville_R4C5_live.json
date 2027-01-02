@@ -4,17 +4,17 @@
   "reunion": 4,
   "heure_depart": 1798909020000,
   "distance": 2500,
-  "scraped_at": "2027-01-02T17:35:56.760399+01:00",
-  "minutes_avant_depart": 21,
+  "scraped_at": "2027-01-02T17:39:56.776721+01:00",
+  "minutes_avant_depart": 17,
   "participants": [
     {
       "numPmu": 1,
       "nom": "SAINT MONCHIK",
-      "cote_live": 5.5,
+      "cote_live": 4.1,
       "cote_reference": 5.9,
       "tendance": "",
       "favoris": true,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     },
     {
       "numPmu": 2,
@@ -23,43 +23,43 @@
       "cote_reference": 36.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     },
     {
       "numPmu": 3,
       "nom": "PACIFIC SKY",
-      "cote_live": 8.6,
+      "cote_live": 9.6,
       "cote_reference": 8.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     },
     {
       "numPmu": 4,
       "nom": "NOVA MOON",
-      "cote_live": 24.0,
+      "cote_live": 19.0,
       "cote_reference": 22.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     },
     {
       "numPmu": 5,
       "nom": "EXELMANS",
-      "cote_live": 8.8,
+      "cote_live": 9.6,
       "cote_reference": 8.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     },
     {
       "numPmu": 6,
       "nom": "IAKOVOS",
-      "cote_live": 14.0,
+      "cote_live": 16.0,
       "cote_reference": 13.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     },
     {
       "numPmu": 7,
@@ -68,70 +68,70 @@
       "cote_reference": 15.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     },
     {
       "numPmu": 8,
       "nom": "BABOSHKA",
-      "cote_live": 9.8,
+      "cote_live": 10.0,
       "cote_reference": 9.3,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     },
     {
       "numPmu": 9,
       "nom": "SORELINO",
-      "cote_live": 15.0,
+      "cote_live": 18.0,
       "cote_reference": 16.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     },
     {
       "numPmu": 10,
       "nom": "EX ANIMO",
-      "cote_live": 15.0,
+      "cote_live": 12.0,
       "cote_reference": 17.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     },
     {
       "numPmu": 11,
       "nom": "ARKENSTONE",
-      "cote_live": 10.0,
+      "cote_live": 11.0,
       "cote_reference": 9.9,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     },
     {
       "numPmu": 12,
       "nom": "NELSONN",
-      "cote_live": 18.0,
+      "cote_live": 21.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     },
     {
       "numPmu": 13,
       "nom": "GREY WOLF",
-      "cote_live": 70.0,
+      "cote_live": 75.0,
       "cote_reference": 66.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     },
     {
       "numPmu": 14,
       "nom": "GOLDEN FRIEND",
-      "cote_live": 8.8,
+      "cote_live": 10.0,
       "cote_reference": 8.4,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798907736000
+      "timestamp_cote": 1798907978000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -194,6 +194,26 @@
         "12": 18.0,
         "13": 70.0,
         "14": 8.8
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T17:39:56.776721+01:00",
+      "minutes_avant_depart": 17.05686845,
+      "cotes": {
+        "1": 4.1,
+        "2": 34.0,
+        "3": 9.6,
+        "4": 19.0,
+        "5": 9.6,
+        "6": 16.0,
+        "7": 13.0,
+        "8": 10.0,
+        "9": 18.0,
+        "10": 12.0,
+        "11": 11.0,
+        "12": 21.0,
+        "13": 75.0,
+        "14": 10.0
       }
     }
   ]
