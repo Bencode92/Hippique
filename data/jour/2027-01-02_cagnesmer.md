@@ -49,23 +49,23 @@
 
 ### 3. PRIX RAUBA CAPEU
 
-*14h30 · attelé · 2150 m · 13 partants · cotes à T−25:35*
+*14h30 · attelé · 2150 m · 13 partants · cotes à T−21:35*
 
 | n° | cheval | cote | matin | jockey |
 |--:|:--|--:|--:|:--|
-| 11 | MYSTIC QUICK | 2,2 | 5,2 | R. DERIEUX |
-| 7 | MAGIC SYSTEM | 3,7 | 5,2 | TH. BRIAND |
-| 2 | MAHATMA | 11 | 10 | N. ENSCH |
-| 6 | MISTRAL D'URZY | 20 | 3,5 | D. BEKAERT |
-| 5 | MORDICUS | 23 | – | MARTIN CORMY |
-| 9 | MISSISSIPI EMGE | 26 | 10 | J.CH. SOREL |
-| 8 | MISTER DE L'ETOILE | 28 | 10 | R. BOUVIER |
-| 4 | MYSTERE DU LEARD | 31 | – | N. PACHA |
-| 10 | MYSTERE DU GERS | 31 | – | M. BARRE |
-| 12 | MORIARTY | 31 | – | M. CINIER |
-| 13 | MANECH HIGHLAND | 35 | 10 | S. CINGLAND |
-| 1 | MOT DOUX | 44 | 10 | S. STEFANO |
-| 3 | MEADOWLANDS | 71 | – | D. CINIER |
+| 11 | MYSTIC QUICK | 2,1 | 5,2 | R. DERIEUX |
+| 7 | MAGIC SYSTEM | 3,9 | 5,2 | TH. BRIAND |
+| 2 | MAHATMA | 10 | 10 | N. ENSCH |
+| 6 | MISTRAL D'URZY | 13 | 3,5 | D. BEKAERT |
+| 5 | MORDICUS | 22 | – | MARTIN CORMY |
+| 9 | MISSISSIPI EMGE | 29 | 10 | J.CH. SOREL |
+| 8 | MISTER DE L'ETOILE | 30 | 10 | R. BOUVIER |
+| 4 | MYSTERE DU LEARD | 33 | – | N. PACHA |
+| 10 | MYSTERE DU GERS | 33 | – | M. BARRE |
+| 12 | MORIARTY | 33 | – | M. CINIER |
+| 13 | MANECH HIGHLAND | 38 | 10 | S. CINGLAND |
+| 1 | MOT DOUX | 50 | 10 | S. STEFANO |
+| 3 | MEADOWLANDS | 80 | – | D. CINIER |
 
 ### 4. PRIX JASMIN DE FLORE
 
