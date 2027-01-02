@@ -4,134 +4,134 @@
   "reunion": 4,
   "heure_depart": 1798905060000,
   "distance": 2500,
-  "scraped_at": "2027-01-02T16:36:37.364283+01:00",
-  "minutes_avant_depart": 14,
+  "scraped_at": "2027-01-02T16:41:16.309057+01:00",
+  "minutes_avant_depart": 10,
   "participants": [
     {
       "numPmu": 1,
       "nom": "NAZGUL BLOU",
-      "cote_live": 7.8,
+      "cote_live": 7.9,
       "cote_reference": 8.7,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798904189000
+      "timestamp_cote": 1798904453000
     },
     {
       "numPmu": 2,
       "nom": "CODED ELEGANCE",
-      "cote_live": 20.0,
+      "cote_live": 26.0,
       "cote_reference": 45.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798904189000
+      "timestamp_cote": 1798904453000
     },
     {
       "numPmu": 3,
       "nom": "DECLA",
-      "cote_live": 5.8,
+      "cote_live": 4.2,
       "cote_reference": 6.4,
       "tendance": "",
-      "favoris": false,
-      "timestamp_cote": 1798904189000
+      "favoris": true,
+      "timestamp_cote": 1798904453000
     },
     {
       "numPmu": 4,
       "nom": "SYDNEY SUNSET",
-      "cote_live": 9.5,
+      "cote_live": 6.5,
       "cote_reference": 11.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798904189000
+      "timestamp_cote": 1798904453000
     },
     {
       "numPmu": 5,
       "nom": "FUN ON THE BAY",
-      "cote_live": 18.0,
+      "cote_live": 23.0,
       "cote_reference": 7.2,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798904189000
+      "timestamp_cote": 1798904453000
     },
     {
       "numPmu": 6,
       "nom": "DONNALUCATA",
-      "cote_live": 4.8,
+      "cote_live": 6.3,
       "cote_reference": 4.9,
       "tendance": "",
-      "favoris": true,
-      "timestamp_cote": 1798904189000
+      "favoris": false,
+      "timestamp_cote": 1798904453000
     },
     {
       "numPmu": 7,
       "nom": "ZANINA",
-      "cote_live": 39.0,
+      "cote_live": 45.0,
       "cote_reference": 31.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798904189000
+      "timestamp_cote": 1798904453000
     },
     {
       "numPmu": 8,
       "nom": "MARTINVAST",
-      "cote_live": 18.0,
+      "cote_live": 16.0,
       "cote_reference": 12.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798904189000
+      "timestamp_cote": 1798904453000
     },
     {
       "numPmu": 9,
       "nom": "NEBEK BLAGNY",
-      "cote_live": 16.0,
+      "cote_live": 21.0,
       "cote_reference": 19.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798904189000
+      "timestamp_cote": 1798904453000
     },
     {
       "numPmu": 10,
       "nom": "ZOLIA D'OROUX",
-      "cote_live": 7.8,
+      "cote_live": 7.5,
       "cote_reference": 7.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798904189000
+      "timestamp_cote": 1798904453000
     },
     {
       "numPmu": 11,
       "nom": "MON COEUR ALLEMAND",
-      "cote_live": 14.0,
+      "cote_live": 19.0,
       "cote_reference": 31.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798904189000
+      "timestamp_cote": 1798904453000
     },
     {
       "numPmu": 12,
       "nom": "MARYCHA",
-      "cote_live": 35.0,
+      "cote_live": 36.0,
       "cote_reference": 35.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798904189000
+      "timestamp_cote": 1798904453000
     },
     {
       "numPmu": 13,
       "nom": "ZENAYAH",
-      "cote_live": 19.0,
+      "cote_live": 27.0,
       "cote_reference": 34.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798904189000
+      "timestamp_cote": 1798904453000
     },
     {
       "numPmu": 14,
       "nom": "HELL S THREAT",
-      "cote_live": 102.0,
+      "cote_live": 128.0,
       "cote_reference": 41.0,
       "tendance": "",
       "favoris": false,
-      "timestamp_cote": 1798904189000
+      "timestamp_cote": 1798904453000
     }
   ],
   "hippodrome": "DEAUVILLE",
@@ -234,6 +234,26 @@
         "12": 35.0,
         "13": 19.0,
         "14": 102.0
+      }
+    },
+    {
+      "scraped_at": "2027-01-02T16:41:16.309057+01:00",
+      "minutes_avant_depart": 9.73025665,
+      "cotes": {
+        "1": 7.9,
+        "2": 26.0,
+        "3": 4.2,
+        "4": 6.5,
+        "5": 23.0,
+        "6": 6.3,
+        "7": 45.0,
+        "8": 16.0,
+        "9": 21.0,
+        "10": 7.5,
+        "11": 19.0,
+        "12": 36.0,
+        "13": 27.0,
+        "14": 128.0
       }
     }
   ]

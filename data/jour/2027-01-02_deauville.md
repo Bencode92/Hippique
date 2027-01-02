@@ -53,24 +53,24 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 3. PRIX DES AIGUILLES
 
-*16h45 · plat · 2500 m · 14 partants · cotes à T−14:23*
+*16h45 · plat · 2500 m · 14 partants · cotes à T−9:44*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 6 | DONNALUCATA | 4,8 | 7,2 | 5,32 | -9,8 % | H.BOUTIN | 17/96/241/1240 |
-| 3 | DECLA | 5,8 | 9,5 | 5,68 | **+2,1 %** | A.MENARD-LEDAUPHIN | 159/229/489/623 |
-| 1 | NAZGUL BLOU | 7,8 | 6,6 | 8,99 | -13,3 % | S.PASQUIER | 20/40/988/448 |
-| 10 | ZOLIA D'OROUX | 7,8 | 5,4 | 9,61 | -18,8 % | T.BACHELOT | 16/31/1547/– |
-| 4 | SYDNEY SUNSET | 9,5 | 13 | 10,85 | -12,4 % | J.CLAUDIC | 40/119/22/1787 |
-| 11 | MON COEUR ALLEMAND | 14 | 24 | 18,67 | -25,0 % | B.MARIE | 63/163/1172/1961 |
-| 9 | NEBEK BLAGNY | 16 | 25 | 19,95 | -19,8 % | D.PROVOST | 33/142/1791/997 |
-| 5 | FUN ON THE BAY | 18 | 5,3 | 23,93 | -24,8 % | D.SANTIAGO | 19/432/1139/1021 |
-| 8 | MARTINVAST | 18 | 11 | 24,55 | -26,7 % | M.PROTTI | 29/150/11/5 |
-| 13 | ZENAYAH | 19 | 37 | 26,69 | -28,8 % | E.HARDOUIN | 30/96/1562/3611 |
-| 2 | CODED ELEGANCE | 20 | 34 | 23,57 | -15,1 % | C.COLLET-VIDAL | 107/85/3707/5562 |
-| 12 | MARYCHA | 35 | 29 | 53,61 | -34,7 % | A.CRASTUS | 15/119/99/2464 |
-| 7 | ZANINA | 39 | 44 | 55,03 | -29,1 % | F.VERON | 25/86/1/133 |
-| 14 | HELL S THREAT | 102 | 46 | 172,26 | -40,8 % | L.BOISSEAU | 37/610/1558/1153 |
+| 3 | DECLA | 4,2 | 9,5 | 4,26 | -1,3 % | A.MENARD-LEDAUPHIN | 159/229/489/623 |
+| 6 | DONNALUCATA | 6,3 | 7,2 | 7,30 | -13,7 % | H.BOUTIN | 17/96/241/1240 |
+| 4 | SYDNEY SUNSET | 6,5 | 13 | 6,97 | -6,7 % | J.CLAUDIC | 40/119/22/1787 |
+| 10 | ZOLIA D'OROUX | 7,5 | 5,4 | 9,14 | -17,9 % | T.BACHELOT | 16/31/1547/– |
+| 1 | NAZGUL BLOU | 7,9 | 6,6 | 9,09 | -13,1 % | S.PASQUIER | 20/40/988/448 |
+| 8 | MARTINVAST | 16 | 11 | 21,31 | -24,9 % | M.PROTTI | 29/150/11/5 |
+| 11 | MON COEUR ALLEMAND | 19 | 24 | 26,58 | -28,5 % | B.MARIE | 63/163/1172/1961 |
+| 9 | NEBEK BLAGNY | 21 | 25 | 27,23 | -22,9 % | D.PROVOST | 33/142/1791/997 |
+| 5 | FUN ON THE BAY | 23 | 5,3 | 31,64 | -27,3 % | D.SANTIAGO | 19/432/1139/1021 |
+| 2 | CODED ELEGANCE | 26 | 34 | 31,69 | -18,0 % | C.COLLET-VIDAL | 107/85/3707/5562 |
+| 13 | ZENAYAH | 27 | 37 | 39,84 | -32,2 % | E.HARDOUIN | 30/96/1562/3611 |
+| 12 | MARYCHA | 36 | 29 | 55,11 | -34,7 % | A.CRASTUS | 15/119/99/2464 |
+| 7 | ZANINA | 45 | 44 | 61,20 | -26,5 % | F.VERON | 25/86/1/133 |
+| 14 | HELL S THREAT | 128 | 46 | 215,53 | -40,6 % | L.BOISSEAU | 37/610/1558/1153 |
 
 ### 4. PRIX DE VEULES-LES-ROSES
 
