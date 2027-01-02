@@ -1,6 +1,6 @@
 # CAGNES/MER — 02/01/2027
 
-7 courses. Cotes de l'extraction : la boucle pré-course n'a pas encore relevé. Rafraîchis à l'approche du départ.
+7 courses. 2 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 *Trot : France Galop ne classe ni les drivers ni les chevaux d'attelage. Cotes seules.*
 
@@ -27,45 +27,45 @@
 
 ### 2. PRIX DE SAINT-LAURENT-DU-VAR
 
-*14h00 · attelé · 2700 m · 15 partants · cotes de l'extraction*
+*14h00 · attelé · 2700 m · 15 partants · cotes à T−0:15*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 4 | JORLANDO | 2,1 | E. BRIAND |
-| 2 | HUGO THE BOSS | 6,4 | H. SOREL |
-| 5 | KACEY BELL | 6,4 | Mme A. BOURGOIN |
-| 6 | JEEK D'ACADIE | 6,4 | G. TUGEND |
-| 9 | JAZZY JOSSELYN | 19 | Mlle A. VENTURA |
-| 13 | KIROMAN | 19 | M. DEMISSY |
-| 14 | KIMBA DU NOYER | 19 | N. CORMY |
-| 16 | KAZAR | 19 | J.J. BELLEVEAUX |
-| 1 | IBRA TEJY | – | Mme L. LECOQ |
-| 3 | JET DES PRES | – | Mlle CH. BANCEL |
-| 7 | HARLEM DE L'ITON | – | M. CINIER |
-| 8 | KRAK D'AZUR | – | TH. GOUT |
-| 10 | GO CHICAGO | – | Mme M.K. DUVAL |
-| 11 | IN LOVE DE CHARDET | – | A. CINGLAND |
-| 12 | KERNO | – | B. SEMET |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 4 | JORLANDO | 4,2 | 2,1 | E. BRIAND |
+| 6 | JEEK D'ACADIE | 5,4 | 6,4 | G. TUGEND |
+| 8 | KRAK D'AZUR | 5,6 | – | TH. GOUT |
+| 2 | HUGO THE BOSS | 7,3 | 6,4 | H. SOREL |
+| 5 | KACEY BELL | 8,8 | 6,4 | Mme A. BOURGOIN |
+| 7 | HARLEM DE L'ITON | 11 | – | M. CINIER |
+| 14 | KIMBA DU NOYER | 11 | 19 | N. CORMY |
+| 16 | KAZAR | 19 | 19 | J.J. BELLEVEAUX |
+| 1 | IBRA TEJY | 26 | – | Mme L. LECOQ |
+| 13 | KIROMAN | 30 | 19 | M. DEMISSY |
+| 9 | JAZZY JOSSELYN | 69 | 19 | Mlle A. VENTURA |
+| 12 | KERNO | 95 | – | B. SEMET |
+| 3 | JET DES PRES | 98 | – | Mlle CH. BANCEL |
+| 10 | GO CHICAGO | 117 | – | Mme M.K. DUVAL |
+| 11 | IN LOVE DE CHARDET | 249 | – | A. CINGLAND |
 
 ### 3. PRIX RAUBA CAPEU
 
-*14h30 · attelé · 2150 m · 13 partants · cotes de l'extraction*
+*14h30 · attelé · 2150 m · 13 partants · cotes à T−29:35*
 
-| n° | cheval | cote | jockey |
-|--:|:--|--:|:--|
-| 6 | MISTRAL D'URZY | 3,5 | D. BEKAERT |
-| 7 | MAGIC SYSTEM | 5,2 | TH. BRIAND |
-| 11 | MYSTIC QUICK | 5,2 | R. DERIEUX |
-| 1 | MOT DOUX | 10 | S. STEFANO |
-| 2 | MAHATMA | 10 | N. ENSCH |
-| 8 | MISTER DE L'ETOILE | 10 | R. BOUVIER |
-| 9 | MISSISSIPI EMGE | 10 | J.CH. SOREL |
-| 13 | MANECH HIGHLAND | 10 | S. CINGLAND |
-| 3 | MEADOWLANDS | – | D. CINIER |
-| 4 | MYSTERE DU LEARD | – | N. PACHA |
-| 5 | MORDICUS | – | MARTIN CORMY |
-| 10 | MYSTERE DU GERS | – | M. BARRE |
-| 12 | MORIARTY | – | M. CINIER |
+| n° | cheval | cote | matin | jockey |
+|--:|:--|--:|--:|:--|
+| 11 | MYSTIC QUICK | 2,2 | 5,2 | R. DERIEUX |
+| 7 | MAGIC SYSTEM | 3,8 | 5,2 | TH. BRIAND |
+| 2 | MAHATMA | 11 | 10 | N. ENSCH |
+| 6 | MISTRAL D'URZY | 20 | 3,5 | D. BEKAERT |
+| 5 | MORDICUS | 22 | – | MARTIN CORMY |
+| 9 | MISSISSIPI EMGE | 25 | 10 | J.CH. SOREL |
+| 8 | MISTER DE L'ETOILE | 27 | 10 | R. BOUVIER |
+| 4 | MYSTERE DU LEARD | 29 | – | N. PACHA |
+| 10 | MYSTERE DU GERS | 29 | – | M. BARRE |
+| 12 | MORIARTY | 29 | – | M. CINIER |
+| 13 | MANECH HIGHLAND | 33 | 10 | S. CINGLAND |
+| 1 | MOT DOUX | 42 | 10 | S. STEFANO |
+| 3 | MEADOWLANDS | 67 | – | D. CINIER |
 
 ### 4. PRIX JASMIN DE FLORE
 
