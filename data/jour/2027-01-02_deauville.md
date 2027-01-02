@@ -1,6 +1,6 @@
 # DEAUVILLE — 02/01/2027
 
-8 courses. 3 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
+8 courses. 4 ont un relevé live — l'instant est donné sous chaque course. Les autres portent les cotes de l'extraction.
 
 **Lecture.** L'ordre est la cote croissante : c'est aussi l'Optimale, qui ne retient plus que le prix.
 La *cote juste* est la cote que le cheval mériterait ; l'espérance en gras est un PLAY (≥ 0).
@@ -74,45 +74,45 @@ Les rangs sont jockey / entraîneur / éleveur / propriétaire dans les classeme
 
 ### 4. PRIX DE VEULES-LES-ROSES
 
-*17h21 · plat · 2500 m · 14 partants · cotes à T−2:23*
+*17h21 · plat · 2500 m · 14 partants · cotes à T−0:23*
 
 | n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
 |--:|:--|--:|--:|--:|--:|:--|--:|
-| 9 | NICK BOUTIQUE | 5,5 | 5,7 | 5,48 | **+0,4 %** | I.MENDIZABAL | 31/85/804/94 |
-| 5 | LOOK OF CECCA | 6 | 16 | 5,65 | **+6,2 %** | A.MOLINS | 28/142/647/1025 |
-| 4 | LORNE | 7,8 | 9,7 | 8,56 | -8,9 % | A.CRASTUS | 15/28/164/1103 |
-| 11 | COMTE NOIR | 8 | 12 | 7,18 | **+11,5 %** | S.PASQUIER | 20/213/190/191 |
-| 2 | OVER THE CLOUDS | 8,8 | 10 | 9,46 | -7,0 % | A.BARON | 38/98/45/811 |
-| 14 | BIALYSTOK | 10 | 7,2 | 11,93 | -16,2 % | A.NICCO | 158/213/168/4297 |
-| 7 | ATHINEOS | 16 | 10 | 20,71 | -22,7 % | L.BOISSEAU | 37/121/641/955 |
-| 10 | HERMANO | 17 | 15 | 23,27 | -27,0 % | M.FAVRIAUX | 54/165/557/4358 |
-| 16 | CATHERINE'S GIFT | 22 | 40 | 22,83 | -3,6 % | J.GUILLOCHON | 61/42/57/1559 |
-| 8 | MEXICAN DREAM | 23 | 11 | 33,05 | -30,4 % | D.SANTIAGO | 19/262/593/1368 |
-| 6 | MEDITERRANEA BLUES | 26 | 14 | 33,06 | -21,4 % | D.PROVOST | 33/446/86/1068 |
-| 3 | QUEEN D'AUNOU | 28 | 20 | 37,03 | -24,4 % | J.CLAUDIC | 40/89/1280/1193 |
-| 15 | LADY ACHILLIA | 38 | 14 | 52,16 | -27,1 % | C.BELMONT | 146/81/1082/211 |
-| 13 | KEEN APPROACH | 48 | 53 | 59,86 | -19,8 % | E.CHINCHILLA | 294/145/1246/972 |
+| 5 | LOOK OF CECCA | 6,1 | 16 | 5,00 | **+22,1 %** | A.MOLINS | 28/142/647/1025 |
+| 9 | NICK BOUTIQUE | 6,1 | 5,7 | 4,99 | **+22,2 %** | I.MENDIZABAL | 31/85/804/94 |
+| 11 | COMTE NOIR | 7,1 | 12 | 6,33 | **+12,1 %** | S.PASQUIER | 20/213/190/191 |
+| 2 | OVER THE CLOUDS | 8 | 10 | 8,55 | -6,4 % | A.BARON | 38/98/45/811 |
+| 4 | LORNE | 8,8 | 9,7 | 9,93 | -11,4 % | A.CRASTUS | 15/28/164/1103 |
+| 14 | BIALYSTOK | 10 | 7,2 | 12,04 | -16,9 % | A.NICCO | 158/213/168/4297 |
+| 10 | HERMANO | 12 | 15 | 15,60 | -23,1 % | M.FAVRIAUX | 54/165/557/4358 |
+| 7 | ATHINEOS | 16 | 10 | 20,89 | -23,4 % | L.BOISSEAU | 37/121/641/955 |
+| 16 | CATHERINE'S GIFT | 21 | 40 | 21,84 | -3,8 % | J.GUILLOCHON | 61/42/57/1559 |
+| 8 | MEXICAN DREAM | 26 | 11 | 38,36 | -32,2 % | D.SANTIAGO | 19/262/593/1368 |
+| 6 | MEDITERRANEA BLUES | 28 | 14 | 36,27 | -22,8 % | D.PROVOST | 33/446/86/1068 |
+| 3 | QUEEN D'AUNOU | 29 | 20 | 38,86 | -25,4 % | J.CLAUDIC | 40/89/1280/1193 |
+| 15 | LADY ACHILLIA | 39 | 14 | 54,13 | -27,9 % | C.BELMONT | 146/81/1082/211 |
+| 13 | KEEN APPROACH | 49 | 53 | 61,72 | -20,6 % | E.CHINCHILLA | 294/145/1246/972 |
 
 ### 5. PRIX DES FALAISES
 
-*17h57 · plat · 2500 m · 14 partants · cotes de l'extraction*
+*17h57 · plat · 2500 m · 14 partants · cotes à T−29:44*
 
-| n° | cheval | cote | juste | espérance | jockey | jk/ent/él/pr |
-|--:|:--|--:|--:|--:|:--|--:|
-| 5 | EXELMANS | 5,2 | 5,36 | -3,0 % | E.CORALLO | 59/7/144/387 |
-| 1 | SAINT MONCHIK | 5,5 | 6,26 | -12,1 % | A.CRASTUS | 15/112/146/296 |
-| 11 | ARKENSTONE | 7,7 | 8,46 | -9,0 % | A.MOLINS | 28/67/37/1318 |
-| 8 | BABOSHKA | 8,2 | 9,50 | -13,7 % | D.PROVOST | 33/152/3219/2221 |
-| 14 | GOLDEN FRIEND | 10 | 12,52 | -20,2 % | E.HARDOUIN | 30/17/39/32 |
-| 3 | PACIFIC SKY | 11 | 12,82 | -14,2 % | C.COLLET-VIDAL | 107/146/5/17 |
-| 6 | IAKOVOS | 12 | 16,64 | -27,9 % | J.GUILLOCHON | 61/42/57/111 |
-| 7 | BOURBON MOON | 18 | 25,60 | -29,7 % | S.PASQUIER | 20/24/177/119 |
-| 4 | NOVA MOON | 21 | 28,52 | -26,4 % | I.MENDIZABAL | 31/204/1709/564 |
-| 10 | EX ANIMO | 21 | 27,25 | -22,9 % | T.BACHELOT | 16/59/3542/2470 |
-| 12 | NELSONN | 25 | 33,29 | -24,9 % | F.VERON | 25/76/204/2484 |
-| 9 | SORELINO | 36 | 52,60 | -31,6 % | L.PLOMMEE | 36/77/1/1384 |
-| 2 | NAGIKHTAAL | 56 | 96,28 | -41,8 % | H.LEBOUC | 22/212/901/1386 |
-| 13 | GREY WOLF | 70 | 103,27 | -32,2 % | H.BOUTIN | 17/186/515/154 |
+| n° | cheval | cote | matin | juste | espérance | jockey | jk/ent/él/pr |
+|--:|:--|--:|--:|--:|--:|:--|--:|
+| 1 | SAINT MONCHIK | 5,8 | 5,5 | 7,10 | -18,3 % | A.CRASTUS | 15/112/146/296 |
+| 5 | EXELMANS | 7,7 | 5,2 | 8,45 | -8,9 % | E.CORALLO | 59/7/144/387 |
+| 3 | PACIFIC SKY | 8,6 | 11 | 8,82 | -2,5 % | C.COLLET-VIDAL | 107/146/5/17 |
+| 8 | BABOSHKA | 8,6 | 8,2 | 10,03 | -14,2 % | D.PROVOST | 33/152/3219/2221 |
+| 14 | GOLDEN FRIEND | 8,8 | 10 | 10,76 | -18,2 % | E.HARDOUIN | 30/17/39/32 |
+| 11 | ARKENSTONE | 9,1 | 7,7 | 10,26 | -11,3 % | A.MOLINS | 28/67/37/1318 |
+| 6 | IAKOVOS | 12 | 12 | 16,61 | -27,7 % | J.GUILLOCHON | 61/42/57/111 |
+| 9 | SORELINO | 15 | 36 | 18,41 | -18,5 % | L.PLOMMEE | 36/77/1/1384 |
+| 10 | EX ANIMO | 17 | 21 | 21,30 | -20,2 % | T.BACHELOT | 16/59/3542/2470 |
+| 7 | BOURBON MOON | 18 | 18 | 25,56 | -29,6 % | S.PASQUIER | 20/24/177/119 |
+| 12 | NELSONN | 18 | 25 | 22,76 | -20,9 % | F.VERON | 25/76/204/2484 |
+| 4 | NOVA MOON | 29 | 21 | 41,19 | -29,6 % | I.MENDIZABAL | 31/204/1709/564 |
+| 2 | NAGIKHTAAL | 47 | 56 | 79,49 | -40,9 % | H.LEBOUC | 22/212/901/1386 |
+| 13 | GREY WOLF | 66 | 70 | 96,90 | -31,9 % | H.BOUTIN | 17/186/515/154 |
 
 ### 6. PRIX DE HIEVILLE
 
